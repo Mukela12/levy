@@ -31,7 +31,8 @@ import {
 } from 'lucide-react'
 import { LevyLogo } from '@/components/ui/levy-logo'
 import { useTurnstile } from '@/lib/use-turnstile'
-import { sourceSummary } from '@/lib/attribution'
+import { captureAttribution, sourceSummary } from '@/lib/attribution'
+import { adSeed } from '@/lib/ad-landing'
 import { useUiVariant } from '@/lib/ui-variant'
 import { WelcomeScene } from '@/components/canopy/welcome-scene'
 import { CanopyComposer } from '@/components/canopy/composer'
@@ -208,8 +209,21 @@ export default function NewChatPage() {
   useEffect(() => {
     if (seededRef.current) return
     const q = new URLSearchParams(window.location.search).get('q')
-    if (!q) return
+    if (!q) {
+      // No question in the link: a visitor from an ad gets that ad's question
+      // (lib/ad-landing.ts). The address is left alone, so the visit is still
+      // counted under the ad's tags.
+      const fromAd = adSeed(window.location.search)
+      if (fromAd) {
+        seededRef.current = true
+        setInputSeed({ text: fromAd, nonce: Date.now() })
+      }
+      return
+    }
     seededRef.current = true
+    // Keep the link's tags before the address is tidied: this effect can run
+    // before the one in AuthProvider that normally records them.
+    captureAttribution()
     window.history.replaceState(null, '', '/chat')
     setInputSeed({ text: q, nonce: Date.now() })
   }, [])
