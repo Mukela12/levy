@@ -9,10 +9,13 @@
  * them. Doing this here, not in the ad's link, means a question can be changed
  * without editing a live ad, which sends it back through the network's review.
  *
- * Off until ENABLED is true: the tour fix of 21 November 2026 is being
- * measured by itself first (lib/tour-gate.ts).
+ * On since 22 November 2026. The day before, the tour stopped opening for
+ * visitors who had not signed in (lib/tour-gate.ts) and was measured alone
+ * for a day: questions from ad visitors went from 3 in 263 landing page
+ * views to 12 in 569, and the ad that promises a drafted letter still got
+ * none from 191 views. Set this false to switch every ad question off.
  */
-export const AD_SEEDS_ENABLED = false
+export const AD_SEEDS_ENABLED = true
 
 /** campaign -> ad -> question. Keys are lower case, as the ad links write them. */
 const SEEDS: Record<string, Record<string, string>> = {

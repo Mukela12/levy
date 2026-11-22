@@ -36,9 +36,10 @@ test('a visit with no ad tag, or one Levy does not know, gets nothing', () => {
   }
 })
 
-test('it is off until the tour fix has been measured by itself', () => {
-  assert.equal(AD_SEEDS_ENABLED, false)
-  assert.equal(adSeed(link('l2')), null)
+test('one switch turns every ad question off', () => {
+  assert.equal(AD_SEEDS_ENABLED, true)
+  assert.match(adSeed(link('l2')), /letter of demand/)
+  assert.equal(adSeed(link('l2'), false), null)
 })
 
 test('the chat page fills the box, never sends, and keeps the tags of a ?q= link', () => {
