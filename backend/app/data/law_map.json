@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-14T20:09:58+00:00",
+ "generated_at": "2026-12-08T10:23:46+00:00",
  "documents": {
   "42d7a79f-db67-4d29-9371-49a8556b952f": {
    "status": "repealed",
@@ -5362,6 +5362,10 @@
      "id": "18cd9d24-6b64-4997-945f-4f880b0183b9"
     },
     {
+     "title": "The Income Tax (Amendment) Act, 2016",
+     "id": "28281399-e4be-4730-a3b9-2c1c57fa1f47"
+    },
+    {
      "title": "The Income Tax (Amendment) Act, 2018",
      "id": "4f3afd1a-c3dc-48cc-a650-be157c0cc99f"
     },
@@ -5716,6 +5720,10 @@
     {
      "title": "The Customs and Excise (Amendment) (No. 2) Act, 2001",
      "id": "57107a71-a1f5-42f8-8627-7b1208d4bdcd"
+    },
+    {
+     "title": "The Customs and Excise (Amendment) Act, 2009",
+     "id": "690641cf-8749-40bc-9231-157328b86e01"
     },
     {
      "title": "The Customs and Excise (Amendment)",
@@ -6861,6 +6869,26 @@
    "title": "The Anti-Terrorism and Non-Proliferation (Amendment) Act",
    "short_name": "Anti-Terrorism and Non-Proliferation (Amendment) Act (No. 6 of 2023)",
    "year": 2023,
+   "is_global": true
+  },
+  "28281399-e4be-4730-a3b9-2c1c57fa1f47": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "REPUBLIC OF ZAMBIA THE INCOME TAX ACT",
+     "id": "881305d4-ef28-4b88-b3b0-00fb864fed40"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Income Tax (Amendment) Act, 2016",
+   "short_name": "The Income Tax (Amendment) Act, 2016",
+   "year": 2016,
    "is_global": true
   },
   "28db84ee-89bd-49ff-8238-eb0b8dc1e5b0": {
@@ -8414,6 +8442,10 @@
      "id": "5a55fe81-a81a-4bc5-922c-515cb3355891"
     },
     {
+     "title": "The Penal Code (Amendment) Act, 2022 (Act No. 13 of 2022)",
+     "id": "99b79f2d-ad5f-4f22-aed1-7915fec14df5"
+    },
+    {
      "title": "The Penal Code (Amendment) Act, 2022",
      "id": "cfc988fa-e79d-4afe-8b7d-2212b96ea893"
     },
@@ -9117,6 +9149,26 @@
    "title": "The Value Added Tax (Amendment) Act, 2021",
    "short_name": "Value Added Tax (Amendment) Act, 2021 (No. 44 of 2021)",
    "year": 2021,
+   "is_global": true
+  },
+  "690641cf-8749-40bc-9231-157328b86e01": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "REPUBLIC OF ZAMBIA THE CUSTOMS AND EXCISE ACT",
+     "id": "8b04815e-558b-488f-b296-1f72bb241561"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Customs and Excise (Amendment) Act, 2009",
+   "short_name": "The Customs and Excise (Amendment) Act, 2009",
+   "year": 2009,
    "is_global": true
   },
   "2f515837-0be9-4308-8cbb-19dc6f2bc392": {
@@ -10685,6 +10737,26 @@
    "title": "The National Health Insurance (Amendment) Act, 2026",
    "short_name": "National Health Insurance (Amendment) Act (No. 25 of 2026)",
    "year": 2026,
+   "is_global": true
+  },
+  "99b79f2d-ad5f-4f22-aed1-7915fec14df5": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "The Penal Code Act",
+     "id": "f6ad35a7-6e55-4c84-91b4-00d97a79fa3b"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Penal Code (Amendment) Act, 2022 (Act No. 13 of 2022)",
+   "short_name": "The Penal Code (Amendment) Act, 2022 (Act No. 13 of 2022)",
+   "year": 2022,
    "is_global": true
   },
   "c107ed9e-a8fc-4066-a318-334ea4bc3dfe": {

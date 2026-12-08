@@ -3,7 +3,7 @@
   "The Penal Code (Amendment) Act, 2007",
   "The Presidential Emoluments (Amendment)"
  ],
- "generated_at": "2026-10-12T04:06:35+00:00",
+ "generated_at": "2026-12-08T10:25:32+00:00",
  "principals": {
   "00387d35-e23a-491b-8dcf-66d44978e786": {
    "parts": {
@@ -1254,6 +1254,34 @@
    "parts": {},
    "schedules": {},
    "sections": {
+    "10": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "high",
+       "evidence": "Section 10 of the principal Act is amended by the deletion Amendment 5. Section 10 of the principal Act is amended by the deletion Amendment of section 10 of su",
+       "op": "amended"
+      }
+     ]
+    },
+    "2": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "medium",
+       "evidence": "Section 2 of the principal Act is amended by the insertion of Amendment 2. Section 2 of the principal Act is amended by the insertion of Amendment the following",
+       "op": "amended"
+      }
+     ]
+    },
     "23": {
      "current": "amended",
      "history": [
@@ -1279,6 +1307,29 @@
        "confidence": "high",
        "evidence": "Section 5(1) of the principal Act is amended by the deletion Amendment 2. Section 5(1) of the principal Act is amended by the deletion Amendment of section 5 of",
        "op": "amended"
+      },
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "medium",
+       "evidence": "Section 5 of the principal Act is amended by the\u2014 of section 5 (a) deletion of subsection (1) and the substitution therefor of the following: (1) There is const",
+       "op": "amended"
+      }
+     ]
+    },
+    "7": {
+     "current": "replaced",
+     "history": [
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "high",
+       "evidence": "repeal of section 7 and Repeal and replacement the substitution therefor of the following: of section 7",
+       "op": "replaced"
       }
      ]
     }
@@ -6376,6 +6427,27 @@
    },
    "title": "Business Regulatory Act, 2014"
   },
+  "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c": {
+   "parts": {},
+   "schedules": {},
+   "sections": {
+    "2": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "4a1e1934-54d4-4db0-bc23-7bd8078e08fb",
+       "by_number": "No. 5 of 2020",
+       "by_title": "The Landlord and Tenant (Business Premises) (Amendment Act), 2020",
+       "by_year": 2020,
+       "confidence": "medium",
+       "evidence": "Section 2 of the principal Act is amended by the deletion of Amendment 2. Section 2 of the principal Act is amended by the deletion of Amendment thedefinition o",
+       "op": "amended"
+      }
+     ]
+    }
+   },
+   "title": "THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT"
+  },
   "65426984-a38b-4453-84af-e48d741685d9": {
    "parts": {},
    "schedules": {},
@@ -8255,6 +8327,15 @@
        "op": "amended"
       },
       {
+       "by_id": "28281399-e4be-4730-a3b9-2c1c57fa1f47",
+       "by_number": "No. 11 of 2016",
+       "by_title": "The Income Tax (Amendment) Act, 2016",
+       "by_year": 2016,
+       "confidence": "medium",
+       "evidence": "Charging Schedule to the principal Act is amended in Amendment 3. The Charging Schedule to the principal Act is amended in Amendment paragraph 3 by\u2014 to Charging",
+       "op": "amended"
+      },
+      {
        "by_id": "4f3afd1a-c3dc-48cc-a650-be157c0cc99f",
        "by_number": "No. 17 of 2018",
        "by_title": "The Income Tax (Amendment) Act, 2018",
@@ -8497,6 +8578,15 @@
        "by_year": 2016,
        "confidence": "medium",
        "evidence": "Ninth Schedule to the principal Act is amended by the Amendment 15. The Ninth Schedule to the principal Act is amended by the Amendment deletion of Part II and ",
+       "op": "amended"
+      },
+      {
+       "by_id": "28281399-e4be-4730-a3b9-2c1c57fa1f47",
+       "by_number": "No. 11 of 2016",
+       "by_title": "The Income Tax (Amendment) Act, 2016",
+       "by_year": 2016,
+       "confidence": "medium",
+       "evidence": "Ninth Schedule to the principal Act is amended by the Amendment 2. The Ninth Schedule to the principal Act is amended by the Amendment deletion of Part I and th",
        "op": "amended"
       },
       {
@@ -10996,6 +11086,15 @@
        "op": "amended"
       },
       {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "medium",
+       "evidence": "First Schedule to the principal Act is amended as set of First out in Appendix Ito this Act. Schedule Customs and Excise (Amendment) [No. 2 of 2009 21 The Secon",
+       "op": "amended"
+      },
+      {
        "by_id": "0972b9f5-dec4-4b69-8e2d-6f0841d1a0ce",
        "by_number": "Act No. 28 of 2009",
        "by_title": "The Customs and Excise (Amendment)(No.2)",
@@ -11109,6 +11208,15 @@
      "current": "replaced",
      "history": [
       {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "medium",
+       "evidence": "Fourth Schedule to the principal Act is amended as Amendment of Fou set out in Appendix III. Schedule rth",
+       "op": "amended"
+      },
+      {
        "by_id": "0972b9f5-dec4-4b69-8e2d-6f0841d1a0ce",
        "by_number": "Act No. 28 of 2009",
        "by_title": "The Customs and Excise (Amendment)(No.2)",
@@ -11213,6 +11321,15 @@
      "current": "replaced",
      "history": [
       {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "medium",
+       "evidence": "Ninth Schedule to the principal Act is amended as set Amendment out in Appendix V. of Ninth Schedule Customs and Excise (Amendment) 22 [No. 2 of 2009 APPENDIX 1",
+       "op": "amended"
+      },
+      {
        "by_id": "cdf18fa8-52e0-4b69-817c-deda9f30566b",
        "by_number": "No. 31 of 2011",
        "by_title": "The Customs and Excise (Amendment) Act (2011)",
@@ -11287,6 +11404,15 @@
        "by_year": 1997,
        "confidence": "medium",
        "evidence": "Second Schedule to the principal Act is amended as set Amendment 5. The Second Schedule to the principal Act is amended as set Amendment out in the Second Appen",
+       "op": "amended"
+      },
+      {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "medium",
+       "evidence": "Second Schedule to the principal Act is amended as Amendment of Second set out in Appendix II to this Act. Schedule The Fourth Schedule to the principal Act is ",
        "op": "amended"
       },
       {
@@ -11403,6 +11529,15 @@
      "current": "replaced",
      "history": [
       {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "medium",
+       "evidence": "principal Act is amended by the repeal of the Seventh Repeal and Schedule and the substitution therefor of the Seventh Schedule set replacement of Seventh out i",
+       "op": "replaced"
+      },
+      {
        "by_id": "0972b9f5-dec4-4b69-8e2d-6f0841d1a0ce",
        "by_number": "Act No. 28 of 2009",
        "by_title": "The Customs and Excise (Amendment)(No.2)",
@@ -11434,6 +11569,15 @@
     "SIXTH SCHEDULE": {
      "current": "amended",
      "history": [
+      {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "medium",
+       "evidence": "Sixth Schedule to the principal Act is amended by\u2014 Amendment 11. The Sixth Schedule to the principal Act is amended by\u2014 Amendment of Sixth the renumbering of pa",
+       "op": "amended"
+      },
       {
        "by_id": "cdf18fa8-52e0-4b69-817c-deda9f30566b",
        "by_number": "No. 31 of 2011",
@@ -12326,6 +12470,15 @@
      "current": "amended",
      "history": [
       {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "medium",
+       "evidence": "Section thirty-four of the principal Act is amended in Amendment subsection (1) by the deletion of paragraph (d) and the substitution of section 34 therefor of ",
+       "op": "amended"
+      },
+      {
        "by_id": "83ed1884-84b0-4d87-af50-f93f65b5234e",
        "by_number": "No. 47 of 2010",
        "by_title": "The Customs and Excise (Amendment) Act, 2010",
@@ -12674,6 +12827,20 @@
        "confidence": "medium",
        "evidence": "Section 86 of the principal Act is amended by the deletion Amendment 8. Section 86 of the principal Act is amended by the deletion of section 86 of subsection (",
        "op": "amended"
+      }
+     ]
+    },
+    "88B": {
+     "current": "inserted",
+     "history": [
+      {
+       "by_id": "690641cf-8749-40bc-9231-157328b86e01",
+       "by_number": "No. 2 of 2009",
+       "by_title": "The Customs and Excise (Amendment) Act, 2009",
+       "by_year": 2009,
+       "confidence": "high",
+       "evidence": "Insertion of by the insertion immediately after section eighty-eight A new section 88B of the following new section: 88B. The value for the purpose of assessing",
+       "op": "inserted"
       }
      ]
     },
@@ -17947,6 +18114,34 @@
    "parts": {},
    "schedules": {},
    "sections": {
+    "10": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "high",
+       "evidence": "Section 10 of the principal Act is amended by the deletion Amendment 5. Section 10 of the principal Act is amended by the deletion Amendment of section 10 of su",
+       "op": "amended"
+      }
+     ]
+    },
+    "2": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "medium",
+       "evidence": "Section 2 of the principal Act is amended by the insertion of Amendment 2. Section 2 of the principal Act is amended by the insertion of Amendment the following",
+       "op": "amended"
+      }
+     ]
+    },
     "23": {
      "current": "amended",
      "history": [
@@ -17972,6 +18167,29 @@
        "confidence": "high",
        "evidence": "Section 5(1) of the principal Act is amended by the deletion Amendment 2. Section 5(1) of the principal Act is amended by the deletion Amendment of section 5 of",
        "op": "amended"
+      },
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "medium",
+       "evidence": "Section 5 of the principal Act is amended by the\u2014 of section 5 (a) deletion of subsection (1) and the substitution therefor of the following: (1) There is const",
+       "op": "amended"
+      }
+     ]
+    },
+    "7": {
+     "current": "replaced",
+     "history": [
+      {
+       "by_id": "a54d0191-c619-4ab0-a24a-64c4bcd1a57b",
+       "by_number": "No. 65 of 2026",
+       "by_title": "The National Institute of Public Administration ( Amendment) Act, 2026",
+       "by_year": 2026,
+       "confidence": "high",
+       "evidence": "repeal of section 7 and Repeal and replacement the substitution therefor of the following: of section 7",
+       "op": "replaced"
       }
      ]
     }
@@ -20158,6 +20376,20 @@
        "confidence": "medium",
        "evidence": "Section 118 (1) of the principal Act is amended by the of section 118 deletion of paragraph (a) and the substitution therefor of the following: (a) is, if such ",
        "op": "amended"
+      }
+     ]
+    },
+    "14": {
+     "current": "replaced",
+     "history": [
+      {
+       "by_id": "99b79f2d-ad5f-4f22-aed1-7915fec14df5",
+       "by_number": "No. 13 of 2022",
+       "by_title": "The Penal Code (Amendment) Act, 2022 (Act No. 13 of 2022)",
+       "by_year": 2022,
+       "confidence": "high",
+       "evidence": "repeal of section 14 Repeal and and the substitution therefor of the following: replacement of section 14",
+       "op": "replaced"
       }
      ]
     },

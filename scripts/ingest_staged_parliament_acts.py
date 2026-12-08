@@ -281,6 +281,9 @@ def _ingest_one(item: dict[str, Any]) -> dict[str, Any]:
         db.table("legal_documents")
         .select("id,title,total_chunks")
         .eq("pdf_hash", item["sha256"])
+        # A user's private upload of the same PDF is not the library's copy: on 8 Dec 2026
+        # a user's attachment of Penal Code No. 13 of 2022 blocked the public ingest.
+        .is_("owner_id", "null")
         .execute()
         .data
         or []

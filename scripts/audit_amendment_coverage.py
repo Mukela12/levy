@@ -98,7 +98,7 @@ def main() -> int:
 
     docs = library(get_db())
     principals: dict[str, list[dict]] = defaultdict(list)
-    held_numbers: dict[tuple[int, int], dict] = {}
+    held_numbers: dict[tuple[int, int], list[dict]] = defaultdict(list)
     # Some held amendment Acts carry no Act number ("The Landlord and Tenant
     # (Business Premises) (Amendment Act), 2020"), so name and year match too.
     held_by_name: dict[tuple[str, int], dict] = {}
@@ -106,7 +106,7 @@ def main() -> int:
         title = d.get("title") or ""
         n = number_of(d.get("act_number") or "", title, d.get("short_name") or "")
         if n:
-            held_numbers.setdefault(n, d)
+            held_numbers[n].append(d)
         if AMEND.search(title):
             y = d.get("year") or (int(m.group(0)) if (m := re.search(r"\b(?:19|20)\d{2}\b", title)) else None)
             if y:
@@ -123,11 +123,17 @@ def main() -> int:
         if not held_principal:
             continue    # the Act it amends is not in the library either
         n = number_of(e.get("act_number") or "", e.get("no") or "", e["title"])
-        doc = held_numbers.get(n) if n else None
-        if doc and not AMEND.search(doc.get("title") or ""):
-            doc = None  # a principal that happens to share the number is not this amendment
+        # Another Act that happens to share the number (a principal, or a different
+        # amendment Act) is not this amendment.
+        doc = next((d for d in (held_numbers.get(n) or []) if n
+                    and AMEND.search(d.get("title") or "") and stem_key(d.get("title") or "") == key), None)
         if not doc and e.get("year"):
             doc = held_by_name.get((key, int(e["year"])))
+            # Name and year identify the Act only when the held copy has no number of its own:
+            # Penal Code No. 13 and No. 23 of 2022 share a name and year (No. 13 went unseen until 8 Dec 2026).
+            if doc and n and number_of(doc.get("act_number") or "", doc.get("title") or "",
+                                       doc.get("short_name") or "") not in (None, n):
+                doc = None
         state = "MISSING" if not doc else ("READ" if doc["id"] in read_ids else "UNREAD")
         live = [p for p in held_principal if (lm.get(p["id"]) or {}).get("status") not in ("repealed",)]
         rows.append({"state": state, "title": e["title"], "number": e.get("act_number") or "",
