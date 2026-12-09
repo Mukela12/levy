@@ -56,3 +56,16 @@ export function supportClaims(content: string, sources: CiteSource[], limit = 12
   }
   return out
 }
+
+/** Add this block's citations to the running count (the same count supportClaims keys by). */
+export function countCites(text: string, sources: CiteSource[], into: Map<string, number>): void {
+  if (!text || !sources.length) return
+  const tree: Node = { type: 'root', children: [{ type: 'element', children: [{ type: 'text', value: text.replace(/```[\s\S]*?```/g, '') }] }] }
+  rehypeCiteLinks(sources)()(tree as never)
+  for (const node of tree.children?.[0]?.children ?? []) {
+    if (node.type === 'text') continue
+    const base = `${String(node.properties?.['data-cite'] ?? '')}|${(node.children?.[0]?.value ?? '').replace(/\s+/g, ' ').trim()}`
+    into.set(base, (into.get(base) ?? 0) + 1)
+  }
+}
+

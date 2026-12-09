@@ -283,12 +283,17 @@ export function supportKey(documentId: string, cite: string, n: number): string 
   return `${documentId}|${cite.replace(/\s+/g, ' ').trim()}|${n}`
 }
 
-/** Support flags by key, and a running count shared by every block of one answer. */
-export interface SupportMarks { flags: Map<string, string>; seen: Map<string, number> }
+/**
+ * Support flags by key, and how many times each (document, citation) pair was
+ * cited in the blocks before this one. Copied on every pass, so drawing the
+ * same block twice gives the same keys.
+ */
+export interface SupportMarks { flags: Map<string, string>; base: Map<string, number> }
 
 export function rehypeCiteLinks(sources: CiteSource[], support?: SupportMarks) {
   return () => (tree: HastNode) => {
     if (!sources.length) return
+    const seen = new Map(support?.base ?? [])
     let current: CiteSource | undefined
     // Longest first: "Employment Code Act" must win over "Employment Act".
     const names = sources
@@ -322,8 +327,8 @@ export function rehypeCiteLinks(sources: CiteSource[], support?: SupportMarks) {
         let supportWhy: string | undefined
         if (support) {
           const base = `${resolved.link.documentId}|${m[0].replace(/\s+/g, ' ').trim()}`
-          const n = support.seen.get(base) ?? 0
-          support.seen.set(base, n + 1)
+          const n = seen.get(base) ?? 0
+          seen.set(base, n + 1)
           supportWhy = support.flags.get(supportKey(resolved.link.documentId, m[0], n))
         }
         if (at > cursor) out.push({ type: 'text', value: value.slice(cursor, at) })

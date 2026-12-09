@@ -28,7 +28,10 @@ import { useBrief } from '@/components/chat/brief-context'
 import type { ChatMessageProps, MessageBlock } from '@/components/chat/chat-message'
 import type { ChunkUsed, ScopeNote } from '@/lib/api'
 import { checkSupport, getSectionPage, type SupportFlag } from '@/lib/api'
-import { supportClaims } from '@/lib/support-claims'
+import { countCites, supportClaims } from '@/lib/support-claims'
+
+// The support check for each answer, shared by every copy of it on the page.
+const SUPPORT_REQUESTS = new Map<string, Promise<SupportFlag[]>>()
 import { scopeLines } from '@/lib/scope-note'
 import { buildCiteIndex, rehypeCiteLinks, type CiteStatus } from '@/lib/cite-links'
 import { AnswerSources } from './answer-sources'
@@ -206,7 +209,13 @@ export function CanopyMessage(props: ChatMessageProps) {
     const claims = supportClaims(content || '', citeSources)
     if (!claims.length) return
     let live = true
-    checkSupport(messageId, claims).then((flags) => { if (live) setSupportFlags(flags) })
+    // One request per answer, however often this effect runs (two tabs, Strict Mode).
+    let pending = SUPPORT_REQUESTS.get(messageId)
+    if (!pending) {
+      pending = checkSupport(messageId, claims)
+      SUPPORT_REQUESTS.set(messageId, pending)
+    }
+    pending.then((flags) => { if (live) setSupportFlags(flags) })
     return () => { live = false }
   }, [role, isStreaming, messageId, savedSupport, supportFlags, content, citeSources])
   const supportMap = useMemo(() => new Map(
@@ -234,15 +243,19 @@ export function CanopyMessage(props: ChatMessageProps) {
   const open = (documentId: string, title: string, page?: number) =>
     onOpenCitation?.({ document_id: documentId, act_name: title, page_start: page || 1 } as ChunkUsed)
 
-  // One running count across every text block, so each mark lands on its own citation.
-  const supportSeen = new Map<string, number>()
-  const markdown = (text: string) => (
+  // Citations counted across the blocks drawn so far, so each mark lands on its own citation.
+  const supportRun = new Map<string, number>()
+  const markdown = (text: string) => {
+    const support = supportMap.size ? { flags: supportMap, base: new Map(supportRun) } : undefined
+    if (support) countCites(text, citeSources, supportRun)
+    return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
-      rehypePlugins={[rehypeCiteLinks(citeSources, supportMap.size ? { flags: supportMap, seen: supportSeen } : undefined)]}
+      rehypePlugins={[rehypeCiteLinks(citeSources, support)]}
       components={{ a: (props) => <CiteAnchor {...props} open={open} /> }}
     >{text}</ReactMarkdown>
-  )
+    )
+  }
 
   const rendered: ReactNode[] = []
   if (blocks && blocks.length > 0) {

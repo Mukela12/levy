@@ -1307,6 +1307,8 @@ class SupportRequest(BaseModel):
 
 
 _SUPPORT_HITS: dict[str, list[float]] = {}
+# Answers being checked right now, so a second tab does not pay for the same check.
+_SUPPORT_RUNNING: set[str] = set()
 # Answers older than this are not checked: the check is for the answer just
 # given, not a sweep of old conversations each time one is opened.
 _SUPPORT_MAX_AGE_HOURS = 24
@@ -1354,10 +1356,21 @@ def support_check(message_id: str, request: SupportRequest, uid: str = Depends(r
         _SUPPORT_HITS[uid] = hits + [now]
         if not settings.anthropic_api_key:
             return {"flags": [], "status": "unavailable"}
-        import anthropic
-        client = anthropic.Anthropic(api_key=settings.anthropic_api_key, timeout=30, max_retries=1)
-        result = sc.check(db, client, claims)
-        block = {"kind": "support", "status": "done", **result}
+        if message_id in _SUPPORT_RUNNING:
+            return {"flags": [], "status": "pending"}
+        _SUPPORT_RUNNING.add(message_id)
+        try:
+            import anthropic
+            client = anthropic.Anthropic(api_key=settings.anthropic_api_key, timeout=30, max_retries=1)
+            result = sc.check(db, client, claims)
+            block = {"kind": "support", "status": "done", **result}
+            # Read the blocks again: the answer may have changed while it was checked.
+            fresh = (db.table("chat_messages").select("blocks").eq("id", message_id).limit(1).execute().data or [{}])[0]
+            blocks = [b for b in (fresh.get("blocks") or []) if not (isinstance(b, dict) and b.get("kind") == "support")]
+            db.table("chat_messages").update({"blocks": blocks + [block]}).eq("id", message_id).execute()
+        finally:
+            _SUPPORT_RUNNING.discard(message_id)
+        return {"flags": block.get("flags") or [], "status": block["status"]}
     db.table("chat_messages").update({"blocks": blocks + [block]}).eq("id", message_id).execute()
     return {"flags": block.get("flags") or [], "status": block["status"]}
 

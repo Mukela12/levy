@@ -13,7 +13,7 @@ const load = (file, deps = {}) => {
   return exported
 }
 const links = load('../src/lib/cite-links.ts')
-const { supportClaims, sentenceBefore } = load('../src/lib/support-claims.ts', { '@/lib/cite-links': links })
+const { supportClaims, sentenceBefore, countCites } = load('../src/lib/support-claims.ts', { '@/lib/cite-links': links })
 
 const emp = { document_id: 'doc-emp', act_name: 'Employment Code Act, 2019', section: '53', page_start: 35, page_end: 35 }
 const srcs = () => links.buildCiteIndex({ citations: [emp] })
@@ -35,12 +35,18 @@ test('each cited sentence becomes a claim with the section its link opens', () =
 
 test('a flag lands on its own citation when the answer is drawn in several blocks', () => {
   const claims = supportClaims(ANSWER, srcs())
-  const support = { flags: new Map([[claims[1].key, 'Section 53 does not tie notice to pay.']]), seen: new Map() }
+  const flags = new Map([[claims[1].key, 'Section 53 does not tie notice to pay.']])
+  const run = new Map()
   const marks = []
   for (const block of ANSWER.split('\n')) {
-    const tree = { type: 'root', children: [{ type: 'element', tagName: 'p', children: [{ type: 'text', value: block }] }] }
-    links.rehypeCiteLinks(srcs(), support)()(tree)
-    for (const n of tree.children[0].children) if (n.type === 'element') marks.push(n.properties['data-support'] ?? null)
+    const transform = links.rehypeCiteLinks(srcs(), { flags, base: new Map(run) })()
+    countCites(block, srcs(), run)
+    // drawn twice, as React does in development: the keys must not drift
+    for (const pass of [0, 1]) {
+      const tree = { type: 'root', children: [{ type: 'element', tagName: 'p', children: [{ type: 'text', value: block }] }] }
+      transform(tree)
+      if (pass === 1) for (const n of tree.children[0].children) if (n.type === 'element') marks.push(n.properties['data-support'] ?? null)
+    }
   }
   assert.deepEqual(Array.from(marks), [null, 'Section 53 does not tie notice to pay.', null])
 })
