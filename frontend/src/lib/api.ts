@@ -1268,3 +1268,22 @@ export async function getSectionPage(documentId: string, section: string): Promi
     return undefined
   }
 }
+
+export interface SupportFlag { key: string; label: string; why: string }
+
+/** Ask whether each cited passage says what its sentence says. Saved on the message; silent on any failure. */
+export async function checkSupport(messageId: string, claims: import('@/lib/support-claims').SupportClaim[]): Promise<SupportFlag[]> {
+  try {
+    const res = await fetch(`${API_URL}/api/messages/${encodeURIComponent(messageId)}/support-check`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...(await authHeaders()) },
+      body: JSON.stringify({ claims }),
+    })
+    if (!res.ok) return []
+    const data = await res.json()
+    return Array.isArray(data?.flags) ? data.flags : []
+  } catch {
+    return []
+  }
+}
+

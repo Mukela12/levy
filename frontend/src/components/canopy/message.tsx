@@ -8,7 +8,7 @@
  * the sources panel with conservative citation badges.
  */
 
-import { useMemo, useState, type ReactNode } from 'react'
+import { useMemo, useState, type ReactNode, useEffect } from 'react'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { AlertCircle, Check, CheckCircle2, ChevronDown, Clock, Copy, Loader2, Paperclip, Scale } from 'lucide-react'
@@ -27,7 +27,8 @@ import { AnswerFeedback } from '@/components/chat/answer-feedback'
 import { useBrief } from '@/components/chat/brief-context'
 import type { ChatMessageProps, MessageBlock } from '@/components/chat/chat-message'
 import type { ChunkUsed, ScopeNote } from '@/lib/api'
-import { getSectionPage } from '@/lib/api'
+import { checkSupport, getSectionPage, type SupportFlag } from '@/lib/api'
+import { supportClaims } from '@/lib/support-claims'
 import { scopeLines } from '@/lib/scope-note'
 import { buildCiteIndex, rehypeCiteLinks, type CiteStatus } from '@/lib/cite-links'
 import { AnswerSources } from './answer-sources'
@@ -50,6 +51,21 @@ const CITE_FLAG: Record<CiteStatus, { label: string; detail: string; tone: 'repe
   'case-reversed': { label: 'Reversed', detail: 'A higher court later reversed this decision. Open the sources for the later judgment.', tone: 'repealed' },
   'case-departed': { label: 'Departed from', detail: 'The court later departed from this decision, at least in part. Open the sources for the extent.', tone: 'repealed' },
   'case-per-incuriam': { label: 'Per incuriam', detail: 'A later judgment held this decision was made per incuriam. Open the sources for the extent.', tone: 'repealed' },
+}
+
+/**
+ * "Check this source": the section this citation opens does not appear to say
+ * what the sentence says. A tap shows why; a phone has no hover.
+ */
+function SupportMark({ why }: { why: string }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <>
+      <button type="button" className="cp-cite-flag is-pending cp-support-mark" aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}>Check this source</button>
+      {open && <span className="cp-support-why" role="note">{why}</span>}
+    </>
+  )
 }
 
 /** A citation the prose names, rewritten by rehypeCiteLinks into `cite:<id>`. */
@@ -75,6 +91,7 @@ function CiteAnchor({ href, children, open, ...rest }: {
           {children}
         </button>
         {flag && <span className={`cp-cite-flag is-${flag.tone}`} title={flag.detail}>{flag.label}</span>}
+        {typeof rest['data-support'] === 'string' && <SupportMark why={rest['data-support'] as string} />}
       </>
     )
   }
@@ -180,6 +197,21 @@ export function CanopyMessage(props: ChatMessageProps) {
   // passage came from. Built from this answer's own sources, so a citation
   // Levy did not actually use stays plain text.
   const citeSources = useMemo(() => buildCiteIndex({ citations, blocks }), [citations, blocks])
+  // After the answer is saved, each cited sentence is read against the section
+  // its link opens. A mark appears where the section does not say it.
+  const savedSupport = blocks?.find((b): b is Extract<MessageBlock, { kind: 'support' }> => b.kind === 'support')
+  const [supportFlags, setSupportFlags] = useState<SupportFlag[] | null>(null)
+  useEffect(() => {
+    if (role !== 'assistant' || isStreaming || !messageId || savedSupport || supportFlags) return
+    const claims = supportClaims(content || '', citeSources)
+    if (!claims.length) return
+    let live = true
+    checkSupport(messageId, claims).then((flags) => { if (live) setSupportFlags(flags) })
+    return () => { live = false }
+  }, [role, isStreaming, messageId, savedSupport, supportFlags, content, citeSources])
+  const supportMap = useMemo(() => new Map(
+    (savedSupport?.flags ?? supportFlags ?? []).map((f) => [f.key, f.why || 'The cited section does not appear to say this.'] as [string, string])),
+  [savedSupport, supportFlags])
 
   if (role === 'user') {
     const attachBlock = blocks?.find((b): b is Extract<MessageBlock, { kind: 'attachments' }> => b.kind === 'attachments')
@@ -202,10 +234,12 @@ export function CanopyMessage(props: ChatMessageProps) {
   const open = (documentId: string, title: string, page?: number) =>
     onOpenCitation?.({ document_id: documentId, act_name: title, page_start: page || 1 } as ChunkUsed)
 
+  // One running count across every text block, so each mark lands on its own citation.
+  const supportSeen = new Map<string, number>()
   const markdown = (text: string) => (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
-      rehypePlugins={[rehypeCiteLinks(citeSources)]}
+      rehypePlugins={[rehypeCiteLinks(citeSources, supportMap.size ? { flags: supportMap, seen: supportSeen } : undefined)]}
       components={{ a: (props) => <CiteAnchor {...props} open={open} /> }}
     >{text}</ReactMarkdown>
   )

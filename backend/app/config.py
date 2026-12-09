@@ -82,6 +82,10 @@ class Settings(BaseSettings):
     # give the model one more round to check and append a correction. Off
     # switch for an incident: SOURCE_CHECK_ENABLED=false.
     source_check_enabled: bool = True
+    # After an answer is saved, a small model reads each cited sentence beside
+    # the section it cites and the reader sees "Check this source" where the
+    # section does not say it. Off switch: SUPPORT_CHECK_ENABLED=false.
+    support_check_enabled: bool = True
     # How long the big fixed prefix (tool definitions and system prompt) stays
     # cached between questions: "1h" or "5m". See agent._cache_marker.
     prompt_cache_ttl: str = "1h"

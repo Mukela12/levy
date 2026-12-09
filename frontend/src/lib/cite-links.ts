@@ -278,7 +278,15 @@ interface HastNode {
  * renders as a button. Written by hand rather than with unist-util-visit so
  * the app keeps its dependency list short.
  */
-export function rehypeCiteLinks(sources: CiteSource[]) {
+/** "doc-id|[s.12(1)]|0": the n-th time this answer cites this text to this document. */
+export function supportKey(documentId: string, cite: string, n: number): string {
+  return `${documentId}|${cite.replace(/\s+/g, ' ').trim()}|${n}`
+}
+
+/** Support flags by key, and a running count shared by every block of one answer. */
+export interface SupportMarks { flags: Map<string, string>; seen: Map<string, number> }
+
+export function rehypeCiteLinks(sources: CiteSource[], support?: SupportMarks) {
   return () => (tree: HastNode) => {
     if (!sources.length) return
     let current: CiteSource | undefined
@@ -311,6 +319,13 @@ export function rehypeCiteLinks(sources: CiteSource[]) {
         const resolved = resolveCite(m[1], sources, current)
         if (!resolved) continue
         current = resolved.source
+        let supportWhy: string | undefined
+        if (support) {
+          const base = `${resolved.link.documentId}|${m[0].replace(/\s+/g, ' ').trim()}`
+          const n = support.seen.get(base) ?? 0
+          support.seen.set(base, n + 1)
+          supportWhy = support.flags.get(supportKey(resolved.link.documentId, m[0], n))
+        }
         if (at > cursor) out.push({ type: 'text', value: value.slice(cursor, at) })
         out.push({
           type: 'element',
@@ -324,6 +339,7 @@ export function rehypeCiteLinks(sources: CiteSource[]) {
             'data-section': !resolved.link.page && resolved.link.section ? resolved.link.section : undefined,
             'data-title': resolved.link.title,
             'data-status': citeStatus(resolved.source, resolved.link.section),
+            'data-support': supportWhy,
             className: ['cp-cite'],
           },
           children: [{ type: 'text', value: m[0] }],

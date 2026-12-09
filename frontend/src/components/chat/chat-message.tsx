@@ -59,6 +59,7 @@ export type MessageBlock =
   | { kind: 'citation_audit'; citations: CitationVerdict[] }
   // What was searched and read for the answer, stated under it.
   | ({ kind: 'scope' } & ScopeNote)
+  | { kind: 'support'; status?: string; flags?: { key: string; label: string; why: string }[] }
   | { kind: 'ask_user'; id?: string; question: string; options?: string[]; allow_free_text?: boolean }
 
 export interface ChatMessageProps {
@@ -291,7 +292,7 @@ function LegacyChatMessage({
                 // turn). Skip it in the assistant render path.
                 if (block.kind === 'attachments') return null
                 // The scope note is drawn by the Canopy message; this older view has no place for it.
-                if (block.kind === 'scope') return null
+                if (block.kind === 'scope' || block.kind === 'support') return null
                 if (block.kind === 'ask_user') {
                   return (
                     <div key={`ask-${block.id ?? 'q'}`} className="my-2.5 -mx-1">

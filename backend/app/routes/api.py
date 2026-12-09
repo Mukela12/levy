@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 import httpx
 from fastapi import APIRouter, HTTPException, UploadFile, File, Depends, Header, Request
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 import json
 import time
 from ..services import rag
@@ -1290,6 +1290,76 @@ def move_document_to_folder(document_id: str, request: MoveDocumentRequest, uid:
 class FeedbackRequest(BaseModel):
     rating: str                    # 'up' | 'down'
     reason: str | None = None      # optional free text after a thumbs-down
+
+
+class SupportClaim(BaseModel):
+    key: str = Field(max_length=200)
+    sentence: str = Field(min_length=20, max_length=800)
+    document_id: str = Field(max_length=64)
+    section: str | None = Field(default=None, max_length=24)
+    page: int | None = None
+    cite: str | None = Field(default=None, max_length=200)
+    title: str | None = Field(default=None, max_length=300)
+
+
+class SupportRequest(BaseModel):
+    claims: list[SupportClaim] = Field(default_factory=list, max_length=40)
+
+
+_SUPPORT_HITS: dict[str, list[float]] = {}
+# Answers older than this are not checked: the check is for the answer just
+# given, not a sweep of old conversations each time one is opened.
+_SUPPORT_MAX_AGE_HOURS = 24
+
+
+@router.post("/messages/{message_id}/support-check")
+def support_check(message_id: str, request: SupportRequest, uid: str = Depends(require_user)):
+    """Check that each cited passage says what its sentence says. Saved on the
+    message, so it runs once per answer; nothing in the answer changes."""
+    from datetime import datetime, timedelta, timezone
+
+    from ..config import get_settings
+    from ..db.supabase import get_db
+    from ..services import support_check as sc
+
+    settings = get_settings()
+    if not settings.support_check_enabled:
+        return {"flags": [], "status": "off"}
+    db = get_db()
+    rows = (db.table("chat_messages").select("id,role,session_id,blocks,created_at")
+            .eq("id", message_id).limit(1).execute().data)
+    if not rows or rows[0].get("role") != "assistant":
+        raise HTTPException(status_code=404, detail="message not found")
+    msg = rows[0]
+    owner = (db.table("chat_sessions").select("user_id").eq("id", msg["session_id"]).limit(1).execute().data)
+    if not owner or owner[0].get("user_id") != uid:
+        raise HTTPException(status_code=404, detail="message not found")
+    blocks = list(msg.get("blocks") or [])
+    saved = next((b for b in blocks if isinstance(b, dict) and b.get("kind") == "support"), None)
+    if saved:
+        return {"flags": saved.get("flags") or [], "status": saved.get("status") or "done"}
+    try:
+        made = datetime.fromisoformat(str(msg.get("created_at")).replace("Z", "+00:00"))
+        too_old = datetime.now(timezone.utc) - made > timedelta(hours=_SUPPORT_MAX_AGE_HOURS)
+    except ValueError:
+        too_old = True
+    claims = [c.model_dump() for c in request.claims]
+    if too_old or not claims:
+        block = {"kind": "support", "status": "skipped", "flags": []}
+    else:
+        now = time.time()
+        hits = [t for t in _SUPPORT_HITS.get(uid, []) if now - t < 600]
+        if len(hits) >= 30:
+            raise HTTPException(status_code=429, detail="Too many checks just now.")
+        _SUPPORT_HITS[uid] = hits + [now]
+        if not settings.anthropic_api_key:
+            return {"flags": [], "status": "unavailable"}
+        import anthropic
+        client = anthropic.Anthropic(api_key=settings.anthropic_api_key, timeout=30, max_retries=1)
+        result = sc.check(db, client, claims)
+        block = {"kind": "support", "status": "done", **result}
+    db.table("chat_messages").update({"blocks": blocks + [block]}).eq("id", message_id).execute()
+    return {"flags": block.get("flags") or [], "status": block["status"]}
 
 
 @router.post("/messages/{message_id}/feedback")
