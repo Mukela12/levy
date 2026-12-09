@@ -32,7 +32,23 @@ OFFICIAL_HOSTS: frozenset[str] = frozenset({
     "napsa.co.zm", "workers.com.zm", "zppa.org.zm", "eprocure.zppa.org.zm",
     "seczambia.org.zm", "pia.org.zm", "ccpc.org.zm", "zicta.zm", "erb.org.zm",
     "zema.org.zm", "rda.org.zm", "zesco.co.zm",
+    # Official texts kept outside Zambia. The UK government's legislation site
+    # (for the English Acts Zambia applies), and two UN databases that hold
+    # copies of Zambian Acts as enacted. HOST_NOTES says how far each goes.
+    "legislation.gov.uk", "faolex.fao.org", "wipo.int",
 })
+
+# What an official page outside Zambia can and cannot prove.
+HOST_NOTES: dict[str, str] = {
+    "legislation.gov.uk": ("The UK government's text of an English Act. It applies in Zambia only so far as a "
+                           "Zambian Act applies it (the English Law (Extent of Application) Act, Cap. 11, or the "
+                           "British Acts Extension Act, Cap. 10): name that Act, say this is the English text, "
+                           "and note that later UK amendments or repeal may not apply in Zambia."),
+    "faolex.fao.org": ("A copy of the law kept by the FAO, as enacted on its date. Check the library and "
+                       "Parliament's site for later amendments or repeal before calling it current."),
+    "wipo.int": ("A copy of the law kept by WIPO, as enacted on its date. Check the library and Parliament's "
+                 "site for later amendments or repeal before calling it current."),
+}
 
 NEWS_HOSTS: frozenset[str] = frozenset({
     "znbc.co.zm", "daily-mail.co.zm", "times.co.zm", "diggers.news",
@@ -47,6 +63,8 @@ INSTITUTIONAL_HOSTS: frozenset[str] = frozenset({
     "eiti.org", "zmeiti.com", "pmrc.org.zm", "luse.co.zm", "zanaco.co.zm",
     "stanbicbank.co.zm", "absa.co.zm", "fnbzambia.co.zm", "izb.co.zm",
     "accessbankplc.com", "firstalliancebankzambia.com",
+    # UN catalogue records about Zambian laws: abstracts and links, not the text.
+    "leap.unep.org", "ecolex.org", "informea.org", "ilo.org",
 })
 
 TIERS = ("official", "institutional", "news", "unofficial")
@@ -87,5 +105,11 @@ def trust_of(url: str) -> str:
     return "unofficial"
 
 
-def trust_note(tier: str) -> str:
-    return _NOTES.get(tier, _NOTES["unofficial"])
+def trust_note(tier: str, url: str | None = None) -> str:
+    note = _NOTES.get(tier, _NOTES["unofficial"])
+    if url and tier == "official":
+        host = host_of(url)
+        extra = next((n for h, n in HOST_NOTES.items() if host == h or host.endswith("." + h)), "")
+        if extra:
+            note = note + " " + extra
+    return note

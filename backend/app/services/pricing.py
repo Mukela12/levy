@@ -7,8 +7,10 @@ guessed. Every model call's usage is now added up per model and priced here.
 Prices are US dollars per million tokens, Anthropic's first-party rates as
 checked on 17 Nov 2026. They change: when one does, change it here, and the
 figure stays an estimate (`usd_est`), never an invoice. A cache write is
-billed at 1.25 times the input price (the five-minute cache Levy uses); a
-cache read at the listed rate.
+billed at 1.25 times the input price for the five-minute cache and at twice
+the input price for the one-hour cache (which the fixed prefix uses since
+December 2026); a cache read at the listed rate. `cache_write` is every token
+written, and `cache_write_1h` the part of it written to the one-hour cache.
 """
 from __future__ import annotations
 
@@ -22,7 +24,8 @@ PRICES: dict[str, tuple[float, float, float]] = {
     "claude-haiku-4-5": (1.00, 5.00, 0.10),
 }
 CACHE_WRITE_MULTIPLIER = 1.25
-FIELDS = ("input", "output", "cache_read", "cache_write")
+CACHE_WRITE_1H_MULTIPLIER = 2.0
+FIELDS = ("input", "output", "cache_read", "cache_write", "cache_write_1h")
 
 
 def price_of(model: str) -> tuple[float, float, float] | None:
@@ -41,6 +44,11 @@ def add_usage(totals: dict, model: str, usage) -> None:
     row["output"] += int(getattr(usage, "output_tokens", 0) or 0)
     row["cache_read"] += int(getattr(usage, "cache_read_input_tokens", 0) or 0)
     row["cache_write"] += int(getattr(usage, "cache_creation_input_tokens", 0) or 0)
+    # The split by lifetime, when the API reports it.
+    split = getattr(usage, "cache_creation", None)
+    one_hour = (split.get("ephemeral_1h_input_tokens") if isinstance(split, dict)
+                else getattr(split, "ephemeral_1h_input_tokens", 0)) if split is not None else 0
+    row["cache_write_1h"] += int(one_hour or 0)
 
 
 def cost(model: str, row: dict) -> float | None:
@@ -48,8 +56,10 @@ def cost(model: str, row: dict) -> float | None:
     if p is None:
         return None
     inp, out, read = p
+    one_hour = min(row.get("cache_write_1h", 0), row.get("cache_write", 0))
+    five_min = row.get("cache_write", 0) - one_hour
     return (row.get("input", 0) * inp + row.get("output", 0) * out + row.get("cache_read", 0) * read
-            + row.get("cache_write", 0) * inp * CACHE_WRITE_MULTIPLIER) / 1_000_000
+            + five_min * inp * CACHE_WRITE_MULTIPLIER + one_hour * inp * CACHE_WRITE_1H_MULTIPLIER) / 1_000_000
 
 
 def summarise(totals: dict, *, rounds: int = 0, routed: str | None = None) -> dict:

@@ -70,7 +70,7 @@ export interface SourceRow {
 }
 
 /** A source that can stand behind an authority: the library, or an official page. */
-const trustedSeen = (c: CitationVerdict) => Boolean(c.seen && !c.seen.conflict && (c.seen.in === 'library' || c.seen.in === 'official' || c.seen.in === 'index'))
+const trustedSeen = (c: CitationVerdict) => Boolean(c.seen && !c.seen.conflict && (c.seen.in === 'library' || c.seen.in === 'official' || c.seen.in === 'index' || c.seen.in === 'leading'))
 
 /**
  * One entry per cited section. A section the answer mentions twice counts as
@@ -208,7 +208,10 @@ export function sourceModel(input: {
 
   for (const row of rows) {
     row.conflict = row.verdicts.some(citationConflict)
-    row.foreign = row.verdicts.some((c) => c.foreign === true)
+    // A foreign authority needs a look, unless it is a leading case whose
+    // citation Levy has checked, or one that judgments in the library cite
+    // under the same citation.
+    row.foreign = row.verdicts.some((c) => c.foreign === true && !trustedSeen(c) && !(c.known && !c.known.year_conflict))
     const flagged = row.verdicts.filter((c) => c.status === 'verified' && c.law_status)
     row.lawStatus = flagged.some((c) => c.law_status === 'repealed')
       ? 'repealed'

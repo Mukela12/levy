@@ -171,3 +171,19 @@ test('a repeal on a reported, unverified commencement is not shown as settled', 
   assert.equal(model({ ...repealed, reported: true }).rows[0].lawReported, true)
   assert.equal(model(repealed).rows[0].lawReported, false)
 })
+test('a leading foreign case with a checked citation is sourced, and a wrong year is reviewed', () => {
+  const run = (v) => sourceModel({ blocks: [{ kind: 'citation_audit', citations: [v] }] })
+  const carlill = { kind: 'case', text: 'Carlill v Carbolic Smoke Ball Co (1893)', status: 'not_found', foreign: true,
+    seen: { in: 'leading', title: 'Carlill v Carbolic Smoke Ball Co', citation: '[1893] 1 QB 256', court: 'Court of Appeal of England and Wales' } }
+  assert.equal(run(carlill).rows[0].verification, 'sourced')
+  assert.equal(run(carlill).review, 0)
+  assert.equal(run({ ...carlill, seen: { ...carlill.seen, conflict: true } }).rows[0].verification, 'review')
+  // Foreign, on no list and read nowhere: still for review.
+  assert.equal(run({ kind: 'case', text: 'Smith v Jones (1999)', status: 'not_found', foreign: true }).rows[0].verification, 'review')
+})
+test('a foreign case that held judgments cite is known, not for review', () => {
+  const run = (v) => sourceModel({ blocks: [{ kind: 'citation_audit', citations: [v] }] })
+  const salomon = { kind: 'case', text: 'Salomon v A Salomon & Co Ltd (1897)', status: 'not_found', foreign: true, known: { name: 'Salomon v Salomon', cited_by: 14, citation: '[1897] AC 22' } }
+  assert.equal(run(salomon).rows[0].verification, 'known')
+  assert.equal(run({ ...salomon, known: { ...salomon.known, year_conflict: true } }).rows[0].verification, 'review')
+})

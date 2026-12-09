@@ -82,6 +82,12 @@ class Settings(BaseSettings):
     # give the model one more round to check and append a correction. Off
     # switch for an incident: SOURCE_CHECK_ENABLED=false.
     source_check_enabled: bool = True
+    # How long the big fixed prefix (tool definitions and system prompt) stays
+    # cached between questions: "1h" or "5m". See agent._cache_marker.
+    prompt_cache_ttl: str = "1h"
+    # Send the document-making tools deferred, loaded when the model calls
+    # open_document_tools. DEFER_DOCUMENT_TOOLS=false loads them all up front.
+    defer_document_tools: bool = True
 
     # ZambiaLII's judgment index through Laws.Africa's licensed API
     # (services/case_index.py). Free Sandbox plan: 100 successful calls a day,

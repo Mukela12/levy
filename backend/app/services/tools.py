@@ -62,6 +62,28 @@ ZM_NEWS_DOMAINS: list[str] = [
 ]
 
 
+# ─── Zambian law held by international bodies ───────────────────────────────
+# UN agencies keep copies of Zambian Acts and SIs that no Zambian site
+# publishes. Tested 9 Dec 2026: FAOLEX PDFs (faolex.fao.org/docs/pdf/zam*.pdf)
+# and WIPO Lex open to a plain request; FAO's own search pages do not, so the
+# FAOLEX catalogue is searched through the UN sites that republish it (UNEP
+# LEAP, ECOLEX, InforMEA). The ILO's NATLEX refuses automated reading, so it
+# can be found by search but must be opened by the reader.
+INTERNATIONAL_LAW_DOMAINS: list[str] = [
+    "faolex.fao.org",    # FAO: land, water, agriculture, forestry, wildlife, fisheries, food
+    "leap.unep.org",     # UNEP Law and Environment Assistance Platform (republishes FAOLEX records)
+    "ecolex.org",        # FAO / IUCN / UNEP environmental law gateway
+    "informea.org",      # UN portal on environmental agreements and national law
+    "wipo.int",          # WIPO Lex: patents, trade marks, copyright, designs
+    "natlex.ilo.org",    # ILO NATLEX: labour, social security, wages orders
+]
+# English Acts and statutory instruments, from the UK government's own site.
+# They matter in Zambia because the English Law (Extent of Application) Act
+# and the British Acts Extension Act apply some of them here.
+UK_LAW_DOMAINS: list[str] = ["legislation.gov.uk"]
+SEARCH_SCOPES = {"zambia": None, "international": INTERNATIONAL_LAW_DOMAINS, "uk": UK_LAW_DOMAINS}
+
+
 # ─── Curated source whitelist ────────────────────────────────────────────────
 # These are the sites the model should prefer when answering Zambian-law
 # questions. The list is intentionally narrow; the model can fall back to
@@ -533,14 +555,19 @@ async def _search_case_law(
         did = c.get("document_id")
         if did and did not in best:
             best[did] = c
+    from . import leading_cases
+    leading = [{k: h[k] for k in ("name", "citation", "court", "year", "point", "url") if h.get(k)}
+               for h in leading_cases.named_in(query)]
     if not best:
-        return {"result": {"matches": [], "count": 0, "library_miss": True,
-                           "note": "no matching judgments in the library",
-                           "next_step": ("Do not name or describe a case from memory. gov_search "
-                                         "judiciaryzambia.com for it; if found, fetch_web_pdf then "
-                                         "read_pdf_pages and cite from the text. Otherwise say the "
-                                         "library holds no judgment on the point.")},
-                "db_sources": [], "web_sources": []}
+        miss = {"matches": [], "count": 0, "library_miss": True,
+                "note": "no matching judgments in the library",
+                "next_step": ("Do not name or describe a case from memory. gov_search "
+                              "judiciaryzambia.com for it; if found, fetch_web_pdf then "
+                              "read_pdf_pages and cite from the text. Otherwise say the "
+                              "library holds no judgment on the point.")}
+        if leading:
+            miss["leading_cases"], miss["leading_cases_rule"] = leading, leading_cases.RULE
+        return {"result": miss, "db_sources": [], "web_sources": []}
 
     # Enrich with document-level metadata in one batch.
     docs_by_id: dict[str, dict] = {}
@@ -612,6 +639,10 @@ async def _search_case_law(
                                    "neighbours, not that case. gov_search judiciaryzambia.com for it, "
                                    "fetch_web_pdf + read_pdf_pages if found; otherwise say you do not "
                                    "hold it and do not describe its facts or holding.")
+    if leading and result.get("named_case_not_held"):
+        result["leading_cases"], result["leading_cases_rule"] = leading, leading_cases.RULE
+        result["next_step"] = ("The named case is not a Zambian judgment in the library; the matches above are "
+                               "neighbours, not that case. See leading_cases and follow leading_cases_rule.")
     return {
         "result": result,
         "db_sources": db_sources,
@@ -689,8 +720,29 @@ async def _tavily_search(
     }
 
 
-async def _gov_search(query: str, max_results: int = 5) -> dict:
-    """Search restricted to whitelisted Zambian government / institutional sites."""
+async def _gov_search(query: str, max_results: int = 5, scope: str = "zambia") -> dict:
+    """Search restricted to whitelisted Zambian government / institutional sites.
+
+    `scope` switches the list: "international" for the UN databases that hold
+    Zambian laws, "uk" for English Acts on legislation.gov.uk.
+    """
+    domains = SEARCH_SCOPES.get((scope or "zambia").strip().lower())
+    if domains:
+        found = await _tavily_search(query, max_results=max_results, include_domains=domains)
+        res = found.get("result")
+        if isinstance(res, dict) and "error" not in res:
+            res["scope"] = scope
+            res["note"] = (
+                "English legislation from the UK government's site. It applies in Zambia only so far as a "
+                "Zambian Act says so: name that Act, and say the text is the English Act."
+                if domains is UK_LAW_DOMAINS else
+                "Copies of Zambian laws kept by UN agencies. A PDF on faolex.fao.org or a WIPO Lex text is the "
+                "law as enacted on its date: read it with fetch_web_pdf or read_pdf_pages, then check the "
+                "library for later amendments before calling it current. leap.unep.org, ecolex.org, informea.org "
+                "and natlex.ilo.org pages are catalogue records: follow their link to the text, and if NATLEX "
+                "refuses to open, give the reader the link."
+            )
+        return found
     found = await _tavily_search(query, max_results=max_results, include_domains=GOV_ZM_DOMAINS)
     if (found.get("result") or {}).get("count"):
         return found
@@ -4385,13 +4437,21 @@ def build_tool_registry(
                 "web_fetch https://gazettes.africa/gazettes/zm/<year> lists that "
                 "year's gazettes and supplements with links, and read_pdf_pages "
                 "reads a gazette PDF (archive.gazettes.africa), scanned pages as "
-                "images."
+                "images. When the Zambian sites do not have an Act or SI, search "
+                "again with scope \"international\": UN agencies keep copies of "
+                "Zambian laws (FAOLEX for land, water, agriculture, forestry, "
+                "wildlife and fisheries; WIPO Lex for patents, trade marks and "
+                "copyright; NATLEX for labour and wages orders). For an English "
+                "Act that applies in Zambia and is not in the library (the Fatal "
+                "Accidents Act 1846, the Statute of Frauds 1677), use scope \"uk\"."
             ),
             input_schema={
                 "type": "object",
                 "properties": {
                     "query": {"type": "string"},
                     "max_results": {"type": "integer", "description": "Default 5, max 8."},
+                    "scope": {"type": "string", "enum": ["zambia", "international", "uk"],
+                              "description": "Which sites to search. Default zambia."},
                 },
                 "required": ["query"],
             },
@@ -4525,16 +4585,63 @@ def build_tool_registry(
     return tools
 
 
-def to_anthropic_schema(registry: dict[str, ToolDefinition]) -> list[dict]:
-    """Convert our internal registry into Anthropic's tool schema format."""
-    return [
-        {
-            "name": t.name,
-            "description": t.description,
-            "input_schema": t.input_schema,
-        }
-        for t in registry.values()
-    ]
+# The document-making tools: drafting, filling, templates and PDF handling.
+# Their definitions are about two fifths of all the tool text, and most
+# questions are research, not drafting. They are still sent with every request
+# but marked deferred, so the model does not read them until it calls
+# open_document_tools (below), which answers with references the API expands
+# into the full definitions. The cached prefix is the same either way, so
+# opening them costs one short round and no cache rewrite.
+DOCUMENT_TOOLS: frozenset[str] = frozenset({
+    "draft_legal_document", "draft_affidavit", "draft_skeletal", "draft_summons", "draft_order",
+    "draft_application_bundle", "recommend_application", "suggest_templates", "get_drafting_precedent",
+    "fill_document", "fill_form", "save_letterhead",
+    "pdf_generate", "pdf_merge", "pdf_split", "pdf_extract_pages", "export_thread_brief",
+})
+OPEN_DOCUMENT_TOOLS = "open_document_tools"
+
+
+def open_document_tools_definition() -> ToolDefinition:
+    async def _already_open() -> dict:
+        # Reached only on a model that was given every tool up front.
+        return {"result": {"status": "The document tools are already available. Call the one you need."},
+                "db_sources": [], "web_sources": []}
+
+    return ToolDefinition(
+        name=OPEN_DOCUMENT_TOOLS,
+        description=(
+            "Open the document tools. Call this once, before anything else, whenever the user wants a "
+            "document made, filled, changed, merged, split or exported: a letter, notice, agreement, "
+            "affidavit, summons, order, skeleton arguments, an application bundle, a court form, a PDF, "
+            "a thread brief, a template or precedent, or a letterhead saved. It takes no input and "
+            "returns these tools ready to call: " + ", ".join(sorted(DOCUMENT_TOOLS)) + ". "
+            "They cannot be called before this. Not needed for research, calculations, quizzes or reading a PDF."
+        ),
+        input_schema={"type": "object", "properties": {}, "additionalProperties": False},
+        handler=_already_open,
+    )
+
+
+def document_tool_references(registry: dict[str, ToolDefinition]) -> list[dict]:
+    """The tool_result content that loads the deferred document tools."""
+    return [{"type": "tool_reference", "tool_name": n} for n in registry if n in DOCUMENT_TOOLS]
+
+
+def to_anthropic_schema(registry: dict[str, ToolDefinition], *, defer_documents: bool = False) -> list[dict]:
+    """Convert our internal registry into Anthropic's tool schema format.
+
+    With `defer_documents`, the always-loaded tools come first (so the cache
+    breakpoint can sit on the last of them: a deferred tool may not carry one)
+    and the document tools follow, marked `defer_loading`.
+    """
+    def one(t: ToolDefinition) -> dict:
+        return {"name": t.name, "description": t.description, "input_schema": t.input_schema}
+
+    if not defer_documents:
+        return [one(t) for t in registry.values() if t.name != OPEN_DOCUMENT_TOOLS]
+    loaded = [one(t) for t in registry.values() if t.name not in DOCUMENT_TOOLS]
+    deferred = [{**one(t), "defer_loading": True} for t in registry.values() if t.name in DOCUMENT_TOOLS]
+    return loaded + deferred
 
 
 def tag_trust(envelope: dict) -> dict:
@@ -4572,7 +4679,7 @@ def tag_trust(envelope: dict) -> dict:
                                                               or result.get("text")):
             tier = trust_of(str(result["url"]))
             result["trust"] = tier
-            result["trust_note"] = trust_note(tier)
+            result["trust_note"] = trust_note(tier, str(result["url"]))
     except Exception:  # noqa: BLE001
         pass
     return envelope

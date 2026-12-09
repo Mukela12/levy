@@ -77,8 +77,12 @@ export interface CitationVerdict {
 
 /** Where, in what Levy read, an authority it does not hold by name was found. */
 export interface SeenSource {
-  /** `index` is ZambiaLII's judgment index: the case exists, but only a summary was read. */
-  in: 'library' | 'official' | 'index' | 'institutional' | 'news' | 'unofficial'
+  /**
+   * `index` is ZambiaLII's judgment index: the case exists, but only a summary was read.
+   * `leading` is Levy's hand-checked list of leading English and international cases:
+   * the case exists and is reported at `citation`; Levy does not hold the judgment.
+   */
+  in: 'library' | 'official' | 'index' | 'leading' | 'institutional' | 'news' | 'unofficial'
   tool?: string
   document_id?: string
   title?: string

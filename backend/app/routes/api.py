@@ -402,6 +402,12 @@ def _is_qa_probe(http_request: Request | None) -> bool:
         return False
 
 
+def _guest_run(log: dict | None) -> dict:
+    """Counts only: a visitor's question and the answer are never stored."""
+    from ..services.run_log import for_guest
+    return for_guest(log)
+
+
 def _log_anon(outcome: str, ip: str, *, trial_number: int | None = None,
               duration_ms: int | None = None, had_sources: bool | None = None,
               http_request: Request | None = None, meta: dict | None = None) -> None:
@@ -593,11 +599,13 @@ async def chat_stream(request: ChatRequest, http_request: Request, authorization
                 debug_tools=_is_qa_probe(http_request),
             ):
                 acc.consume(event)
-                if event.get("type") != "usage":   # cost is ours to know, not the reader's
+                if event.get("type") not in ("usage", "run_log"):   # ours to know, not the reader's
                     await queue.put(event)
         except Exception as e:  # noqa: BLE001
             run_failed = True
             logger.exception("agent run failed")
+            if acc.run_log is None:
+                acc.run_log = {"stop": "error", "error": type(e).__name__}
             msg = (
                 "Levy ran into a problem answering that. Please try again. If you pasted a very "
                 "long document or table, try sending it in smaller parts."
@@ -657,8 +665,9 @@ async def chat_stream(request: ChatRequest, http_request: Request, authorization
                     duration_ms=int((time.time() - run_started) * 1000),
                     had_sources=bool(acc.citations),
                     http_request=http_request,
-                    meta=({"usd_est": acc.usage.get("usd_est"), "rounds": acc.usage.get("rounds"),
-                           "model": acc.model} if acc.usage else None),
+                    meta=(({"usd_est": acc.usage.get("usd_est"), "rounds": acc.usage.get("rounds"),
+                            "model": acc.model} if acc.usage else {})
+                          | ({"run": _guest_run(acc.run_log)} if acc.run_log else {})) or None,
                 )
 
     # A dropped stream unlocks the composer while the detached run above keeps

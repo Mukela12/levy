@@ -87,6 +87,9 @@ class RunAccumulator:
         self.model: str | None = None
         # Tokens and estimated cost of the run (services/pricing.py).
         self.usage: dict | None = None
+        # Why the run ended as it did, what it missed and what it read online
+        # (services/run_log.py). Saved as a block the client does not render.
+        self.run_log: dict | None = None
 
     def consume(self, e: dict) -> None:
         t = e.get("type")
@@ -94,6 +97,18 @@ class RunAccumulator:
             self.model = str(e["model"])
         if t == "usage":
             self.usage = e.get("usage") or None
+            return
+        if t == "run_log":
+            self.run_log = e.get("log") or None
+            return
+        if t == "error":
+            # No model answered. The reader saw this message; save it, so the
+            # thread does not reload as a question with nothing under it and
+            # the failure keeps its record.
+            msg = str(e.get("message") or "").strip()
+            if msg and not self.has_content():
+                self.content = msg
+                self.blocks.append({"kind": "text", "text": msg})
             return
         if t == "token":
             chunk = e.get("content", "")
@@ -201,6 +216,8 @@ class RunAccumulator:
             # Kept with the answer's other blocks: no schema change, and the
             # client renders only the block kinds it knows.
             self.blocks.append({"kind": "usage", **self.usage})
+        if self.run_log and not any(b.get("kind") == "run_log" for b in self.blocks):
+            self.blocks.append({"kind": "run_log", **self.run_log})
         res = get_db().table("chat_messages").insert({
             "session_id": session_id,
             "role": "assistant",

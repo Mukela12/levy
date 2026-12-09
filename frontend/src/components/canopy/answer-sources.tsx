@@ -57,12 +57,18 @@ function seenWhere(row: SourceRow): string {
   if (!row.seen) return 'a source Levy read'
   if (row.seen.in === 'official') return hostOf(row.seen.url) || 'an official site'
   if (row.seen.in === 'index') return 'ZambiaLII'
+  if (row.seen.in === 'leading') return 'the law reports'
   return (row.seen.title || 'a document in the library') + (row.seen.page ? `, page ${row.seen.page}` : '')
 }
 
 function badgeLabel(row: SourceRow): string {
   if (row.verification === 'verified') return 'Verified'
-  if (row.verification === 'sourced') return row.seen?.in === 'index' ? 'Listed on ZambiaLII' : row.seen?.in === 'official' ? 'Read on an official site' : 'Named in a held source'
+  if (row.verification === 'sourced') {
+    if (row.seen?.in === 'index') return 'Listed on ZambiaLII'
+    if (row.seen?.in === 'leading') return 'Leading case, citation checked'
+    if (row.seen?.in === 'official') return 'Read on an official site'
+    return row.kind === 'case' ? 'Quoted in a held judgment' : 'Named in a held source'
+  }
   if (row.seen?.conflict) return 'Check citation'
   if (row.verification === 'known') return `Cited in ${row.known?.cited_by ?? 0} judgments`
   if (row.quoteIssues.length) return 'Check quotation'
@@ -132,8 +138,10 @@ function verdictHeading(row: SourceRow): string {
   if (row.verification === 'verified') return row.treatment.length ? 'Authority matched · later treatment named in the answer' : 'Authority matched in the library'
   if (row.verification === 'known') return `Not in the library · cited by ${row.known?.cited_by} judgments it holds`
   if (row.verification === 'sourced' && row.seen?.in === 'index') return 'Not in the library · listed on ZambiaLII'
-  if (row.verification === 'sourced') return row.seen?.in === 'official' ? 'Not in the library · read on an official site' : 'Not held under this name · named in a source Levy read'
-  if (row.seen?.conflict) return 'ZambiaLII lists this case under a different citation'
+  if (row.verification === 'sourced' && row.seen?.in === 'leading') return 'Not in the library · leading case, citation checked'
+  if (row.verification === 'sourced' && row.seen?.in === 'official') return 'Not in the library · read on an official site'
+  if (row.verification === 'sourced') return row.kind === 'case' ? 'Not held · quoted in a judgment Levy read' : 'Not held under this name · named in a source Levy read'
+  if (row.seen?.conflict) return row.seen.in === 'leading' ? 'The law reports give this case a different citation' : 'ZambiaLII lists this case under a different citation'
   if (row.known?.year_conflict) return 'The citation year differs from how courts cite this case'
   if (row.verification === 'noted' && row.disclaimed) return 'The answer says this is unverified'
   if (row.verification === 'noted') return row.lawStatus === 'not in force' ? 'Named in the answer as not yet in force' : 'Named in the answer as repealed'
@@ -173,13 +181,21 @@ function verdictBody(row: SourceRow): string {
   if (row.verification === 'sourced' && row.seen?.in === 'index') {
     return `Levy does not hold this judgment. ZambiaLII’s index lists it as ${row.seen.title || 'this case'}. That confirms the case exists and how it is cited, not that it supports the answer. Levy read a summary, not the judgment, so open it on ZambiaLII before relying on it.`
   }
+  if (row.verification === 'sourced' && row.seen?.in === 'leading') {
+    return `Levy does not hold this judgment. It is a leading case of the ${row.seen.court || 'courts'}${row.seen.citation ? `, reported at ${row.seen.citation}` : ''}, and that citation has been checked by hand. That confirms the case exists and how it is cited, not that it supports the answer. It is not a Zambian decision: Zambian courts treat it as persuasive, not binding.`
+  }
+  if (row.seen?.conflict && row.seen.in === 'leading') {
+    return `This case is reported as ${row.seen.title || 'a differently cited case'}${row.seen.citation ? `, ${row.seen.citation}` : ''}. The year in the answer does not match. Check the citation before relying on it.`
+  }
   if (row.seen?.conflict) {
     return `ZambiaLII’s index lists this case as ${row.seen.title || 'a differently cited case'}. The number or year in the answer does not match. Check the citation before relying on it.`
   }
   if (row.verification === 'sourced') {
     return row.seen?.in === 'official'
       ? `Levy’s library does not hold this, but Levy read it on ${seenWhere(row)} while answering. Open the page and check the wording before relying on it.`
-      : `Levy does not hold this authority under this name, but it is named in ${seenWhere(row)}, which Levy read. That shows where the answer got it, not that it supports the answer. Open that source and check the passage.`
+      : row.kind === 'case'
+        ? `Levy does not hold this judgment. It is quoted in ${seenWhere(row)}, which Levy read. The answer rests on that quotation, not on the judgment itself, so open that source and check the passage before relying on it.`
+        : `Levy does not hold this authority under this name, but it is named in ${seenWhere(row)}, which Levy read. That shows where the answer got it, not that it supports the answer. Open that source and check the passage.`
   }
   if (row.verification === 'noted' && row.disclaimed) {
     return 'The answer itself says it could not verify this authority. Do not rely on it until you have checked the original.'
@@ -236,7 +252,7 @@ function Badge({ row, onClick }: { row: SourceRow; onClick: () => void }) {
   if (row.verification === 'sourced') {
     return (
       <button type="button" className="cp-citation-badge is-known" onClick={onClick} aria-label={`${badgeLabel(row)}: ${row.title}`}>
-        {row.seen?.in === 'official' ? <Globe size={14} aria-hidden="true" /> : <FileText size={14} aria-hidden="true" />}
+        {row.seen?.in === 'official' ? <Globe size={14} aria-hidden="true" /> : row.seen?.in === 'leading' ? <Scale size={14} aria-hidden="true" /> : <FileText size={14} aria-hidden="true" />}
         <span>{badgeLabel(row)}</span>
       </button>
     )
@@ -373,7 +389,7 @@ export function AnswerSources({ citations, webSources, blocks, onOpenPassage, on
                     </div>
                   ))}
                   {row.verification === 'sourced' && (
-                    <div className="cp-source-law is-noted">{row.seen?.in === 'index' ? `Listed on ZambiaLII${row.seen.citation ? ` as ${row.seen.citation}` : ''}` : row.seen?.in === 'official' ? `Read on ${seenWhere(row)}` : `Named in ${seenWhere(row)}`}</div>
+                    <div className="cp-source-law is-noted">{row.seen?.in === 'index' ? `Listed on ZambiaLII${row.seen.citation ? ` as ${row.seen.citation}` : ''}` : row.seen?.in === 'leading' ? [row.seen.court, row.seen.citation].filter(Boolean).join(' · ') : row.seen?.in === 'official' ? `Read on ${seenWhere(row)}` : `${row.kind === 'case' ? 'Quoted in' : 'Named in'} ${seenWhere(row)}`}</div>
                   )}
                   {row.verification === 'noted' && row.disclaimed && (
                     <div className="cp-source-law is-noted">The answer says it could not verify this</div>
@@ -494,7 +510,7 @@ export function AnswerSources({ citations, webSources, blocks, onOpenPassage, on
             )}
             {!detail.documentId && !detail.passages.length && (detail.verification === 'sourced' || detail.seen?.conflict) && !detail.seen?.document_id && detail.seen?.url && /^https?:\/\//.test(detail.seen.url) && (
               <a className="cp-btn primary" style={{ marginTop: 16 }} href={detail.seen.url} target="_blank" rel="noopener noreferrer">
-                {detail.seen.in === 'index' ? 'Open on ZambiaLII' : 'Open the official page'} <ArrowUpRight size={15} />
+                {detail.seen.in === 'index' ? 'Open on ZambiaLII' : detail.seen.in === 'leading' ? 'Open the court’s page' : 'Open the official page'} <ArrowUpRight size={15} />
               </a>
             )}
             {(detail.documentId || detail.passages.length > 0) && (

@@ -29,14 +29,19 @@ import anthropic
 from . import kimi
 from . import pricing as _pricing
 from . import openrouter
+from . import run_log as _run_log
 
 from ..config import get_settings
 from ..prompts.legal_qa import SYSTEM_PROMPT
 from .compactor import compact_if_needed
 from .tools import (
+    DOCUMENT_TOOLS,
+    OPEN_DOCUMENT_TOOLS,
     ToolCallRecord,
     build_tool_registry,
+    document_tool_references,
     execute_tool,
+    open_document_tools_definition,
     to_anthropic_schema,
     truncate_for_model,
 )
@@ -504,6 +509,17 @@ Reception of English law:
   British Acts Extension Act, Cap 10).
 - English (and other Commonwealth) case law AFTER 1911 is PERSUASIVE
   only — useful, but a Zambian authority on point always outranks it.
+- The library holds eight of these English Acts AS ENACTED, titled
+  "(England, applied in Zambia)": Limitation Act 1939, Law Reform
+  (Enforcement of Contracts) Act 1954, Sale of Goods Act 1893, Partnership
+  Act 1890, Bills of Exchange Act 1882, Married Women's Property Act 1882,
+  Factors Act 1889, Infants Relief Act 1874. Search them by name and
+  section and quote the section you read, never from memory. They apply
+  subject to Zambian Acts on the same matter (read the Limitation Act
+  1939 with Cap. 72). A later United Kingdom Act (Limitation Act 1980,
+  Sale of Goods Act 1979) is NOT Zambian law: do not cite it as such.
+  For any other English Act, gov_search with scope "uk" and read the
+  version as enacted.
 
 Zambian case citation — use the right form:
 - Neutral citation (modern, preferred): Party v Party (Appeal No. X of
@@ -707,6 +723,15 @@ Common registry codes: HPC (Principal Registry, Civil), HPCo
 numbers from the user override these — never invent one; if not
 supplied, leave it as `[CAUSE NUMBER TO BE ALLOCATED]` and note in your
 prose that it'll be filled at filing.
+
+DOCUMENT TOOLS OPEN ON DEMAND. The drafting, template, form, letterhead and
+PDF tools (suggest_templates, recommend_application, get_drafting_precedent,
+every draft_* tool, fill_document, fill_form, save_letterhead, pdf_generate,
+pdf_merge, pdf_split, pdf_extract_pages, export_thread_brief) are not loaded
+until you call `open_document_tools`. In any turn where a document is to be
+made, filled, changed, merged, split or exported, call it first, once, then
+follow the steps below. It is silent: do not mention it to the user. If
+`open_document_tools` is not among your tools, they are already loaded.
 
 When the user asks you to draft any document (memo, contract, NDA, demand
 letter, brief, employment letter, anything document-shaped):
@@ -1449,6 +1474,21 @@ def _thinking_kwargs(settings, model: str = "") -> dict:
     }
 
 
+def _cache_marker(settings) -> dict:
+    """The breakpoint for the big fixed prefix (tool definitions, system prompt).
+
+    One hour by default. Measured over 173 answers (17 Nov to 8 Dec 2026): the
+    prefix was rewritten on 73% of them, yet 38% arrived between five minutes
+    and an hour after the previous answer, where a five-minute entry has
+    expired and a one-hour entry has not. A one-hour write costs 2x input
+    against 1.25x, and a read costs a twentieth, so it pays once more than
+    about four in ten writes become reads. PROMPT_CACHE_TTL=5m restores the
+    old behaviour.
+    """
+    ttl = (getattr(settings, "prompt_cache_ttl", "") or "1h").strip().lower()
+    return {"type": "ephemeral", "ttl": "1h"} if ttl == "1h" else {"type": "ephemeral"}
+
+
 def _move_cache_marker(messages: list, tool_results_content: list[dict]) -> None:
     """Keep one cache breakpoint on the newest tool results.
 
@@ -1525,14 +1565,23 @@ async def run_agent(
         session_id=session_id,
         attached_doc_ids=list(attached_doc_ids or []) + earlier_doc_ids,
     )
-    tool_schemas = to_anthropic_schema(registry)
+    # The document tools are sent deferred: the model reads their definitions
+    # only after calling open_document_tools (see tools.DOCUMENT_TOOLS). Other
+    # vendors' models get every definition up front, as before.
+    defer_documents = bool(getattr(settings, "defer_document_tools", True))
+    plain_schemas = to_anthropic_schema(registry)
+    if defer_documents:
+        registry[OPEN_DOCUMENT_TOOLS] = open_document_tools_definition()
+    tool_schemas = to_anthropic_schema(registry, defer_documents=defer_documents)
     # Prompt caching: the tool definitions are identical on every model call, so
-    # mark the last one as a cache breakpoint. Combined with the cached system
-    # prompt below, this lets the 12-iteration tool loop (and back-to-back
-    # messages within the 5-minute cache window) re-read the large static prefix
-    # at ~10% of the input cost instead of re-billing it every call.
-    if tool_schemas:
-        tool_schemas[-1] = {**tool_schemas[-1], "cache_control": {"type": "ephemeral"}}
+    # mark the last loaded one as a cache breakpoint (a deferred tool may not
+    # carry it). Combined with the cached system prompt below, this lets the
+    # tool loop, and later questions inside the cache window, re-read the large
+    # static prefix at a fraction of the input cost.
+    cache_marker = _cache_marker(settings)
+    _last_loaded = max((i for i, t in enumerate(tool_schemas) if not t.get("defer_loading")), default=None)
+    if _last_loaded is not None:
+        tool_schemas[_last_loaded] = {**tool_schemas[_last_loaded], "cache_control": dict(cache_marker)}
 
     # Attached documents go in the user's own turn, in front of the question,
     # with their text (services/attachments.py says why the system prompt was
@@ -1649,7 +1698,7 @@ async def run_agent(
     # once per 5-minute window instead of on every one of the up-to-12 model
     # calls per message. This is the single biggest cost lever for the chat.
     cached_system = [
-        {"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}},
+        {"type": "text", "text": system_prompt, "cache_control": dict(cache_marker)},
         {"type": "text", "text": today_line() + "\n\n" + web_line},
     ]
     if documents_line:
@@ -1689,6 +1738,8 @@ async def run_agent(
     continuations = 0    # times an answer cut off by the output limit was resumed
     continued_text = ""  # answer text from rounds before a continuation, for the audit
     asked_user = False   # the model handed the turn back with an ask_user question
+    opened_documents = False  # the model asked for the document tools this turn
+    fallback_log: list[dict] = []  # models that failed before one answered
     source_check = None  # set once the finished draft has been through the source check
     checked_audit = None  # the draft's verdicts, reused when the check found nothing
     max_iterations = settings.agent_max_iterations
@@ -1755,7 +1806,7 @@ async def run_agent(
                         model=attempt_model,
                         system=cached_system,
                         messages=compacted_messages,
-                        tools=[] if cap_reached else tool_schemas,
+                        tools=[] if cap_reached else plain_schemas,
                         max_tokens=settings.agent_max_output_tokens,
                     ):
                         if ev["type"] == "token":
@@ -1771,7 +1822,12 @@ async def run_agent(
                         max_tokens=settings.agent_max_output_tokens,
                         system=cached_system,
                         messages=compacted_messages,
-                        tools=[] if cap_reached else tool_schemas,
+                        # At the cap the tools stay in the request and are
+                        # switched off instead: dropping them changed the
+                        # prefix, so the forced last round re-read nothing
+                        # from cache and rewrote the system prompt.
+                        tools=tool_schemas,
+                        **({"tool_choice": {"type": "none"}} if cap_reached else {}),
                         **_thinking_kwargs(settings, attempt_model),
                     ) as stream:
                         async for event in stream:
@@ -1798,6 +1854,7 @@ async def run_agent(
                 # answer and no friendly message.
                 last_error = e
                 final_message = None  # a refusal must not be taken as the answer
+                fallback_log.append({"model": attempt_model, "why": type(e).__name__})
                 print(f"[agent] fallback {attempt_model} failed: {e}")
                 if streamed_any:
                     break  # can't safely restart mid-stream
@@ -1806,12 +1863,14 @@ async def run_agent(
             except anthropic.NotFoundError as e:  # model id retired/unknown
                 last_error = e
                 print(f"[agent] model {attempt_model} not found (404); trying fallback")
+                fallback_log.append({"model": attempt_model, "why": type(e).__name__})
                 if streamed_any:
                     break  # can't safely restart mid-stream
                 gate = _NarrationGate()  # held text belongs to the dead attempt
                 continue
             except anthropic.APIError as e:
                 last_error = e
+                fallback_log.append({"model": attempt_model, "why": type(e).__name__})
                 if not _is_retryable(e):
                     # A genuinely malformed request fails identically on every
                     # model, so retrying only burns latency.
@@ -1824,6 +1883,11 @@ async def run_agent(
                 continue
 
         if final_message is None:
+            yield {"type": "run_log", "log": _run_log.build(
+                tool_calls=tool_calls, answer_text=continued_text, continuations=continuations,
+                nudges=auto_nudges, source_check=source_check, fallbacks=fallback_log,
+                opened_documents=opened_documents,
+                error=f"{type(last_error).__name__}: {last_error}" if last_error else "no model answered")}
             yield {"type": "error", "message": _friendly_api_error(last_error)}
             return
 
@@ -1878,9 +1942,10 @@ async def run_agent(
                     "role": "user",
                     "content": (
                         "You said you would draft but did not call any drafting tool. "
-                        "Produce the document NOW: call the appropriate tool "
+                        "Produce the document NOW: call open_document_tools if the drafting "
+                        "tools are not loaded yet, then the appropriate tool "
                         "(draft_skeletal / draft_affidavit / draft_legal_document / "
-                        "pdf_generate / draft_application_bundle) in THIS turn using the "
+                        "pdf_generate / draft_application_bundle) using the "
                         "facts already provided. Do not reply with another promise; if a "
                         "required fact is genuinely missing, ask one specific question."
                     ),
@@ -1927,6 +1992,20 @@ async def run_agent(
             tool_id = block.id
             tool_name = block.name
             tool_input = block.input or {}
+
+            # Plumbing, not a step the reader should see: the reply is a list
+            # of references that the API expands into the document tools'
+            # definitions for the rest of this turn.
+            if tool_name == OPEN_DOCUMENT_TOOLS:
+                opened_documents = True
+                native = not (kimi.is_kimi_model(model_name) or openrouter.is_openrouter_model(model_name))
+                refs = document_tool_references(registry) if (defer_documents and native) else []
+                tool_results_content.append({
+                    "type": "tool_result",
+                    "tool_use_id": tool_id,
+                    "content": refs or "The document tools are available. Call the one you need.",
+                })
+                continue
 
             yield {
                 "type": "tool_call",
@@ -2132,6 +2211,18 @@ async def run_agent(
         "db": list(db_sources_acc.values()),
         "web": list(web_sources_acc.values()),
     }
+
+    # Why the run ended as it did, what it could not find and what it read
+    # online (services/run_log.py). Saved with the answer, never sent to the
+    # reader: the API route drops this event like the usage one.
+    try:
+        yield {"type": "run_log", "log": _run_log.build(
+            tool_calls=tool_calls, answer_text=_answer_text if "_answer_text" in locals() else "",
+            stop=getattr(final_message, "stop_reason", None), cap_reached=cap_reached, asked_user=asked_user,
+            continuations=continuations, nudges=auto_nudges, source_check=source_check,
+            fallbacks=fallback_log, audit=_audit, opened_documents=opened_documents)}
+    except Exception:  # noqa: BLE001
+        pass
 
     # Tokens and estimated cost of this answer, per model. Saved with the
     # answer and never sent to the reader (the API route drops this event).

@@ -253,6 +253,12 @@ def _party_left(text: str, end: int) -> str:
         # has no digit and stays.
         if re.search(r"\)[,;.]$|\d[^()\s]*\)[,;.]?$", raw):
             break
+        # "... [1897] AC 22. In Gilford Motor Co v Horne ...": a number closing
+        # a sentence is the end of the citation before this one, usually its
+        # report page. Without this the next case read as "AC 22 In Gilford
+        # Motor Co", a party with a stray number, and was never audited.
+        if re.fullmatch(r"\d+[.;]", raw):
+            break
         # "**Citation:** Wilson Masauso Zulu v ...": a label ends at its colon.
         if raw.endswith(":"):
             break
@@ -453,8 +459,13 @@ def extract_citations(text: str, limit: int | None = 20) -> list[dict]:
         key = _norm(name)
         if key in seen or len(key) < 8:
             continue
+        # "an English Act, as enacted" describes a statute; it does not name one.
+        if key in ("english act", "british act", "united kingdom act", "zambian act", "english statute"):
+            continue
         seen.add(key)
-        foreign = name.startswith(("English ", "UK ", "United Kingdom ", "British ")) or "(UK)" in display
+        # Cap. 10 and Cap. 11 are Zambian Acts with English-sounding names.
+        zambian = _norm(name) in ("british acts extension act", "english law extent of application act")
+        foreign = not zambian and (name.startswith(("English ", "UK ", "United Kingdom ", "British ")) or "(UK)" in display)
         out.append({"kind": "statute", "text": display, "name": name, "foreign": foreign})
 
     return out[:limit] if limit else out
@@ -606,6 +617,10 @@ def _kind_fits(name: str, r: dict) -> bool:
     return r.get("document_type") in ("court_rule", "statutory_instrument", "reference")
 
 
+# How the library titles an English Act that is law in Zambia.
+APPLIED_ENGLISH = "(England, applied in Zambia)"
+
+
 def _match_statute(c: dict, index: list[dict]) -> dict | None:
     hit = _match_statute_named(c, index)
     # "the Employment Code" is how answers and users name the Employment Code
@@ -614,6 +629,14 @@ def _match_statute(c: dict, index: list[dict]) -> dict | None:
     # 12 Oct 2026 were the Employment Code. Retry as the Act when unmatched.
     if hit is None and re.search(r"\bCode$", (c.get("name") or "").strip(), re.I):
         hit = _match_statute_named(dict(c, name=c["name"].strip() + " Act"), index)
+    # The library holds the English Acts Zambia applies, as enacted: the
+    # Limitation Act 1939, not the Limitation Act 1980, which never reached
+    # Zambia. A cited year that disagrees is a different Act, and saying
+    # "verified" would bless the wrong law.
+    if hit is not None and APPLIED_ENGLISH in (hit.get("title") or ""):
+        year = _cited_year(c)
+        if year and _doc_year(hit) and year != _doc_year(hit):
+            return None
     return hit
 
 
@@ -922,7 +945,10 @@ def _case_treatment(answer: str, c: dict, case: dict) -> dict:
     return out
 
 
-# English statutes Zambian courts apply, usually cited without a year.
+# English statutes Zambian courts apply, usually cited without a year. Those
+# the library holds (scripts/ingest_applied_english_acts.py) match by name
+# before this list is reached; it still covers the ones not yet held, and a
+# citation of the wrong year's Act.
 _RECEIVED = {"limitation act", "fatal accidents act", "sale of goods act", "contempt of court act",
              "law reform miscellaneous provisions act 1934"}
 
@@ -947,9 +973,14 @@ _ALIASES = {
 
 # "index" is ZambiaLII's judgment index through Laws.Africa: it proves a case
 # exists and gives its citation, but holds a summary, not the judgment.
-_SEEN_RANK = {"library": 0, "official": 1, "index": 2, "institutional": 3, "news": 4, "unofficial": 5}
+# "leading" is the hand-checked list of leading English and international
+# cases (services/leading_cases.py): the case exists and is cited that way.
+_SEEN_RANK = {"library": 0, "official": 1, "index": 2, "leading": 3, "institutional": 4, "news": 5, "unofficial": 6}
 INDEX_TOOL = "search_case_index"
-INDEX_LOOKUPS_PER_ANSWER = 3
+# Was 3. Over 17 Nov to 8 Dec 2026 the busiest day spent 14 of the 100 daily
+# calls, while answers citing five or more unheld cases left some unchecked.
+INDEX_LOOKUPS_PER_ANSWER = 6
+LIBRARY_LOOKUPS_PER_ANSWER = 8
 _PARTY_NOISE = {"the", "and", "of", "ltd", "limited", "plc", "others", "another", "anor", "ors",
                 "company", "co", "inc", "zambia", "t", "a", "in", "re", "ex", "parte"}
 
@@ -1224,7 +1255,9 @@ def gate_problems(verdicts: list[dict]) -> list[dict]:
             if seen.get("conflict") and not v.get("disclaimed"):
                 # The case is real, but not under the number or year the answer gave.
                 out.append({"text": text, "kind": v["kind"], "problem": "citation_differs",
-                            "detail": f"ZambiaLII lists this case as {seen.get('title')}"})
+                            "detail": (f"The law reports cite this case as {seen.get('title')}, {seen.get('citation')}"
+                                       if seen.get("in") == "leading" else
+                                       f"ZambiaLII lists this case as {seen.get('title')}")})
                 continue
             if v.get("foreign") or v.get("disclaimed") or seen:
                 continue
@@ -1381,7 +1414,7 @@ def audit_answer(text: str, evidence: list[dict] | None = None) -> list[dict]:
     under that name can still be traced to the source Levy read.
     """
     try:
-        from . import citator
+        from . import citator, leading_cases
         from .quote_check import check_quotes
         cites = extract_citations(text or "")
         if not cites:
@@ -1389,12 +1422,19 @@ def audit_answer(text: str, evidence: list[dict] | None = None) -> list[dict]:
         clean = _clean(text or "")
         index = _load_index()
         out, rows = [], []
-        lookups = 5   # library text searches this answer may still spend
+        lookups = LIBRARY_LOOKUPS_PER_ANSWER   # library text searches this answer may still spend
         for c in cites:
             foreign = bool(c.get("foreign"))
             row = None
             held_case = None
-            if not foreign:
+            if foreign and c["kind"] == "statute":
+                # "the Limitation Act 1939 (UK)" is foreign by its label, but
+                # the library holds it as an English Act applied in Zambia.
+                bare = re.sub(r"^(?:English|UK|United Kingdom|British)\s+", "", c["name"])
+                row = _match_statute(dict(c, name=bare, text=c["text"].replace(c["name"], bare, 1)),
+                                     [r for r in index if APPLIED_ENGLISH in (r.get("title") or "")])
+                foreign = row is None
+            elif not foreign:
                 if c["kind"] == "case":
                     row = _match_case(c, index)
                     if row is None:
@@ -1470,6 +1510,14 @@ def audit_answer(text: str, evidence: list[dict] | None = None) -> list[dict]:
                         named = _library_named(c, index)
                         if named:
                             verdict["seen"] = named
+                    # A leading English or international case: not held and not
+                    # on ZambiaLII, but real, with a citation checked by hand.
+                    # A page Levy read this turn, or held judgments citing it,
+                    # say more, so they keep their place.
+                    if not verdict.get("seen") and not verdict.get("known"):
+                        lead = leading_cases.find(c["a"], c["b"], c["text"])
+                        if lead:
+                            verdict["seen"] = leading_cases.seen(lead)
                 out.append(verdict)
         _index_lookups(cites, out)
         # Quotations checked against the section or judgment they are attributed

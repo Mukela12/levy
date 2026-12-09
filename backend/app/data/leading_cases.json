@@ -1,0 +1,1000 @@
+{
+ "_about": "Leading English and international cases taught and cited in Zambia that Levy's library does not hold. Each citation was checked by hand in December 2026. `point` is a one-sentence statement of what the case is authority for, never a quotation. Used only to confirm that a case named in an answer exists and how it is cited; a Zambian judgment in the library always comes first.",
+ "cases": [
+  {
+   "name": "Salomon v A Salomon & Co Ltd",
+   "a": [
+    "salomon"
+   ],
+   "b": [
+    "salomon"
+   ],
+   "citation": "[1897] AC 22",
+   "court": "House of Lords",
+   "year": 1897,
+   "area": "company",
+   "point": "A company duly incorporated is a legal person separate from its members, even where one person holds nearly all the shares."
+  },
+  {
+   "name": "Macaura v Northern Assurance Co Ltd",
+   "a": [
+    "macaura"
+   ],
+   "b": [
+    "northern",
+    "assurance"
+   ],
+   "citation": "[1925] AC 619",
+   "court": "House of Lords",
+   "year": 1925,
+   "area": "company",
+   "point": "A shareholder has no insurable interest in the company's property: the property belongs to the company, not its members."
+  },
+  {
+   "name": "Lee v Lee's Air Farming Ltd",
+   "a": [
+    "lee"
+   ],
+   "b": [
+    "air",
+    "farming"
+   ],
+   "citation": "[1961] AC 12",
+   "court": "Privy Council (New Zealand)",
+   "year": 1960,
+   "area": "company",
+   "point": "A controlling shareholder and sole governing director can also be the company's employee, because the company is a separate person."
+  },
+  {
+   "name": "Gilford Motor Co Ltd v Horne",
+   "a": [
+    "gilford"
+   ],
+   "b": [
+    "horne"
+   ],
+   "citation": "[1933] Ch 935",
+   "court": "Court of Appeal (England)",
+   "year": 1933,
+   "area": "company",
+   "point": "The court will look behind a company formed as a cloak or sham to evade an existing obligation, here a covenant not to solicit customers."
+  },
+  {
+   "name": "Jones v Lipman",
+   "a": [
+    "jones"
+   ],
+   "b": [
+    "lipman"
+   ],
+   "citation": "[1962] 1 WLR 832",
+   "court": "High Court (England), Chancery Division",
+   "year": 1962,
+   "area": "company",
+   "point": "A company used as a device to avoid a contract to sell land was disregarded and specific performance ordered against it."
+  },
+  {
+   "name": "Adams v Cape Industries plc",
+   "a": [
+    "adams"
+   ],
+   "b": [
+    "cape"
+   ],
+   "citation": "[1990] Ch 433",
+   "court": "Court of Appeal (England)",
+   "year": 1989,
+   "area": "company",
+   "point": "The corporate veil is not lifted merely because justice requires it or because a group is one economic unit; it may be where the company is a facade concealing the true facts."
+  },
+  {
+   "name": "DHN Food Distributors Ltd v Tower Hamlets London Borough Council",
+   "a": [
+    "dhn"
+   ],
+   "b": [
+    "tower",
+    "hamlets"
+   ],
+   "citation": "[1976] 1 WLR 852",
+   "court": "Court of Appeal (England)",
+   "year": 1976,
+   "area": "company",
+   "point": "A parent and its wholly owned subsidiaries were treated as a single economic entity for compensation on compulsory purchase; later cases confine it to its facts."
+  },
+  {
+   "name": "Woolfson v Strathclyde Regional Council",
+   "a": [
+    "woolfson"
+   ],
+   "b": [
+    "strathclyde"
+   ],
+   "citation": "1978 SC (HL) 90",
+   "court": "House of Lords (Scotland)",
+   "year": 1978,
+   "area": "company",
+   "point": "The veil is pierced only where special circumstances show the company is a mere facade concealing the true facts; DHN was doubted."
+  },
+  {
+   "name": "Prest v Petrodel Resources Ltd",
+   "a": [
+    "prest"
+   ],
+   "b": [
+    "petrodel"
+   ],
+   "citation": "[2013] UKSC 34",
+   "court": "UK Supreme Court",
+   "year": 2013,
+   "area": "company",
+   "point": "Piercing the veil is limited to cases where a person under an existing obligation deliberately evades it by interposing a company he controls."
+  },
+  {
+   "name": "Foss v Harbottle",
+   "a": [
+    "foss"
+   ],
+   "b": [
+    "harbottle"
+   ],
+   "citation": "(1843) 2 Hare 461",
+   "court": "Court of Chancery (England)",
+   "year": 1843,
+   "area": "company",
+   "point": "For a wrong done to the company the proper plaintiff is the company itself, and the court will not interfere in internal matters the majority can ratify."
+  },
+  {
+   "name": "Ebrahimi v Westbourne Galleries Ltd",
+   "a": [
+    "ebrahimi"
+   ],
+   "b": [
+    "westbourne"
+   ],
+   "citation": "[1973] AC 360",
+   "court": "House of Lords",
+   "year": 1972,
+   "area": "company",
+   "point": "A company may be wound up on the just and equitable ground where, in a quasi-partnership, a member is excluded from management contrary to the understanding on which it was formed."
+  },
+  {
+   "name": "Erlanger v New Sombrero Phosphate Co",
+   "a": [
+    "erlanger"
+   ],
+   "b": [
+    "sombrero"
+   ],
+   "citation": "(1878) 3 App Cas 1218",
+   "court": "House of Lords",
+   "year": 1878,
+   "area": "company",
+   "point": "Promoters stand in a fiduciary position to the company they form and must disclose their interest to an independent board; otherwise the company may rescind."
+  },
+  {
+   "name": "Eley v Positive Government Security Life Assurance Co Ltd",
+   "a": [
+    "eley"
+   ],
+   "b": [
+    "positive"
+   ],
+   "citation": "(1876) 1 Ex D 88",
+   "court": "Court of Appeal (England)",
+   "year": 1876,
+   "area": "company",
+   "point": "The articles do not bind the company to an outsider, or to a member in a capacity other than that of member."
+  },
+  {
+   "name": "Hickman v Kent or Romney Marsh Sheep-Breeders' Association",
+   "a": [
+    "hickman"
+   ],
+   "b": [
+    "kent"
+   ],
+   "citation": "[1915] 1 Ch 881",
+   "court": "High Court (England), Chancery Division",
+   "year": 1915,
+   "area": "company",
+   "point": "The articles are a contract between the company and its members in their capacity as members."
+  },
+  {
+   "name": "Royal British Bank v Turquand",
+   "a": [
+    "royal",
+    "british",
+    "bank"
+   ],
+   "b": [
+    "turquand"
+   ],
+   "citation": "(1856) 6 E & B 327",
+   "court": "Court of Exchequer Chamber",
+   "year": 1856,
+   "area": "company",
+   "point": "An outsider dealing with a company in good faith may assume that its internal procedures have been complied with (the indoor management rule)."
+  },
+  {
+   "name": "Ashbury Railway Carriage and Iron Co Ltd v Riche",
+   "a": [
+    "ashbury"
+   ],
+   "b": [
+    "riche"
+   ],
+   "citation": "(1875) LR 7 HL 653",
+   "court": "House of Lords",
+   "year": 1875,
+   "area": "company",
+   "point": "A contract outside the objects in the memorandum is ultra vires and void, and cannot be ratified even by all the members."
+  },
+  {
+   "name": "Daimler Co Ltd v Continental Tyre and Rubber Co (Great Britain) Ltd",
+   "a": [
+    "daimler"
+   ],
+   "b": [
+    "continental",
+    "tyre"
+   ],
+   "citation": "[1916] 2 AC 307",
+   "court": "House of Lords",
+   "year": 1916,
+   "area": "company",
+   "point": "A company may take on enemy character where those in control of it are enemy aliens, looking behind the place of incorporation."
+  },
+  {
+   "name": "Regal (Hastings) Ltd v Gulliver",
+   "a": [
+    "regal"
+   ],
+   "b": [
+    "gulliver"
+   ],
+   "citation": "[1967] 2 AC 134",
+   "court": "House of Lords",
+   "year": 1942,
+   "area": "company",
+   "point": "Directors who profit from an opportunity that came to them by reason of their office must account to the company, even if they acted honestly and the company lost nothing."
+  },
+  {
+   "name": "Percival v Wright",
+   "a": [
+    "percival"
+   ],
+   "b": [
+    "wright"
+   ],
+   "citation": "[1902] 2 Ch 421",
+   "court": "High Court (England), Chancery Division",
+   "year": 1902,
+   "area": "company",
+   "point": "Directors owe their fiduciary duties to the company, not to individual shareholders."
+  },
+  {
+   "name": "Mercantile Credit Co Ltd v Garrod",
+   "a": [
+    "mercantile",
+    "credit"
+   ],
+   "b": [
+    "garrod"
+   ],
+   "citation": "[1962] 3 All ER 1103",
+   "court": "High Court (England), Queen's Bench Division",
+   "year": 1962,
+   "area": "partnership",
+   "point": "A partner binds the firm by an act of a kind usual in a business of that type, even if the partnership agreement forbade it."
+  },
+  {
+   "name": "Dubai Aluminium Co Ltd v Salaam",
+   "a": [
+    "dubai",
+    "aluminium"
+   ],
+   "b": [
+    "salaam"
+   ],
+   "citation": "[2002] UKHL 48, [2003] 2 AC 366",
+   "court": "House of Lords",
+   "year": 2002,
+   "area": "partnership",
+   "point": "A firm is vicariously liable for a partner's wrongful act, including dishonest assistance, done in the ordinary course of the firm's business."
+  },
+  {
+   "name": "Prince Jefri Bolkiah v KPMG",
+   "a": [
+    "bolkiah"
+   ],
+   "b": [
+    "kpmg"
+   ],
+   "citation": "[1999] 2 AC 222",
+   "court": "House of Lords",
+   "year": 1998,
+   "area": "professional duties",
+   "point": "A firm holding a former client's confidential information may not act against that client unless it shows there is no real risk of disclosure."
+  },
+  {
+   "name": "Carlill v Carbolic Smoke Ball Co",
+   "a": [
+    "carlill"
+   ],
+   "b": [
+    "carbolic"
+   ],
+   "citation": "[1893] 1 QB 256",
+   "court": "Court of Appeal (England)",
+   "year": 1892,
+   "area": "contract",
+   "point": "An advertisement promising a reward can be an offer to the world, accepted by performing its conditions without notifying the offeror."
+  },
+  {
+   "name": "Balfour v Balfour",
+   "a": [
+    "balfour"
+   ],
+   "b": [
+    "balfour"
+   ],
+   "citation": "[1919] 2 KB 571",
+   "court": "Court of Appeal (England)",
+   "year": 1919,
+   "area": "contract",
+   "point": "Domestic arrangements between spouses are presumed not to be intended to create legal relations."
+  },
+  {
+   "name": "Currie v Misa",
+   "a": [
+    "currie"
+   ],
+   "b": [
+    "misa"
+   ],
+   "citation": "(1875) LR 10 Ex 153",
+   "court": "Court of Exchequer Chamber",
+   "year": 1875,
+   "area": "contract",
+   "point": "Consideration is some right, interest, profit or benefit to one party, or some forbearance, detriment, loss or responsibility given or undertaken by the other."
+  },
+  {
+   "name": "Dunlop Pneumatic Tyre Co Ltd v Selfridge & Co Ltd",
+   "a": [
+    "dunlop"
+   ],
+   "b": [
+    "selfridge"
+   ],
+   "citation": "[1915] AC 847",
+   "court": "House of Lords",
+   "year": 1915,
+   "area": "contract",
+   "point": "Only a party to a contract who has given consideration can sue on it (privity of contract)."
+  },
+  {
+   "name": "Hadley v Baxendale",
+   "a": [
+    "hadley"
+   ],
+   "b": [
+    "baxendale"
+   ],
+   "citation": "(1854) 9 Exch 341",
+   "court": "Court of Exchequer",
+   "year": 1854,
+   "area": "contract",
+   "point": "Damages for breach are limited to losses arising naturally from the breach or within the reasonable contemplation of both parties when they contracted."
+  },
+  {
+   "name": "Central London Property Trust Ltd v High Trees House Ltd",
+   "a": [
+    "central",
+    "london"
+   ],
+   "b": [
+    "high",
+    "trees"
+   ],
+   "citation": "[1947] KB 130",
+   "court": "High Court (England), King's Bench Division",
+   "year": 1946,
+   "area": "contract",
+   "point": "A promise intended to be relied on, and relied on, may stop the promisor from going back on it although no consideration was given (promissory estoppel)."
+  },
+  {
+   "name": "Pharmaceutical Society of Great Britain v Boots Cash Chemists (Southern) Ltd",
+   "a": [
+    "pharmaceutical",
+    "society"
+   ],
+   "b": [
+    "boots"
+   ],
+   "citation": "[1953] 1 QB 401",
+   "court": "Court of Appeal (England)",
+   "year": 1953,
+   "area": "contract",
+   "point": "Goods displayed on a self-service shelf are an invitation to treat; the customer makes the offer at the till."
+  },
+  {
+   "name": "Donoghue v Stevenson",
+   "a": [
+    "donoghue"
+   ],
+   "b": [
+    "stevenson"
+   ],
+   "citation": "[1932] AC 562",
+   "court": "House of Lords (Scotland)",
+   "year": 1932,
+   "area": "tort",
+   "point": "A manufacturer owes a duty of care to the ultimate consumer; one must take reasonable care to avoid acts or omissions likely to injure one's neighbour."
+  },
+  {
+   "name": "Hedley Byrne & Co Ltd v Heller & Partners Ltd",
+   "a": [
+    "hedley",
+    "byrne"
+   ],
+   "b": [
+    "heller"
+   ],
+   "citation": "[1964] AC 465",
+   "court": "House of Lords",
+   "year": 1963,
+   "area": "tort",
+   "point": "A duty of care can arise for negligent statements causing pure economic loss where there is an assumption of responsibility and reasonable reliance."
+  },
+  {
+   "name": "Caparo Industries plc v Dickman",
+   "a": [
+    "caparo"
+   ],
+   "b": [
+    "dickman"
+   ],
+   "citation": "[1990] 2 AC 605",
+   "court": "House of Lords",
+   "year": 1990,
+   "area": "tort",
+   "point": "A duty of care requires foreseeability of damage, proximity, and that it be fair, just and reasonable to impose the duty."
+  },
+  {
+   "name": "Rylands v Fletcher",
+   "a": [
+    "rylands"
+   ],
+   "b": [
+    "fletcher"
+   ],
+   "citation": "(1868) LR 3 HL 330",
+   "court": "House of Lords",
+   "year": 1868,
+   "area": "tort",
+   "point": "A person who brings onto land and keeps there something likely to do mischief if it escapes is liable for the natural consequences of its escape, in a non-natural use of the land."
+  },
+  {
+   "name": "Bolam v Friern Hospital Management Committee",
+   "a": [
+    "bolam"
+   ],
+   "b": [
+    "friern"
+   ],
+   "citation": "[1957] 1 WLR 582",
+   "court": "High Court (England), Queen's Bench Division",
+   "year": 1957,
+   "area": "tort",
+   "point": "A professional is not negligent if he acted in accordance with a practice accepted as proper by a responsible body of practitioners skilled in that art."
+  },
+  {
+   "name": "Woolmington v Director of Public Prosecutions",
+   "a": [
+    "woolmington"
+   ],
+   "b": [
+    "dpp"
+   ],
+   "citation": "[1935] AC 462",
+   "court": "House of Lords",
+   "year": 1935,
+   "area": "criminal",
+   "point": "The prosecution bears the burden of proving the accused's guilt beyond reasonable doubt, subject to insanity and statutory exceptions."
+  },
+  {
+   "name": "Miller v Minister of Pensions",
+   "a": [
+    "miller"
+   ],
+   "b": [
+    "minister",
+    "pensions"
+   ],
+   "citation": "[1947] 2 All ER 372",
+   "court": "High Court (England), King's Bench Division",
+   "year": 1947,
+   "area": "evidence",
+   "point": "Proof beyond reasonable doubt does not mean proof beyond a shadow of doubt; the civil standard is the balance of probabilities."
+  },
+  {
+   "name": "R v Turnbull",
+   "a": [
+    "r"
+   ],
+   "b": [
+    "turnbull"
+   ],
+   "citation": "[1977] QB 224",
+   "court": "Court of Appeal (England), Criminal Division",
+   "year": 1976,
+   "area": "evidence",
+   "point": "Where a case depends wholly or substantially on disputed identification, the court must warn itself of the special need for caution and examine the circumstances of the identification."
+  },
+  {
+   "name": "R v Dudley and Stephens",
+   "a": [
+    "r"
+   ],
+   "b": [
+    "dudley",
+    "stephens"
+   ],
+   "citation": "(1884) 14 QBD 273",
+   "court": "High Court (England), Queen's Bench Division",
+   "year": 1884,
+   "area": "criminal",
+   "point": "Necessity is no defence to murder."
+  },
+  {
+   "name": "Associated Provincial Picture Houses Ltd v Wednesbury Corporation",
+   "a": [
+    "associated",
+    "provincial"
+   ],
+   "b": [
+    "wednesbury"
+   ],
+   "citation": "[1948] 1 KB 223",
+   "court": "Court of Appeal (England)",
+   "year": 1947,
+   "area": "administrative",
+   "point": "A court may interfere with a discretionary decision that is so unreasonable that no reasonable authority could ever have come to it."
+  },
+  {
+   "name": "Council of Civil Service Unions v Minister for the Civil Service",
+   "a": [
+    "council",
+    "civil",
+    "service",
+    "unions"
+   ],
+   "b": [
+    "minister"
+   ],
+   "citation": "[1985] AC 374",
+   "court": "House of Lords",
+   "year": 1984,
+   "area": "administrative",
+   "point": "The grounds of judicial review are illegality, irrationality and procedural impropriety; a legitimate expectation of consultation can be enforced."
+  },
+  {
+   "name": "Ridge v Baldwin",
+   "a": [
+    "ridge"
+   ],
+   "b": [
+    "baldwin"
+   ],
+   "citation": "[1964] AC 40",
+   "court": "House of Lords",
+   "year": 1963,
+   "area": "administrative",
+   "point": "A decision to dismiss an office-holder taken without giving him a hearing breaches natural justice and is void."
+  },
+  {
+   "name": "Anisminic Ltd v Foreign Compensation Commission",
+   "a": [
+    "anisminic"
+   ],
+   "b": [
+    "foreign",
+    "compensation"
+   ],
+   "citation": "[1969] 2 AC 147",
+   "court": "House of Lords",
+   "year": 1968,
+   "area": "administrative",
+   "point": "An ouster clause does not protect a decision vitiated by an error of law going to jurisdiction: such a decision is a nullity."
+  },
+  {
+   "name": "Entick v Carrington",
+   "a": [
+    "entick"
+   ],
+   "b": [
+    "carrington"
+   ],
+   "citation": "(1765) 19 St Tr 1029",
+   "court": "Court of Common Pleas",
+   "year": 1765,
+   "area": "constitutional",
+   "point": "The executive may not interfere with a person's property or liberty without lawful authority; a general warrant from a Secretary of State was no defence to trespass."
+  },
+  {
+   "name": "Beatty v Gillbanks",
+   "a": [
+    "beatty"
+   ],
+   "b": [
+    "gillbanks"
+   ],
+   "citation": "(1882) 9 QBD 308",
+   "court": "High Court (England), Queen's Bench Division",
+   "year": 1882,
+   "area": "constitutional",
+   "point": "People assembling lawfully cannot be convicted of unlawful assembly merely because others threaten to break the peace in opposing them."
+  },
+  {
+   "name": "Liversidge v Anderson",
+   "a": [
+    "liversidge"
+   ],
+   "b": [
+    "anderson"
+   ],
+   "citation": "[1942] AC 206",
+   "court": "House of Lords",
+   "year": 1941,
+   "area": "constitutional",
+   "point": "The majority read a wartime detention power subjectively; Lord Atkin's dissent, that the court must examine whether reasonable cause existed, is the view now followed."
+  },
+  {
+   "name": "Price v Civil Service Commission",
+   "a": [
+    "price"
+   ],
+   "b": [
+    "civil",
+    "service",
+    "commission"
+   ],
+   "citation": "[1977] 1 WLR 1417",
+   "court": "Employment Appeal Tribunal",
+   "year": 1977,
+   "area": "employment",
+   "point": "An age limit that far fewer women than men could comply with in practice was indirect sex discrimination."
+  },
+  {
+   "name": "Walsh v Lonsdale",
+   "a": [
+    "walsh"
+   ],
+   "b": [
+    "lonsdale"
+   ],
+   "citation": "(1882) 21 Ch D 9",
+   "court": "Court of Appeal (England)",
+   "year": 1882,
+   "area": "land",
+   "point": "An agreement for a lease is treated in equity as a lease: equity looks on that as done which ought to be done."
+  },
+  {
+   "name": "Tulk v Moxhay",
+   "a": [
+    "tulk"
+   ],
+   "b": [
+    "moxhay"
+   ],
+   "citation": "(1848) 2 Ph 774",
+   "court": "Court of Chancery (England)",
+   "year": 1848,
+   "area": "land",
+   "point": "A restrictive covenant binds a purchaser of the land who takes with notice of it."
+  },
+  {
+   "name": "Street v Mountford",
+   "a": [
+    "street"
+   ],
+   "b": [
+    "mountford"
+   ],
+   "citation": "[1985] AC 809",
+   "court": "House of Lords",
+   "year": 1985,
+   "area": "land",
+   "point": "Exclusive possession for a term at a rent creates a tenancy whatever label the parties use."
+  },
+  {
+   "name": "American Cyanamid Co v Ethicon Ltd",
+   "a": [
+    "american",
+    "cyanamid"
+   ],
+   "b": [
+    "ethicon"
+   ],
+   "citation": "[1975] AC 396",
+   "court": "House of Lords",
+   "year": 1975,
+   "area": "civil procedure",
+   "point": "For an interlocutory injunction the court asks whether there is a serious question to be tried, whether damages would be adequate, and where the balance of convenience lies."
+  },
+  {
+   "name": "Mareva Compania Naviera SA v International Bulkcarriers SA",
+   "a": [
+    "mareva"
+   ],
+   "b": [
+    "international",
+    "bulkcarriers"
+   ],
+   "citation": "[1975] 2 Lloyd's Rep 509",
+   "court": "Court of Appeal (England)",
+   "year": 1975,
+   "area": "civil procedure",
+   "point": "The court may restrain a defendant from removing or dissipating assets before judgment (the freezing injunction)."
+  },
+  {
+   "name": "Anton Piller KG v Manufacturing Processes Ltd",
+   "a": [
+    "anton",
+    "piller"
+   ],
+   "b": [
+    "manufacturing",
+    "processes"
+   ],
+   "citation": "[1976] Ch 55",
+   "court": "Court of Appeal (England)",
+   "year": 1975,
+   "area": "civil procedure",
+   "point": "In an extreme case the court may order a defendant, without notice, to permit the plaintiff to enter premises to search for and preserve evidence."
+  },
+  {
+   "name": "Corfu Channel (United Kingdom v Albania), Merits",
+   "a": [
+    "united",
+    "kingdom"
+   ],
+   "b": [
+    "albania"
+   ],
+   "citation": "ICJ Reports 1949, p. 4",
+   "court": "International Court of Justice",
+   "year": 1949,
+   "area": "international",
+   "point": "A State must not knowingly allow its territory to be used for acts contrary to the rights of other States; warships have a right of innocent passage through international straits in peacetime.",
+   "url": "https://www.icj-cij.org/case/1"
+  },
+  {
+   "name": "S.S. Lotus (France v Turkey)",
+   "a": [
+    "france"
+   ],
+   "b": [
+    "turkey"
+   ],
+   "citation": "PCIJ Series A, No. 10 (1927)",
+   "court": "Permanent Court of International Justice",
+   "year": 1927,
+   "area": "international",
+   "point": "Restrictions on the independence of States cannot be presumed; a State may exercise jurisdiction in its own territory unless a rule of international law prohibits it."
+  },
+  {
+   "name": "Factory at Chorzów (Germany v Poland), Merits",
+   "a": [
+    "germany"
+   ],
+   "b": [
+    "poland"
+   ],
+   "citation": "PCIJ Series A, No. 17 (1928)",
+   "court": "Permanent Court of International Justice",
+   "year": 1928,
+   "area": "international",
+   "point": "Reparation must, as far as possible, wipe out all the consequences of the illegal act and re-establish the situation that would have existed without it."
+  },
+  {
+   "name": "Mavrommatis Palestine Concessions (Greece v United Kingdom)",
+   "a": [
+    "greece"
+   ],
+   "b": [
+    "united",
+    "kingdom"
+   ],
+   "citation": "PCIJ Series A, No. 2 (1924)",
+   "court": "Permanent Court of International Justice",
+   "year": 1924,
+   "area": "international",
+   "point": "A dispute is a disagreement on a point of law or fact; by taking up its national's case a State asserts its own right (diplomatic protection)."
+  },
+  {
+   "name": "Nottebohm (Liechtenstein v Guatemala), Second Phase",
+   "a": [
+    "liechtenstein"
+   ],
+   "b": [
+    "guatemala"
+   ],
+   "citation": "ICJ Reports 1955, p. 4",
+   "court": "International Court of Justice",
+   "year": 1955,
+   "area": "international",
+   "point": "Nationality must reflect a genuine connection with the State before that State can exercise diplomatic protection against another.",
+   "url": "https://www.icj-cij.org/case/18"
+  },
+  {
+   "name": "Barcelona Traction, Light and Power Company, Limited (Belgium v Spain), Second Phase",
+   "a": [
+    "belgium"
+   ],
+   "b": [
+    "spain"
+   ],
+   "citation": "ICJ Reports 1970, p. 3",
+   "court": "International Court of Justice",
+   "year": 1970,
+   "area": "international",
+   "point": "The State of the shareholders cannot generally protect a company incorporated elsewhere; some obligations are owed to the international community as a whole (erga omnes).",
+   "url": "https://www.icj-cij.org/case/50"
+  },
+  {
+   "name": "United States Diplomatic and Consular Staff in Tehran (United States of America v Iran)",
+   "a": [
+    "united",
+    "states"
+   ],
+   "b": [
+    "iran"
+   ],
+   "citation": "ICJ Reports 1980, p. 3",
+   "court": "International Court of Justice",
+   "year": 1980,
+   "area": "international",
+   "point": "A State is responsible for failing to protect a diplomatic mission and for acts of private persons it later approves and adopts as its own.",
+   "url": "https://www.icj-cij.org/case/64"
+  },
+  {
+   "name": "Military and Paramilitary Activities in and against Nicaragua (Nicaragua v United States of America), Merits",
+   "a": [
+    "nicaragua"
+   ],
+   "b": [
+    "united",
+    "states"
+   ],
+   "citation": "ICJ Reports 1986, p. 14",
+   "court": "International Court of Justice",
+   "year": 1986,
+   "area": "international",
+   "point": "The prohibition on the use of force and the principle of non-intervention are customary international law; attribution of contras' acts required effective control.",
+   "url": "https://www.icj-cij.org/case/70"
+  },
+  {
+   "name": "Arrest Warrant of 11 April 2000 (Democratic Republic of the Congo v Belgium)",
+   "a": [
+    "congo"
+   ],
+   "b": [
+    "belgium"
+   ],
+   "citation": "ICJ Reports 2002, p. 3",
+   "court": "International Court of Justice",
+   "year": 2002,
+   "area": "international",
+   "point": "A serving foreign minister enjoys full immunity from the criminal jurisdiction of other States, even for alleged international crimes.",
+   "url": "https://www.icj-cij.org/case/121"
+  },
+  {
+   "name": "Oil Platforms (Islamic Republic of Iran v United States of America)",
+   "a": [
+    "iran"
+   ],
+   "b": [
+    "united",
+    "states"
+   ],
+   "citation": "ICJ Reports 2003, p. 161",
+   "court": "International Court of Justice",
+   "year": 2003,
+   "area": "international",
+   "point": "Force used in self-defence must respond to an armed attack and be necessary and proportionate.",
+   "url": "https://www.icj-cij.org/case/90"
+  },
+  {
+   "name": "Application of the Genocide Convention (Bosnia and Herzegovina v Serbia and Montenegro)",
+   "a": [
+    "bosnia"
+   ],
+   "b": [
+    "serbia"
+   ],
+   "citation": "ICJ Reports 2007, p. 43",
+   "court": "International Court of Justice",
+   "year": 2007,
+   "area": "international",
+   "point": "States themselves are bound not to commit genocide and must prevent and punish it; attribution turns on complete dependence or effective control.",
+   "url": "https://www.icj-cij.org/case/91"
+  },
+  {
+   "name": "Application of the Genocide Convention (Croatia v Serbia), Preliminary Objections",
+   "a": [
+    "croatia"
+   ],
+   "b": [
+    "serbia"
+   ],
+   "citation": "ICJ Reports 2008, p. 412",
+   "court": "International Court of Justice",
+   "year": 2008,
+   "area": "international",
+   "point": "The Court found it had jurisdiction under Article IX of the Genocide Convention, leaving one objection to the merits.",
+   "url": "https://www.icj-cij.org/case/118"
+  },
+  {
+   "name": "Pulp Mills on the River Uruguay (Argentina v Uruguay)",
+   "a": [
+    "argentina"
+   ],
+   "b": [
+    "uruguay"
+   ],
+   "citation": "ICJ Reports 2010, p. 14",
+   "court": "International Court of Justice",
+   "year": 2010,
+   "area": "international",
+   "point": "An environmental impact assessment is required by general international law where a proposed activity risks significant transboundary harm.",
+   "url": "https://www.icj-cij.org/case/135"
+  },
+  {
+   "name": "Application of the International Convention on the Elimination of All Forms of Racial Discrimination (Georgia v Russian Federation), Preliminary Objections",
+   "a": [
+    "georgia"
+   ],
+   "b": [
+    "russian"
+   ],
+   "citation": "ICJ Reports 2011, p. 70",
+   "court": "International Court of Justice",
+   "year": 2011,
+   "area": "international",
+   "point": "Negotiation or the CERD procedures are preconditions to the Court's jurisdiction under Article 22 of CERD; they were not met.",
+   "url": "https://www.icj-cij.org/case/140"
+  },
+  {
+   "name": "Jurisdictional Immunities of the State (Germany v Italy: Greece intervening)",
+   "a": [
+    "germany"
+   ],
+   "b": [
+    "italy"
+   ],
+   "citation": "ICJ Reports 2012, p. 99",
+   "court": "International Court of Justice",
+   "year": 2012,
+   "area": "international",
+   "point": "A State keeps its immunity from the civil jurisdiction of another State's courts for acts of its armed forces, even where grave violations are alleged.",
+   "url": "https://www.icj-cij.org/case/143"
+  },
+  {
+   "name": "Questions relating to the Obligation to Prosecute or Extradite (Belgium v Senegal)",
+   "a": [
+    "belgium"
+   ],
+   "b": [
+    "senegal"
+   ],
+   "citation": "ICJ Reports 2012, p. 422",
+   "court": "International Court of Justice",
+   "year": 2012,
+   "area": "international",
+   "point": "A party to the Torture Convention must submit a suspect on its territory for prosecution if it does not extradite him; any party may invoke that obligation.",
+   "url": "https://www.icj-cij.org/case/144"
+  }
+ ]
+}

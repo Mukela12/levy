@@ -176,12 +176,14 @@ class InTheAudit(Base):
         self.audit("Per Corpus Legal Practitioners v Mwandani Holdings Limited (13 of 2025).", ev)
         self.assertEqual(self.calls, [])
 
-    def test_at_most_three_lookups_an_answer(self):
+    def test_at_most_six_lookups_an_answer(self):
         self.serve(Resp(results=[]))
         self.audit("See Alpha Mining Ltd v Bravo Stores Ltd (2019), Charlie Farms Ltd v Delta Bank Plc (2020), "
-                   "Echo Motors Ltd v Foxtrot Hauliers Ltd (2021), Golf Estates Ltd v Hotel Kafue Ltd (2022) and "
-                   "India Traders Ltd v Juliet Milling Ltd (2023).")
-        self.assertEqual(len(self.calls), 3)
+                   "Echo Motors Ltd v Foxtrot Hauliers Ltd (2021), Golf Estates Ltd v Hotel Kafue Ltd (2022), "
+                   "India Traders Ltd v Juliet Milling Ltd (2023), Kilo Quarries Ltd v Lima Cement Ltd (2017), "
+                   "Mike Transport Ltd v November Fuels Ltd (2016) and Oscar Bakeries Ltd v Papa Millers Ltd (2015).")
+        self.assertEqual(len(self.calls), ca.INDEX_LOOKUPS_PER_ANSWER)
+        self.assertEqual(ca.INDEX_LOOKUPS_PER_ANSWER, 6)
 
     def test_a_case_found_by_the_search_tool_counts_as_the_index(self):
         ev = ca.evidence_from_tool_calls([{"name": "search_case_index", "result": {"matches": [
