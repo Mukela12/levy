@@ -9,12 +9,21 @@ from __future__ import annotations
 
 from .section_ops import normalise_section
 
+_BOILERPLATE = ("Copyright Ministry of Legal Affairs, Government of the Republic of Zambia", "The Laws of Zambia")
+
+
 def _contents_line(row: dict) -> bool:
     """An entry in an Act's "Arrangement of Sections" is indexed under the
-    section's number too. Its text stops at the section's title."""
-    text = " ".join((row.get("content") or "").split())
+    section's number too. Its text stops at the section's title, give or take
+    a page footer or the next heading ("Division 2.2-Types of company")."""
+    text = row.get("content") or ""
+    for junk in _BOILERPLATE:
+        text = text.replace(junk, " ")
+    text = " ".join(text.split())
     title = " ".join(((row.get("metadata") or {}).get("section_title") or "").split())
-    return bool(title) and text.endswith(title)
+    if not title or title not in text:
+        return False
+    return len(text) - (text.rindex(title) + len(title)) < 40
 
 
 def pick_page(rows: list[dict]) -> int | None:

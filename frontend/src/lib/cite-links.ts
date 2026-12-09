@@ -196,8 +196,12 @@ function matchByName(name: string, sources: CiteSource[]): CiteSource | undefine
   const n = norm(name).replace(/^the /, '')
   if (!n || n.length < 3) return undefined
   let best: { source: CiteSource; score: number } | undefined
+  // "Employment Code (Shop Workers) Order, 2023" is not the Employment Code
+  // Act: an Order, Regulations or Rules only match a source that is one too.
+  const kind = /\b(order|regulations|rules)\b/.exec(n)?.[1]
   for (const source of sources) {
     for (const key of source.keys) {
+      if (kind && !key.includes(kind)) continue
       const hit = key === n ? key.length + 2 : n.includes(key) || key.includes(n) ? Math.min(key.length, n.length) : 0
       if (hit > (best?.score ?? 0)) best = { source, score: hit }
     }

@@ -172,3 +172,10 @@ test('the section itself is opened, not its line in the contents page', () => {
   assert.equal(links(render('Two people may apply [Companies Act, s.12(1)].', srcs))[0].page, '29')
 })
 
+test('an Order made under an Act is not linked to the Act itself', () => {
+  assert.equal(links(render('The rate is set there [Employment Code (Shop Workers) Order, 2023 (SI No. 50 of 2023), Section 4].')).length, 0)
+  const order = { document_id: 'doc-si50', act_name: 'The Employment Code (Shop Workers) Order, 2023', section: '4', page_start: 3, page_end: 3 }
+  const srcs = buildCiteIndex({ citations: [employment, order] })
+  assert.equal(links(render('The rate is set there [Employment Code (Shop Workers) Order, 2023, Section 4].', srcs))[0].documentId, 'doc-si50')
+})
+

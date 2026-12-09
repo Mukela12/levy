@@ -19,8 +19,17 @@ class SectionPage(unittest.TestCase):
         rows = [{"page_start": 2, "chunk_index": 20, "metadata": {"section_title": "Establishment of general fund"},
                  "content": "Act - Part III - Section 18. Establishment of general fund  18. Establishment of general fund"},
                 {"page_start": 10, "chunk_index": 64, "metadata": {"section_title": "The Corporation shall establish a general fund"},
-                 "content": "Act - Section 18. The Corporation shall establish a general fund  18. The Corporation shall establish a general fund (a) into which"}]
+                 "content": "Act - Section 18. The Corporation shall establish a general fund  18. The Corporation shall establish a general fund (a) into which shall be paid all moneys received by the Corporation"}]
         self.assertEqual(pick_page(rows), 10)
+
+    def test_a_contents_line_with_a_footer_or_the_next_heading_is_still_a_contents_line(self):
+        from app.services.section_lookup import _contents_line
+        self.assertTrue(_contents_line({"metadata": {"section_title": "Registrars"},
+                                        "content": "THE HIGH COURT ACT - Part III - Section 6. Registrars  Copyright Ministry of Legal Affairs, Government of the Republic of Zambia The Laws of Zambia 6. Registrars"}))
+        self.assertTrue(_contents_line({"metadata": {"section_title": "Register of companies"},
+                                        "content": "COMPANIES ACT - Section 12. Register of companies  12. Register of companies Division 2.2-Types of company"}))
+        self.assertFalse(_contents_line({"metadata": {"section_title": "Short title"},
+                                         "content": "Act - Section 1. Short title  1. Short title This Act may be cited as the Public Holidays Act."}))
 
     def test_a_schedule_paragraph_with_the_same_number_does_not_win(self):
         rows = [{"page_start": 7, "chunk_index": 51, "content": "Section 7. (1) The functions shall be " + "x" * 300},
