@@ -1,0 +1,113 @@
+{
+ "_comment": "Hand-checked answers the audit cannot work out from titles and numbers. 'held': the listing's own file was downloaded and its SHA-256 matches a library document. 'no_official_copy': Parliament's page for the Act offers no PDF (or the wrong one) and no other government site was found to publish it; re-check from time to time.",
+ "checked": "2026-12-09",
+ "held": {
+  "/node/7322": {
+   "doc_id": "302b04e7-1188-4ef5-87c6-da6f55263561",
+   "listed_as": "The Customs and Excise (Amendment) No. 14 of 2017",
+   "why": "Listing typo: the file and the Act are No. 14 of 2017, which is held."
+  },
+  "/node/3259": {
+   "doc_id": "efe115d8-c175-4a96-a765-190735c992d8",
+   "listed_as": "The Information and Communication Technologies (Amendment) Act 2010",
+   "why": "Listing carries no number; the file is No. 3 of 2010 and is held (same PDF hash)."
+  },
+  "/node/3454": {
+   "doc_id": "43ca1bfb-d2db-4674-a1e9-c4c8abe46fa3",
+   "listed_as": "The Housing (Statutory and Improvement Areas) (Amendment)",
+   "why": "Listing carries no number; the file is No. 42 of 2010 and is held (same PDF hash)."
+  },
+  "/node/3663": {
+   "doc_id": "4eca1c29-a19a-4839-aabd-4b7f8871f55b",
+   "listed_as": "The Zambia Tanzania Pipeline (Amendment)",
+   "why": "Listing carries no number; the file is No. 25 of 2009 and is held (same PDF hash)."
+  },
+  "/node/3141": {
+   "doc_id": "decf5edf-7db5-4ec5-b3de-fdf324e60e1d",
+   "listed_as": "The Income Tax (Amendment) 2013",
+   "why": "Listing carries no number; the scanned file is held (same PDF hash)."
+  },
+  "/node/3151": {
+   "doc_id": "60d0a7e2-30ee-4bf2-87db-9ceef3a8513b",
+   "listed_as": "The Fees and Fines (Amendment) 2013",
+   "why": "Listing carries no number; the scanned file is held (same PDF hash)."
+  }
+ },
+ "no_official_copy": {
+  "/node/8834": {
+   "listed_as": "The Public-Private Partnership (Amendment) Act, 2021",
+   "number": "No. 22 of 2021",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/2911": {
+   "listed_as": "The Local Government (Amendment)",
+   "number": "No. 12 of 2014",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/2925": {
+   "listed_as": "The Mines and Minerals Development (Amendment) 2014",
+   "number": "No. 11 of 2014",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/2907": {
+   "listed_as": "The Zambia Revenue Authority (Amendment)",
+   "number": "No. 10 of 2014",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/2941": {
+   "listed_as": "The Value Added Tax (Amendment) 2014",
+   "number": "No. 10 of 2014",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/2884": {
+   "listed_as": "The Property Transfer Tax (Amendment)",
+   "number": "No. 9 of 2014",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/2920": {
+   "listed_as": "The Customs and Excise (Amendment)",
+   "number": "No. 8 of 2014",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/2938": {
+   "listed_as": "The Income Tax (Amendment) Act 2014",
+   "number": "No. 7 of 2014",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/3191": {
+   "listed_as": "The Value Added Tax (Amendment) Act (2012)",
+   "number": "No. 14 of 2012",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/3178": {
+   "listed_as": "The Customs and Excise (Amendment) Act (2012)",
+   "number": "No. 9 of 2012",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/3424": {
+   "listed_as": "The Mines and Minerals Development (Amendment) Act (2011)",
+   "number": "No. 28 of 2011",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/3368": {
+   "listed_as": "The Companies (Amendment) Act (2011)",
+   "number": "No. 24 of 2011",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/3365": {
+   "listed_as": "The Independent Broadcasting Authority (Amendment)",
+   "number": "No. 26 of 2010",
+   "why": "No PDF on Parliament's page for this Act."
+  },
+  "/node/3686": {
+   "listed_as": "The Income Tax (Amendment)",
+   "number": "No. 27 of 2009",
+   "why": "Parliament's page serves Act No. 1 of 2009 instead of No. 27 of 2009."
+  },
+  "/node/3637": {
+   "listed_as": "The Ministerial and Parliamentary Offices (Emoluments) (Amendment)",
+   "number": "No. 13 of 2009",
+   "why": "No PDF on Parliament's page for this Act."
+  }
+ }
+}

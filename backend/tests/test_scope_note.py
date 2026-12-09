@@ -95,5 +95,15 @@ class Persist(unittest.TestCase):
         self.assertEqual(sum(1 for b in acc.blocks if b.get("kind") == "scope"), 1)
 
 
+class TaxAmendments(unittest.TestCase):
+    def test_the_missing_tax_amendments_are_named_until_one_is_loaded(self):
+        text = "Section 45 of the Income Tax Act sets the rate."
+        ids = [g["id"] for g in sn.gaps_for(text, ["the income tax act", "the income tax (amendment) act, 2024"])]
+        self.assertIn("tax-amendments-2012-2014", ids)
+        ids = [g["id"] for g in sn.gaps_for(text, ["the income tax act", "the income tax (amendment) act 2014"])]
+        self.assertNotIn("tax-amendments-2012-2014", ids)
+        self.assertEqual(sn.gaps_for("How is PAYE worked out?", ["the income tax act"]), [])
+
+
 if __name__ == "__main__":
     unittest.main()

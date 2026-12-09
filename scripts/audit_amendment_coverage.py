@@ -45,6 +45,7 @@ _spec.loader.exec_module(harvest)
 LAW_MAP = REPO / "backend" / "app" / "data" / "law_map.json"
 SECTION_MAP = REPO / "backend" / "app" / "data" / "section_map.json"
 OUT = REPO / "scripts" / "amendment_coverage.json"
+REVIEWED = Path(__file__).resolve().parent / "amendment_coverage_reviewed.json"
 AMEND = re.compile(r"\(\s*amendment(?:\s+act)?\s*\)", re.I)
 NUMBER = re.compile(r"No\.?\s*(\d+)\s*of\s*((?:19|20)\d{2})", re.I)
 
@@ -114,6 +115,8 @@ def main() -> int:
         else:
             principals[stem_key(title)].append(d)
 
+    reviewed = json.loads(REVIEWED.read_text()) if REVIEWED.exists() else {}
+    by_id = {d["id"]: d for d in docs}
     rows = []
     for e in entries:
         if not e["amendment"]:
@@ -134,11 +137,16 @@ def main() -> int:
             if doc and n and number_of(doc.get("act_number") or "", doc.get("title") or "",
                                        doc.get("short_name") or "") not in (None, n):
                 doc = None
+        # Listings with no number, a typo or the wrong file: settled by hand, by PDF hash.
+        checked = reviewed.get("held", {}).get(e["node"])
+        if not doc and checked:
+            doc = by_id.get(checked["doc_id"])
         state = "MISSING" if not doc else ("READ" if doc["id"] in read_ids else "UNREAD")
         live = [p for p in held_principal if (lm.get(p["id"]) or {}).get("status") not in ("repealed",)]
         rows.append({"state": state, "title": e["title"], "number": e.get("act_number") or "",
                      "year": e.get("year"), "node": e["node"], "principal": (live or held_principal)[0]["title"],
-                     "principal_repealed": not live, "doc_id": doc["id"] if doc else None})
+                     "principal_repealed": not live, "doc_id": doc["id"] if doc else None,
+                     "no_official_copy": state == "MISSING" and e["node"] in reviewed.get("no_official_copy", {})})
 
     by_state = defaultdict(list)
     for r in rows:
@@ -147,6 +155,12 @@ def main() -> int:
     for s in ("READ", "UNREAD", "MISSING"):
         print(f"  {s:<8} {len(by_state[s])}")
 
+    nowhere = [r for r in by_state["MISSING"] if r["no_official_copy"]]
+    print(f"  of MISSING, {len(nowhere)} have no official copy to load (reviewed {reviewed.get('checked', 'never')}); "
+          f"{len(by_state['MISSING']) - len(nowhere)} are new and need a look")
+    for r in by_state["MISSING"]:
+        if not r["no_official_copy"]:
+            print(f"    NEW  {r['title'][:60]:<62} {r['number']}  {r['node']}")
     missing = [r for r in by_state["MISSING"] if not r["principal_repealed"]]
     print(f"\nMISSING, principal in force ({len(missing)}), most recent first:")
     by_principal = defaultdict(list)

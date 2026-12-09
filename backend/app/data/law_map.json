@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:44:18+00:00",
+ "generated_at": "2026-12-09T13:03:28+00:00",
  "documents": {
   "42d7a79f-db67-4d29-9371-49a8556b952f": {
    "status": "repealed",
@@ -2781,6 +2781,41 @@
    "title": "The Industrial Design",
    "short_name": "Industrial Design (No. 22 of 2016)",
    "year": 2016,
+   "is_global": true
+  },
+  "b2a2c2d1-5241-410a-9025-71f2e3673d3f": {
+   "status": "repeal pending",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [
+    {
+     "title": "The Zambia National Broadcasting Corporation (Amendment)",
+     "id": "376d14e7-6b99-4c70-a820-4c8d0e986d8d"
+    },
+    {
+     "title": "The Zambia National Broadcasting Corporation (Amendment) 2010",
+     "id": "e3d040c5-30d7-4d1b-a8ea-4ea44e283325"
+    }
+   ],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [
+    {
+     "title": "THE ZAMBIA NATIONAL BROADCASTING CORPORATION ACT, 2025",
+     "id": "70b98d6c-1614-40e6-98ff-e26e341a5483",
+     "evidence": "The Zambia National Broadcasting Corporation Act is repealed"
+    },
+    {
+     "title": "The Zambia National Broadcasting Corporation Act",
+     "id": "8c1b9512-821e-419a-a409-d268efe84ebc",
+     "evidence": "The Zambia National Broadcasting Corporation Act is repealed"
+    }
+   ],
+   "will_repeal": [],
+   "title": "The Zambia National Broadcasting Corporation Act",
+   "short_name": "Zambia National Broadcasting Corporation Act",
+   "year": null,
    "is_global": true
   },
   "deaf9c4f-27a7-4303-b98a-1b9f08556740": {
@@ -7413,6 +7448,26 @@
    "title": "The Customs and Excise (Amendment)",
    "short_name": "Customs and Excise (Amendment) (No. 9 of 1997)",
    "year": 1997,
+   "is_global": true
+  },
+  "376d14e7-6b99-4c70-a820-4c8d0e986d8d": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "The Zambia National Broadcasting Corporation Act",
+     "id": "b2a2c2d1-5241-410a-9025-71f2e3673d3f"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Zambia National Broadcasting Corporation (Amendment)",
+   "short_name": "Zambia National Broadcasting Corporation (Amendment) (No. 17 of 2017)",
+   "year": 2017,
    "is_global": true
   },
   "704f0b74-2d4b-47ab-b1ff-a41c2b386280": {
@@ -12763,6 +12818,26 @@
    "year": 2022,
    "is_global": true
   },
+  "e3d040c5-30d7-4d1b-a8ea-4ea44e283325": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "The Zambia National Broadcasting Corporation Act",
+     "id": "b2a2c2d1-5241-410a-9025-71f2e3673d3f"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Zambia National Broadcasting Corporation (Amendment) 2010",
+   "short_name": "Zambia National Broadcasting Corporation (Amendment) 2010 (No. 16 of 2010)",
+   "year": 2010,
+   "is_global": true
+  },
   "e3d90e69-3fd7-41ec-b0d9-83ab8b194318": {
    "status": "amending Act",
    "repealed_by": [],
@@ -13607,7 +13682,12 @@
    "amends": [],
    "enacted_as": [],
    "repeal_pending_by": [],
-   "will_repeal": [],
+   "will_repeal": [
+    {
+     "title": "The Zambia National Broadcasting Corporation Act",
+     "id": "b2a2c2d1-5241-410a-9025-71f2e3673d3f"
+    }
+   ],
    "title": "THE ZAMBIA NATIONAL BROADCASTING CORPORATION ACT, 2025",
    "short_name": "ZAMBIA NATIONAL BROADCASTING CORPORATION ACT",
    "year": 2025,
@@ -13622,7 +13702,12 @@
    "amends": [],
    "enacted_as": [],
    "repeal_pending_by": [],
-   "will_repeal": [],
+   "will_repeal": [
+    {
+     "title": "The Zambia National Broadcasting Corporation Act",
+     "id": "b2a2c2d1-5241-410a-9025-71f2e3673d3f"
+    }
+   ],
    "title": "The Zambia National Broadcasting Corporation Act",
    "short_name": "Zambia National Broadcasting Corporation Act",
    "year": 2025,

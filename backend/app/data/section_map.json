@@ -1,9 +1,10 @@
 {
  "amending_acts_without_ops": [
   "The Penal Code (Amendment) Act, 2007",
-  "The Presidential Emoluments (Amendment)"
+  "The Presidential Emoluments (Amendment)",
+  "The Zambia National Broadcasting Corporation (Amendment) 2010"
  ],
- "generated_at": "2026-12-08T10:25:32+00:00",
+ "generated_at": "2026-12-09T13:05:15+00:00",
  "principals": {
   "00387d35-e23a-491b-8dcf-66d44978e786": {
    "parts": {
@@ -14737,6 +14738,42 @@
     }
    },
    "title": "REPUBLIC OF ZAMBIA THE ENGINEERING INSTITUTION OF ZAMBIA ACT"
+  },
+  "b2a2c2d1-5241-410a-9025-71f2e3673d3f": {
+   "parts": {
+    "IV": {
+     "current": "repealed",
+     "history": [
+      {
+       "by_id": "376d14e7-6b99-4c70-a820-4c8d0e986d8d",
+       "by_number": "No. 17 of 2017",
+       "by_title": "The Zambia National Broadcasting Corporation (Amendment)",
+       "by_year": 2017,
+       "confidence": "medium",
+       "evidence": "Part IV of the principal Act is repealed. Repeal of 3. Part IV of the principal Act is repealed. Repeal of Single copies of this Act may be obtained from the Go",
+       "op": "repealed"
+      }
+     ]
+    }
+   },
+   "schedules": {},
+   "sections": {
+    "2": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "376d14e7-6b99-4c70-a820-4c8d0e986d8d",
+       "by_number": "No. 17 of 2017",
+       "by_title": "The Zambia National Broadcasting Corporation (Amendment)",
+       "by_year": 2017,
+       "confidence": "medium",
+       "evidence": "Section 2 of the principal Act is amended by the deletion of 2. Section 2 of the principal Act is amended by the deletion of Amendment definitions of \u201caccommoda",
+       "op": "amended"
+      }
+     ]
+    }
+   },
+   "title": "The Zambia National Broadcasting Corporation Act"
   },
   "b3ecb1c7-6136-4149-88a3-ab82dc5ce2d8": {
    "parts": {},

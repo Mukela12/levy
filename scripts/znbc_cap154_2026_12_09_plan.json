@@ -1,0 +1,23 @@
+{
+ "description": "ZNBC Act (Cap. 154), principal Act missing while its amendments were held",
+ "items": [
+  {
+   "key": "znbc-act-cap-154",
+   "action": "ingest",
+   "original_file": "895_Zambia_National_Broadcasting_Corporation_Act.pdf",
+   "sha256": "3f06de4d0e4bc11f2c7f0955ce0b5628237c821da3031a61f6e9d5c23b0e7fd6",
+   "title": "The Zambia National Broadcasting Corporation Act",
+   "short_name": "Zambia National Broadcasting Corporation Act",
+   "act_number": "",
+   "year": null,
+   "document_type": "act",
+   "source_url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Zambia%20National%20Broadcasting%20Corporation%20Act.pdf",
+   "pages": 39,
+   "text_chars_per_page": 2268,
+   "scan": false,
+   "listing_title": "Zambia National Broadcasting Corporation Act",
+   "node": "/node/895",
+   "note": "Principal Act (Cap. 154) still in force: the 2025 Act awaits a commencement order. Amended by No. 20 of 2002, No. 16 of 2010 and No. 17 of 2017, all held."
+  }
+ ]
+}

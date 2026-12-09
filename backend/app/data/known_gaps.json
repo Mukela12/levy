@@ -5,25 +5,63 @@
       "id": "mca-2007",
       "text": "The Matrimonial Causes Act, 2007 is not in Levy’s library. Levy holds only its 2024 amendment.",
       "when": "divorce|matrimonial|nullity|judicial separation|decree nisi|dissol\\w+ of (?:the |a )?marriage",
-      "held_if": {"all": ["matrimonial causes"], "none": ["amendment"]}
+      "held_if": {
+        "all": [
+          "matrimonial causes"
+        ],
+        "none": [
+          "amendment"
+        ]
+      }
     },
     {
       "id": "arbitration-2000",
       "text": "The Arbitration Act, 2000 is not in Levy’s library.",
       "when": "arbitrat",
-      "held_if": {"all": ["arbitration act"], "none": ["1933", "repealed", "amendment"]}
+      "held_if": {
+        "all": [
+          "arbitration act"
+        ],
+        "none": [
+          "1933",
+          "repealed",
+          "amendment"
+        ]
+      }
     },
     {
       "id": "fatal-accidents-1846",
       "text": "The Fatal Accidents Act 1846, an English Act applied in Zambia, is not in Levy’s library.",
       "when": "fatal accident|wrongful death|death of (?:a |the )?(?:breadwinner|spouse|husband|wife|parent)|dependan\\w+ of the deceased",
-      "held_if": {"all": ["fatal accidents"], "none": []}
+      "held_if": {
+        "all": [
+          "fatal accidents"
+        ],
+        "none": []
+      }
     },
     {
       "id": "statute-of-frauds-1677",
       "text": "The Statute of Frauds 1677, an English Act applied in Zambia, is not in Levy’s library.",
       "when": "statute of frauds|guarantee\\w* (?:must be |be |is |are )?(?:in|evidenced in) writing",
-      "held_if": {"all": ["statute of frauds"], "none": []}
+      "held_if": {
+        "all": [
+          "statute of frauds"
+        ],
+        "none": []
+      }
+    },
+    {
+      "id": "tax-amendments-2012-2014",
+      "text": "Levy does not hold the 2012 and 2014 Acts that amended the Income Tax, Value Added Tax, Customs and Excise and Property Transfer Tax Acts. Parliament’s site does not publish them.",
+      "when": "income tax act|value added tax act|customs and excise act|property transfer tax act",
+      "held_if": {
+        "all": [
+          "income tax (amendment)",
+          "2014"
+        ],
+        "none": []
+      }
     }
   ],
   "law_reports": "The Zambia Law Reports are not in Levy’s library. Levy knows an older reported case only where a judgment it holds cites it."
