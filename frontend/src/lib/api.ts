@@ -1254,3 +1254,17 @@ export async function exportBrief(
 }
 
 export type { ChatResponse, ChunkUsed, SearchResult, SearchResponse, DocumentInfo, DocumentsResponse }
+
+/** The page a section starts on, or undefined when the library cannot place it. */
+export async function getSectionPage(documentId: string, section: string): Promise<number | undefined> {
+  try {
+    const res = await fetch(`${API_URL}/api/documents/${encodeURIComponent(documentId)}/section-page?section=${encodeURIComponent(section)}`, {
+      headers: await authHeaders(),
+    })
+    if (!res.ok) return undefined
+    const page = (await res.json())?.page
+    return typeof page === 'number' && page > 0 ? page : undefined
+  } catch {
+    return undefined
+  }
+}

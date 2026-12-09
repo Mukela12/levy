@@ -1,5 +1,5 @@
 {
- "_comment": "Hand-checked answers the audit cannot work out from titles and numbers. 'held': the listing's own file was downloaded and its SHA-256 matches a library document. 'no_official_copy': Parliament's page for the Act offers no PDF (or the wrong one) and no other government site was found to publish it; re-check from time to time.",
+ "_comment": "Hand-checked answers the audit cannot work out from titles and numbers. 'held': the listing's own file was downloaded and its SHA-256 matches a library document. 'no_official_copy': Parliament's page for the Act offers no PDF (or the wrong one) and no other government site was found to publish it; re-check from time to time. 9 Dec 2026: Laws.Africa was tried with Mukela's yes and is closed too: commons.laws.africa answers 410 ('Publication downloads are no longer available on Commons') and the Sandbox API key gets 403 on legislation.",
  "checked": "2026-12-09",
  "held": {
   "/node/7322": {

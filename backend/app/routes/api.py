@@ -795,6 +795,27 @@ def get_document_pdf_url(document_id: str, expires_in: int = 3600, uid: str | No
     }
 
 
+@router.get("/documents/{document_id}/section-page")
+def get_section_page(document_id: str, section: str, uid: str | None = Depends(optional_user)):
+    """The page a section starts on, so a tapped citation opens there.
+
+    Same authorization as the PDF and text routes.
+    """
+    from ..db.supabase import get_db
+    from ..services.section_lookup import section_page
+
+    if len(section) > 24:
+        raise HTTPException(status_code=400, detail="not a section number")
+    db = get_db()
+    res = db.table("legal_documents").select("id, is_global, owner_id").eq("id", document_id).limit(1).execute()
+    if not res.data:
+        raise HTTPException(status_code=404, detail="document not found")
+    row = res.data[0]
+    if not row.get("is_global") and row.get("owner_id") != uid:
+        raise HTTPException(status_code=403, detail="not authorized for this document")
+    return {"page": section_page(db, document_id, section)}
+
+
 @router.get("/documents/{document_id}/text")
 def get_document_text(document_id: str, uid: str | None = Depends(optional_user)):
     """Full text of a legal document, assembled from its indexed chunks.

@@ -27,6 +27,7 @@ import { AnswerFeedback } from '@/components/chat/answer-feedback'
 import { useBrief } from '@/components/chat/brief-context'
 import type { ChatMessageProps, MessageBlock } from '@/components/chat/chat-message'
 import type { ChunkUsed, ScopeNote } from '@/lib/api'
+import { getSectionPage } from '@/lib/api'
 import { scopeLines } from '@/lib/scope-note'
 import { buildCiteIndex, rehypeCiteLinks, type CiteStatus } from '@/lib/cite-links'
 import { AnswerSources } from './answer-sources'
@@ -64,7 +65,13 @@ function CiteAnchor({ href, children, open, ...rest }: {
     return (
       <>
         <button type="button" className="cp-cite" title="Open this source"
-          onClick={() => open(documentId, String(rest['data-title'] ?? 'Source'), page)}>
+          onClick={async () => {
+            const title = String(rest['data-title'] ?? 'Source')
+            const section = rest['data-section'] as string | undefined
+            // The answer cites a section it did not retrieve: find its page, and
+            // open the document at the start if the library cannot place it.
+            open(documentId, title, page ?? (section ? await getSectionPage(documentId, section) : undefined))
+          }}>
           {children}
         </button>
         {flag && <span className={`cp-cite-flag is-${flag.tone}`} title={flag.detail}>{flag.label}</span>}

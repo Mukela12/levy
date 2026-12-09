@@ -9,7 +9,7 @@ const output = ts.transpileModule(fs.readFileSync(new URL('../src/lib/cite-links
 }).outputText
 const exported = {}
 vm.runInNewContext(output, { exports: exported, require: () => ({}), Map, Set, RegExp, Number, Math })
-const { buildCiteIndex, resolveCite, rehypeCiteLinks } = exported
+const { buildCiteIndex, resolveCite, rehypeCiteLinks, abbreviates } = exported
 
 const employment = { document_id: 'doc-emp', act_name: 'Employment Code Act, 2019 (No. 3 of 2019)', section: '53', page_start: 35, page_end: 35 }
 const judgment = { document_id: 'doc-app', act_name: 'APP No. 36 of 2020', section: '', page_start: 16, page_end: 16 }
@@ -132,4 +132,35 @@ test('a departed-from judgment carries its flag unless the answer names it', () 
   const flag = (v) => statuses('[APP No. 102 of 2022, p. 3]', buildCiteIndex({ citations: [zubao], blocks: [{ kind: 'citation_audit', citations: [v] }] }))
   assert.deepEqual(flag(verdict), ['case-departed'])
   assert.deepEqual(flag({ ...verdict, treatment_acknowledged: true }), [undefined])
+})
+
+
+test('a short form links when it spells exactly one source', () => {
+  const gbv = { document_id: 'doc-gbv', act_name: 'The Anti-Gender-Based Violence Act, 2011', section: '3', page_start: 9, page_end: 9 }
+  const ect = { document_id: 'doc-ect', act_name: 'Electronic Communications and Transactions Act, 2021', section: '4', page_start: 12, page_end: 12 }
+  const srcs = buildCiteIndex({ citations: [employment, gbv, ect] })
+  assert.equal(links(render('Economic abuse counts [Anti-GBV Act, s.3].', srcs))[0].documentId, 'doc-gbv')
+  assert.equal(links(render('A signature may be electronic [ECTA 2021, Section 4].', srcs))[0].documentId, 'doc-ect')
+  assert.equal(links(render('See [ECT Act, s.4].', srcs))[0].documentId, 'doc-ect')
+  // initials of only part of a name, or of nothing held, are not a match
+  assert.equal(abbreviates(['ec', 'act'], ['electronic', 'communications', 'and', 'transactions', 'act']), false)
+  assert.equal(links(render('See [PSA, s.4] and [FIRM NAME].', srcs)).length, 0)
+})
+
+test('an Order links only to rules of court', () => {
+  const rules = { document_id: 'doc-hcr', act_name: 'The High Court Rules', section: '', page_start: 1, page_end: 1 }
+  const withRules = buildCiteIndex({ citations: [employment, rules] })
+  const [link] = links(render('Under the Employment Code Act, service follows [Order X r.3].', withRules))
+  assert.equal(link.documentId, 'doc-hcr')
+  assert.equal(links(render('Under the Employment Code Act, service follows [Order X r.3].')).length, 0)
+})
+
+test('a section with no retrieved passage carries its number for the page lookup', () => {
+  const tree = { type: 'root', children: [{ type: 'element', tagName: 'p', children: [{ type: 'text', value: 'Notice [Employment Code Act, Section 54] and [Employment Code Act, Section 53].' }] }] }
+  rehypeCiteLinks(sources())()(tree)
+  const [a, b] = tree.children[0].children.filter((n) => n.type === 'element')
+  assert.equal(a.properties['data-section'], '54')
+  assert.equal(a.properties['data-page'], undefined)
+  assert.equal(b.properties['data-section'], undefined)
+  assert.equal(b.properties['data-page'], '35')
 })

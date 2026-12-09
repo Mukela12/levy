@@ -32,6 +32,8 @@ export interface CiteSource {
   title: string
   /** Normalised names this document answers to, longest first. */
   keys: string[]
+  /** Each name as words, so "Anti-GBV Act" and "ECTA" can be read as initials of a run of them. */
+  names?: string[][]
   /** Section number (as written in the text) to the passage that carries it. */
   sections: Map<string, ChunkUsed>
   passage?: ChunkUsed
@@ -94,6 +96,43 @@ function nameKeys(raw: string): string[] {
   return [...new Set(keys.filter((k) => k.length >= 3))].sort((a, b) => b.length - a.length)
 }
 
+const SKIP = new Set(['the', 'of', 'and', 'for', 'to', 'in'])
+
+/** A name's words without years: "anti gender based violence act". */
+function nameWords(raw: string): string[] {
+  const cleaned = (raw || '').replace(/\[[^\]]*\]|\((?:no|cap)[^)]*\)/gi, ' ')
+  return norm(cleaned).replace(/^republic of zambia /, '').replace(/\b(?:19|20)\d{2}\b/g, ' ').split(' ').filter((w) => w && w !== 'the' && !/^\d+$/.test(w))
+}
+
+/**
+ * Does the short form spell the full name? Each cited word must be a word of
+ * the name, or the initials of two or more of its words in a row ("gbv" for
+ * "gender based violence", "ecta" for "electronic communications and
+ * transactions act"). The whole name must be used up, so "PSA" can never
+ * stand for half of a longer title.
+ */
+export function abbreviates(cited: string[], name: string[]): boolean {
+  if (!cited.length || !cited.some((w) => w.length >= 2 && !name.includes(w))) return false
+  const go = (ci: number, ni: number): boolean => {
+    while (ni < name.length && SKIP.has(name[ni]) && cited[ci] !== name[ni]) ni++
+    if (ci === cited.length) return ni === name.length
+    if (ni >= name.length) return false
+    const word = cited[ci]
+    if (word === name[ni] && go(ci + 1, ni + 1)) return true
+    // initials of a run of words, small words skipped
+    let k = ni
+    let at = 0
+    let used = 0
+    while (at < word.length && k < name.length) {
+      if (SKIP.has(name[k]) && name[k][0] !== word[at]) { k++; continue }
+      if (name[k][0] !== word[at]) break
+      at++; k++; used++
+    }
+    return at === word.length && used >= 2 && go(ci + 1, k)
+  }
+  return go(0, 0)
+}
+
 export function buildCiteIndex(input: {
   citations?: ChunkUsed[] | null
   blocks?: MessageBlock[] | null
@@ -107,6 +146,8 @@ export function buildCiteIndex(input: {
       byId.set(documentId, source)
     }
     source.keys = [...new Set([...source.keys, ...nameKeys(title)])].sort((a, b) => b.length - a.length)
+    const words = nameWords(title)
+    if (words.length >= 2) (source.names ??= []).push(words)
     if (passage) {
       source.passage = source.passage ?? passage
       const key = sectionKey(passage.section || '')
@@ -157,10 +198,16 @@ function matchByName(name: string, sources: CiteSource[]): CiteSource | undefine
       if (hit > (best?.score ?? 0)) best = { source, score: hit }
     }
   }
-  return best && best.score >= 4 ? best.source : undefined
+  if (best && best.score >= 4) return best.source
+  // "Anti-GBV Act", "ECTA 2021": a short form of exactly one source's name.
+  const cited = nameWords(name)
+  const short = sources.filter((source) => (source.names || []).some((words) => abbreviates(cited, words)))
+  return short.length === 1 ? short[0] : undefined
 }
 
 const SECTION_IN = /\b(?:sections?|ss?\.|art(?:icle)?s?\.?|orders?|rules?|regulations?|reg\.)\s*(\d+[a-z]?)/i
+/** "Order VII r.5": the rules of court number their Orders in Roman numerals. */
+const ORDER_IN = /\bOrders?\s+([IVXLC]{1,7})\b/
 const PAGE_IN = /\b(?:pp?\.|pages?)\s*(\d{1,4})/i
 /** Draft placeholders and bare years are not citations. */
 const NOT_A_CITE = /^(?:\d{4}|[A-Z][A-Z \-/]{2,}|x{1,3})$/
@@ -175,18 +222,24 @@ export function resolveCite(
 ): { link: CiteLink; source: CiteSource } | undefined {
   const raw = inner.trim()
   if (!raw || NOT_A_CITE.test(raw)) return undefined
-  const sectionAt = SECTION_IN.exec(raw)
+  const orderAt = ORDER_IN.exec(raw)
+  const sectionAt = orderAt ? null : SECTION_IN.exec(raw)
   const pageAt = PAGE_IN.exec(raw)
   const section = sectionAt?.[1]
   const page = pageAt?.[1]
   // The name is whatever stands before the section or page reference.
-  const cut = Math.min(sectionAt?.index ?? raw.length, pageAt?.index ?? raw.length)
+  const cut = Math.min(sectionAt?.index ?? raw.length, pageAt?.index ?? raw.length, orderAt?.index ?? raw.length)
   const namePart = raw.slice(0, cut).replace(/[,;:\s]+$/, '')
   const named = matchByName(namePart, sources)
   const hasName = /[a-z]{3}/i.test(namePart)
   // A named citation that matches nothing must not borrow the Act in hand:
   // "[Subordinate Courts Act, Section 38]" is not the Act we just quoted.
-  const chosen = named ?? (!hasName && (section || page) ? current : undefined)
+  // An Order belongs to rules of court. With no rules named, it binds to the
+  // Act in hand only if that is a set of rules, or to the one set this answer used.
+  const isRules = (c?: CiteSource) => !!c && c.keys.some((k) => /\brules\b/.test(k))
+  const rules = sources.filter(isRules)
+  const forOrder = isRules(current) ? current : rules.length === 1 ? rules[0] : undefined
+  const chosen = named ?? (!hasName ? (orderAt ? forOrder : section || page ? current : undefined) : undefined)
   if (!chosen) return undefined
   const passage = section ? chosen.sections.get(section.toLowerCase()) : undefined
   return {
@@ -254,6 +307,8 @@ export function rehypeCiteLinks(sources: CiteSource[]) {
             // opens the in-app viewer rather than navigating anywhere.
             'data-cite': resolved.link.documentId,
             'data-page': resolved.link.page ? String(resolved.link.page) : undefined,
+            // No passage of this section was retrieved: the page is looked up on tap.
+            'data-section': !resolved.link.page && resolved.link.section ? resolved.link.section : undefined,
             'data-title': resolved.link.title,
             'data-status': citeStatus(resolved.source, resolved.link.section),
             className: ['cp-cite'],
