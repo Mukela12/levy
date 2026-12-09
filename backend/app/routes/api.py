@@ -1777,6 +1777,55 @@ def promote_document_to_library(
     }
 
 
+class AuthorityCheckText(BaseModel):
+    text: str
+
+
+# A check calls no model, but each one reads the library and may spend a few of
+# the day's ZambiaLII lookups, so one person cannot run them in a loop.
+_AUTHORITY_HITS: dict[str, list[float]] = {}
+_AUTHORITY_LIMIT, _AUTHORITY_WINDOW = 12, 600.0
+
+
+def _authority_throttle(uid: str) -> None:
+    now = time.time()
+    hits = [t for t in _AUTHORITY_HITS.get(uid, []) if now - t < _AUTHORITY_WINDOW]
+    if len(hits) >= _AUTHORITY_LIMIT:
+        raise HTTPException(status_code=429, detail="That is a lot of checks in a few minutes. Try again shortly.")
+    hits.append(now)
+    _AUTHORITY_HITS[uid] = hits
+
+
+def _authority_result(text: str) -> dict:
+    from ..services import authority_check
+    if len((text or "").strip()) < 20:
+        raise HTTPException(status_code=400, detail="There is no text to check yet.")
+    return authority_check.check(text)
+
+
+@router.post("/authorities/check")
+def check_authorities_text(request: AuthorityCheckText, uid: str = Depends(require_user)):
+    """Check the Acts and cases cited in pasted text. Nothing is stored."""
+    _authority_throttle(uid)
+    return _authority_result(request.text)
+
+
+@router.post("/authorities/check-file")
+async def check_authorities_file(file: UploadFile = File(...), uid: str = Depends(require_user)):
+    """Check the Acts and cases cited in a Word file or PDF. The file is read
+    in memory and never stored."""
+    from ..services import authority_check
+    _authority_throttle(uid)
+    data = await file.read(authority_check.MAX_BYTES + 1)
+    try:
+        text = await asyncio.to_thread(authority_check.text_from_file, file.filename or "", data)
+    except authority_check.Unreadable as e:
+        raise HTTPException(status_code=400, detail=str(e))
+    result = await asyncio.to_thread(_authority_result, text)
+    result["filename"] = (file.filename or "")[:160]
+    return result
+
+
 @router.post("/brief/generate")
 def generate_brief(request: BriefRequest):
     """

@@ -65,6 +65,14 @@ export interface CitationVerdict {
   treatment_acknowledged?: boolean
   /** Not held by Levy, but cited by judgments it holds: the case is real. */
   known?: KnownCase
+  /** ZambiaLII's index was asked and does not list the case under these names. */
+  index_checked?: boolean
+  /** A later English Act was cited; this is the Act of that name Zambia applies. */
+  applied_instead?: { document_id: string; title: string }
+  /** Authorities check only: the sentence of the lawyer's document that cites it. */
+  context?: string
+  /** Authorities check only: how many times the document cites it. */
+  mentions?: number
   /** Quotations the answer attributes to this authority, compared with its text. */
   quotes?: QuoteCheck[]
   /** Not held under this name, but named in a source Levy read while answering. */
@@ -497,6 +505,57 @@ export async function searchCorpus(
   })
   if (!res.ok) throw new Error(`API error: ${res.status}`)
   return res.json()
+}
+
+export interface AuthorityCheck {
+  citations: CitationVerdict[]
+  /** Authorities found in the text; `checked` is lower when the document cites more than one check covers. */
+  found: number
+  checked: number
+  chars: number
+  truncated: boolean
+  filename?: string
+}
+
+/** A failed check whose message was written for the reader (a scan, an old .doc, too many checks). */
+export class AuthorityCheckError extends Error {
+  status: number
+  constructor(status: number, message: string) {
+    super(message)
+    this.name = 'AuthorityCheckError'
+    this.status = status
+  }
+}
+
+async function authorityResponse(res: Response): Promise<AuthorityCheck> {
+  if (res.ok) return res.json()
+  let detail = ''
+  try { detail = String((await res.json())?.detail || '') } catch { /* not JSON */ }
+  throw new AuthorityCheckError(
+    res.status,
+    res.status === 401 ? 'Sign in to check a document.'
+      : res.status === 413 ? 'That file is too large. Paste the part with the authorities in it.'
+        : (res.status === 400 || res.status === 429) && detail ? detail
+          : 'The check could not finish. Try again.',
+  )
+}
+
+/** Check the Acts and cases cited in pasted text. Nothing is stored. */
+export async function checkAuthoritiesText(text: string): Promise<AuthorityCheck> {
+  const res = await fetch(`${API_URL}/api/authorities/check`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...(await authHeaders()) },
+    body: JSON.stringify({ text }),
+  })
+  return authorityResponse(res)
+}
+
+/** Check the Acts and cases cited in a Word file or PDF. The file is not stored. */
+export async function checkAuthoritiesFile(file: File): Promise<AuthorityCheck> {
+  const body = new FormData()
+  body.append('file', file)
+  const res = await fetch(`${API_URL}/api/authorities/check-file`, { method: 'POST', headers: await authHeaders(), body })
+  return authorityResponse(res)
 }
 
 export async function getDocuments(token?: string): Promise<DocumentsResponse> {

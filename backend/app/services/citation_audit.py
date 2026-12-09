@@ -257,7 +257,12 @@ def _party_left(text: str, end: int) -> str:
         # a sentence is the end of the citation before this one, usually its
         # report page. Without this the next case read as "AC 22 In Gilford
         # Motor Co", a party with a stray number, and was never audited.
-        if re.fullmatch(r"\d+[.;]", raw):
+        if re.fullmatch(r"\d+[.;,]", raw):
+            break
+        # "... (2002) ZR 23 and Attorney General v Mpundu": a report page
+        # joined to the next case by "and". ("Mwanza and 29 Others v ..." has
+        # its number after the "and", so it stays one party.)
+        if raw.isdigit() and tokens and tokens[-1].lower() in ("and", "&"):
             break
         # "**Citation:** Wilson Masauso Zulu v ...": a label ends at its colon.
         if raw.endswith(":"):
@@ -399,7 +404,9 @@ def extract_citations(text: str, limit: int | None = 20) -> list[dict]:
         seen.add(key)
         # English and other foreign reports: a reporter abbreviation in the
         # tail, or a pre-independence year with no Zambian marker anywhere.
-        near = (cite + " " + tail[:60])
+        # Only this case's own tail: in "... (1984) ZR 6. See also Donoghue v
+        # Stevenson [1932] AC 562" the "AC" belongs to the next case.
+        near = cite + " " + re.split(r"[.;]\s|,\s|\sand\s", tail[:60], maxsplit=1)[0]
         ym = re.search(r"\b(1[89]\d\d)\b", near)
         foreign = bool(_FOREIGN_CITE.search(near)) or (
             bool(ym) and int(ym.group(1)) < 1964 and not _ZM_CITE.search(near + " " + a + " " + b))
@@ -407,6 +414,7 @@ def extract_citations(text: str, limit: int | None = 20) -> list[dict]:
                     "foreign": foreign, "pos": pm.start(), "end": after})
 
     candidates = []
+    act_years: dict[str, set] = {}
     for m in _ACT.finditer(text):
         nm = m.group("name").strip()
         # Two instruments conjoined ("the Wills Act and the ILRA") split only
@@ -457,8 +465,19 @@ def extract_citations(text: str, limit: int | None = 20) -> list[dict]:
             continue
         display = (name + tail).strip(" ,")
         key = _norm(name)
-        if key in seen or len(key) < 8:
+        if len(key) < 8:
             continue
+        # One entry per Act, however often it is named. The exception is the
+        # same name under two different years ("the Limitation Act 1939 ...
+        # the Limitation Act 1980"): those are two Acts, and the second may be
+        # the wrong one.
+        year = (re.search(r"\b(1[89]\d\d|20\d\d)\b", tail) or [None])[0]
+        if key in seen:
+            if not year or None in act_years.get(key, {None}) or year in act_years[key]:
+                continue
+            act_years[key].add(year)
+        else:
+            act_years[key] = {year}
         # "an English Act, as enacted" describes a statute; it does not name one.
         if key in ("english act", "british act", "united kingdom act", "zambian act", "english statute"):
             continue
@@ -1367,7 +1386,7 @@ def source_check_message(problems: list[dict], missed: bool) -> str:
     return "\n".join(lines)
 
 
-def _index_lookups(cites: list[dict], verdicts: list[dict]) -> None:
+def _index_lookups(cites: list[dict], verdicts: list[dict], budget: int | None = None) -> None:
     """Ask ZambiaLII's index about the cases nothing else could place.
 
     Last in line, because each lookup spends one of a hundred calls a day: a
@@ -1383,7 +1402,7 @@ def _index_lookups(cites: list[dict], verdicts: list[dict]) -> None:
             return
         todo = [(c, v) for c, v in zip(cites, verdicts)
                 if c["kind"] == "case" and v.get("status") == "not_found" and not v.get("foreign")
-                and not v.get("known") and not v.get("seen") and not v.get("disclaimed")][:INDEX_LOOKUPS_PER_ANSWER]
+                and not v.get("known") and not v.get("seen") and not v.get("disclaimed")][:INDEX_LOOKUPS_PER_ANSWER if budget is None else budget]
         if not todo:
             return
         from concurrent.futures import ThreadPoolExecutor
@@ -1406,8 +1425,12 @@ def _index_lookups(cites: list[dict], verdicts: list[dict]) -> None:
         return
 
 
-def audit_answer(text: str, evidence: list[dict] | None = None) -> list[dict]:
+def audit_answer(text: str, evidence: list[dict] | None = None, *, limit: int | None = 20,
+                 library_lookups: int | None = None, index_lookups: int | None = None) -> list[dict]:
     """Return per-citation verdicts for an answer. Never raises.
+
+    `limit` and the two lookup budgets are an answer's by default. A lawyer's
+    own document (see authority_check) cites far more than an answer does.
 
     `evidence` is what the tools returned while the answer was written (see
     evidence_from_tool_calls). With it, an authority the library does not hold
@@ -1416,13 +1439,14 @@ def audit_answer(text: str, evidence: list[dict] | None = None) -> list[dict]:
     try:
         from . import citator, leading_cases
         from .quote_check import check_quotes
-        cites = extract_citations(text or "")
+        cites = extract_citations(text or "", limit=limit)
         if not cites:
             return []
         clean = _clean(text or "")
         index = _load_index()
         out, rows = [], []
-        lookups = LIBRARY_LOOKUPS_PER_ANSWER   # library text searches this answer may still spend
+        # library text searches this answer may still spend
+        lookups = LIBRARY_LOOKUPS_PER_ANSWER if library_lookups is None else library_lookups
         for c in cites:
             foreign = bool(c.get("foreign"))
             row = None
@@ -1485,6 +1509,17 @@ def audit_answer(text: str, evidence: list[dict] | None = None) -> list[dict]:
                     # Shown as outside the Zambian library, not as missing.
                     year = _cited_year(c)
                     foreign = bool(year and year < 1964) or _norm(c["name"]) in _RECEIVED
+                if c["kind"] == "statute":
+                    # "the Limitation Act 1980": Zambia applies the 1939 Act of
+                    # that name, and the library holds it. Say which, so the
+                    # reader is told more than "foreign".
+                    applied = _match_statute_named(
+                        {k: v for k, v in dict(c, text=c["name"]).items()},
+                        [r for r in index if APPLIED_ENGLISH in (r.get("title") or "")])
+                    if applied and _cited_year(c) and _doc_year(applied) and _cited_year(c) != _doc_year(applied):
+                        verdict["applied_instead"] = {
+                            "document_id": applied["id"],
+                            "title": (applied.get("title") or "").replace(" " + APPLIED_ENGLISH, "")}
                 if foreign:
                     verdict["foreign"] = True
                 else:
@@ -1519,7 +1554,7 @@ def audit_answer(text: str, evidence: list[dict] | None = None) -> list[dict]:
                         if lead:
                             verdict["seen"] = leading_cases.seen(lead)
                 out.append(verdict)
-        _index_lookups(cites, out)
+        _index_lookups(cites, out, index_lookups)
         # Quotations checked against the section or judgment they are attributed
         # to. Every citation in the answer takes part in attribution, so a
         # quotation from the 21st authority is not pinned on an earlier one.
