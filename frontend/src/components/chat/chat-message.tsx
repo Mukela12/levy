@@ -22,6 +22,7 @@ import { useUiVariant } from '@/lib/ui-variant'
 import { CanopyMessage } from '@/components/canopy/message'
 import type {
   CitationVerdict,
+  ScopeNote,
   ApplicationPlan,
   ArtifactView,
   CaseLawMatch,
@@ -56,6 +57,8 @@ export type MessageBlock =
   // server-side by matching every authority named in the prose against the
   // document library. Rendered as the authorities panel under the answer.
   | { kind: 'citation_audit'; citations: CitationVerdict[] }
+  // What was searched and read for the answer, stated under it.
+  | ({ kind: 'scope' } & ScopeNote)
   | { kind: 'ask_user'; id?: string; question: string; options?: string[]; allow_free_text?: boolean }
 
 export interface ChatMessageProps {
@@ -287,6 +290,8 @@ function LegacyChatMessage({
                 // (it's the chip listing what the user attached for that
                 // turn). Skip it in the assistant render path.
                 if (block.kind === 'attachments') return null
+                // The scope note is drawn by the Canopy message; this older view has no place for it.
+                if (block.kind === 'scope') return null
                 if (block.kind === 'ask_user') {
                   return (
                     <div key={`ask-${block.id ?? 'q'}`} className="my-2.5 -mx-1">

@@ -1,0 +1,99 @@
+"""The scope note: what was searched and read, from the turn's own tool calls."""
+import unittest
+
+from app.services import scope_note as sn
+
+
+def call(name, result=None, args=None, db=None, web=None):
+    return {"name": name, "result": result if result is not None else {}, "input": args or {},
+            "db_sources": db or [], "web_sources": web or []}
+
+
+TITLES = ["the matrimonial causes (amendment) act, 2024", "the arbitration act (cap. 40, 1933) [repealed by the arbitration act, 2000]",
+          "the employment code act, 2019"]
+
+
+class Build(unittest.TestCase):
+    def test_a_turn_that_searched_nothing_has_no_note(self):
+        self.assertIsNone(sn.build(tool_calls=[]))
+        self.assertIsNone(sn.build(tool_calls=[call("draft_legal_document", {"ok": True}), call("calculate_payroll", {})]))
+
+    def test_library_documents_are_counted_once_each(self):
+        note = sn.build(tool_calls=[
+            call("search_corpus", {"matches": [{}]}, db=[{"id": "c1", "document_id": "d1"}, {"id": "c2", "document_id": "d1"}, {"id": "c3", "document_id": "d2"}]),
+            call("search_corpus", {"matches": [{}]}, db=[{"id": "c9", "document_id": "d2"}]),
+        ])
+        self.assertEqual(note, {"searched": ["library"], "library_docs": 2})
+
+    def test_a_search_hit_is_not_a_page_read(self):
+        note = sn.build(tool_calls=[call("gov_search", {"results": [{"url": "https://www.parliament.gov.zm/a"}]},
+                                         web=[{"url": "https://www.parliament.gov.zm/a"}])])
+        self.assertEqual(note, {"searched": ["official"]})
+
+    def test_pages_read_are_split_by_trust_and_failures_counted(self):
+        note = sn.build(tool_calls=[
+            call("web_fetch", {"text": "x"}, args={"url": "https://www.parliament.gov.zm/node/1#s3"}),
+            call("web_fetch", {"text": "x"}, args={"url": "https://www.parliament.gov.zm/node/1"}),
+            call("fetch_web_pdf", {"text": "x"}, args={"url": "https://example-blog.com/post.pdf"}),
+            call("web_fetch", {"error": "202"}, args={"url": "https://www.judiciaryzambia.com/x.pdf"}),
+        ])
+        self.assertEqual(note["searched"], ["official", "web"])
+        self.assertEqual((note["official_pages"], note["other_pages"], note["failed_reads"]), (1, 1, 1))
+
+    def test_reading_a_library_documents_pages_counts_as_library(self):
+        note = sn.build(tool_calls=[call("read_pdf_pages", {"pages": [{"n": 1}]}, args={"document_id": "d7"})])
+        self.assertEqual(note, {"searched": ["library"], "library_docs": 1})
+
+    def test_index_cases_are_summaries_and_bring_the_law_reports_note(self):
+        note = sn.build(tool_calls=[call("search_case_index", {"results": [{"title": "A v B", "url": "https://zambialii.org/a"}, {"title": "C v D", "url": "https://zambialii.org/c"}]})],
+                        titles=TITLES)
+        self.assertEqual(note["searched"], ["index"])
+        self.assertEqual(note["summaries"], 2)
+        self.assertEqual([g["id"] for g in note["gaps"]], ["law-reports"])
+
+    def test_a_failed_tool_adds_nothing_read(self):
+        note = sn.build(tool_calls=[call("search_corpus", {"error": "timed out"}, db=[{"document_id": "d1"}])])
+        self.assertEqual(note, {"searched": ["library"]})
+
+    def test_never_raises_on_odd_input(self):
+        self.assertIsNone(sn.build(tool_calls=[None, 3, {"name": None}]))
+        self.assertEqual(sn.build(tool_calls=[{"name": "search_corpus", "result": "text", "db_sources": "x"}]), {"searched": ["library"]})
+
+
+class Gaps(unittest.TestCase):
+    def test_a_gap_shows_only_when_the_question_bears_on_it(self):
+        self.assertEqual([g["id"] for g in sn.gaps_for("How do I file for divorce in Lusaka?", TITLES)], ["mca-2007"])
+        self.assertEqual(sn.gaps_for("What notice does an employer owe?", TITLES), [])
+
+    def test_a_gap_retires_itself_once_the_act_is_loaded(self):
+        held = TITLES + ["the matrimonial causes act, 2007", "the arbitration act, 2000"]
+        self.assertEqual(sn.gaps_for("divorce and arbitration clause", held), [])
+
+    def test_the_amendment_or_the_repealed_act_does_not_count_as_holding_it(self):
+        ids = [g["id"] for g in sn.gaps_for("Is the arbitration clause binding after divorce?", TITLES)]
+        self.assertEqual(ids, ["mca-2007", "arbitration-2000"])
+
+    def test_nothing_is_claimed_without_the_library_titles(self):
+        self.assertEqual(sn.gaps_for("divorce", None), [])
+        self.assertEqual(sn.gaps_for("divorce", []), [])
+
+    def test_gap_wording_has_no_em_dash_and_is_capped(self):
+        all_text = "divorce arbitration fatal accident statute of frauds"
+        gaps = sn.gaps_for(all_text, TITLES)
+        self.assertLessEqual(len(gaps), sn.MAX_GAPS)
+        for g in sn._load()["gaps"]:
+            self.assertNotIn("—", g["text"])
+
+
+class Persist(unittest.TestCase):
+    def test_the_note_is_saved_as_a_block(self):
+        from app.services.chat_persist import RunAccumulator
+        acc = RunAccumulator()
+        acc.consume({"type": "scope", "scope": {"searched": ["library"], "library_docs": 2}})
+        self.assertIn({"kind": "scope", "searched": ["library"], "library_docs": 2}, acc.blocks)
+        acc.consume({"type": "scope", "scope": "bad"})
+        self.assertEqual(sum(1 for b in acc.blocks if b.get("kind") == "scope"), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

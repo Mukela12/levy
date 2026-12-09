@@ -145,6 +145,10 @@ class RunAccumulator:
             if e.get("check"):
                 block["check"] = e["check"]   # the source check ran a correction round
             self.blocks.append(block)
+        elif t == "scope":
+            # What was searched and read: saved so a reload shows the same note.
+            if isinstance(e.get("scope"), dict):
+                self.blocks.append({"kind": "scope", **e["scope"]})
         elif t == "artifact":
             a = e.get("artifact")
             if a and not any(x.get("id") == a.get("id") for x in self.artifacts):

@@ -930,6 +930,15 @@ def _dead_sections(answer: str, cited: str, row: dict) -> list[dict]:
         if not st or st.get("current") not in ("repealed", "replaced"):
             continue
         last = [h for h in st.get("history") or [] if h["op"] == st["current"]][-1]
+        sec_rx = rf"(?:\bsections?|\bsec\.|(?<![\w'’])s\.?)\s*{re.escape(st['section'])}(?![\dA-Za-z])"
+        # A replaced section is still on the books in new words. An answer
+        # that says "section 14, as amended by the 2022 Act" is working from
+        # the new wording, and flagging it sent correct answers back for a
+        # second round.
+        year = str(last.get("by_year") or "")
+        current_named = st["current"] == "replaced" and (
+            _acknowledged(answer, f"section {st['section']}", ack=_AMEND_ACK, rx=sec_rx)
+            or bool(year and re.search(rf"Amendment\)?\s+Act[^\n]{{0,40}}\b{year}\b", answer)))
         out.append({
             "section": st["section"],
             "status": st["current"],
@@ -939,10 +948,44 @@ def _dead_sections(answer: str, cited: str, row: dict) -> list[dict]:
             # of writing the section counts as a mention ("s.24", "Section
             # 24(1)"): an answer that wrote only "s.24" was flagged on 12 Oct
             # 2026 because "section 24" never appeared in it.
-            "acknowledged": _acknowledged(
-                answer, f"section {st['section']}",
-                rx=rf"(?:\bsections?|\bsec\.|(?<![\w'’])s\.?)\s*{re.escape(st['section'])}(?![\dA-Za-z])"),
+            "acknowledged": current_named or _acknowledged(answer, f"section {st['section']}", rx=sec_rx),
         })
+    return out
+
+
+# The answer says the section was changed: it is working from the amendment.
+_AMEND_ACK = re.compile(r"amend|substitut|as (?:it )?now (?:reads|stands|provides)|inserted by|current wording|"
+                        r"since \d{4}|with effect from", re.I)
+
+
+def _amended_sections(answer: str, cited: str, row: dict, read_ids: set[str]) -> list[dict]:
+    """Cited sections of this Act that a later Act amended.
+
+    The section is still law, so this is not a "dead section". The risk is the
+    old wording: on 8 December 2026 an answer gave the age of criminal
+    responsibility from section 14 of the Penal Code as it stood before the
+    2022 amendment. Each entry says whether the answer names the amendment
+    (`acknowledged`) and whether the amending Act was read in this turn
+    (`read`); only a section that is neither goes back for a check.
+    """
+    from . import law_map
+    out = []
+    for sec in _cited_sections(answer, cited):
+        st = law_map.section_state(row["id"], sec)
+        if not st or st.get("current") != "amended":
+            continue
+        hist = [h for h in st.get("history") or [] if h.get("op") == "amended"]
+        if not hist:
+            continue
+        last = hist[-1]
+        by = law_map._amender(last)
+        year = str(last.get("by_year") or "")
+        rx = rf"(?:\bsections?|\bsec\.|(?<![\w'’])s\.?)\s*{re.escape(st['section'])}(?![\dA-Za-z])"
+        named = _acknowledged(answer, f"section {st['section']}", ack=_AMEND_ACK, rx=rx)
+        if not named and year and re.search(rf"Amendment\)?\s+Act[^\n]{{0,40}}\b{year}\b", answer):
+            named = True       # the amending Act itself is cited in the answer
+        out.append({"section": st["section"], "by": by, "year": last.get("by_year"),
+                    "acknowledged": named, "read": any(h.get("by_id") in read_ids for h in hist if h.get("by_id"))})
     return out
 
 
@@ -1301,6 +1344,10 @@ def gate_problems(verdicts: list[dict]) -> list[dict]:
             if not d.get("acknowledged"):
                 out.append({"text": f"{text}, section {d.get('section')}", "kind": "statute", "problem": "dead_section",
                             "detail": f"{d.get('status') or 'repealed'} by {d.get('by') or 'a later Act'}"})
+        for d in v.get("section_amended") or []:
+            if not d.get("acknowledged") and not d.get("read"):
+                out.append({"text": f"{text}, section {d.get('section')}", "kind": "statute", "problem": "amended_section",
+                            "detail": f"amended by {d.get('by') or 'a later Act'}"})
         if v.get("treatment") and not v.get("treatment_acknowledged"):
             t = v["treatment"][0]
             out.append({"text": text, "kind": "case", "problem": "treatment",
@@ -1352,6 +1399,8 @@ def source_check_message(problems: list[dict], missed: bool) -> str:
         "repealed": "Stated as current law, but the library records it as REPEALED",
         "not_in_force": "Relied on, but the library records it as NOT YET IN FORCE",
         "dead_section": "This section is no longer in force",
+        "amended_section": "This section has been amended and you did not read the amendment. Read it "
+                           "(check_provision_status, then the amending Act) and state the section as it now reads",
         "treatment": "Relied on, but a later court treated it negatively",
         "quote": "Quoted words that the source text does not contain",
     }
@@ -1445,6 +1494,7 @@ def audit_answer(text: str, evidence: list[dict] | None = None, *, limit: int | 
         clean = _clean(text or "")
         index = _load_index()
         out, rows = [], []
+        read_ids = {str(e["document_id"]) for e in evidence or [] if isinstance(e, dict) and e.get("document_id")}
         # library text searches this answer may still spend
         lookups = LIBRARY_LOOKUPS_PER_ANSWER if library_lookups is None else library_lookups
         for c in cites:
@@ -1495,6 +1545,9 @@ def audit_answer(text: str, evidence: list[dict] | None = None, *, limit: int | 
                     dead = _dead_sections(text, c["text"], row)
                     if dead:
                         verdict["section_status"] = dead
+                    amended = _amended_sections(text, c["text"], row, read_ids)
+                    if amended:
+                        verdict["section_amended"] = amended
                 else:
                     case = citator.for_document(row["id"])
                     if case:

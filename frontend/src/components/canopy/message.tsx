@@ -26,7 +26,8 @@ import { QuizCard } from '@/components/chat/quiz-card'
 import { AnswerFeedback } from '@/components/chat/answer-feedback'
 import { useBrief } from '@/components/chat/brief-context'
 import type { ChatMessageProps, MessageBlock } from '@/components/chat/chat-message'
-import type { ChunkUsed } from '@/lib/api'
+import type { ChunkUsed, ScopeNote } from '@/lib/api'
+import { scopeLines } from '@/lib/scope-note'
 import { buildCiteIndex, rehypeCiteLinks, type CiteStatus } from '@/lib/cite-links'
 import { AnswerSources } from './answer-sources'
 import { QuestionCard } from './question-card'
@@ -311,6 +312,7 @@ export function CanopyMessage(props: ChatMessageProps) {
         {!isStreaming && (
           <AnswerSources citations={citations} webSources={webSources} blocks={blocks} onOpenPassage={(p) => onOpenCitation?.(p)} onOpenDocument={open} />
         )}
+        {!isStreaming && !props.isError && <ScopeLine blocks={blocks} />}
         {!isStreaming && !props.isError && (content || rendered.length > 0) && (
           <div className="cp-result-actions">
             {brief.available && (
@@ -323,5 +325,18 @@ export function CanopyMessage(props: ChatMessageProps) {
         )}
       </div>
     </div>
+  )
+}
+
+/** What Levy searched and read for this answer, and what it does not hold. */
+function ScopeLine({ blocks }: { blocks?: MessageBlock[] | null }) {
+  const note = Array.isArray(blocks) ? [...blocks].reverse().find((b) => b.kind === 'scope') : undefined
+  const lines = scopeLines(note as ScopeNote | undefined)
+  if (!lines) return null
+  return (
+    <aside className="cp-scope" aria-label="Scope of this answer">
+      <p>{lines.did.join(' ')}</p>
+      {lines.gaps.length > 0 && <p className="cp-scope-gaps">{lines.gaps.join(' ')}</p>}
+    </aside>
   )
 }

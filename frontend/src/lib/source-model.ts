@@ -22,7 +22,7 @@
  *    answer did not cite is still labelled where the reader sees it (the
  *    panel offered a repealed section unmarked on 5 Oct 2026).
  */
-import type { CaseTreatment, ChunkUsed, CitationVerdict, DeadSection, KnownCase, QuoteCheck, SeenSource, WebSource } from '@/lib/api'
+import type { AmendedSection, CaseTreatment, ChunkUsed, CitationVerdict, DeadSection, KnownCase, QuoteCheck, SeenSource, WebSource } from '@/lib/api'
 import type { MessageBlock } from '@/components/chat/chat-message'
 
 export type SourceVerification = 'verified' | 'known' | 'sourced' | 'review' | 'noted' | 'none'
@@ -52,6 +52,11 @@ export interface SourceRow {
   passageSections: { section: string; state: 'repealed' | 'replaced' | 'amended' }[]
   /** Cited sections of this Act that are no longer law, one entry per section. */
   deadSections: DeadSection[]
+  /**
+   * Cited sections a later Act amended, where the answer neither names the
+   * amendment nor read it. Optional so older callers and tests need not set it.
+   */
+  amendedSections?: AmendedSection[]
   /** Quotations whose words are not in the cited section (or are in another one). */
   quoteIssues: QuoteCheck[]
   /** Confirmed later reversal or departure of a cited case. */
@@ -89,6 +94,21 @@ export function deadSectionsOf(verdicts: CitationVerdict[]): DeadSection[] {
     }
   }
   return Array.from(bySection.values())
+}
+
+/** Amended sections the answer may be quoting in their old wording, one entry per section. */
+export function unreadAmendments(verdicts: CitationVerdict[]): AmendedSection[] {
+  const bySection = new Map<string, AmendedSection>()
+  const settled = new Set<string>()
+  for (const v of verdicts) {
+    if (v.status !== 'verified') continue
+    for (const d of v.section_amended || []) {
+      // One mention that names the amendment, or one read of it, settles the section.
+      if (d.acknowledged || d.read) settled.add(d.section)
+      else if (!bySection.has(d.section)) bySection.set(d.section, d)
+    }
+  }
+  return Array.from(bySection.values()).filter((d) => !settled.has(d.section))
 }
 
 export interface SourceModel {
@@ -225,6 +245,7 @@ export function sourceModel(input: {
     const dead = row.lawStatus === 'repealed' || row.lawStatus === 'not in force'
     const repealedNamed = dead && flagged.every((c) => c.law_status !== row.lawStatus || c.acknowledged === true)
     row.deadSections = deadSectionsOf(row.verdicts)
+    row.amendedSections = unreadAmendments(row.verdicts)
     const passageLaws = row.passages.map((p) => p.law_status)
     row.passageLaw = row.lawStatus ? undefined
       : passageLaws.includes('repealed') ? 'repealed'
@@ -263,11 +284,13 @@ export function sourceModel(input: {
     row.seen = row.verdicts.find(trustedSeen)?.seen ?? row.verdicts.find((c) => c.seen?.conflict)?.seen
     row.disclaimed = accounted && !sourcedOnly
     row.checked = row.verdicts.some((c) => c.checked === true)
+    // Still law, so not "dead"; but the wording the answer uses may be the old one.
+    const staleWording = row.amendedSections.length > 0
     const misused = row.quoteIssues.length > 0 || (row.treatment.length > 0 && !row.treatmentNamed)
     row.verification =
       state !== 'complete'
         ? 'none'
-        : (unmatched && !knownOnly && !accounted) || row.conflict || row.foreign || unnamedDeadSection || misused
+        : (unmatched && !knownOnly && !accounted) || row.conflict || row.foreign || unnamedDeadSection || misused || staleWording
           ? 'review'
           : dead
             ? repealedNamed ? 'noted' : 'review'

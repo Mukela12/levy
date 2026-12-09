@@ -500,6 +500,11 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
           // The server persisted the answer and told us its row id. Attach it
           // to the on-screen message so the reader can vote straight away
           // rather than after a reload — which is when nobody votes.
+          onScope: (scope) =>
+            updateLast(sid, (last) => ({
+              ...last,
+              blocks: [...(last.blocks ?? []).filter((b) => b.kind !== 'scope'), { kind: 'scope', ...scope }],
+            })),
           onCitationAudit: (citations) =>
             updateLast(sid, (last) => ({
               ...last,

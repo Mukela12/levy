@@ -142,6 +142,16 @@ function wording(row: SourceRow): Wording {
         : `Sections ${dead.map((x) => x.section).join(', ')} have been repealed or replaced (${d.by}). Read the current text.`,
     }
   }
+  if (row.amendedSections?.length) {
+    const a = row.amendedSections
+    return {
+      tone: 'review',
+      label: a.length === 1 ? `Section ${a[0].section} amended` : 'Sections amended',
+      detail: a.length === 1
+        ? `The ${a[0].by} amended section ${a[0].section}. Check that you rely on the current wording.`
+        : `Sections ${a.map((x) => x.section).join(', ')} have been amended (${a[0].by}). Check that you rely on the current wording.`,
+    }
+  }
   if (first?.applied_instead) {
     return {
       tone: 'review',

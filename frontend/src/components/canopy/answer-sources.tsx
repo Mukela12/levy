@@ -77,6 +77,7 @@ function badgeLabel(row: SourceRow): string {
   if (row.lawStatus === 'repealed') return 'Repealed'
   if (row.lawStatus === 'not in force') return 'Not in force yet'
   if (unnamedDead(row).length) return deadLabel(row)
+  if (row.amendedSections?.length) return row.amendedSections.length === 1 ? `Section ${row.amendedSections[0].section} amended` : 'Sections amended'
   if (row.foreign) return 'Foreign authority'
   if (row.conflict) return 'Check citation'
   if (row.documentId) return 'Check result'
@@ -150,6 +151,7 @@ function verdictHeading(row: SourceRow): string {
   if (unnamedDead(row).length && !row.conflict) {
     return unnamedDead(row).length === 1 ? 'A cited section is no longer law' : 'Cited sections are no longer law'
   }
+  if (row.amendedSections?.length && !row.conflict) return row.amendedSections.length === 1 ? 'A cited section has been amended' : 'Cited sections have been amended'
   if (row.foreign) return 'Foreign authority · check the original report'
   if (row.conflict) return 'Citation details need review'
   if (row.type === 'web') return 'A web link is not a verified citation'
@@ -227,6 +229,11 @@ function verdictBody(row: SourceRow): string {
     return d.status === 'repealed' && dead.every((x) => x.status === 'repealed')
       ? `The answer relies on ${which}, which the ${d.by} repealed. Check the answer against the law in force before relying on it.`
       : `${which} has been repealed or replaced since the wording the answer uses (${d.by}). Check the current text before relying on it.`
+  }
+  if (row.amendedSections?.length && !row.conflict) {
+    const a = row.amendedSections
+    const which = a.length === 1 ? `section ${a[0].section}` : `sections ${a.map((x) => x.section).join(', ')}`
+    return `The answer relies on ${which}, which the ${a[0].by} amended. Levy did not read that amendment for this answer, so check the current wording before relying on it.`
   }
   if (row.foreign) return 'This authority was identified as outside the Zambian library. Check its original report and its relevance to the Zambian question.'
   if (row.conflict) return 'The number or year in the answer differs from the library record. Check which instrument was intended.'

@@ -2212,6 +2212,18 @@ async def run_agent(
         "web": list(web_sources_acc.values()),
     }
 
+    # What was searched and read for this answer, and the known holes that
+    # bear on the question (services/scope_note.py). Shown under the answer.
+    try:
+        from . import scope_note as _scope
+        _note = _scope.build(tool_calls=tool_calls, question=user_query,
+                             answer_text=_answer_text if "_answer_text" in locals() else "",
+                             titles=_scope.library_titles())
+        if _note:
+            yield {"type": "scope", "scope": _note}
+    except Exception:  # noqa: BLE001
+        pass
+
     # Why the run ended as it did, what it could not find and what it read
     # online (services/run_log.py). Saved with the answer, never sent to the
     # reader: the API route drops this event like the usage one.

@@ -449,6 +449,11 @@ export default function NewChatPage() {
               ),
             })),
           // Guests get the same citation checks, repealed-Act flags included.
+          onScope: (scope) =>
+            updateLast((last) => ({
+              ...last,
+              blocks: [...(last.blocks ?? []).filter((b) => b.kind !== 'scope'), { kind: 'scope', ...scope }],
+            })),
           onCitationAudit: (citations) =>
             updateLast((last) => ({
               ...last,

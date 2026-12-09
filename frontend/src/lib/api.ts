@@ -29,6 +29,15 @@ interface ChatResponse {
   timing: { embedding_ms: number; retrieval_ms: number; generation_ms: number; total_ms: number }
 }
 
+export interface AmendedSection {
+  section: string
+  /** The amending Act, as a name a reader can find. */
+  by: string
+  year?: number | null
+  acknowledged?: boolean
+  read?: boolean
+}
+
 export interface CitationVerdict {
   text: string
   kind: 'case' | 'statute'
@@ -57,6 +66,12 @@ export interface CitationVerdict {
    * Immigration and Deportation Act 2010, repealed in 2016).
    */
   section_status?: DeadSection[]
+  /**
+   * Sections the answer cites that a later Act amended. Still law, but the
+   * wording may have changed. `read` says the amending Act was read for this
+   * answer; `acknowledged` that the answer names the amendment.
+   */
+  section_amended?: AmendedSection[]
   /** Judgments in the library that cite this case. */
   cited_by?: number
   /** A later reversal, departure or per incuriam holding, each confirmed by hand. */
@@ -507,6 +522,23 @@ export async function searchCorpus(
   return res.json()
 }
 
+/**
+ * What Levy searched and read for one answer, built by the server from the
+ * turn's own tool calls (never written by the model).
+ */
+export interface ScopeNote {
+  /** Places looked in, in the order they were first used. */
+  searched: Array<'library' | 'index' | 'official' | 'web'>
+  library_docs?: number
+  official_pages?: number
+  other_pages?: number
+  /** Cases read only as a ZambiaLII summary. */
+  summaries?: number
+  failed_reads?: number
+  /** Known holes in the library that bear on the question. */
+  gaps?: Array<{ id: string; text: string }>
+}
+
 export interface AuthorityCheck {
   citations: CitationVerdict[]
   /** Authorities found in the text; `checked` is lower when the document cites more than one check covers. */
@@ -931,6 +963,8 @@ export interface StreamHandlers {
   onQuiz?: (event: QuizEvent) => void
   onAskUser?: (event: AskUserEvent) => void
   onCitationAudit?: (citations: CitationVerdict[]) => void
+  /** What was searched and read for the finished answer. */
+  onScope?: (scope: ScopeNote) => void
   onDone?: (metadata: AgentDoneMetadata) => void
   onError?: (message: string) => void
 }
@@ -1055,6 +1089,9 @@ export async function streamQuery(
         continue
       }
       switch (parsed.type) {
+        case 'scope':
+          if (parsed.scope && typeof parsed.scope === 'object') handlers?.onScope?.(parsed.scope as ScopeNote)
+          break
         case 'citation_audit':
           handlers?.onCitationAudit?.((parsed.citations as CitationVerdict[]) ?? [])
           break

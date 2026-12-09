@@ -187,3 +187,15 @@ test('a foreign case that held judgments cite is known, not for review', () => {
   assert.equal(run(salomon).rows[0].verification, 'known')
   assert.equal(run({ ...salomon, known: { ...salomon.known, year_conflict: true } }).rows[0].verification, 'review')
 })
+
+test('an amended section the answer neither names nor read needs a look; naming or reading it clears the flag', () => {
+  const am = { section: '12', by: 'Example (Amendment) Act, 2025', year: 2025, acknowledged: false, read: false }
+  const flagged = model({ ...verdict, section_amended: [am] })
+  assert.equal(flagged.review, 1)
+  assert.equal(flagged.rows[0].amendedSections.length, 1)
+  assert.equal(model({ ...verdict, section_amended: [{ ...am, acknowledged: true }] }).verified, 1)
+  assert.equal(model({ ...verdict, section_amended: [{ ...am, read: true }] }).verified, 1)
+  // two mentions of the section, one of them naming the amendment: settled
+  assert.equal(model({ ...verdict, section_amended: [am, { ...am, acknowledged: true }] }).verified, 1)
+})
+

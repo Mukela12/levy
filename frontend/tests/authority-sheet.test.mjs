@@ -49,6 +49,16 @@ test('a repealed section of a live Act is flagged with the amending Act', () => 
   assert.match(r.detail, /Amendment\) Act, 2016 repealed section 24/)
 })
 
+test('an amended section asks for the current wording, unless the draft names the amendment', () => {
+  const am = { section: '12', by: 'Companies (Amendment) Act, 2025 (23 of 2025)', year: 2025, acknowledged: false, read: false }
+  const r = one(act({ text: 'Companies Act, 2017', title: 'THE COMPANIES ACT, 2017', section_amended: [am] }))
+  assert.equal(r.tone, 'review')
+  assert.equal(r.serious, false)
+  assert.equal(r.label, 'Section 12 amended')
+  assert.match(r.detail, /Companies \(Amendment\) Act, 2025 \(23 of 2025\) amended section 12\./)
+  assert.equal(one(act({ text: 'Companies Act, 2017', title: 'THE COMPANIES ACT, 2017', section_amended: [{ ...am, acknowledged: true }] })).tone, 'confirmed')
+})
+
 test('a replacement that is passed but not commenced asks for a look, not a tick', () => {
   const r = one(act({ law_status: 'repeal pending', replaced_by: ['Immigration Control Act, 2026'] }))
   assert.equal(r.tone, 'review')
