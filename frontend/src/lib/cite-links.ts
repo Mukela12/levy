@@ -203,7 +203,8 @@ function matchByName(name: string, sources: CiteSource[]): CiteSource | undefine
     for (const key of source.keys) {
       if (kind && !key.includes(kind)) continue
       const hit = key === n ? key.length + 2 : n.includes(key) || key.includes(n) ? Math.min(key.length, n.length) : 0
-      if (hit > (best?.score ?? 0)) best = { source, score: hit }
+      const better = hit > (best?.score ?? 0) || (hit > 0 && hit === best?.score && best.source.law === 'repealed' && source.law !== 'repealed')
+      if (better) best = { source, score: hit }
     }
   }
   if (best && best.score >= 4) return best.source
@@ -285,14 +286,18 @@ export function rehypeCiteLinks(sources: CiteSource[]) {
     const names = sources
       .flatMap((s) => s.keys.map((k) => ({ key: k, source: s })))
       .filter(({ key }) => key.length >= 6 && key.includes(' '))
-      .sort((a, b) => b.key.length - a.key.length)
+      // Longest first, and law in force before a repealed Act of the same name:
+      // the first name found at a position wins it.
+      .sort((a, b) => b.key.length - a.key.length || Number(a.source.law === 'repealed') - Number(b.source.law === 'repealed'))
 
     const trackNames = (text: string, upto: number) => {
       const hay = norm(text.slice(0, upto))
       let last: { at: number; source: CiteSource } | undefined
       for (const { key, source } of names) {
         const at = hay.lastIndexOf(key)
-        if (at >= 0 && at >= (last?.at ?? -1)) last = { at, source }
+        // A shorter name at the same spot ("companies act" inside "companies act
+        // no 10 of 2017") must not take it from the longer one.
+        if (at >= 0 && at > (last?.at ?? -1)) last = { at, source }
       }
       if (last) current = last.source
     }

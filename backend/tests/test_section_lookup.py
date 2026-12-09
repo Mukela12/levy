@@ -31,6 +31,21 @@ class SectionPage(unittest.TestCase):
         self.assertFalse(_contents_line({"metadata": {"section_title": "Short title"},
                                          "content": "Act - Section 1. Short title  1. Short title This Act may be cited as the Public Holidays Act."}))
 
+    def test_old_edition_contents_lines_are_recognised(self):
+        from app.services.section_lookup import _contents_line
+        # title with a split letter, as the parser left it
+        self.assertTrue(_contents_line({"metadata": {"section_title": "D ays in the Schedule to be public holidays"},
+                                        "content": "Public Holidays Act - Section 2. Days in the Schedule to be public holidays\n\n2. Days in the Schedule to be public holidays"}))
+        # the last entry, with the Act's cover page glued on
+        self.assertTrue(_contents_line({"metadata": {"section_title": "P ower to declare additional public holidays"},
+                                        "content": "Public Holidays Act - Section 3. Power to declare additional public holidays\n\n3. Power to declare additional public holidays\nSCHEDULE-Public holidays\nCHAPTER 272\nPUBLIC HOLIDAYS Acts No.\n14 of 1964\nAn Act to make provision for public holidays; and to provide for matters incidental"}))
+        # the section itself, whose margin note repeats the title
+        self.assertFalse(_contents_line({"metadata": {"section_title": "(1) The days mentioned in the Schedule s"},
+                                         "content": "Public Holidays Act - Section 2. (1) The days mentioned\n\n2. (1) The days mentioned in the Schedule shall be observed throughout Zambia as Days in the Schedule\npublic holidays. to be public holidays"}))
+        # a one-line section is still law
+        self.assertFalse(_contents_line({"metadata": {"section_title": "This Act may be cited as the Public Holi"},
+                                         "content": "Public Holidays Act - Section 1. This Act may be cited\n\n1. This Act may be cited as the Public Holidays Act. Short title"}))
+
     def test_a_schedule_paragraph_with_the_same_number_does_not_win(self):
         rows = [{"page_start": 7, "chunk_index": 51, "content": "Section 7. (1) The functions shall be " + "x" * 300},
                 {"page_start": 25, "chunk_index": 115, "content": "7. (1) There shall be the following licences " + "y" * 900}]

@@ -179,3 +179,14 @@ test('an Order made under an Act is not linked to the Act itself', () => {
   assert.equal(links(render('The rate is set there [Employment Code (Shop Workers) Order, 2023, Section 4].', srcs))[0].documentId, 'doc-si50')
 })
 
+test('a bare section after a dated Act binds to that Act, not to a repealed one of the same name', () => {
+  const now = { document_id: 'doc-co17', act_name: 'COMPANIES ACT', section: '48', page_start: 45, page_end: 46 }
+  const old = { document_id: 'doc-co94', act_name: 'REPUBLIC OF ZAMBIA THE COMPANIES ACT', section: '139', page_start: 104, page_end: 104, law_status: 'repealed' }
+  const blocks = [{ kind: 'citation_audit', citations: [{ text: 'Companies Act No. 10 of 2017', status: 'verified', document_id: 'doc-co17', title: 'COMPANIES ACT' }] }]
+  const srcs = buildCiteIndex({ citations: [now, old], blocks })
+  const got = links(render('Members must declare [Companies Act No. 10 of 2017, s.48]. A guarantee company has a guaranteed amount [s.139].', srcs))
+  assert.deepEqual(Array.from(got, (l) => l.documentId), ['doc-co17', 'doc-co17'])
+  // with no year in the prose, the Act in force still wins the tie
+  assert.equal(links(render('Under the Companies Act, notice is needed [s.139].', srcs))[0].documentId, 'doc-co17')
+})
+
