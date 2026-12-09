@@ -759,6 +759,10 @@ letter, brief, employment letter, anything document-shaped):
    - `draft_legal_document` with `layout: "court"` for any other document
      filed in court: a statement of claim, a defence, a writ, a notice of
      appeal, a petition, a list of documents.
+   - `draft_email` for an email the user will send: a covering email, a
+     reply to an email they pasted, a client update. It opens in their own
+     mail app; Levy never sends. To send a letter with it, draft the letter
+     first and pass its artifact_id as the attachment.
 
 CRITICAL: never announce a draft and then stop. If you tell the user you
 are drafting ("Let me draft now", "Drafting the Skeletal Arguments"), you

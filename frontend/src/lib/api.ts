@@ -653,7 +653,7 @@ export interface ToolCallEvent {
 export interface ArtifactView {
   id: string
   title: string
-  kind: 'pdf' | 'docx' | 'md' | 'txt'
+  kind: 'pdf' | 'docx' | 'md' | 'txt' | 'email'
   source: 'generated' | 'extracted' | 'merged' | 'uploaded' | 'fetched'
   page_count?: number
   size_bytes?: number

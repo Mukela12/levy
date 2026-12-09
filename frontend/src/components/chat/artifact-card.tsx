@@ -5,6 +5,8 @@ import { FileText, Download, Loader2, Layers, Scissors, Globe, Copy, Check, Chev
 import { LevyLogo } from '@/components/ui/levy-logo'
 import { authHeaders, type ArtifactView } from '@/lib/api'
 import { filenameFor, isFresh, isInAppBrowser, withDownloadParam, type CachedLink } from '@/lib/download'
+import { emailOf } from '@/lib/email-draft'
+import { EmailCard } from './email-card'
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || ''
 
@@ -36,6 +38,13 @@ function formatBytes(n?: number): string {
 }
 
 export function ArtifactCard({ artifact, onOpen }: ArtifactCardProps) {
+  // An email draft has no file: its fields are on the artifact.
+  const email = artifact.kind === 'email' ? emailOf(artifact.meta) : null
+  if (email) return <EmailCard artifact={artifact} email={email} />
+  return <DocumentCard artifact={artifact} onOpen={onOpen} />
+}
+
+function DocumentCard({ artifact, onOpen }: ArtifactCardProps) {
   const [busy, setBusy] = useState<null | 'pdf' | 'docx'>(null)
   const [copied, setCopied] = useState(false)
   const [showText, setShowText] = useState(false)
