@@ -164,3 +164,11 @@ test('a section with no retrieved passage carries its number for the page lookup
   assert.equal(b.properties['data-section'], undefined)
   assert.equal(b.properties['data-page'], '35')
 })
+
+test('the section itself is opened, not its line in the contents page', () => {
+  const contents = { document_id: 'doc-co', act_name: 'Companies Act', section: '12', page_start: 1, page_end: 1, content_preview: 'Companies Act - Section 12. Incorporation of company' }
+  const body = { document_id: 'doc-co', act_name: 'Companies Act', section: '12', page_start: 29, page_end: 31, content_preview: 'Section 12. (1) Two or more persons may apply. '.repeat(8) }
+  const srcs = buildCiteIndex({ citations: [contents, body] })
+  assert.equal(links(render('Two people may apply [Companies Act, s.12(1)].', srcs))[0].page, '29')
+})
+

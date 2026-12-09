@@ -151,7 +151,11 @@ export function buildCiteIndex(input: {
     if (passage) {
       source.passage = source.passage ?? passage
       const key = sectionKey(passage.section || '')
-      if (key && !source.sections.has(key)) source.sections.set(key, passage)
+      // An Act's contents page is indexed under each section's number too, as a
+      // line or two. The section itself is the fuller passage: open that one.
+      const held = key ? source.sections.get(key) : undefined
+      const size = (c?: ChunkUsed) => (c?.content_preview || '').length
+      if (key && (!held || (size(held) < 200 && size(passage) > size(held)))) source.sections.set(key, passage)
     }
   }
   for (const c of input.citations || []) {
