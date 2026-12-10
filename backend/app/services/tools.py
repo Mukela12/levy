@@ -3503,7 +3503,7 @@ def build_tool_registry(
                             "type": "object",
                             "properties": {
                                 "rule": {"type": "string", "enum": ['coa_notice_of_appeal', 'coa_record_of_appeal', 'sc_leave_to_appeal', 'sc_notice_of_appeal', 'sc_record_of_appeal', 'subordinate_appeal_final', 'subordinate_appeal_interlocutory', 'lands_tribunal_appeal', 'presidential_petition', 'parliamentary_petition', 'local_government_petition', 'business_premises_counter_notice', 'business_premises_application', 'limitation_contract_tort', 'limitation_personal_injury', 'limitation_specialty', 'limitation_recovery_of_land', 'limitation_judgment', 'writ_appearance']},
-                                "start_date": {"type": "string", "description": "The date the period runs from (judgment, declaration, service, notice, accrual), as the user wrote it, day first."},
+                                "start_date": {"type": "string", "description": "The date the period runs from (judgment, declaration, service, notice, accrual), as the user wrote it, day first. A record of appeal runs from the day the notice of appeal was FILED; if it is not filed yet, give the judgment date to both the notice and the record items and the record is counted from the notice's file-by date."},
                                 "days": {"type": "integer", "description": "writ_appearance only: the number of days stated on the writ."},
                             },
                             "required": ["rule", "start_date"],

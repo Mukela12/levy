@@ -501,6 +501,27 @@ def _one(item: dict, cal: Calendar, today: date) -> dict:
     return out
 
 
+# A record of appeal runs from the day the notice is FILED. On 10 Dec 2026 the
+# model passed the judgment date to both; when both come with the same start,
+# count the record from the notice's file-by date instead.
+RECORD_AFTER = {"coa_record_of_appeal": "coa_notice_of_appeal", "sc_record_of_appeal": "sc_notice_of_appeal"}
+
+
+def _chain_records(items: list[dict], cal: Calendar, today: date) -> None:
+    for item in items:
+        notice_rule = RECORD_AFTER.get(_resolve(item.get("rule")) or "")
+        start = parse_date(item.get("start_date"))
+        if not notice_rule or start is None:
+            continue
+        for other in items:
+            if _resolve(other.get("rule")) == notice_rule and parse_date(other.get("start_date")) == start:
+                notice = _one(dict(other), cal, today)
+                if notice.get("file_by"):
+                    item["start_date"] = notice["file_by"]
+                    item["_chained_from"] = notice_rule
+                break
+
+
 def calculate_deadlines(items: list[dict] | None = None, extra_holidays: list | None = None,
                         today: date | str | None = None, **single) -> dict:
     """Deadlines for up to MAX_ITEMS rules. Pass items=[{rule, start_date, days?}] or rule/start_date/days."""
@@ -517,7 +538,15 @@ def calculate_deadlines(items: list[dict] | None = None, extra_holidays: list | 
         else:
             unread.append(str(raw))
     cal = Calendar(extra)
-    results = [_one(i or {}, cal, today_d) for i in items]
+    items = [dict(i or {}) for i in items]
+    _chain_records(items, cal, today_d)
+    results = [_one(i, cal, today_d) for i in items]
+    for i, r in zip(items, results):
+        if i.get("_chained_from"):
+            r["notes"].insert(0, f"Counted from {_day(date.fromisoformat(i['start_date']))}, the file-by date of the notice of appeal, "
+                                 "because the record runs from the day the notice is filed, not from the judgment. "
+                                 "Recount from the actual filing date once the notice is filed.")
+            r["from"] = "the file-by date of the notice of appeal (not yet filed)"
     needs = [r["error"] for r in results if r.get("error")]
     if not items:
         needs.append("Which deadline, and the date it runs from.")

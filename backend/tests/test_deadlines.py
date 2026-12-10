@@ -120,5 +120,20 @@ class Tool(unittest.TestCase):
         self.assertTrue(out["result"]["ok"])
 
 
+
+class Chaining(unittest.TestCase):
+    def test_record_counts_from_notice_file_by(self):
+        r = calculate_deadlines(items=[{"rule": "coa_notice_of_appeal", "start_date": "25 Nov 2026"},
+                                       {"rule": "coa_record_of_appeal", "start_date": "25 Nov 2026"}], today="10 Dec 2026")
+        rec = r["items"][1]
+        self.assertEqual(rec["start_date"], "2026-12-24")      # notice file-by
+        self.assertEqual(rec["plain_end"], "2027-02-22")       # 24 Dec + 60
+        self.assertIn("file-by date of the notice", rec["notes"][0])
+
+    def test_record_alone_uses_given_filing_date(self):
+        rec = calculate_deadlines(items=[{"rule": "coa_record_of_appeal", "start_date": "4 Dec 2026"}], today="10 Dec 2026")["items"][0]
+        self.assertEqual(rec["start_date"], "2026-12-04")
+
+
 if __name__ == "__main__":
     unittest.main()
