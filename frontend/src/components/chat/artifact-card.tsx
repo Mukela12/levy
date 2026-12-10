@@ -67,6 +67,9 @@ function DocumentCard({ artifact, onOpen }: ArtifactCardProps) {
   // Only Levy-generated documents carry editable source, so only they can be
   // exported to Word. Uploaded / extracted / merged / fetched PDFs cannot.
   const canWord = artifact.source === 'generated'
+  // A marked-up copy of the user's own draft: the Word file holds the tracked
+  // changes, so the card names it for what it is.
+  const tracked = (artifact.meta as { tool?: string } | null | undefined)?.tool === 'redline_document'
   // When the PDF render failed, the document was still saved as text. Lead with
   // it: no PDF to download, so auto-open the text and hide the PDF button.
   const pdfFailed = (artifact.meta as { pdf_failed?: boolean } | undefined)?.pdf_failed === true
@@ -266,7 +269,7 @@ function DocumentCard({ artifact, onOpen }: ArtifactCardProps) {
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-1.5 text-[10px] font-medium tracking-[0.16em] uppercase text-emerald-400/80">
             {Icon ? <Icon className="size-3" /> : <LevyLogo size={12} />}
-            <span>{pdfFailed ? `${meta.label} · text` : `${meta.label} PDF`}</span>
+            <span>{tracked ? 'Tracked changes' : pdfFailed ? `${meta.label} · text` : `${meta.label} PDF`}</span>
           </div>
           <div className="text-[14px] font-semibold text-white/85 mt-0.5 truncate">
             {artifact.title}
@@ -285,7 +288,7 @@ function DocumentCard({ artifact, onOpen }: ArtifactCardProps) {
             className="flex items-center gap-1.5 text-[11px] text-emerald-400/85 hover:text-emerald-400 transition-colors"
           >
             <ChevronDown className={`size-3.5 transition-transform ${showText ? 'rotate-180' : ''}`} />
-            <span>{showText ? 'Hide text' : 'View text'}</span>
+            <span>{showText ? (tracked ? 'Hide changes' : 'Hide text') : (tracked ? 'View changes' : 'View text')}</span>
           </button>
         )}
         {pdfFailed ? (
