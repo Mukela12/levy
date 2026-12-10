@@ -83,6 +83,65 @@ def _cell_bottom_border(cell) -> None:
     tcPr.append(borders)
 
 
+def _restarted_numbering(doc, start: int = 1) -> int | None:
+    """A new numbering instance for the "List Number" style, counting from `start`.
+
+    Every numbered list used the style's one instance, so Word ran the
+    numbers on from list to list: a letter's second list began at 4. Each
+    <ol> now gets its own instance with a start override, so it counts from
+    its own start, including a list resumed after a block ("5." after the
+    bank details). None when the template has no numbered-list style.
+    """
+    try:
+        style = doc.styles["List Number"]
+        num_pr = style.element.pPr.numPr
+        base_id = int(num_pr.numId.val)
+        numbering = doc.part.numbering_part.element
+    except Exception:  # noqa: BLE001
+        return None
+    abstract = None
+    for num in numbering.findall(qn("w:num")):
+        if num.get(qn("w:numId")) == str(base_id):
+            a = num.find(qn("w:abstractNumId"))
+            abstract = a.get(qn("w:val")) if a is not None else None
+    if abstract is None:
+        return None
+    ids = [int(n.get(qn("w:numId"))) for n in numbering.findall(qn("w:num"))]
+    new_id = max(ids + [0]) + 1
+    num = OxmlElement("w:num")
+    num.set(qn("w:numId"), str(new_id))
+    a = OxmlElement("w:abstractNumId")
+    a.set(qn("w:val"), abstract)
+    num.append(a)
+    over = OxmlElement("w:lvlOverride")
+    over.set(qn("w:ilvl"), "0")
+    so = OxmlElement("w:startOverride")
+    so.set(qn("w:val"), str(max(1, start)))
+    over.append(so)
+    num.append(over)
+    numbering.append(num)
+    return new_id
+
+
+def _use_numbering(paragraph, num_id: int) -> None:
+    ppr = paragraph._p.get_or_add_pPr()
+    old = ppr.find(qn("w:numPr"))
+    if old is not None:
+        ppr.remove(old)
+    num_pr = OxmlElement("w:numPr")
+    ilvl = OxmlElement("w:ilvl")
+    ilvl.set(qn("w:val"), "0")
+    nid = OxmlElement("w:numId")
+    nid.set(qn("w:val"), str(num_id))
+    num_pr.append(ilvl)
+    num_pr.append(nid)
+    style = ppr.find(qn("w:pStyle"))
+    if style is None:
+        ppr.insert(0, num_pr)
+    else:
+        style.addnext(num_pr)
+
+
 def _em(style: str, prop: str) -> float:
     m = re.search(rf"{prop}\s*:\s*(-?[\d.]+)em", style or "")
     return float(m.group(1)) if m else 0.0
@@ -106,6 +165,7 @@ class _HtmlToDocx(HTMLParser):
         self.para = None
         self.inline: list[str] = []            # active inline styles: b / i / u / sup / code
         self.list_stack: list[str] = []        # ul / ol nesting
+        self.ol_nums: list[int | None] = []    # the numbering instance of each open <ol>
         self.groups: list[str] = []            # classes of the <div>s we are inside
         self.div_stack: list[bool] = []        # for each open <div>: did it open a paragraph?
         self.span_stack: list[str] = []        # classes of open <span>s
@@ -337,8 +397,16 @@ class _HtmlToDocx(HTMLParser):
             self.list_stack.append("ul")
         elif tag == "ol":
             self.list_stack.append("ol")
+            a = dict(attrs)
+            start = a.get("start") or ""
+            m = re.search(r"counter-reset:\s*list-item\s+(\d+)", a.get("style") or "")
+            first = int(start) if start.isdigit() else (int(m.group(1)) + 1 if m else 1)
+            self.ol_nums.append(_restarted_numbering(self.doc, first))
         elif tag == "li":
-            self._new_para("List Number" if (self.list_stack and self.list_stack[-1] == "ol") else "List Bullet")
+            numbered = bool(self.list_stack and self.list_stack[-1] == "ol")
+            self._new_para("List Number" if numbered else "List Bullet")
+            if numbered and self.ol_nums and self.ol_nums[-1]:
+                _use_numbering(self.para, self.ol_nums[-1])
             if self.legal and self.layout != "letter":
                 self.para.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
             self.li_open = True
@@ -420,7 +488,8 @@ class _HtmlToDocx(HTMLParser):
                 self.para.add_run("\t")          # from the clause number across to its text
                 self.after_break = True          # the space after the number is not wanted twice
         elif tag in ("ul", "ol") and self.list_stack:
-            self.list_stack.pop()
+            if self.list_stack.pop() == "ol" and self.ol_nums:
+                self.ol_nums.pop()
         elif tag == "table" and self.table is not None:
             self._build_table()
             self.table = None

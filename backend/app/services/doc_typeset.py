@@ -181,6 +181,10 @@ _BARE_CAUSE = re.compile(rf"^{_SEGMENT}(?:\s*/\s*{_SEGMENT}){{1,4}}$")
 _BLANK_ALONE = re.compile(r"^\[[^\[\]]{2,60}\]$")
 _BETWEEN = re.compile(r"^B\s?E\s?T\s?W\s?E\s?E\s?N\s?:?$", re.I)
 _MATTER = re.compile(r"^(?:AND\s+)?IN THE MATTER OF\b", re.I)
+# A criminal heading has no BETWEEN and no titles: "THE PEOPLE", "V", the
+# accused. It was the one typed heading in 22 that went unrecognised.
+_PEOPLE = re.compile(r"^THE PEOPLE\b(?:\s+(?P<v>-?(?:V|VS|VERSUS|AGAINST)\.?-?)\s+(?P<acc>.+))?$", re.I)
+_VERSUS = re.compile(r"^-?(?:V|VS|VERSUS|AGAINST)\.?-?$", re.I)
 _DESCRIPTION = re.compile(r"\s*\((?=[^)]*[a-z])")   # "(suing as administrator of ...)", not "(Z) LIMITED"
 
 
@@ -199,7 +203,7 @@ _MATTER_LABEL = re.compile(r"^((?:AND\s+)?IN THE MATTER OF)\s*:?\s*(.*)$", re.I 
 
 
 def caption_html(court: list[str], cause: str = "", parties: list[tuple] | None = None,
-                 matters: list[str] | None = None, note: str = "") -> str:
+                 matters: list[str] | None = None, note: str = "", between: bool = True) -> str:
     """The heading of an action, as Zambian courts and advocates set it.
 
     `court` is the lines naming the court ("IN THE HIGH COURT FOR ZAMBIA",
@@ -220,11 +224,13 @@ def caption_html(court: list[str], cause: str = "", parties: list[tuple] | None 
         out.append('<table class="matters">' + "".join(rows) + "</table>")
     if note:
         out.append(f'<p class="caption-note">{_esc(note)}</p>')
-    out.append('<p class="between">BETWEEN:</p>')
+    if between:
+        out.append('<p class="between">BETWEEN:</p>')
     rows = []
     for item in parties or []:
         if item[0] == "and":
-            rows.append('<tr><td class="and" colspan="2">AND</td></tr>')
+            word = item[1] if len(item) > 1 else "AND"
+            rows.append(f'<tr><td class="and" colspan="2">{_esc(word)}</td></tr>')
         else:
             rows.append(f'<tr><td class="party">{party_cell(item[1])}</td><td class="role">{_esc(item[2])}</td></tr>')
     out.append('<table class="parties">' + "".join(rows) + "</table>")
@@ -273,6 +279,48 @@ def _upgrade_caption(root) -> None:
         old.drop_tree()
 
 
+def _criminal_parties(lines: list[str], blocks: list, i: int):
+    """THE PEOPLE, V, then the accused, one a line; from the lines left in the
+    block that held THE PEOPLE and the blocks after it. Returns (parties, the
+    blocks taken after the first) or None when it does not read that way."""
+    def name_like(t: str) -> bool:
+        return 0 < len(t) <= 200 and not re.search(r"[a-z]", re.sub(r"\[[^\]]*\]|\([^)]*\)", "", t))
+
+    m = _PEOPLE.match(lines[0]) if lines else None
+    if not m:
+        return None
+    parties: list[tuple] = [("party", "THE PEOPLE", "")]
+    queue = list(lines[1:])
+    stage = "v"
+    if m.group("acc"):
+        parties.append(("and", "V"))
+        queue.insert(0, m.group("acc").strip())
+        stage = "accused"
+    taken: list = []
+    while True:
+        while queue:
+            t = queue.pop(0).strip()
+            if not t:
+                continue
+            if stage == "v":
+                if not _VERSUS.match(t):
+                    return None
+                parties.append(("and", "V"))
+                stage = "accused"
+            else:
+                if not name_like(t):
+                    return None
+                parties.append(("party", re.sub(r"^\d{1,2}\.\s*", "", t), ""))
+        if stage == "accused" and len(parties) > 2:
+            return parties, taken
+        j = i + len(taken)
+        if j >= len(blocks) or blocks[j].tag not in _HEADS + ("p", "hr"):
+            return None
+        taken.append(blocks[j])
+        if blocks[j].tag != "hr":
+            queue = [ln for ln in _lines_of(blocks[j]) if ln]
+
+
 def _read_caption(root, title_hint: str = "") -> bool:
     """Recognise a heading the model typed out and set it properly.
 
@@ -311,7 +359,7 @@ def _read_caption(root, title_hint: str = "") -> bool:
                     lead_title, lead_sub = first, sub
                     used += blocks[:j]
                     i = j
-    while i < len(blocks) and i < 40 and state != "parties":
+    while i < len(blocks) and i < 40 and state not in ("parties", "people"):
         b = blocks[i]
         if b.tag == "hr":
             used.append(b)
@@ -323,6 +371,9 @@ def _read_caption(root, title_hint: str = "") -> bool:
         for k, ln in enumerate(lines):
             if _BETWEEN.match(ln):
                 state, rest_lines = "parties", lines[k + 1:]
+                break
+            if court and state == "court" and _PEOPLE.match(ln):
+                state, rest_lines = "people", lines[k:]
                 break
             if state == "matter":
                 if _MATTER.match(ln) or not matters:
@@ -344,10 +395,18 @@ def _read_caption(root, title_hint: str = "") -> bool:
         i += 1
         if len(matters) > 8:
             return False
-    if state != "parties" or not court or not any(_COURT_NAME.search(ln) for ln in court):
+    if state not in ("parties", "people") or not court or not any(_COURT_NAME.search(ln) for ln in court):
         return False
 
     parties: list[tuple] = []
+    criminal = state == "people"
+    if criminal:
+        got = _criminal_parties(rest_lines, blocks, i)
+        if not got:
+            return False
+        parties, taken = got
+        used += taken
+        i += len(taken)
 
     def take(text: str, following_role: bool = False) -> bool:
         """One printed line (or one whole paragraph) of the parties block."""
@@ -367,10 +426,10 @@ def _read_caption(root, title_hint: str = "") -> bool:
             return True
         return False
 
-    for ln in rest_lines:
+    for ln in ([] if criminal else rest_lines):
         if not take(ln):
             return False
-    while i < len(blocks) and i < 80:
+    while not criminal and i < len(blocks) and i < 80:
         b = blocks[i]
         if b.tag == "table":
             rows = []
@@ -460,7 +519,7 @@ def _read_caption(root, title_hint: str = "") -> bool:
     first = used[0]
     parent = first.getparent()
     at = parent.index(first)
-    html = caption_html(court, cause, parties, matters, note)
+    html = caption_html(court, cause, parties, matters, note, between=not criminal)
     if title:
         html += f'<div class="doc-title">{_esc(title.upper())}</div>'
     if lead_sub and title == lead_title:

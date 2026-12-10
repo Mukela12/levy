@@ -423,3 +423,64 @@ class Word(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CriminalHeading(unittest.TestCase):
+    """THE PEOPLE v the accused: no BETWEEN, no titles. The one typed heading
+    in 22 that went unrecognised in the 17 Nov audit."""
+
+    def parties(self, html):
+        return [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<td class="(?:party|and)"[^>]*>(.*?)</td>', html)]
+
+    def test_people_v_accused_on_separate_lines(self):
+        html = set_("**IN THE SUBORDINATE COURT OF THE FIRST CLASS FOR THE LUSAKA DISTRICT**\n"
+                    "**HOLDEN AT LUSAKA**\n**(Criminal Jurisdiction)**\n\n**CASE NO. 2026/SSP/0123**\n\n"
+                    "**THE PEOPLE**\n\n**V**\n\n**JOHN BANDA**\n\n**PLEA IN MITIGATION**\n\n"
+                    "1. The accused is a first offender.\n", "court")
+        self.assertIn('class="caption"', html)
+        self.assertNotIn("BETWEEN", html)
+        self.assertEqual(self.parties(html), ["THE PEOPLE", "V", "JOHN BANDA"])
+        self.assertIn('<div class="doc-title">PLEA IN MITIGATION</div>', html)
+        self.assertIn("first offender", html)
+
+    def test_one_line_and_several_accused(self):
+        one = set_("# IN THE HIGH COURT FOR ZAMBIA\n## HOLDEN AT LUSAKA\n\nHPA/12/2026\n\n"
+                   "**THE PEOPLE v. JOHN BANDA**\n\n**SUBMISSIONS ON SENTENCE**\n\nText.\n", "court")
+        self.assertEqual(self.parties(one), ["THE PEOPLE", "V", "JOHN BANDA"])
+        two = set_("**IN THE SUBORDINATE COURT OF THE FIRST CLASS**\n**FOR THE NDOLA DISTRICT**\n\n"
+                   "**CASE NO. [CASE NUMBER]**\n\n**THE PEOPLE**\n**VERSUS**\n**JOHN BANDA**\n**MARY PHIRI**\n\n"
+                   "**NOTICE OF ALIBI**\n\nTake notice.\n", "court")
+        self.assertEqual(self.parties(two), ["THE PEOPLE", "V", "JOHN BANDA", "MARY PHIRI"])
+        self.assertIn("NOTICE OF ALIBI", two)
+
+    def test_appeal_with_titles_still_uses_between(self):
+        html = set_("**IN THE SUPREME COURT OF ZAMBIA**\n**HOLDEN AT LUSAKA**\n\nAPPEAL NO. 12/2026\n\n**BETWEEN:**\n\n"
+                    "**JOHN BANDA** ........ APPELLANT\n\n**AND**\n\n**THE PEOPLE** ........ RESPONDENT\n\n"
+                    "**HEADS OF ARGUMENT**\n\nText.\n", "court")
+        self.assertIn("BETWEEN:", html)
+        self.assertEqual(self.parties(html), ["JOHN BANDA", "AND", "THE PEOPLE"])
+
+
+class WordLists(unittest.TestCase):
+    """Each numbered list in the Word file counts from its own start."""
+
+    def numbers(self, body_md, layout="letter"):
+        import zipfile
+        data = docx_tools.render_docx_bytes(title="T", body_md=body_md, legal=layout != "memo", layout=layout)
+        xml = zipfile.ZipFile(io.BytesIO(data)).read
+        doc, numbering = xml("word/document.xml").decode(), xml("word/numbering.xml").decode()
+        ids = re.findall(r'<w:numPr><w:ilvl w:val="0"/><w:numId w:val="(\d+)"/></w:numPr>', doc)
+        starts = {}
+        for nid in dict.fromkeys(ids):
+            m = re.search(rf'<w:num w:numId="{nid}">.*?<w:startOverride w:val="(\d+)"/>', numbering, re.S)
+            starts[nid] = int(m.group(1)) if m else None
+        return ids, starts
+
+    def test_lists_restart_and_resume(self):
+        ids, starts = self.numbers("Dear Sir,\n\n1. One.\n2. Two.\n3. Three.\n\nBank details:\n\n"
+                                   "| Bank | Zanaco |\n|---|---|\n| Account | 123 |\n\n4. Four.\n5. Five.\n\n"
+                                   "Next:\n\n1. A new list.\n2. Two.\n\nYours faithfully,\n")
+        groups = list(dict.fromkeys(ids))
+        self.assertEqual(len(groups), 3)
+        self.assertEqual([starts[g] for g in groups], [1, 4, 1])
+        self.assertEqual([ids.count(g) for g in groups], [3, 2, 2])
