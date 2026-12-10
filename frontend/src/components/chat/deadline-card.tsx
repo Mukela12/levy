@@ -20,6 +20,11 @@ function day(iso?: string): string {
     : d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
 }
 
+function short(iso: string): string {
+  const d = new Date(`${iso}T00:00:00`)
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })
+}
+
 function left(it: DeadlineItem): { text: string; cls: string } | null {
   const n = it.days_left
   switch (it.status) {
@@ -53,7 +58,7 @@ export function DeadlineCard({ breakdown }: { breakdown: DeadlineBreakdown }) {
           <span className="pay-kicker">Deadline</span>
           <span className="pay-who">{who}</span>
         </span>
-        {next?.file_by && <span className="pay-chip">File by {day(next.file_by)}</span>}
+        {next?.file_by && <span className="pay-chip">File by {short(next.file_by)}</span>}
         <span className="pay-chevron">{expanded ? <ChevronUp size={15} /> : <ChevronDown size={15} />}</span>
       </button>
 
