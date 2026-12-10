@@ -64,6 +64,7 @@ const TOOL_LABELS: Record<string, { label: string; verb: string; Icon: typeof Se
   pdf_generate: { label: 'Document', verb: 'Generating the document', Icon: FileText },
   draft_legal_document: { label: 'Draft', verb: 'Drafting the document', Icon: PenLine },
   draft_email: { label: 'Email', verb: 'Writing the email', Icon: PenLine },
+  redline_document: { label: 'Tracked changes', verb: 'Marking up the draft', Icon: PenLine },
   draft_summons: { label: 'Draft', verb: 'Drafting the summons', Icon: PenLine },
   draft_affidavit: { label: 'Draft', verb: 'Drafting the affidavit', Icon: PenLine },
   draft_skeletal: { label: 'Draft', verb: 'Drafting the skeleton arguments', Icon: PenLine },

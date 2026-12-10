@@ -160,7 +160,7 @@ export function ChatInput({
             <input
               ref={fileInputRef}
               type="file"
-              accept=".pdf,image/jpeg,image/png,image/webp"
+              accept=".pdf,.docx,image/jpeg,image/png,image/webp"
               className="hidden"
               onChange={handleFileSelected}
             />

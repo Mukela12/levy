@@ -1622,6 +1622,9 @@ def _upload_object(db, bucket: str, key: str, content: bytes, content_type: str)
             raise
 
 
+_DOCX_TYPE = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+
+
 @router.post("/documents/upload")
 async def upload_document(
     file: UploadFile = File(...),
@@ -1649,8 +1652,9 @@ async def upload_document(
 
     name = (file.filename or "").lower()
     is_image = name.endswith(IMAGE_EXTS)
-    if not name.endswith(".pdf") and not is_image:
-        raise HTTPException(status_code=400, detail="Only PDFs and photos (JPEG, PNG or WEBP) are supported")
+    is_word = name.endswith(".docx")
+    if not name.endswith(".pdf") and not is_image and not is_word:
+        raise HTTPException(status_code=400, detail="Only PDFs, Word files (.docx) and photos (JPEG, PNG or WEBP) are supported")
     if folder_id:
         _assert_owns("document_folders", folder_id, uid)
 
@@ -1664,8 +1668,19 @@ async def upload_document(
                 content = image_to_pdf(content, name)
             except ValueError:
                 raise HTTPException(status_code=400, detail="Could not read that image. Send a JPEG or PNG photo, or a PDF.")
+        # A Word draft is kept as it came, so Review can hand it back with
+        # tracked changes; the viewer and the page count use a PDF of its text.
+        word_bytes = word_text = None
+        if is_word:
+            from ..services import redline
+            try:
+                word_bytes = content
+                word_text = redline.docx_text(content)
+                content = await asyncio.to_thread(redline.docx_preview_pdf, file.filename or "Document", word_text)
+            except Exception:
+                raise HTTPException(status_code=400, detail="Could not read that Word file. Save it as .docx and try again, or send a PDF.")
         size_bytes = len(content)
-        pdf_hash = hashlib.sha256(content).hexdigest()
+        pdf_hash = hashlib.sha256(word_bytes or content).hexdigest()
 
         # Dedup by hash among the documents this user may attach: their own
         # uploads first, then the library. Another user's private copy of the
@@ -1706,7 +1721,7 @@ async def upload_document(
         # ── Inline tier ────────────────────────────────────────────────────
         if 0 < page_count <= INLINE_TIER_MAX_PAGES:
             try:
-                text = extract_pdf_text(content)[0]
+                text = word_text if word_text is not None else extract_pdf_text(content)[0]
             except Exception:
                 text = ""
 
@@ -1746,6 +1761,8 @@ async def upload_document(
                 db.table("legal_documents").update(
                     {"pdf_storage_path": f"legal-docs/{key_pdf}"}
                 ).eq("id", doc_id).execute()
+                if word_bytes:
+                    _upload_object(db, "legal-docs", f"{doc_id}.docx", word_bytes, _DOCX_TYPE)
             except Exception:
                 pass
 
@@ -1799,7 +1816,9 @@ async def upload_document(
             # attached. The chunks are no substitute: the Act parser keeps only
             # what it takes for sections (9,300 of 15,400 characters on 23 Oct).
             try:
-                full_text = extract_pdf_text(content)[0]
+                if word_bytes:
+                    _upload_object(db, "legal-docs", f"{doc_id}.docx", word_bytes, _DOCX_TYPE)
+                full_text = word_text if word_text is not None else extract_pdf_text(content)[0]
                 if full_text:
                     _upload_object(db, "legal-docs", f"{doc_id}.txt",
                                    full_text.encode("utf-8"), "text/plain; charset=utf-8")

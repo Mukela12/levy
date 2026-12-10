@@ -1354,6 +1354,14 @@ def build_tool_registry(
     async def _fill_document(artifact_id: str, values: dict):
         return await pdf_tools.fill_document(artifact_id, values, owner_id=owner_id, session_id=session_id)
 
+    async def _redline_document(edits: list, document_id: str | None = None, artifact_id: str | None = None,
+                                text: str | None = None, title: str | None = None):
+        """The user's draft back as a Word file with Levy's changes tracked."""
+        from . import redline
+        return await asyncio.to_thread(lambda: redline.make_redline(
+            edits=edits, document_id=document_id, artifact_id=artifact_id, text=text, title=title,
+            owner_id=owner_id, session_id=session_id))
+
     async def _save_letterhead(document_id: str, organisation: str, details: list[str] | None = None):
         """Keep a logo the user attached as their letterhead for every later document."""
         if not owner_id:
@@ -3546,6 +3554,48 @@ def build_tool_registry(
             },
             handler=_fill_document,
         ),
+        "redline_document": ToolDefinition(
+            name="redline_document",
+            description=(
+                "Mark up the user's OWN draft with your suggested changes as tracked changes in Word, "
+                "each with a comment giving the reason and the authority. Use it in a review when the "
+                "user wants changes made, asks for a redline or tracked changes, or attached a Word "
+                "file to improve; it replaces a clean redraft, which a lawyer cannot accept in part. "
+                "Every edit QUOTES the draft word for word (a few words to a sentence, enough to match "
+                "one place, inside one paragraph): `find` + `replace` to change text (replace \"\" to "
+                "delete), `find` + `note` alone to comment without changing, `after` + `insert` to add "
+                "a new paragraph after the one holding the quote. Put the reason in `note`: the "
+                "section, rule or case, briefly. Keep each change small so it can be accepted on its "
+                "own; never rewrite a whole clause to change a word. The result says which edits could "
+                "not be placed; quote those again exactly. The user downloads the Word file from the "
+                "card; the PDF shows the changes struck through and underlined."
+            ),
+            input_schema={
+                "type": "object",
+                "properties": {
+                    "document_id": {"type": "string", "description": "The attached draft's document_id (a Word file keeps its own layout; a PDF's text is put in a plain Word file)."},
+                    "artifact_id": {"type": "string", "description": "Instead: a draft Levy made earlier in this conversation."},
+                    "text": {"type": "string", "description": "Instead: the draft as the user pasted it, word for word."},
+                    "title": {"type": "string", "description": "Name for the marked-up copy, e.g. \"Employment contract: Levy's changes\"."},
+                    "edits": {
+                        "type": "array",
+                        "description": "The changes, in the order they appear in the draft.",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "find": {"type": "string", "description": "Text quoted exactly from the draft, to change or comment on."},
+                                "replace": {"type": "string", "description": "What `find` becomes; \"\" deletes it. Leave out for a comment only."},
+                                "after": {"type": "string", "description": "For a new paragraph: text quoted from the paragraph it goes after."},
+                                "insert": {"type": "string", "description": "The new paragraph's text (a line each for several)."},
+                                "note": {"type": "string", "description": "The reason, with the authority: e.g. \"Employment Code Act 2019, s.54: notice cannot be shorter than ...\"."},
+                            },
+                        },
+                    },
+                },
+                "required": ["edits"],
+            },
+            handler=_redline_document,
+        ),
         "save_letterhead": ToolDefinition(
             name="save_letterhead",
             description=(
@@ -4694,7 +4744,7 @@ def build_tool_registry(
 DOCUMENT_TOOLS: frozenset[str] = frozenset({
     "draft_legal_document", "draft_affidavit", "draft_skeletal", "draft_summons", "draft_order",
     "draft_application_bundle", "recommend_application", "suggest_templates", "get_drafting_precedent",
-    "fill_document", "fill_form", "save_letterhead", "draft_email",
+    "fill_document", "fill_form", "save_letterhead", "draft_email", "redline_document",
     "pdf_generate", "pdf_merge", "pdf_split", "pdf_extract_pages", "export_thread_brief",
 })
 OPEN_DOCUMENT_TOOLS = "open_document_tools"

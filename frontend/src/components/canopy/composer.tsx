@@ -199,7 +199,7 @@ export function CanopyComposer({
       />
       <div className="cp-composer-bottom">
         <div className="cp-composer-tools">
-          <input ref={fileInputRef} type="file" accept=".pdf" className="hidden" onChange={handleFileSelected} />
+          <input ref={fileInputRef} type="file" accept=".pdf,.docx" className="hidden" onChange={handleFileSelected} />
           {showAttach && (
             <div ref={attachWrapRef} className="cp-attach" onKeyDown={(event) => {
               if (!attachMenuOpen) return
@@ -248,7 +248,7 @@ export function CanopyComposer({
                     <button type="button" role="menuitem" onClick={() => fileInputRef.current?.click()}>
                       <Upload size={15} />
                       <span>Upload file</span>
-                      <small>PDF</small>
+                      <small>PDF or Word</small>
                     </button>
                   )}
                   {onAttachClick && (
