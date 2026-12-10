@@ -151,7 +151,29 @@ def locate(quote: str, chunks: list[dict]) -> dict | None:
     for a, b in zip(chunks, chunks[1:]):
         if q in _fold((a.get("content") or "") + " " + (b.get("content") or "")):
             return a
+    # A scanned page: OCR junk between the words the model copied cleanly.
+    # Every word of the quote, in order, inside a window little longer than it.
+    words = q.split()
+    if len(words) >= 8:
+        for c in chunks:
+            if _in_order(words, _fold(c.get("content") or "").split()):
+                return c
     return None
+
+
+def _in_order(words: list[str], text: list[str]) -> bool:
+    limit = int(len(words) * 1.6) + 6
+    for start, t in enumerate(text):
+        if t != words[0]:
+            continue
+        k, i = 1, start + 1
+        while k < len(words) and i < len(text) and i - start < limit:
+            if text[i] == words[k]:
+                k += 1
+            i += 1
+        if k == len(words):
+            return True
+    return False
 
 
 # ─── one document ────────────────────────────────────────────────────────────

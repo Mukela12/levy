@@ -145,19 +145,21 @@ function Setup({ onStarted, onOpen, initialError }: { onStarted: (t: CompareTabl
 
   function toggle(d: CompareDoc) {
     setError(null)
-    if (pickedIds.has(d.id)) setPicked(picked.filter((p) => p.id !== d.id))
-    else if (picked.length < MAX_DOCS) setPicked([...picked, d])
+    setPicked((cur) => cur.some((p) => p.id === d.id) ? cur.filter((p) => p.id !== d.id)
+      : cur.length < MAX_DOCS ? [...cur, d] : cur)
   }
 
   function setQuestion(i: number, v: string) {
-    setQuestions(questions.map((x, k) => (k === i ? v : x)))
+    setQuestions((cur) => cur.map((x, k) => (k === i ? v : x)))
   }
 
   function addStarter(s: string) {
-    if (questions.includes(s)) return
-    const empty = questions.findIndex((x) => !x.trim())
-    if (empty >= 0) setQuestion(empty, s)
-    else if (questions.length < MAX_QUESTIONS) setQuestions([...questions, s])
+    setQuestions((cur) => {
+      if (cur.includes(s)) return cur
+      const empty = cur.findIndex((x) => !x.trim())
+      if (empty >= 0) return cur.map((x, k) => (k === empty ? s : x))
+      return cur.length < MAX_QUESTIONS ? [...cur, s] : cur
+    })
   }
 
   async function run(e: React.FormEvent) {

@@ -48,6 +48,15 @@ class Quotes(unittest.TestCase):
         self.assertIsNone(c.locate("the dismissal was fair and lawful in every respect", self.chunks))
         self.assertIsNone(c.locate("section 52", self.chunks))
 
+    def test_scan_noise_between_words(self):
+        scan = [chunk(0, "IN THE HIGH COURT OF ZAMBIA le ,-- - tkic 2023/HP/1189 AT THE PRINCIPAL REGISTRY LI HOLDEN AT LUSAKA hil 2124 (Civil Jurisdiction)", 1)]
+        hit = c.locate("IN THE HIGH COURT OF ZAMBIA AT THE PRINCIPAL REGISTRY HOLDEN AT LUSAKA (Civil Jurisdiction)", scan)
+        self.assertEqual(hit["page_start"], 1)
+        # The same words scattered over a long passage are not a quote.
+        spread = [chunk(0, " filler words here " * 3 + " ".join(f"{w} and much more text between them" for w in
+                   "the court held that the dismissal was unfair".split()), 4)]
+        self.assertIsNone(c.locate("the court held that the dismissal was unfair", spread))
+
     def test_quote_across_two_chunks(self):
         hit = c.locate("HOLDEN AT LUSAKA We find that the dismissal was unfair", self.chunks)
         self.assertEqual(hit["page_start"], 1)
