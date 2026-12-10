@@ -300,7 +300,7 @@ export default function NewChatPage() {
     'Please review the following draft and give me a candid critique — ' +
     'strengths, gaps and missing provisions, any enforceability or legal ' +
     'issues (with citations to Zambian law), and language/style fixes. ' +
-    'Then offer to produce a clean revised version.\n\n--- MY DRAFT ---\n'
+    'Then offer to mark up my draft with your changes as tracked changes in Word.\n\n--- MY DRAFT ---\n'
 
   async function handleSend(rawQuestion: string) {
     // Attach the review primer at send time, so the user only ever typed (or

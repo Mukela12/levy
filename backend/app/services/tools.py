@@ -3566,7 +3566,8 @@ def build_tool_registry(
                 "delete), `find` + `note` alone to comment without changing, `after` + `insert` to add "
                 "a new paragraph after the one holding the quote. Put the reason in `note`: the "
                 "section, rule or case, briefly. Keep each change small so it can be accepted on its "
-                "own; never rewrite a whole clause to change a word. The result says which edits could "
+                "own: quote the words that change, not the whole clause (Levy also leaves out words "
+                "the old and new text share at either end). The result says which edits could "
                 "not be placed; quote those again exactly. The user downloads the Word file from the "
                 "card; the PDF shows the changes struck through and underlined."
             ),

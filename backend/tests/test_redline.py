@@ -37,8 +37,8 @@ class Edits(unittest.TestCase):
         root = _xml(out)
         deleted = "".join(t.text for t in root.iter(W + "delText"))
         inserted = "".join(t.text for i in root.iter(W + "ins") for t in i.iter(W + "t"))
-        self.assertEqual(deleted, "forty-eight (48) hours")
-        self.assertEqual(inserted, "forty-five (45) hours")
+        self.assertEqual(deleted, "forty-eight (48)")       # " hours" is the same, so not marked
+        self.assertEqual(inserted, "forty-five (45)")
         for el in list(root.iter(W + "ins")) + list(root.iter(W + "del")):
             self.assertEqual(el.get(W + "author"), "Levy")
         # The rest of the paragraph is untouched.
@@ -104,8 +104,7 @@ class Edits(unittest.TestCase):
         out, res = redline.apply_edits(src, [{"find": "says that", "replace": "says the other", "note": "Why"}])
         self.assertTrue(res[0]["applied"])
         view = redline.redline_html(out)
-        self.assertIn("<del>says that</del>", view)
-        self.assertIn("<ins>says the other</ins>", view)
+        self.assertIn("says <del>that</del><ins>the other</ins>", view)
         self.assertIn("<li>Why</li>", view)
         md = redline.changes_markdown([{"find": "says that", "replace": "says the other", "note": "Why"}], res)
         self.assertEqual(md, "1. Replace “says that” with “says the other”. Why")
@@ -131,3 +130,33 @@ class Reading(unittest.TestCase):
         b = io.BytesIO()
         d.save(b)
         self.assertEqual(redline.docx_text(b.getvalue()), "Name:\tMary Banda")
+
+
+class Narrow(unittest.TestCase):
+    def test_only_changed_words_are_marked(self):
+        d = docx.Document()
+        d.add_paragraph("7. This Contract is governed by the laws of England and Wales.")
+        b = io.BytesIO(); d.save(b)
+        out, res = redline.apply_edits(b.getvalue(), [{
+            "find": "This Contract is governed by the laws of England and Wales.",
+            "replace": "This Contract is governed by the laws of the Republic of Zambia."}])
+        self.assertTrue(res[0]["applied"])
+        root = _xml(out)
+        self.assertEqual("".join(t.text for t in root.iter(W + "delText")), "England and Wales")
+        self.assertEqual("".join(t.text for i in root.iter(W + "ins") for t in i.iter(W + "t")), "the Republic of Zambia")
+        self.assertEqual(redline.docx_text(out), "7. This Contract is governed by the laws of the Republic of Zambia.")
+
+    def test_pure_insertion_inside_a_sentence(self):
+        d = docx.Document()
+        d.add_paragraph("Either party may end this contract.")
+        b = io.BytesIO(); d.save(b)
+        out, res = redline.apply_edits(b.getvalue(), [{
+            "find": "Either party may end this contract.",
+            "replace": "Either party may end this contract on one month's notice.", "note": "s.53"}])
+        self.assertTrue(res[0]["applied"], res)
+        root = _xml(out)
+        self.assertEqual(list(root.iter(W + "del")), [])
+        self.assertEqual(redline.docx_text(out), "Either party may end this contract on one month's notice.")
+
+    def test_narrow_keeps_whole_words(self):
+        self.assertEqual(redline._narrow("twelve (12) months", 0, 18, "three (3) months"), (0, 11, "three (3)"))

@@ -29,6 +29,7 @@ PDF or pasted text is first written into a plain Word file.
 from __future__ import annotations
 
 import copy
+import re
 import html
 import io
 import zipfile
@@ -483,6 +484,49 @@ _REASONS = {
 }
 
 
+_TOKEN = re.compile(r"\s+|[\w'\u2019\-]+|[^\w\s]")
+
+
+def _cut_ok(t: list[str], k: int) -> bool:
+    """Is position k (between tokens) a place a change may start or end?
+    At either end, next to a space, or before trailing / after leading
+    punctuation, never inside "(12)" or between a word and its bracket."""
+    if k <= 0 or k >= len(t):
+        return True
+    if t[k - 1].isspace() or t[k].isspace():
+        return True
+    punct = lambda x: not x.isspace() and not re.match(r"[\w'\u2019\-]", x)  # noqa: E731
+    return all(punct(x) for x in t[k:]) or all(punct(x) for x in t[:k])
+
+
+def _narrow(text: str, start: int, end: int, new: str) -> tuple[int, int, str]:
+    """Mark only the words that change.
+
+    The first live review replaced whole sentences to change three words
+    ("...the laws of England and Wales." to "...the laws of the Republic of
+    Zambia."), and Word showed the whole sentence struck out and typed again.
+    Whole words the old and new text share at either end are left alone.
+    """
+    old_t = _TOKEN.findall(text[start:end])
+    new_t = _TOKEN.findall(new or "")
+    a = 0
+    while a < len(old_t) and a < len(new_t) and old_t[a] == new_t[a]:
+        a += 1
+    while a and not (_cut_ok(old_t, a) and _cut_ok(new_t, a)):
+        a -= 1
+    b = 0
+    while (b < len(old_t) - a and b < len(new_t) - a
+           and old_t[len(old_t) - 1 - b] == new_t[len(new_t) - 1 - b]):
+        b += 1
+    while b and not (_cut_ok(old_t, len(old_t) - b) and _cut_ok(new_t, len(new_t) - b)):
+        b -= 1
+    if a == 0 and b == 0:
+        return start, end, new
+    lead = sum(len(t) for t in old_t[:a])
+    trail = sum(len(t) for t in old_t[len(old_t) - b:]) if b else 0
+    return start + lead, end - trail, "".join(new_t[a:len(new_t) - b])
+
+
 def apply_edits(docx: bytes, edits: list[dict]) -> tuple[bytes, list[dict]]:
     """Apply `edits` as tracked changes. Returns (new .docx, one result per edit)."""
     doc = _Doc(docx)
@@ -506,6 +550,8 @@ def apply_edits(docx: bytes, edits: list[dict]) -> tuple[bytes, list[dict]]:
             results.append(res)
             continue
         para, start, end = hit
+        if kind == "replace":
+            start, end, e["replace"] = _narrow(para.text, start, end, e.get("replace", ""))
         if kind == "insert":
             _insert_after(doc, para, e["insert"], note)
             err = None
