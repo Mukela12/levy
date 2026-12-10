@@ -1777,7 +1777,8 @@ async def upload_document(
                 # and the model only admitted later that nothing had come
                 # through; the client can now say so at upload.
                 "text_chars": len(text),
-                "needs_ocr": looks_scanned(text, page_count),
+                # A Word file's text comes from the file itself, however short.
+                "needs_ocr": word_text is None and looks_scanned(text, page_count),
             }
 
         # ── RAG tier (>5 pages) ────────────────────────────────────────────
