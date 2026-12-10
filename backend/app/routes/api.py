@@ -1927,6 +1927,97 @@ def _authority_result(text: str) -> dict:
     return authority_check.check(text)
 
 
+class CompareRequest(BaseModel):
+    document_ids: list[str]
+    questions: list[str]
+    title: str | None = None
+
+
+@router.get("/compare/find")
+def compare_find(q: str, kind: str | None = None, uid: str = Depends(require_user)):
+    """Library judgments and Acts to pick for a comparison."""
+    from ..db.supabase import get_db
+    from ..services import compare
+    if kind and kind not in ("judgment", "act", "statutory_instrument"):
+        kind = None
+    return {"documents": compare.find(get_db(), q, kind)}
+
+
+@router.post("/compare")
+def compare_start(request: CompareRequest, uid: str = Depends(require_user)):
+    """Start a table: the same questions asked of 2 to 20 library documents."""
+    from datetime import datetime, timedelta, timezone
+
+    from ..config import get_settings
+    from ..db.supabase import get_db
+    from ..services import compare
+
+    settings = get_settings()
+    if not settings.anthropic_api_key:
+        raise HTTPException(status_code=503, detail="Comparisons are not available just now.")
+    db = get_db()
+    since = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
+    made = (db.table("artifacts").select("id", count="exact").eq("owner_id", uid)
+            .eq("meta->>tool", compare.TOOL).gte("created_at", since).limit(1).execute())
+    if (made.count or 0) >= settings.compare_daily_limit:
+        raise HTTPException(status_code=429, detail=f"You have run {settings.compare_daily_limit} comparisons today. Try again tomorrow.")
+    try:
+        row = compare.start(db, owner_id=uid, document_ids=request.document_ids,
+                            questions=request.questions, title=request.title)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e)[:1].upper() + str(e)[1:] + ".")
+    return compare.view(row)
+
+
+def _own_table(artifact_id: str, uid: str) -> dict:
+    from ..db.supabase import get_db
+    from ..services import compare
+    if not _DOC_ID.match(artifact_id or ""):
+        raise HTTPException(status_code=404, detail="comparison not found")
+    rows = (get_db().table("artifacts").select("id,title,meta,owner_id,created_at")
+            .eq("id", artifact_id).limit(1).execute().data)
+    if not rows or rows[0].get("owner_id") != uid or (rows[0].get("meta") or {}).get("tool") != compare.TOOL:
+        raise HTTPException(status_code=404, detail="comparison not found")
+    return rows[0]
+
+
+@router.get("/compare")
+def compare_list(uid: str = Depends(require_user)):
+    """The user's comparisons, newest first, without their cells."""
+    from ..db.supabase import get_db
+    from ..services import compare
+    rows = (get_db().table("artifacts").select("id,title,meta,created_at").eq("owner_id", uid)
+            .eq("meta->>tool", compare.TOOL).order("created_at", desc=True).limit(30).execute().data) or []
+    out = []
+    for r in rows:
+        v = compare.view(r)
+        out.append({"id": v["id"], "title": v["title"], "created_at": v["created_at"], "status": v["status"],
+                    "documents": len(v["docs"]), "questions": len(v["questions"])})
+    return {"comparisons": out}
+
+
+@router.get("/compare/{artifact_id}")
+def compare_get(artifact_id: str, uid: str = Depends(require_user)):
+    from ..services import compare
+    return compare.view(_own_table(artifact_id, uid))
+
+
+@router.get("/compare/{artifact_id}/export")
+def compare_export(artifact_id: str, format: str = "xlsx", uid: str = Depends(require_user)):
+    from fastapi.responses import Response
+
+    from ..services import compare
+    table = compare.view(_own_table(artifact_id, uid))
+    name = re.sub(r"[^\w\- ]+", "", table.get("title") or "Comparison").strip()[:80] or "Comparison"
+    if format == "docx":
+        data, ct, ext = compare.to_docx(table), _DOCX_TYPE, "docx"
+    elif format == "xlsx":
+        data, ct, ext = compare.to_xlsx(table), "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "xlsx"
+    else:
+        raise HTTPException(status_code=400, detail="format must be xlsx or docx")
+    return Response(content=data, media_type=ct, headers={"Content-Disposition": f'attachment; filename="{name}.{ext}"'})
+
+
 @router.post("/authorities/check")
 def check_authorities_text(request: AuthorityCheckText, uid: str = Depends(require_user)):
     """Check the Acts and cases cited in pasted text. Nothing is stored."""

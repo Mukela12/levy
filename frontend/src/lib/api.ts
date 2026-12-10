@@ -590,6 +590,107 @@ export async function checkAuthoritiesFile(file: File): Promise<AuthorityCheck> 
   return authorityResponse(res)
 }
 
+// ─── Compare many: the same questions asked of 2 to 20 library documents ───
+
+export interface CompareDoc {
+  id: string
+  title: string
+  short_name?: string | null
+  document_type: string
+  year?: number | null
+  pdf_page_count?: number | null
+  match?: 'title' | 'text'
+}
+
+export interface CompareCell {
+  found: boolean
+  answer: string
+  quote: string
+  verified?: boolean
+  page?: number | null
+  pages?: string
+  note?: string
+}
+
+export interface CompareRow {
+  id: string
+  title: string
+  type?: string
+  year?: number | null
+  pages?: number | null
+  status: 'waiting' | 'reading' | 'done' | 'no_text' | 'error'
+  coverage?: 'whole' | 'parts'
+  pages_read?: number
+  cells: CompareCell[]
+}
+
+export interface CompareTable {
+  id: string
+  title: string
+  created_at?: string
+  status: 'running' | 'done' | 'stopped'
+  questions: string[]
+  docs: CompareRow[]
+}
+
+export interface CompareSummary {
+  id: string
+  title: string
+  created_at: string
+  status: CompareTable['status']
+  documents: number
+  questions: number
+}
+
+export class CompareError extends Error {
+  constructor(public status: number, message: string) { super(message) }
+}
+
+async function compareJson<T>(res: Response): Promise<T> {
+  if (res.ok) return res.json()
+  let detail = ''
+  try { detail = String((await res.json())?.detail || '') } catch { /* not JSON */ }
+  throw new CompareError(
+    res.status,
+    res.status === 401 ? 'Sign in to compare documents.'
+      : (res.status === 400 || res.status === 429 || res.status === 503) && detail ? detail
+        : 'Levy could not reach the library. Check your connection and try again.',
+  )
+}
+
+export async function findCompareDocuments(q: string, kind?: string): Promise<CompareDoc[]> {
+  const params = new URLSearchParams({ q, ...(kind ? { kind } : {}) })
+  const res = await fetch(`${API_URL}/api/compare/find?${params}`, { headers: await authHeaders() })
+  return (await compareJson<{ documents: CompareDoc[] }>(res)).documents
+}
+
+export async function startComparison(documentIds: string[], questions: string[], title?: string): Promise<CompareTable> {
+  const res = await fetch(`${API_URL}/api/compare`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...(await authHeaders()) },
+    body: JSON.stringify({ document_ids: documentIds, questions, title }),
+  })
+  return compareJson<CompareTable>(res)
+}
+
+export async function getComparison(id: string): Promise<CompareTable> {
+  const res = await fetch(`${API_URL}/api/compare/${id}`, { headers: await authHeaders() })
+  return compareJson<CompareTable>(res)
+}
+
+export async function listComparisons(): Promise<CompareSummary[]> {
+  const res = await fetch(`${API_URL}/api/compare`, { headers: await authHeaders() })
+  return (await compareJson<{ comparisons: CompareSummary[] }>(res)).comparisons
+}
+
+/** The table as an Excel or Word file, ready to save. */
+export async function exportComparison(id: string, title: string, format: 'xlsx' | 'docx'): Promise<{ blob: Blob; filename: string }> {
+  const res = await fetch(`${API_URL}/api/compare/${id}/export?format=${format}`, { headers: await authHeaders() })
+  if (!res.ok) throw new CompareError(res.status, 'The file could not be made. Try again.')
+  const name = title.replace(/[^\w\- ]+/g, '').trim().slice(0, 80) || 'Comparison'
+  return { blob: await res.blob(), filename: `${name}.${format}` }
+}
+
 export async function getDocuments(token?: string): Promise<DocumentsResponse> {
   const headers: Record<string, string> = {}
   if (token) headers['Authorization'] = `Bearer ${token}`

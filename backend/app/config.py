@@ -86,6 +86,8 @@ class Settings(BaseSettings):
     # the section it cites and the reader sees "Check this source" where the
     # section does not say it. Off switch: SUPPORT_CHECK_ENABLED=false.
     support_check_enabled: bool = True
+    # Compare-many tables a signed-in user may start in a day (about $0.50 at most each).
+    compare_daily_limit: int = 10
     # How long the big fixed prefix (tool definitions and system prompt) stays
     # cached between questions: "1h" or "5m". See agent._cache_marker.
     prompt_cache_ttl: str = "1h"

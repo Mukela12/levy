@@ -40,6 +40,7 @@ const WORKSPACE = [
   { href: '/templates', label: 'Templates', icon: 'document', tour: 'nav-templates', match: /^\/templates/ },
   { href: '/matters', label: 'Matters', icon: 'work', tour: 'nav-matters', match: /^\/matters/ },
   { href: '/authorities', label: 'Check authorities', icon: 'checklist', match: /^\/authorities/ },
+  { href: '/compare', label: 'Compare documents', icon: 'quilt', match: /^\/compare/ },
   { href: '/study', label: 'Study', icon: 'school', tour: 'nav-study', match: /^\/study/ },
 ] as const
 
@@ -52,6 +53,7 @@ const SECTION_TITLES: Array<[RegExp, string]> = [
   [/^\/matters\/.+/, 'Matter'],
   [/^\/matters/, 'Matters'],
   [/^\/authorities/, 'Check authorities'],
+  [/^\/compare/, 'Compare documents'],
   [/^\/study/, 'Study'],
   [/^\/search/, 'Source search'],
   [/^\/profile/, 'Your account'],
