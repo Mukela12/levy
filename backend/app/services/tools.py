@@ -2736,6 +2736,25 @@ def build_tool_registry(
             "entitlement_breakdown": breakdown,
         }
 
+    async def _calculate_deadline(items=None, extra_holidays=None, **single):
+        """Deterministic deadlines and limitation periods (services/deadlines.py).
+
+        Rides the `entitlement_breakdown` envelope with kind "deadline", so the
+        stream, persistence and card plumbing carry it unchanged.
+        """
+        from .deadlines import calculate_deadlines
+        try:
+            breakdown = calculate_deadlines(items=items, extra_holidays=extra_holidays,
+                                            **{k: single.get(k) for k in ("rule", "start_date", "days")})
+        except Exception as e:  # noqa: BLE001
+            return {"result": {"error": f"could not compute the deadline: {e}"}}
+        return {
+            "result": {"breakdown": breakdown, "ok": not breakdown["needs_input"]},
+            "db_sources": [],
+            "web_sources": [],
+            "entitlement_breakdown": breakdown,
+        }
+
     async def _get_drafting_precedent(kind: str):
         """Levy's vetted Zambian precedent for an everyday agreement (app/data/precedents.json)."""
         path = os.path.join(os.path.dirname(__file__), "..", "data", "precedents.json")
@@ -3453,6 +3472,52 @@ def build_tool_registry(
                 "required": ["monthly_basic_pay"],
             },
             handler=_calculate_payroll,
+        ),
+        "calculate_deadline": ToolDefinition(
+            name="calculate_deadline",
+            description=(
+                "Compute a Zambian procedural deadline or limitation period from a date, with the rule "
+                "each rests on: appeals (Court of Appeal notice and record, leave and notice to the Supreme "
+                "Court, appeals from a Subordinate Court or the Lands Tribunal), election petitions, "
+                "appearance to a writ, business-premises tenancy notices and applications, and limitation "
+                "periods (contract or tort, personal injury, deed, land, judgment). It counts under s.35 of "
+                "the Interpretation and General Provisions Act and the court's own weekend rule, with the "
+                "statutory public holidays, and gives two dates: `file_by` (safe on any reading) and "
+                "`last_day` (the last day in law).\n\n"
+                "Use this for EVERY question about when something must be filed, served or brought, or "
+                "whether it is too late. Never count days yourself. Pass dates exactly as the user wrote "
+                "them; ask for the date the period runs from if missing. Several deadlines can go in one "
+                "call via `items`, e.g. the notice of appeal and the record of appeal. If no rule here "
+                "fits (an employment complaint, judicial review, a tribunal not listed), say the "
+                "calculator does not cover it and do not compute it yourself. After it runs, lead with the "
+                "file-by date, then the last day in law if different, cite the basis the card gives, and "
+                "say the rules are not yet checked by an advocate."
+            ),
+            input_schema={
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "maxItems": 8,
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rule": {"type": "string", "enum": ['coa_notice_of_appeal', 'coa_record_of_appeal', 'sc_leave_to_appeal', 'sc_notice_of_appeal', 'sc_record_of_appeal', 'subordinate_appeal_final', 'subordinate_appeal_interlocutory', 'lands_tribunal_appeal', 'presidential_petition', 'parliamentary_petition', 'local_government_petition', 'business_premises_counter_notice', 'business_premises_application', 'limitation_contract_tort', 'limitation_personal_injury', 'limitation_specialty', 'limitation_recovery_of_land', 'limitation_judgment', 'writ_appearance']},
+                                "start_date": {"type": "string", "description": "The date the period runs from (judgment, declaration, service, notice, accrual), as the user wrote it, day first."},
+                                "days": {"type": "integer", "description": "writ_appearance only: the number of days stated on the writ."},
+                            },
+                            "required": ["rule", "start_date"],
+                        },
+                    },
+                    "extra_holidays": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                        "description": "Days the user says were declared public holidays that year (e.g. an election day), as dates.",
+                    },
+                },
+                "required": ["items"],
+            },
+            handler=_calculate_deadline,
         ),
         "fill_document": ToolDefinition(
             name="fill_document",

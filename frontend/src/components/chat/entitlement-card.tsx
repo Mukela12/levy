@@ -10,7 +10,8 @@
 
 import { useState } from 'react'
 import { Calculator, ChevronDown, ChevronUp, AlertTriangle } from 'lucide-react'
-import { isFinalPay, isPayroll, type EntitlementBreakdown, type ExitEntitlementBreakdown, type EntitlementLineItem } from '@/lib/api'
+import { isDeadline, isFinalPay, isPayroll, type EntitlementBreakdown, type ExitEntitlementBreakdown, type EntitlementLineItem } from '@/lib/api'
+import { DeadlineCard } from './deadline-card'
 import { FinalPayCard } from './final-pay-card'
 import { PayrollCard } from './payroll-card'
 
@@ -44,6 +45,7 @@ function fmt(currency: string, amount?: number | null): string {
 export function EntitlementCard({ breakdown }: { breakdown: EntitlementBreakdown }) {
   if (isPayroll(breakdown)) return <PayrollCard breakdown={breakdown} />
   if (isFinalPay(breakdown)) return <FinalPayCard breakdown={breakdown} />
+  if (isDeadline(breakdown)) return <DeadlineCard breakdown={breakdown} />
   return <ExitCard breakdown={breakdown} />
 }
 

@@ -855,8 +855,48 @@ export interface GratuityBreakdown {
   disclaimer: string
 }
 
+/** One deadline (backend services/deadlines.py, tool `calculate_deadline`). */
+export interface DeadlineItem {
+  rule: string
+  label?: string
+  court?: string
+  from?: string
+  basis?: string
+  source_document_id?: string
+  notes?: string[]
+  error?: string
+  period?: string
+  start_date?: string
+  plain_end?: string
+  /** The last day in law, after any roll-over the rule gives. */
+  last_day?: string
+  /** The safe date: the last working day on or before the plain last day. */
+  file_by?: string
+  /** Window rules only: the first day the step may be taken. */
+  earliest?: string
+  status?: 'upcoming' | 'today' | 'last_day_only' | 'passed' | 'not_yet_open'
+  days_left?: number
+  steps?: string[]
+}
+
+export interface DeadlineBreakdown {
+  kind: 'deadline'
+  today: string
+  items: DeadlineItem[]
+  declared_holidays: { date: string; name: string }[]
+  counting_basis: string
+  flags: PayrollFlag[]
+  needs_input: string[]
+  assumptions: string[]
+  disclaimer: string
+}
+
 /** All the calculators ride the same stream event; `kind` tells them apart. */
-export type EntitlementBreakdown = ExitEntitlementBreakdown | PayrollBreakdown | FinalPayBreakdown | GratuityBreakdown
+export type EntitlementBreakdown = ExitEntitlementBreakdown | PayrollBreakdown | FinalPayBreakdown | GratuityBreakdown | DeadlineBreakdown
+
+export function isDeadline(b: EntitlementBreakdown): b is DeadlineBreakdown {
+  return (b as { kind?: string }).kind === 'deadline'
+}
 
 export function isPayroll(b: EntitlementBreakdown): b is PayrollBreakdown {
   return (b as PayrollBreakdown).kind === 'payroll'
