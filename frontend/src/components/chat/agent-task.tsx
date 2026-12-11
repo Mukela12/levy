@@ -64,6 +64,7 @@ export const TOOL_META: Record<
   draft_skeletal: { label: 'Skeletal', verb: 'Drafting Skeletal Arguments', Icon: Scale },
   draft_order: { label: 'Draft Order', verb: 'Drafting the Draft Order', Icon: Gavel },
   draft_application_bundle: { label: 'Bundle', verb: 'Assembling the application bundle', Icon: FilesIcon },
+  draft_writ_bundle: { label: 'Writ bundle', verb: 'Drafting the writ and its papers', Icon: FilesIcon },
 }
 
 function describeArg(name: string, input: Record<string, unknown>): string {
@@ -86,6 +87,11 @@ function describeArg(name: string, input: Record<string, unknown>): string {
     if (a && r) return `${a} v ${r}`
     if (a) return a
     return ''
+  }
+  if (name === 'draft_writ_bundle') {
+    const p = (input?.plaintiff_name || '') as string
+    const d = (input?.defendant_name || '') as string
+    return p && d ? `${p} v ${d}` : p
   }
   return Object.entries(input || {})
     .filter(([k]) => k !== 'top_k' && k !== 'threshold' && k !== 'max_results')

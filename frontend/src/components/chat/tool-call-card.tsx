@@ -70,6 +70,7 @@ const TOOL_LABELS: Record<string, { label: string; verb: string; Icon: typeof Se
   draft_skeletal: { label: 'Draft', verb: 'Drafting the skeleton arguments', Icon: PenLine },
   draft_order: { label: 'Draft', verb: 'Drafting the order', Icon: PenLine },
   draft_application_bundle: { label: 'Bundle', verb: 'Assembling the bundle', Icon: FileText },
+  draft_writ_bundle: { label: 'Writ bundle', verb: 'Drafting the writ and its papers', Icon: FileText },
   fill_form: { label: 'Form', verb: 'Filling the form', Icon: FileText },
   suggest_templates: { label: 'Templates', verb: 'Finding templates', Icon: FileText },
   export_thread_brief: { label: 'Brief', verb: 'Building the brief', Icon: FileText },

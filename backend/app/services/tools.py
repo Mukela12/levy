@@ -2455,6 +2455,139 @@ def build_tool_registry(
             session_id=session_id,
         )
 
+    async def _draft_writ_bundle(
+        court_division: str,
+        plaintiff_name: str,
+        defendant_name: str,
+        claims: list[str],
+        facts: list[str],
+        plaintiff_description: str | None = None,
+        defendant_description: str | None = None,
+        plaintiff_address: str | None = None,
+        defendant_address: str | None = None,
+        cause_number: str | None = None,
+        documents: list[dict] | None = None,
+        witnesses: list[dict] | None = None,
+        appearance_days: int | None = None,
+        demand_status: str = "not_sent",
+        demand_date: str | None = None,
+        demand_acknowledged_on: str | None = None,
+        demand_service: dict | None = None,
+        demand_subject: str | None = None,
+        demand_days: int | None = None,
+        counsel_name: str | None = None,
+        counsel_firm: str | None = None,
+        firm_address: str | None = None,
+        in_person: bool | None = None,
+        template_id: str | None = None,
+    ):
+        """The papers a writ action is filed with (Order VI r.1(1) as substituted
+        by SI 58 of 2020), in one bundle; and the letter of demand, when it has
+        not been sent yet. See services/writ_bundle.py."""
+        from datetime import datetime, timedelta, timezone
+        from . import writ_bundle as wb
+
+        plaintiff = (plaintiff_name or "").strip()
+        defendant = (defendant_name or "").strip()
+        claim_list = _lines(claims)
+        fact_list = _lines(facts)
+        if not plaintiff or not defendant:
+            return {"result": {"error": "plaintiff_name and defendant_name are required"}}
+        if not claim_list:
+            return {"result": {"error": "claims must list what the Plaintiff claims"}}
+        status = (demand_status or "not_sent").strip().lower()
+        if status not in wb.DEMAND_STATES:
+            status = "not_sent"
+        try:
+            days = int(appearance_days) if appearance_days else None
+        except (TypeError, ValueError):
+            days = None
+        p_role, d_role = "PLAINTIFF", "DEFENDANT"
+        heading = pdf_tools.render_court_heading(
+            court_division=court_division, cause_number=cause_number,
+            applicant_name=plaintiff, respondent_name=defendant,
+            applicant_role=p_role, respondent_role=d_role,
+        )
+        town = _town_of(court_division)
+        dated = _dated_today(town)
+        signer = _in_prose(plaintiff) if in_person else None
+        signing = _advocates_block(counsel_name, counsel_firm, "Plaintiff",
+                                   plaintiff_address if in_person else firm_address, signer)
+        firm = (counsel_firm or counsel_name or "").strip()
+        if in_person:
+            taken = (f'<p>Filed by <strong>{_in_prose(plaintiff)}</strong>, the Plaintiff in person, of '
+                     f'{(plaintiff_address or "").strip() or "[PLAINTIFF ADDRESS FOR SERVICE]"}.</p>')
+        else:
+            taken = (f'<p>Filed by <strong>{firm or "[FIRM NAME]"}</strong> of '
+                     f'{(firm_address or "").strip() or "[FIRM ADDRESS FOR SERVICE]"}, Advocates for the Plaintiff.</p>')
+        served = ('<div class="served">' + taken
+                  + f'<p><strong>To:</strong> {_in_prose(defendant)}, the Defendant, of '
+                  f'{(defendant_address or "").strip() or "[DEFENDANT ADDRESS FOR SERVICE]"}.</p></div>')
+        short_title = " ".join(filter(None, [(cause_number or "").strip(), f"{plaintiff} v {defendant}"]))
+        common = dict(heading=heading, dated=dated, signing=signing, served=served)
+
+        papers = wb.papers_for(status)
+        parts = [
+            wb.cover(heading=heading, papers=papers),
+            wb.writ(heading=heading, court_division=court_division, defendant=defendant,
+                    defendant_address=defendant_address, plaintiff=plaintiff, plaintiff_address=plaintiff_address,
+                    claims=claim_list, appearance_days=days, issued_by=firm, issued_by_address=firm_address,
+                    in_person=bool(in_person)),
+            wb.statement_of_claim(plaintiff_description=plaintiff_description,
+                                  defendant_description=defendant_description, plaintiff=plaintiff,
+                                  defendant=defendant, facts=fact_list, claims=claim_list, **common),
+            wb.list_of_documents(documents=[d for d in (documents or []) if isinstance(d, dict)], **common),
+            wb.list_of_witnesses(witnesses=[w for w in (witnesses or []) if isinstance(w, dict)], **common),
+        ]
+        if status == "acknowledged":
+            parts.append(wb.demand_sheet(short_title=short_title, demand_date=demand_date,
+                                         acknowledged_on=demand_acknowledged_on))
+        else:
+            sv = demand_service if isinstance(demand_service, dict) else {}
+            parts.append(wb.affidavit_of_service(
+                heading=heading, plaintiff=plaintiff, defendant=defendant, demand_date=demand_date,
+                server_name=sv.get("server_name"), server_address=sv.get("server_address"),
+                server_occupation=sv.get("server_occupation"), served_on=sv.get("served_on"),
+                served_how=sv.get("served_how"), served_where=sv.get("served_where"),
+                sworn_at=town, year=datetime.now(timezone(timedelta(hours=2))).year, short_title=short_title))
+
+        letterhead = pdf_tools.render_template_letterhead(_fetch_template(template_id))
+        title = (f"Writ action bundle: {plaintiff} v {defendant}"
+                 if len(plaintiff) < 40 and len(defendant) < 40 else "Writ action bundle")
+        out = await pdf_tools.pdf_generate_legal(
+            title=title, body_markdown="\n\n".join([letterhead] + parts),
+            meta_tool="draft_writ_bundle", owner_id=owner_id, session_id=session_id, layout="court",
+            extra_meta={"papers": [p for p, _ in papers], "demand_status": status},
+        )
+        res = out.get("result") or {}
+        if res.get("error"):
+            return out
+        res["papers"] = [name if basis == "endorsed writ" else f"{name}: Order VI r.1(1){basis}" for name, basis in papers]
+        res["rule"] = ("Order VI r.1(1), High Court Rules (Cap. 27), as substituted by SI 58 of 2020: a writ "
+                       "endorsed and accompanied by (a) a statement of claim, (b) a list and description of "
+                       "documents, (c) a list of witnesses, (d) the letter of demand acknowledged by the "
+                       "Defendant or an affidavit of service. r.1(2): a writ without them shall not be accepted.")
+        res["next_steps"] = wb.next_steps(status, days)
+
+        if status == "not_sent":
+            now = datetime.now(timezone(timedelta(hours=2)))
+            letter = await pdf_tools.pdf_generate_legal(
+                title=f"Letter of demand: {plaintiff} to {defendant}" if len(plaintiff) + len(defendant) < 70 else "Letter of demand",
+                body_markdown=wb.letter_of_demand(
+                    letterhead=letterhead, date_line=f"{now.day} {now:%B} {now.year}", plaintiff=plaintiff,
+                    defendant=defendant, defendant_address=defendant_address, subject=demand_subject,
+                    facts=fact_list, claims=claim_list, demand_days=demand_days,
+                    signer=_in_prose(plaintiff) if in_person else (firm or ""), in_person=bool(in_person)),
+                meta_tool="draft_writ_bundle", owner_id=owner_id, session_id=session_id, layout="letter",
+                extra_meta={"paper": "letter_of_demand"},
+            )
+            lres = letter.get("result") or {}
+            if letter.get("artifact"):
+                out["extra_artifacts"] = [letter["artifact"]]
+                res["letter_of_demand"] = {k: lres.get(k) for k in ("artifact_id", "title", "blanks") if lres.get(k)}
+        out["result"] = res
+        return out
+
     async def _draft_application_bundle(
         summons_artifact_id: str,
         affidavit_artifact_id: str,
@@ -4250,6 +4383,59 @@ def build_tool_registry(
             },
             handler=_draft_order,
         ),
+        "draft_writ_bundle": ToolDefinition(
+            name="draft_writ_bundle",
+            description=(
+                "Draft the papers a High Court action by writ is filed with, in one bundle (PDF and Word), "
+                "built on Order VI r.1(1) of the High Court Rules as substituted by SI 58 of 2020: the writ "
+                "of summons in the First Schedule form (H.C. Civ. 2 or 3) endorsed with the claim, the "
+                "statement of claim, the list and description of documents, the list of witnesses, and the "
+                "proof of the letter of demand (an index sheet for the acknowledged copy, or an affidavit of "
+                "service). r.1(2): a writ without them shall not be accepted. When the letter of demand has "
+                "not been sent (demand_status 'not_sent'), the letter is drafted too, as its own document "
+                "with an acknowledgment slip, and the bundle carries the affidavit of service to use if "
+                "receipt is not acknowledged.\n\n"
+                "Use it whenever someone wants to sue by writ or asks for a writ, a statement of claim or a "
+                "letter of demand before suing in the High Court. One call drafts the whole set: do not "
+                "draft the pieces separately. Write the facts as the numbered paragraphs of the statement "
+                "of claim, one fact each, in the third person ('The Plaintiff was employed by the Defendant "
+                "as ... from ... to ...'). Leave out what you were not told: the tool prints [BLANKS] and "
+                "returns them, so list them for the user. Do not invent names, addresses, dates or sums. "
+                "Afterwards give the result's next_steps, and offer calculate_deadline (writ_appearance) "
+                "once the writ is served."
+            ),
+            input_schema={
+                "type": "object",
+                "properties": {
+                    "court_division": {"type": "string", "description": "Where the writ issues: 'Principal Registry, Civil', 'Principal Registry, Commercial', or a District Registry such as 'Ndola District Registry', 'Kitwe District Registry', 'Livingstone District Registry'."},
+                    "cause_number": {"type": "string", "description": "Only if the registry has already given one. Left out, the year/HP/number shape is printed for the registry to complete."},
+                    "plaintiff_name": {"type": "string", "description": "As it will appear in the heading. Several plaintiffs one a line."},
+                    "defendant_name": {"type": "string", "description": "As it will appear in the heading. Several defendants one a line."},
+                    "plaintiff_description": {"type": "string", "description": "Paragraph 1 of the statement of claim: who the Plaintiff is, e.g. 'The Plaintiff is a businessman of Plot 12, Kabulonga Road, Lusaka.'"},
+                    "defendant_description": {"type": "string", "description": "Paragraph 2: who the Defendant is, e.g. 'The Defendant is a company incorporated under the Companies Act, 2017 with its registered office at ...'"},
+                    "plaintiff_address": {"type": "string", "description": "The Plaintiff's residence, for the writ's endorsement (and the address for service if acting in person)."},
+                    "defendant_address": {"type": "string", "description": "Where the Defendant is to be served."},
+                    "claims": {"type": "array", "items": {"type": "string"}, "description": "What the Plaintiff claims, one relief each, as endorsed on the writ and prayed in the statement of claim: 'Payment of the sum of K45,000 being unpaid rent', 'Damages for breach of contract', 'Interest', 'Costs'."},
+                    "facts": {"type": "array", "items": {"type": "string"}, "description": "The statement of claim after the two parties paragraphs, one fact a paragraph, in order. The letter of demand sets out the same facts, as the rule requires it to state the claim and its circumstances in detail."},
+                    "documents": {"type": "array", "items": {"type": "object", "properties": {"description": {"type": "string"}, "date": {"type": "string"}}, "required": ["description"]}, "description": "The documents the Plaintiff will rely on at trial."},
+                    "witnesses": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "about": {"type": "string", "description": "Optional: who they are, e.g. 'the Plaintiff', 'the Plaintiff's accountant'."}}, "required": ["name"]}, "description": "The witnesses the Plaintiff will call."},
+                    "appearance_days": {"type": "integer", "description": "The days for appearance to print on the writ, only if the user gives them. Levy's library does not hold the rule that fixes them."},
+                    "demand_status": {"type": "string", "enum": ["not_sent", "served", "acknowledged"], "description": "not_sent: draft the letter too. served: served but receipt not acknowledged, so the bundle carries an affidavit of service. acknowledged: the Defendant signed for it."},
+                    "demand_date": {"type": "string", "description": "Date of the letter of demand, if sent."},
+                    "demand_acknowledged_on": {"type": "string", "description": "When the Defendant acknowledged receipt."},
+                    "demand_service": {"type": "object", "properties": {"server_name": {"type": "string"}, "server_address": {"type": "string"}, "server_occupation": {"type": "string"}, "served_on": {"type": "string"}, "served_how": {"type": "string"}, "served_where": {"type": "string"}}, "description": "For the affidavit of service: who served the letter, when, how and where."},
+                    "demand_subject": {"type": "string", "description": "The RE: line of the letter of demand, e.g. 'unpaid rent for Plot 45, Chelston'."},
+                    "demand_days": {"type": "integer", "description": "Days the letter gives the Defendant to comply, if the user says."},
+                    "counsel_name": {"type": "string"},
+                    "counsel_firm": {"type": "string"},
+                    "firm_address": {"type": "string"},
+                    "in_person": {"type": "boolean", "description": "True when the Plaintiff sues without an advocate."},
+                    "template_id": {"type": "string", "description": "A saved letterhead or template from suggest_templates."},
+                },
+                "required": ["court_division", "plaintiff_name", "defendant_name", "claims", "facts"],
+            },
+            handler=_draft_writ_bundle,
+        ),
         "draft_application_bundle": ToolDefinition(
             name="draft_application_bundle",
             description=(
@@ -4744,7 +4930,7 @@ def build_tool_registry(
 # opening them costs one short round and no cache rewrite.
 DOCUMENT_TOOLS: frozenset[str] = frozenset({
     "draft_legal_document", "draft_affidavit", "draft_skeletal", "draft_summons", "draft_order",
-    "draft_application_bundle", "recommend_application", "suggest_templates", "get_drafting_precedent",
+    "draft_application_bundle", "draft_writ_bundle", "recommend_application", "suggest_templates", "get_drafting_precedent",
     "fill_document", "fill_form", "save_letterhead", "draft_email", "redline_document",
     "pdf_generate", "pdf_merge", "pdf_split", "pdf_extract_pages", "export_thread_brief",
 })

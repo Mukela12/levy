@@ -157,6 +157,7 @@ p.before-me { text-align: left; font-weight: 700; margin: 16pt 0 34pt 0; break-a
 p.commissioner { text-align: left; break-inside: avoid; }
 /* one sheet to mark each exhibit */
 .exhibit-sheet { break-before: page; text-align: center; padding-top: 30mm; }
+.doc-part { break-before: page; }   /* each paper of a bundle on its own pages */
 .exhibit-sheet p.short-title { font-weight: 700; margin: 0 0 30mm 0; }
 .exhibit-sheet .mark { font-size: 22pt; font-weight: 700; margin-bottom: 20pt; }
 .exhibit-sheet p { text-align: center; margin: 0 0 38pt 0; }

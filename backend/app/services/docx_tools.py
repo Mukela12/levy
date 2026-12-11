@@ -189,6 +189,22 @@ class _HtmlToDocx(HTMLParser):
         self.para_bold = self.para_italic = self.para_underline = False
         self.para_size = None
 
+    def _page_break(self) -> None:
+        """Start the next paper on a new page. A paper opens with its caption,
+        a table, and Word ignores "page break before" on tables, so the break
+        goes at the end of what came before."""
+        from docx.enum.text import WD_BREAK
+        body = self.doc.element.body
+        last = next((el for el in reversed(list(body)) if not el.tag.endswith("}sectPr")), None)
+        if last is None:
+            return
+        if last.tag.endswith("}p"):
+            from docx.text.paragraph import Paragraph
+            Paragraph(last, self.doc._body).add_run().add_break(WD_BREAK.PAGE)
+        else:
+            self.doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+        self.para = None
+
     def _new_para(self, style: str | None = None):
         try:
             para = self.doc.add_paragraph(style=style) if style else self.doc.add_paragraph()
@@ -416,6 +432,8 @@ class _HtmlToDocx(HTMLParser):
         elif tag == "table":
             self.table = {"cls": cls, "rows": []}
         elif tag == "div":
+            if "doc-part" in cls:
+                self._page_break()            # each paper of a bundle on its own pages
             group = next((c for c in cls if c in _GROUPING), None)
             if group:
                 self.groups.append(group)
