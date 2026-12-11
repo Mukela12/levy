@@ -81,6 +81,32 @@ class Bundle(unittest.IsolatedAsyncioTestCase):
         self.assertIn("the Plaintiff in person", made[0]["body"])
         self.assertIn("agreed to let shop 4 to Chanda Mulenga", made[1]["body"])
 
+    async def test_live_run_faults(self):
+        # 11 Dec 2026, first live run: names in capitals, a fact about the
+        # demand that then appeared inside the letter itself, and costs demanded.
+        out, made = await self.draft(
+            plaintiff_name="MUTALE PHIRI", defendant_name="ZAMCRETE SUPPLIES LIMITED", demand_status="not_sent",
+            facts=["The Defendant failed to deliver the cement",
+                   "Despite a letter of demand served on the Defendant, the Defendant has failed to refund the money"],
+            claims=["Payment of K62,500", "Any other relief the Court may deem fit", "Costs of and incidental to this action"])
+        bundle, letter = made[0]["body"], made[1]["body"]
+        self.assertIn("We act for Mutale Phiri", letter)
+        self.assertIn("Zamcrete Supplies Limited failed to deliver the cement", letter)
+        self.assertNotIn("letter of demand served", letter)
+        self.assertNotIn("Costs of and incidental", letter)
+        self.assertNotIn("Any other relief", letter)
+        self.assertIn("Despite a letter of demand served", bundle)          # the statement of claim keeps it
+        self.assertNotIn("By a letter of demand dated", bundle)            # and does not say it twice
+
+    async def test_statement_of_claim_pleads_the_demand(self):
+        _, made = await self.draft(demand_status="acknowledged", demand_date="1 May 2026")
+        self.assertIn("By a letter of demand dated 1 May 2026 the Plaintiff demanded", made[0]["body"])
+
+    def test_plain_names(self):
+        self.assertEqual(wb.plain_name("ZAMCRETE SUPPLIES LIMITED"), "Zamcrete Supplies Limited")
+        self.assertEqual(wb.plain_name("BANK OF ZAMBIA PLC"), "Bank of Zambia PLC")
+        self.assertEqual(wb.plain_name("Mutale Phiri"), "Mutale Phiri")
+
     async def test_refuses_without_claims(self):
         out, _ = await self.draft(claims=[])
         self.assertIn("error", out["result"])

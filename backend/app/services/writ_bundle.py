@@ -131,13 +131,14 @@ def writ(*, heading: str, court_division: str, defendant: str, defendant_address
 # ─── statement of claim ──────────────────────────────────────────────────────
 
 def statement_of_claim(*, heading: str, plaintiff_description: str | None, defendant_description: str | None,
-                       plaintiff: str, defendant: str, facts: list[str], claims: list[str],
+                       plaintiff: str, defendant: str, facts: list[str], claims: list[str], demand_date: str | None,
                        dated: str, signing: str, served: str) -> str:
     who_p = _sentence(plaintiff_description) if plaintiff_description else (
         f"The Plaintiff, {_in_prose(plaintiff)}, is [DESCRIPTION OF THE PLAINTIFF] of [PLAINTIFF ADDRESS].")
     who_d = _sentence(defendant_description) if defendant_description else (
         f"The Defendant, {_in_prose(defendant)}, is [DESCRIPTION OF THE DEFENDANT] of [DEFENDANT ADDRESS].")
     paras = [who_p, who_d] + [_sentence(f) for f in facts if str(f or "").strip()]
+    paras += demand_paragraph(facts, demand_date)
     return part("".join([
         heading,
         '<div class="doc-title">STATEMENT OF CLAIM</div>',
@@ -276,7 +277,35 @@ def _to_letter(text: str, plaintiff: str, defendant: str, in_person: bool) -> st
     return t
 
 
-_NOT_YET = re.compile(r"^\s*(costs?|any (other|further) relief.*|such (other|further) relief.*)\s*\.?\s*$", re.I)
+_NOT_YET = re.compile(r"^\s*(?:the\s+)?(?:costs?\b.*|any (?:other|further) relief.*|such (?:other|further) relief.*)$", re.I)
+_ABOUT_DEMAND = re.compile(r"\b(?:letter of demand|demand letter|letters? demanding)\b", re.I)
+_SMALL = {"AND": "and", "OF": "of", "THE": "the", "FOR": "for", "T/A": "t/a", "TRADING": "trading", "AS": "as"}
+
+
+def plain_name(name: str) -> str:
+    """ "MUTALE PHIRI" -> "Mutale Phiri" for the body of a paper; the heading
+    sets names in capitals itself. Short all-capital words (PLC, ZRA) stay."""
+    if not name or any(ch.islower() for ch in name):
+        return (name or "").strip()
+    words = []
+    for i, w in enumerate(name.split(" ")):
+        if w in _SMALL and i:
+            words.append(_SMALL[w])
+        elif len(re.sub(r"[^A-Z]", "", w)) <= 3:
+            words.append(w)
+        else:
+            words.append(re.sub(r"[A-Z][A-Z']*", lambda m: m.group(0)[0] + m.group(0)[1:].lower(), w))
+    return " ".join(words).strip()
+
+
+def demand_paragraph(facts: list[str], demand_date: str | None) -> list[str]:
+    """The statement of claim says the demand was made and not met, once,
+    unless the facts already do."""
+    if any(_ABOUT_DEMAND.search(f or "") for f in facts):
+        return []
+    return [f"By a letter of demand dated {demand_date or '[DATE OF LETTER OF DEMAND]'} the Plaintiff demanded "
+            "that the Defendant satisfy the claim set out in this Statement of Claim, but the Defendant has failed "
+            "to do so."]
 
 
 def letter_of_demand(*, letterhead: str, date_line: str, plaintiff: str, defendant: str,
@@ -296,7 +325,7 @@ def letter_of_demand(*, letterhead: str, date_line: str, plaintiff: str, defenda
         f'<p class="re-line"><strong>RE: LETTER OF DEMAND: {_e(subject).upper() or "[SUBJECT OF THE CLAIM]"}</strong></p>',
         f"<p>{opening}</p>",
         "<ol>" + "".join(f"<li>{_e(_sentence(_to_letter(f, plaintiff, defendant, in_person)))}</li>"
-                         for f in facts if str(f or "").strip()) + "</ol>",
+                         for f in facts if str(f or "").strip() and not _ABOUT_DEMAND.search(f)) + "</ol>",
         f"<p>{'I' if in_person else 'Our client'} therefore demand{'' if in_person else 's'}:</p>",
         "<ol type=\"i\">" + "".join(f"<li>{_e(_sentence(_to_letter(c, plaintiff, defendant, in_person)))}</li>"
                                     for c in claims if not _NOT_YET.match(c)) + "</ol>",

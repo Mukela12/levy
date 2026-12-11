@@ -2487,8 +2487,8 @@ def build_tool_registry(
         from datetime import datetime, timedelta, timezone
         from . import writ_bundle as wb
 
-        plaintiff = (plaintiff_name or "").strip()
-        defendant = (defendant_name or "").strip()
+        plaintiff = wb.plain_name((plaintiff_name or "").strip())
+        defendant = wb.plain_name((defendant_name or "").strip())
         claim_list = _lines(claims)
         fact_list = _lines(facts)
         if not plaintiff or not defendant:
@@ -2535,7 +2535,8 @@ def build_tool_registry(
                     in_person=bool(in_person)),
             wb.statement_of_claim(plaintiff_description=plaintiff_description,
                                   defendant_description=defendant_description, plaintiff=plaintiff,
-                                  defendant=defendant, facts=fact_list, claims=claim_list, **common),
+                                  defendant=defendant, facts=fact_list, claims=claim_list,
+                                  demand_date=demand_date, **common),
             wb.list_of_documents(documents=[d for d in (documents or []) if isinstance(d, dict)], **common),
             wb.list_of_witnesses(witnesses=[w for w in (witnesses or []) if isinstance(w, dict)], **common),
         ]
@@ -4409,14 +4410,14 @@ def build_tool_registry(
                 "properties": {
                     "court_division": {"type": "string", "description": "Where the writ issues: 'Principal Registry, Civil', 'Principal Registry, Commercial', or a District Registry such as 'Ndola District Registry', 'Kitwe District Registry', 'Livingstone District Registry'."},
                     "cause_number": {"type": "string", "description": "Only if the registry has already given one. Left out, the year/HP/number shape is printed for the registry to complete."},
-                    "plaintiff_name": {"type": "string", "description": "As it will appear in the heading. Several plaintiffs one a line."},
-                    "defendant_name": {"type": "string", "description": "As it will appear in the heading. Several defendants one a line."},
+                    "plaintiff_name": {"type": "string", "description": "In ordinary capitals ('Mutale Phiri'); the heading sets it in capitals. Several plaintiffs one a line."},
+                    "defendant_name": {"type": "string", "description": "In ordinary capitals ('Zamcrete Supplies Limited'). Several defendants one a line."},
                     "plaintiff_description": {"type": "string", "description": "Paragraph 1 of the statement of claim: who the Plaintiff is, e.g. 'The Plaintiff is a businessman of Plot 12, Kabulonga Road, Lusaka.'"},
                     "defendant_description": {"type": "string", "description": "Paragraph 2: who the Defendant is, e.g. 'The Defendant is a company incorporated under the Companies Act, 2017 with its registered office at ...'"},
                     "plaintiff_address": {"type": "string", "description": "The Plaintiff's residence, for the writ's endorsement (and the address for service if acting in person)."},
                     "defendant_address": {"type": "string", "description": "Where the Defendant is to be served."},
                     "claims": {"type": "array", "items": {"type": "string"}, "description": "What the Plaintiff claims, one relief each, as endorsed on the writ and prayed in the statement of claim: 'Payment of the sum of K45,000 being unpaid rent', 'Damages for breach of contract', 'Interest', 'Costs'."},
-                    "facts": {"type": "array", "items": {"type": "string"}, "description": "The statement of claim after the two parties paragraphs, one fact a paragraph, in order. The letter of demand sets out the same facts, as the rule requires it to state the claim and its circumstances in detail."},
+                    "facts": {"type": "array", "items": {"type": "string"}, "description": "The statement of claim after the two parties paragraphs, one fact a paragraph, in order. The letter of demand sets out the same facts, as the rule requires it to state the claim and its circumstances in detail. Do not write a paragraph about the letter of demand: the tool adds it to the statement of claim."},
                     "documents": {"type": "array", "items": {"type": "object", "properties": {"description": {"type": "string"}, "date": {"type": "string"}}, "required": ["description"]}, "description": "The documents the Plaintiff will rely on at trial."},
                     "witnesses": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "about": {"type": "string", "description": "Optional: who they are, e.g. 'the Plaintiff', 'the Plaintiff's accountant'."}}, "required": ["name"]}, "description": "The witnesses the Plaintiff will call."},
                     "appearance_days": {"type": "integer", "description": "The days for appearance to print on the writ, only if the user gives them. Levy's library does not hold the rule that fixes them."},
