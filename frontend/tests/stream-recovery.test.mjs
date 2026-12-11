@@ -27,7 +27,14 @@ test('a refusal before the run started reports straight away', () => {
   assert.equal(shouldWaitForAnswer({ accepted: false, alreadyAnswering: false, signedIn: true }), false)
 })
 
-test('a guest never waits, because it cannot read the thread back', () => {
+test('a guest waits only when it holds the run id the answer is kept under', () => {
   assert.equal(shouldWaitForAnswer({ accepted: true, alreadyAnswering: false, signedIn: false }), false)
   assert.equal(shouldWaitForAnswer({ accepted: false, alreadyAnswering: true, signedIn: false }), false)
+  assert.equal(shouldWaitForAnswer({ accepted: true, alreadyAnswering: false, signedIn: false, runId: 'a'.repeat(32) }), true)
+  // Refused before a run began: nothing is held, whatever the id.
+  assert.equal(shouldWaitForAnswer({ accepted: false, alreadyAnswering: false, signedIn: false, runId: 'a'.repeat(32) }), false)
+})
+
+test('recovery outlasts the slowest runs measured', () => {
+  assert.ok(sandbox.exports.RECOVER_MS > 324_000)
 })

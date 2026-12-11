@@ -385,6 +385,15 @@ def _gemini_coverage() -> float | None:
     return value
 
 
+@app.get("/health/streams")
+def health_streams():
+    """Answer streams since this process started: delivered whole, dropped,
+    and of the dropped guest answers, how many were collected afterwards or
+    expired uncollected. Signed-in answers are saved to the thread instead."""
+    from .services import run_handoff
+    return run_handoff.snapshot()
+
+
 @app.get("/health/embeddings")
 def health_embeddings():
     """Synthetic embedding ping for uptime monitoring.

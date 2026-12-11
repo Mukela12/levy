@@ -179,6 +179,8 @@ def for_guest(log: dict | None) -> dict:
     if not log:
         return {}
     out = {"stop": log.get("stop")}
+    if log.get("stream"):
+        out["stream"] = log["stream"]          # was the reader still connected at the end
     for k in ("misses", "web_finds", "said_missing", "unsettled"):
         if log.get(k):
             out[k] = len(log[k])

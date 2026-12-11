@@ -27,6 +27,7 @@ from ..services import rag
 from ..services.agent import run_agent, DEFAULT_MODEL as DEFAULT_AGENT_MODEL
 from ..services.chat_persist import RunAccumulator, ensure_user_turn
 from ..services import run_registry
+from ..services import run_handoff
 from ..services.ingester import ingest_pdf
 from ..services.embedder import get_query_embedding
 from ..db.supabase import search_chunks, get_db
@@ -582,6 +583,10 @@ async def chat_stream(request: ChatRequest, http_request: Request, authorization
     queue: asyncio.Queue = asyncio.Queue()
     acc = RunAccumulator()
     asked_at = datetime.now(timezone.utc)
+    # Every run gets an id the reader can come back with (run_handoff), and a
+    # note of whether the reader was still connected when the answer was ready.
+    run_id = run_handoff.new_id()
+    stream_state = {"dropped": False}
 
     async def _drive():
         run_started = time.time()
@@ -617,6 +622,10 @@ async def chat_stream(request: ChatRequest, http_request: Request, authorization
                 acc.blocks.append({"kind": "text", "text": msg})
             await queue.put({"type": "error", "message": msg})
         finally:
+            # Was the reader still there when the answer was ready? Kept with
+            # the answer, so how often long answers outlive their connection
+            # can be counted (W5 in the Harvey comparison).
+            acc.run_log = (acc.run_log or {}) | {"stream": "dropped" if stream_state["dropped"] else "connected"}
             # Durable, server-owned save (signed-in threads only). Anonymous
             # callers have no session and aren't persisted.
             #
@@ -652,6 +661,11 @@ async def chat_stream(request: ChatRequest, http_request: Request, authorization
                         naming_task.add_done_callback(_INFLIGHT_RUNS.discard)
                 except Exception:
                     logger.exception("durable save failed")
+            if safe_session_id and uid:
+                run_handoff.forget(run_id)
+            else:
+                # A guest's answer has no thread to wait in: hold it for them.
+                run_handoff.finish(run_id, acc.as_message() if acc.has_content() else None)
             run_registry.end(safe_session_id, request.query)
             await queue.put(None)  # stream sentinel — must be last
             # Anonymous runs have no session row, so this is the only record
@@ -680,11 +694,29 @@ async def chat_stream(request: ChatRequest, http_request: Request, authorization
             status_code=409,
             detail="Levy is still answering that question. The answer will appear shortly.",
         )
+    run_handoff.begin(run_id)
     task = asyncio.create_task(_drive())
     _INFLIGHT_RUNS.add(task)
     task.add_done_callback(_INFLIGHT_RUNS.discard)
 
     async def event_stream():
+        finished = False
+        try:
+            async for chunk in _events():
+                yield chunk
+            finished = True
+        finally:
+            # Cancelled when the reader's connection closes before the end.
+            if finished:
+                run_handoff.delivered()
+            else:
+                stream_state["dropped"] = True
+                run_handoff.dropped(run_id)
+
+    async def _events():
+        # First, the id the reader can collect this answer with if the
+        # connection drops. Unknown event types are ignored by older clients.
+        yield _sse({"type": "run", "run_id": run_id})
         # Tell an anonymous visitor how much of the free trial is left, so the
         # UI can nudge them to sign up BEFORE they hit the wall mid-thought.
         # Unknown event types are ignored by older clients.
@@ -715,6 +747,28 @@ async def chat_stream(request: ChatRequest, http_request: Request, authorization
         media_type="text/event-stream",
         headers={"Cache-Control": "no-cache", "Connection": "keep-alive", "X-Accel-Buffering": "no"},
     )
+
+
+_RUN_ID = re.compile(r"^[0-9a-f]{32}$")
+
+
+@router.get("/chat/run/{run_id}")
+def chat_run(run_id: str):
+    """A dropped guest stream's answer, once the run has finished.
+
+    202 while it is still being written, 200 with the message when it is
+    ready, 404 when the id is unknown or the answer was not kept (signed-in
+    answers are in the thread; guest answers are kept 15 minutes).
+    """
+    from fastapi.responses import JSONResponse
+    if not _RUN_ID.match(run_id or ""):
+        raise HTTPException(status_code=404, detail="not found")
+    status, message = run_handoff.collect(run_id)
+    if status == "running":
+        return JSONResponse({"status": "running"}, status_code=202)
+    if status == "done" and message:
+        return {"status": "done", "message": message}
+    raise HTTPException(status_code=404, detail="not found")
 
 
 @router.get("/law-map")

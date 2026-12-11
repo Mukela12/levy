@@ -17,9 +17,21 @@ export function shouldWaitForAnswer(opts: {
   accepted: boolean
   /** The server refused because this exact question is already being answered. */
   alreadyAnswering: boolean
-  /** Recovery reads the thread as the signed-in reader; a guest cannot. */
+  /** Recovery reads the thread as the signed-in reader. */
   signedIn: boolean
+  /**
+   * The run's id, from the stream's first event. A guest has no thread, but
+   * the server holds a guest's finished answer for 15 minutes under this id.
+   */
+  runId?: string | null
 }): boolean {
-  if (!opts.signedIn) return false
+  if (!opts.signedIn) return opts.accepted && Boolean(opts.runId)
   return opts.accepted || opts.alreadyAnswering
 }
+
+/**
+ * How long to keep looking for an answer after its stream dropped. Runs since
+ * 17 November took up to 324 seconds from question to saved answer (99th
+ * percentile 269), and a drop can come in the first seconds of one.
+ */
+export const RECOVER_MS = 7 * 60_000

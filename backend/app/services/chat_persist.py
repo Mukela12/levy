@@ -207,6 +207,17 @@ class RunAccumulator:
             or any(b.get("kind") in special for b in self.blocks)
         )
 
+    def as_message(self) -> dict:
+        """The answer as the client shows it, for a reader collecting it later."""
+        return {
+            "content": self.content,
+            "blocks": [b for b in self.blocks if b.get("kind") not in ("usage", "run_log")] or None,
+            "tool_calls": self.tool_calls or None,
+            "citations": self.citations or None,
+            "web_sources": self.web_sources or None,
+            "artifacts": self.artifacts or None,
+        }
+
     def save(self, session_id: str) -> str | None:
         """Persist the assembled assistant message. No-op if nothing meaningful.
 

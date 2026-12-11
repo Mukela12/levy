@@ -2,8 +2,8 @@
 
 import { createContext, useCallback, useContext, useMemo, useRef, useState } from 'react'
 import { createClient } from '@/lib/supabase'
-import { AlreadyAnswering, streamQuery } from '@/lib/api'
-import { shouldWaitForAnswer } from '@/lib/stream-recovery'
+import { AlreadyAnswering, RunGone, collectRun, streamQuery } from '@/lib/api'
+import { RECOVER_MS, shouldWaitForAnswer } from '@/lib/stream-recovery'
 import { earlierAttachments, historyFor } from '@/lib/chat-attachments'
 import { clearAwaiting, markAwaiting } from '@/lib/session-status'
 import type { ToolCallView } from '@/components/chat/tool-call-card'
@@ -161,24 +161,38 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
   // then swap it in for the stalled placeholder. Runs take up to a couple of
   // minutes, so poll patiently and give up quietly after three.
   const recoverSaved = useCallback(
-    (sid: string, knownIds: Set<string>, onGiveUp?: () => void) => {
+    (sid: string, knownIds: Set<string>, onGiveUp?: () => void, runId?: string | null) => {
       const supabase = createClient()
       const startedAt = Date.now()
+      let done = false
+      let timer: ReturnType<typeof setTimeout> | undefined
+      // A guest's answer is held by the server under the run id; a signed-in
+      // reader's is saved to the thread.
+      const fetchRow = async (): Promise<Record<string, unknown> | null> => {
+        if (runId) return collectRun(runId)
+        const { data } = await supabase
+          .from('chat_messages')
+          .select('id, role, content, blocks, tool_calls, citations, web_sources, artifacts')
+          .eq('session_id', sid)
+          .eq('role', 'assistant')
+          .order('created_at', { ascending: false })
+          .limit(1)
+        const row = data?.[0]
+        return row && !knownIds.has(row.id as string) ? row : null
+      }
+      const stop = (gaveUp: boolean) => {
+        done = true
+        if (timer) clearTimeout(timer)
+        document.removeEventListener('visibilitychange', onVisible)
+        if (gaveUp) onGiveUp?.()
+      }
       const tick = async () => {
-        if (Date.now() - startedAt > 180_000) {
-          onGiveUp?.()
-          return
-        }
+        if (done) return
+        if (timer) clearTimeout(timer)
         try {
-          const { data } = await supabase
-            .from('chat_messages')
-            .select('id, role, content, blocks, tool_calls, citations, web_sources, artifacts')
-            .eq('session_id', sid)
-            .eq('role', 'assistant')
-            .order('created_at', { ascending: false })
-            .limit(1)
-          const row = data?.[0]
-          if (row && !knownIds.has(row.id as string)) {
+          const row = await fetchRow()
+          if (done) return
+          if (row) {
             commit((prev) => {
               const c = prev[sid]
               if (!c || c.messages.length === 0) return prev
@@ -188,7 +202,7 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
               // this session is still stuck; a new send resets everything.
               if (last.role !== 'assistant' || c.status === 'idle') return prev
               msgs[msgs.length - 1] = {
-                id: row.id as string,
+                id: (row.id as string | undefined) ?? last.id,
                 role: 'assistant',
                 content: (row.content as string) ?? '',
                 blocks: (row.blocks as MessageBlock[] | null) ?? undefined,
@@ -199,14 +213,22 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
               }
               return { ...prev, [sid]: { ...c, status: 'idle', messages: msgs } }
             })
+            stop(false)
             return
           }
-        } catch {
+        } catch (e) {
+          if (e instanceof RunGone) { stop(true); return }
           // transient network failure: keep polling until the deadline
         }
-        setTimeout(tick, 4000)
+        // Checked after a look, not before: a phone that slept through the
+        // window still gets one look when it wakes, and the answer is usually there.
+        if (Date.now() - startedAt > RECOVER_MS) { stop(true); return }
+        timer = setTimeout(tick, Date.now() - startedAt < 60_000 ? 3000 : 6000)
       }
-      setTimeout(tick, 4000)
+      // Back in the app or the tab: look now rather than at the next tick.
+      const onVisible = () => { if (document.visibilityState === 'visible') void tick() }
+      document.addEventListener('visibilitychange', onVisible)
+      timer = setTimeout(tick, 3000)
     },
     [commit],
   )
@@ -262,6 +284,8 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
       // trial used up, rate limited) never started one, so there is nothing
       // to recover and the reader must be told straight away.
       let runAccepted = false
+      // The run's id: a guest collects a dropped answer with it.
+      let runId: string | null = null
 
       // Give up on this turn: show the reason in the empty placeholder and
       // release the thread, so the composer unlocks. Both the clean-close and
@@ -280,6 +304,8 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
       const STILL_WRITING = IS_APP
         ? 'That answer is taking longer than usual. Open this chat again in a minute to pick it up.'
         : 'That answer is taking longer than usual. Reload the page to pick it up.'
+      // A guest's answer is held 15 minutes and has no thread to reload.
+      const GUEST_LOST = 'The connection dropped and the answer could not be collected. Please ask again.'
 
       streamQuery(
         question,
@@ -298,6 +324,7 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
           // Persist the question only once the server has taken the run. The
           // duplicate-run guard refuses a resend, and saving before that left
           // the same question in the thread twice.
+          onRun: (id) => { runId = id },
           onAccepted: () => {
             runAccepted = true
             void saveMessage(sid, 'user', userMsg)
@@ -545,10 +572,10 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
         // is still going server-side; go fetch what it saves. If it never
         // arrives, say so and release the thread — leaving it 'streaming'
         // locks the composer with nothing on the way.
-        if (!runCompleted && opts.token) {
+        if (!runCompleted && (opts.token || runId)) {
           recoverSaved(sid, knownIds, () =>
-            fail(STILL_WRITING),
-          )
+            fail(opts.token ? STILL_WRITING : GUEST_LOST),
+          opts.token ? null : runId)
         }
       }).catch((e) => {
         const friendly =
@@ -566,13 +593,14 @@ export function ChatStreamProvider({ children }: { children: React.ReactNode }) 
             accepted: runAccepted,
             alreadyAnswering: e instanceof AlreadyAnswering,
             signedIn: Boolean(opts.token),
+            runId,
           })
         ) {
           recoverSaved(sid, knownIds, () =>
             fail(
-              e instanceof AlreadyAnswering ? STILL_WRITING : friendly,
+              !opts.token ? GUEST_LOST : e instanceof AlreadyAnswering ? STILL_WRITING : friendly,
             ),
-          )
+          opts.token ? null : runId)
           return
         }
         fail(friendly)

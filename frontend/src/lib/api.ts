@@ -1090,6 +1090,8 @@ export interface StreamHandlers {
    * votes happen while the answer is on screen, or not at all.
    */
   onSaved?: (messageId: string) => void
+  /** The run's id, sent first: what a guest collects a dropped answer with. */
+  onRun?: (runId: string) => void
   onThinking?: () => void
   onToken?: (text: string) => void
   onToolCall?: (call: ToolCallEvent) => void
@@ -1108,6 +1110,21 @@ export interface StreamHandlers {
   onScope?: (scope: ScopeNote) => void
   onDone?: (metadata: AgentDoneMetadata) => void
   onError?: (message: string) => void
+}
+
+/**
+ * A guest's answer whose stream dropped: null while it is still being written,
+ * the saved row's shape when ready. Throws RunGone when the server no longer
+ * holds it (kept 15 minutes, and lost if the server restarted).
+ */
+export class RunGone extends Error {}
+
+export async function collectRun(runId: string): Promise<Record<string, unknown> | null> {
+  const res = await fetch(`${API_URL}/api/chat/run/${encodeURIComponent(runId)}`, { cache: 'no-store' })
+  if (res.status === 202) return null
+  if (res.status === 404) throw new RunGone('gone')
+  if (!res.ok) return null
+  return ((await res.json()) as { message?: Record<string, unknown> }).message ?? null
 }
 
 /**
@@ -1238,6 +1255,9 @@ export async function streamQuery(
           break
         case 'saved':
           handlers?.onSaved?.(parsed.message_id as string)
+          break
+        case 'run':
+          if (typeof parsed.run_id === 'string') handlers?.onRun?.(parsed.run_id)
           break
         case 'trial':
           handlers?.onTrial?.({
