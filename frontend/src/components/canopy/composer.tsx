@@ -288,7 +288,8 @@ export function CanopyComposer({
             </div>
           )}
           {matter && matter.options.length > 0 && (
-            <div className="cp-mode cp-matter-pick">
+            <div className={'cp-mode cp-matter-pick' + (matter.value ? ' is-filed' : '')}>
+              <Briefcase size={15} aria-hidden="true" className="cp-matter-icon" />
               <ChoiceSelect aria-label="Matter for this chat" value={matter.value} onChange={(e) => matter.onChange(e.target.value)}>
                 <option value="">No matter</option>
                 {matter.options.map((m) => <option key={m.id} value={m.id}>{m.title}</option>)}

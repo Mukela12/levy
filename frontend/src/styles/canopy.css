@@ -948,7 +948,16 @@
 .cp-web-toggle:hover, .cp-web-toggle:active { background: transparent; box-shadow: none; }
 .cp-web-toggle:focus-visible { outline: none !important; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .cp-matter-pick .cp-choice-trigger > span { max-width: 15ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-@media (max-width:700px) { .cp-matter-pick .cp-choice-trigger > span { max-width: 9ch; } }
+.cp-matter-icon { position: absolute; left: 8px; pointer-events: none; }
+.cp-mode.cp-matter-pick .cp-choice-trigger { padding-left: 29px; }
+.cp-matter-pick.is-filed .cp-matter-icon { color: var(--cp-primary); }
+/* Phones: the picker is its briefcase (tinted once the chat is filed) and the
+   web toggle its globe, so the row still fits beside the send button. */
+@media (max-width:700px) {
+  .cp-matter-pick .cp-choice-trigger > span { display: none; }
+  .cp-mode.cp-matter-pick .cp-choice-trigger { padding-left: 30px; padding-right: 6px; gap: 0; }
+  .cp-composer-tools:has(.cp-matter-pick) .cp-web-toggle > span { display: none; }
+}
 @media (max-width:370px) { .cp-mode .cp-choice-trigger { padding-inline: 3px; font-size: 12px; gap: 4px; } }
 @media (prefers-reduced-motion:reduce) { .cp-choice-trigger > svg { transition: none; } }
 
