@@ -89,7 +89,7 @@ def main() -> None:
     ap.add_argument("--prefix", default="", help="words put before each question, e.g. 'I am in Zambia. '")
     a = ap.parse_args()
     qs = [q for q in json.loads(a.questions.read_text()) if not a.only or q["id"] in a.only]
-    dest = a.out / a.system
+    dest = a.out.resolve() / a.system  # absolute: each answer runs from a temporary folder
     dest.mkdir(parents=True, exist_ok=True)
     prompt_file = None
     if a.system == "levy":
