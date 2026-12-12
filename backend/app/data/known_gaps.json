@@ -15,18 +15,14 @@
       }
     },
     {
-      "id": "arbitration-2000",
-      "text": "The Arbitration Act, 2000 is not in Levy’s library.",
+      "id": "arbitration-2000-unverified",
+      "text": "Levy’s copy of the Arbitration Act, 2000 comes from newyorkconvention.org, a private site, because no official Zambian site publishes the Act. It has not been checked against the Government Gazette.",
       "when": "arbitrat",
       "held_if": {
         "all": [
-          "arbitration act"
+          "arbitration act, 2000 (official copy)"
         ],
-        "none": [
-          "1933",
-          "repealed",
-          "amendment"
-        ]
+        "none": []
       }
     },
     {

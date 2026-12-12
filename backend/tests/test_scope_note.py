@@ -67,11 +67,11 @@ class Gaps(unittest.TestCase):
 
     def test_a_gap_retires_itself_once_the_act_is_loaded(self):
         held = TITLES + ["the matrimonial causes act, 2007", "the arbitration act, 2000"]
-        self.assertEqual(sn.gaps_for("divorce and arbitration clause", held), [])
+        self.assertEqual(sn.gaps_for("How do I file for divorce?", held), [])
 
     def test_the_amendment_or_the_repealed_act_does_not_count_as_holding_it(self):
         ids = [g["id"] for g in sn.gaps_for("Is the arbitration clause binding after divorce?", TITLES)]
-        self.assertEqual(ids, ["mca-2007", "arbitration-2000"])
+        self.assertEqual(ids, ["mca-2007", "arbitration-2000-unverified"])
 
     def test_nothing_is_claimed_without_the_library_titles(self):
         self.assertEqual(sn.gaps_for("divorce", None), [])
@@ -123,3 +123,19 @@ class LabourRelations2008(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class UnverifiedSourceCopy(unittest.TestCase):
+    """The Arbitration Act 2000 is held from a private site: the reader and the model are both told."""
+
+    def test_the_reader_is_told_the_copy_is_unverified_even_though_the_act_is_held(self):
+        titles = ["the arbitration act, 2000", "the arbitration act (cap. 40, 1933) [repealed by the arbitration act, 2000]"]
+        got = sn.gaps_for("Can the court stay proceedings for arbitration?", titles)
+        self.assertEqual([g["id"] for g in got], ["arbitration-2000-unverified"])
+        self.assertIn("not been checked", got[0]["text"])
+
+    def test_the_model_reads_the_caveat_on_the_status_line(self):
+        from app.services import law_map
+        note = law_map.status_note("58583ee2-3563-49cb-af70-0cc42748c8e5", "The Arbitration Act, 2000")
+        self.assertIn("SOURCE NOT VERIFIED", note)
+        self.assertIsNone(law_map.source_note("00000000-0000-0000-0000-000000000000"))

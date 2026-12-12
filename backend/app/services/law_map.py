@@ -73,7 +73,29 @@ def _ledger(document_id: str | None, title: str | None = None) -> tuple[str | No
             any(r.get("kind") == "commencement" for r in rows), False)
 
 
+SOURCE_NOTES_PATH = MAP_PATH.with_name("source_notes.json")
+
+
+@lru_cache(maxsize=1)
+def _source_notes() -> dict[str, str]:
+    """document_id -> a caveat about where the library's copy came from."""
+    try:
+        return {k: v for k, v in json.loads(SOURCE_NOTES_PATH.read_text()).get("documents", {}).items() if v}
+    except Exception:  # noqa: BLE001 - a missing file must never break retrieval
+        return {}
+
+
+def source_note(document_id: str | None) -> str | None:
+    return _source_notes().get(document_id or "")
+
+
 def status_note(document_id: str | None, title: str | None = None) -> str | None:
+    """The Act's status line for the model, with any caveat about the copy's source."""
+    note, src = _law_status_note(document_id, title), source_note(document_id)
+    return " ".join(x for x in (note, src) if x) or None
+
+
+def _law_status_note(document_id: str | None, title: str | None = None) -> str | None:
     """One line for the model, or None when there is nothing worth saying.
 
     A verified update in the shared ledger is added to the map's own note; a

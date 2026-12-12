@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:49:43+00:00",
+ "generated_at": "2026-12-12T23:10:59+00:00",
  "documents": {
   "42d7a79f-db67-4d29-9371-49a8556b952f": {
    "status": "repealed",
@@ -1512,6 +1512,47 @@
    "year": 2020,
    "is_global": true
   },
+  "3935988c-8b5e-4b33-b0ea-0573fe851afe": {
+   "status": "repealed",
+   "repealed_by": [
+    {
+     "title": "The Tax Appeals Tribunal",
+     "id": "33c5f311-205e-4c07-9d4a-b2c6a01841a0",
+     "evidence": "The Revenue Appeals Tribunal Act, 1998, is repealed"
+    }
+   ],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Revenue Appeals Tribunal",
+   "short_name": "Revenue Appeals Tribunal (No. 11 of 1998)",
+   "year": 1998,
+   "is_global": true
+  },
+  "33c5f311-205e-4c07-9d4a-b2c6a01841a0": {
+   "status": "in force",
+   "repealed_by": [],
+   "repeals": [
+    {
+     "title": "The Revenue Appeals Tribunal",
+     "id": "3935988c-8b5e-4b33-b0ea-0573fe851afe"
+    }
+   ],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Tax Appeals Tribunal",
+   "short_name": "Tax Appeals Tribunal (No. 1 of 2015)",
+   "year": 2015,
+   "is_global": true
+  },
   "e314c088-cb7d-4b74-80e3-b6caa68b16d4": {
    "status": "repealed",
    "repealed_by": [
@@ -2295,6 +2336,47 @@
    "title": "The Fisheries Act 2011",
    "short_name": "Fisheries Act 2011 (No. 22 of 2011)",
    "year": 2011,
+   "is_global": true
+  },
+  "7ab54762-d9e2-4196-a877-f1ac1e0a3c60": {
+   "status": "repealed",
+   "repealed_by": [
+    {
+     "title": "The Arbitration Act, 2000",
+     "id": "58583ee2-3563-49cb-af70-0cc42748c8e5",
+     "evidence": "The Arbitration Act, 1933 is repealed"
+    }
+   ],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Arbitration Act (Cap. 40, 1933) [repealed by the Arbitration Act, 2000]",
+   "short_name": "REPUBLIC OF ZAMBIA THE ARBITRATION ACT",
+   "year": 1933,
+   "is_global": true
+  },
+  "58583ee2-3563-49cb-af70-0cc42748c8e5": {
+   "status": "in force",
+   "repealed_by": [],
+   "repeals": [
+    {
+     "title": "The Arbitration Act (Cap. 40, 1933) [repealed by the Arbitration Act, 2000]",
+     "id": "7ab54762-d9e2-4196-a877-f1ac1e0a3c60"
+    }
+   ],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Arbitration Act, 2000",
+   "short_name": "The Arbitration Act, 2000 (No. 19 of 2000)",
+   "year": 2000,
    "is_global": true
   },
   "a817c65e-4801-4207-9086-aab175565119": {
@@ -3115,27 +3197,6 @@
    "title": "THE MINERALS REGULATION COMMISSION ACT, 2024",
    "short_name": "MINERALS REGULATION COMMISSION ACT",
    "year": 2024,
-   "is_global": true
-  },
-  "7ab54762-d9e2-4196-a877-f1ac1e0a3c60": {
-   "status": "repealed",
-   "repealed_by": [
-    {
-     "title": "the Arbitration Act, 2000",
-     "id": null,
-     "evidence": "title annotation"
-    }
-   ],
-   "repeals": [],
-   "partially_repealed_by": [],
-   "amended_by": [],
-   "amends": [],
-   "enacted_as": [],
-   "repeal_pending_by": [],
-   "will_repeal": [],
-   "title": "The Arbitration Act (Cap. 40, 1933) [repealed by the Arbitration Act, 2000]",
-   "short_name": "REPUBLIC OF ZAMBIA THE ARBITRATION ACT",
-   "year": 1933,
    "is_global": true
   },
   "7e36bc80-6227-4323-8a79-0189d31aa83f": {
@@ -15735,6 +15796,16 @@
    "evidence": "The Land (Conversion of Titles) Act is hereby repealed"
   },
   {
+   "by": "58583ee2-3563-49cb-af70-0cc42748c8e5",
+   "name": "Arbitration Act with provi\u00ad sions for domestic and inte",
+   "evidence": "repeal and replace the Arbitration Act with provi\u00ad sions for domestic and inte"
+  },
+  {
+   "by": "58583ee2-3563-49cb-af70-0cc42748c8e5",
+   "name": "Arbitration Act with provi\u00ad sions for domestic and inte",
+   "evidence": "repeal and replace the Arbitration Act with provi\u00ad sions for domestic and inte"
+  },
+  {
    "by": "59e972a1-2dd7-4d0f-b911-106b3a599a2e",
    "name": "Persons with Disabilities Act",
    "evidence": "repeal and replace the Persons with Disabilities Act"
@@ -15913,16 +15984,6 @@
    "by": "6a82b8a6-3a57-48b5-9566-83e34e46afdb",
    "name": "Registration of Business Names Act",
    "evidence": "repeal and replace the Registration of Business Names Act"
-  },
-  {
-   "by": "6bff760f-03d4-45d6-989d-5c4786f0535e",
-   "name": "Zambia Institute of Purchasing and Supply Act",
-   "evidence": "The Zambia Institute of Purchasing and Supply Act, is repealed"
-  },
-  {
-   "by": "6bff760f-03d4-45d6-989d-5c4786f0535e",
-   "name": "Zambia Institute of Purchasing and Supply Act",
-   "evidence": "repeal and replace the Zambia Institute of Purchasing and Supply Act"
   }
  ]
 }
