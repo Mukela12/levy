@@ -2,16 +2,14 @@
   "_comment": "Well-known sources a Zambian lawyer would expect and Levy may not hold. A gap is shown only while the library really lacks it: 'held_if' is checked against the library's titles every time, so loading the Act retires its note. 'when' is matched against the question and the answer.",
   "gaps": [
     {
-      "id": "mca-2007",
-      "text": "The Matrimonial Causes Act, 2007 is not in Levy’s library. Levy holds only its 2024 amendment.",
+      "id": "mca-2007-unverified",
+      "text": "Levy’s copy of the Matrimonial Causes Act, 2007 comes from a private site, because no official Zambian site publishes the Act. It has not been checked against the Government Gazette.",
       "when": "divorce|matrimonial|nullity|judicial separation|decree nisi|dissol\\w+ of (?:the |a )?marriage",
       "held_if": {
         "all": [
-          "matrimonial causes"
+          "matrimonial causes act, 2007 (official copy)"
         ],
-        "none": [
-          "amendment"
-        ]
+        "none": []
       }
     },
     {

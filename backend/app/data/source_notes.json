@@ -1,6 +1,7 @@
 {
   "_comment": "Caveats about where a library copy came from, keyed by document id. The text joins the status line the model reads with every search result, page read and provision check from that document (law_map.status_note). Remove an entry when an official copy replaces it.",
   "documents": {
-    "58583ee2-3563-49cb-af70-0cc42748c8e5": "SOURCE NOT VERIFIED: Levy's copy of the Arbitration Act, 2000 is a scan of the Government Gazette supplement hosted by newyorkconvention.org, a private site. No official Zambian site publishes this Act, and the copy has not been checked against the Gazette. When you rely on it, say once that the text comes from an unverified copy and should be checked against the Gazette before it is filed or relied on in court."
+    "58583ee2-3563-49cb-af70-0cc42748c8e5": "SOURCE NOT VERIFIED: Levy's copy of the Arbitration Act, 2000 is a scan of the Government Gazette supplement hosted by newyorkconvention.org, a private site. No official Zambian site publishes this Act, and the copy has not been checked against the Gazette. When you rely on it, say once that the text comes from an unverified copy and should be checked against the Gazette before it is filed or relied on in court.",
+    "8486e43f-1c3f-43cf-a979-3d28590aa0e2": "SOURCE NOT VERIFIED: Levy's copy of the Matrimonial Causes Act, 2007 is a scan of the Government Printer's print hosted by ftcam.de, a private site. No official Zambian site publishes this Act, and the copy has not been checked against the Gazette. It is the Act as passed in 2007: read it with the Matrimonial Causes (Amendment) Act, 2024. When you rely on it, say once that the text comes from an unverified copy and should be checked against the Gazette before it is filed or relied on in court."
   }
 }

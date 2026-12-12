@@ -1,0 +1,23 @@
+{
+ "description": "Matrimonial Causes Act, 2007 (No. 20 of 2007). No government or intergovernmental site publishes it. Ingested 13 Dec 2026 on the owner's decision from ftcam.de, a private German site whose copy is a 2014 download of a Government Printer scan, and flagged as unverified in backend/app/data/source_notes.json. Replace with an official copy when one is found. It predates the Matrimonial Causes (Amendment) Act No. 6 of 2024, which the library holds from Parliament.",
+ "run_tag": "mca-2007-2026-12-13",
+ "items": [
+  {
+   "key": "matrimonial-causes-act-2007",
+   "action": "ingest",
+   "title": "The Matrimonial Causes Act, 2007",
+   "short_name": "Matrimonial Causes Act, 2007 (No. 20 of 2007)",
+   "act_number": "No. 20 of 2007",
+   "year": 2007,
+   "document_type": "act",
+   "original_file": "matrimonial_causes_act_2007.pdf",
+   "sha256": "e9a6ad4baa72c40a3a09637740f32214241e97739c8fe5d7d8a69da85193a409",
+   "source_url": "https://www.ftcam.de/ft_files/Scheidung_Sambia1.pdf",
+   "pages": 58,
+   "scan": true,
+   "storage_prefix": "other-sources",
+   "text_provenance": "Scan of the Government Printer's print with its own text layer; the copy is hosted by ftcam.de, not an official Zambian source, and has not been verified against the Gazette",
+   "note": "missing principal Act: divorce, custody, maintenance"
+  }
+ ]
+}

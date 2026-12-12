@@ -4,7 +4,7 @@
   "The Presidential Emoluments (Amendment)",
   "The Zambia National Broadcasting Corporation (Amendment) 2010"
  ],
- "generated_at": "2026-12-12T23:30:02+00:00",
+ "generated_at": "2026-12-12T23:45:17+00:00",
  "principals": {
   "00387d35-e23a-491b-8dcf-66d44978e786": {
    "parts": {
@@ -8532,6 +8532,41 @@
     }
    },
    "title": "REPUBLIC OF ZAMBIA THE MARRIAGE ACT"
+  },
+  "8486e43f-1c3f-43cf-a979-3d28590aa0e2": {
+   "parts": {},
+   "schedules": {},
+   "sections": {
+    "2": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "0a1b0918-d996-432c-bfc6-ab8a7ea517f8",
+       "by_number": "No. 6 of 2024",
+       "by_title": "The Matrimonial Causes (Amendment) Act, 2024",
+       "by_year": 2024,
+       "confidence": "medium",
+       "evidence": "2. Section 2(1) is amended by the insertion of the following 2. Section 2(1) is amended by the insertion of the following Amendment new definition in the approp",
+       "op": "amended"
+      }
+     ]
+    },
+    "27": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "0a1b0918-d996-432c-bfc6-ab8a7ea517f8",
+       "by_number": "No. 6 of 2024",
+       "by_title": "The Matrimonial Causes (Amendment) Act, 2024",
+       "by_year": 2024,
+       "confidence": "high",
+       "evidence": "Section 27(1)(a) of the principal Act is amended by the Amendment 3. Section 27(1)(a) of the principal Act is amended by the Amendment of section 27 deletion of",
+       "op": "amended"
+      }
+     ]
+    }
+   },
+   "title": "The Matrimonial Causes Act, 2007"
   },
   "881305d4-ef28-4b88-b3b0-00fb864fed40": {
    "parts": {},

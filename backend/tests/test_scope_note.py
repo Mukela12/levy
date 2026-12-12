@@ -62,16 +62,16 @@ class Build(unittest.TestCase):
 
 class Gaps(unittest.TestCase):
     def test_a_gap_shows_only_when_the_question_bears_on_it(self):
-        self.assertEqual([g["id"] for g in sn.gaps_for("How do I file for divorce in Lusaka?", TITLES)], ["mca-2007"])
+        self.assertEqual([g["id"] for g in sn.gaps_for("How do I file for divorce in Lusaka?", TITLES)], ["mca-2007-unverified"])
         self.assertEqual(sn.gaps_for("What notice does an employer owe?", TITLES), [])
 
     def test_a_gap_retires_itself_once_the_act_is_loaded(self):
-        held = TITLES + ["the matrimonial causes act, 2007", "the arbitration act, 2000"]
+        held = TITLES + ["the matrimonial causes act, 2007 (official copy)", "the arbitration act, 2000"]
         self.assertEqual(sn.gaps_for("How do I file for divorce?", held), [])
 
     def test_the_amendment_or_the_repealed_act_does_not_count_as_holding_it(self):
         ids = [g["id"] for g in sn.gaps_for("Is the arbitration clause binding after divorce?", TITLES)]
-        self.assertEqual(ids, ["mca-2007", "arbitration-2000-unverified"])
+        self.assertEqual(ids, ["mca-2007-unverified", "arbitration-2000-unverified"])
 
     def test_nothing_is_claimed_without_the_library_titles(self):
         self.assertEqual(sn.gaps_for("divorce", None), [])
@@ -139,3 +139,9 @@ class UnverifiedSourceCopy(unittest.TestCase):
         note = law_map.status_note("58583ee2-3563-49cb-af70-0cc42748c8e5", "The Arbitration Act, 2000")
         self.assertIn("SOURCE NOT VERIFIED", note)
         self.assertIsNone(law_map.source_note("00000000-0000-0000-0000-000000000000"))
+
+    def test_the_matrimonial_causes_act_copy_is_flagged_too(self):
+        from app.services import law_map
+        got = sn.gaps_for("How do I file for divorce?", ["the matrimonial causes act, 2007"])
+        self.assertEqual([g["id"] for g in got], ["mca-2007-unverified"])
+        self.assertIn("SOURCE NOT VERIFIED", law_map.status_note("8486e43f-1c3f-43cf-a979-3d28590aa0e2", "The Matrimonial Causes Act, 2007"))

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:28:12+00:00",
+ "generated_at": "2026-12-12T23:43:40+00:00",
  "documents": {
   "42d7a79f-db67-4d29-9371-49a8556b952f": {
    "status": "repealed",
@@ -5934,6 +5934,46 @@
    "title": "The Customs and Excise (Amendment)(No.2)",
    "short_name": "The Customs and Excise (Amendment)(No.2) (Act No. 28 of 2009)",
    "year": 2009,
+   "is_global": true
+  },
+  "8486e43f-1c3f-43cf-a979-3d28590aa0e2": {
+   "status": "in force",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [
+    {
+     "title": "The Matrimonial Causes (Amendment) Act, 2024",
+     "id": "0a1b0918-d996-432c-bfc6-ab8a7ea517f8"
+    }
+   ],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Matrimonial Causes Act, 2007",
+   "short_name": "Matrimonial Causes Act, 2007 (No. 20 of 2007)",
+   "year": 2007,
+   "is_global": true
+  },
+  "0a1b0918-d996-432c-bfc6-ab8a7ea517f8": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "The Matrimonial Causes Act, 2007",
+     "id": "8486e43f-1c3f-43cf-a979-3d28590aa0e2"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Matrimonial Causes (Amendment) Act, 2024",
+   "short_name": "Matrimonial Causes (Amendment) Act, 2024 (No. 6 of 2024)",
+   "year": 2024,
    "is_global": true
   },
   "4ea46d0b-d24a-4ea8-96bd-c226385275a7": {
