@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:03:28+00:00",
+ "generated_at": "2026-12-12T20:49:43+00:00",
  "documents": {
   "42d7a79f-db67-4d29-9371-49a8556b952f": {
    "status": "repealed",
@@ -2095,6 +2095,27 @@
    "title": "The Zambia National Provident Fund Act",
    "short_name": "Zambia National Provident Fund Act",
    "year": null,
+   "is_global": true
+  },
+  "71665f20-67ad-4330-89f0-b860a34624f0": {
+   "status": "repeal pending",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [
+    {
+     "title": "The National Payment System Act, 2026",
+     "id": "54895b6c-d555-4c04-a0e2-2101bd52b98f",
+     "evidence": "The National Payment Systems Act is repealed"
+    }
+   ],
+   "will_repeal": [],
+   "title": "The National Payment Systems Act, 2007",
+   "short_name": "The National Payment Systems Act, 2007",
+   "year": 2007,
    "is_global": true
   },
   "a7503678-f56d-493e-8f8e-131bddc706dd": {
@@ -7256,6 +7277,46 @@
    "title": "The Zambia Institute of Marketing (Amendment) Act, 2023",
    "short_name": "Zambia Institute of Marketing (Amendment) Act, 2023 (No. 15 of 2023)",
    "year": 2023,
+   "is_global": true
+  },
+  "e04d5fc9-95ce-49fd-903b-30e36f7be617": {
+   "status": "in force",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [
+    {
+     "title": "Prohibition and Prevention of Money Laundering (Amendment)",
+     "id": "33cd4cc4-3919-4a35-9e66-763d9cda4955"
+    }
+   ],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Prohibition and Prevention of Money Laundering Act, 2001",
+   "short_name": "The Prohibition and Prevention of Money Laundering Act, 2001",
+   "year": 2001,
+   "is_global": true
+  },
+  "33cd4cc4-3919-4a35-9e66-763d9cda4955": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "The Prohibition and Prevention of Money Laundering Act, 2001",
+     "id": "e04d5fc9-95ce-49fd-903b-30e36f7be617"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "Prohibition and Prevention of Money Laundering (Amendment)",
+   "short_name": "Prohibition and Prevention of Money Laundering (Amendment) (Act No. 44 of 2010)",
+   "year": 2010,
    "is_global": true
   },
   "00309c77-c69b-4f81-ad6a-fbee7863c454": {
@@ -13647,7 +13708,12 @@
    "amends": [],
    "enacted_as": [],
    "repeal_pending_by": [],
-   "will_repeal": [],
+   "will_repeal": [
+    {
+     "title": "The National Payment Systems Act, 2007",
+     "id": "71665f20-67ad-4330-89f0-b860a34624f0"
+    }
+   ],
    "title": "The National Payment System Act, 2026",
    "short_name": "National Payment System Act, 2026 (No. 5 of 2026)",
    "year": 2026,
@@ -15629,36 +15695,6 @@
    "evidence": "repeal and replace the Natural and Historical Monuments and Relics Act"
   },
   {
-   "by": "54895b6c-d555-4c04-a0e2-2101bd52b98f",
-   "name": "National Payment Systems Act",
-   "evidence": "The National Payment Systems Act is repealed"
-  },
-  {
-   "by": "54895b6c-d555-4c04-a0e2-2101bd52b98f",
-   "name": "National Payment Systems Act",
-   "evidence": "The National Payment Systems Act is repealed"
-  },
-  {
-   "by": "54895b6c-d555-4c04-a0e2-2101bd52b98f",
-   "name": "National Payment Systems Act",
-   "evidence": "The National Payment Systems Act is repealed"
-  },
-  {
-   "by": "54895b6c-d555-4c04-a0e2-2101bd52b98f",
-   "name": "National Payment Systems Act",
-   "evidence": "The National Payment Systems Act is repealed"
-  },
-  {
-   "by": "54895b6c-d555-4c04-a0e2-2101bd52b98f",
-   "name": "National Payment Systems Act",
-   "evidence": "repeal and replace the National Payment Systems Act"
-  },
-  {
-   "by": "54895b6c-d555-4c04-a0e2-2101bd52b98f",
-   "name": "National Payment Systems Act",
-   "evidence": "repeal and replace the National Payment Systems Act"
-  },
-  {
    "by": "56eff0d3-de22-4cfa-acce-25d23b9ef326",
    "name": "Part IA and IB of the Roads and Road Traffic Act",
    "evidence": "Part IA and IB of the Roads and Road Traffic Act are hereby repealed"
@@ -15857,6 +15893,36 @@
    "by": "63456d4f-0115-4f03-910c-cc4f24da8a9b",
    "name": "Mineral Royalty Act",
    "evidence": "The Mineral Royalty Act is hereby repealed"
+  },
+  {
+   "by": "63456d4f-0115-4f03-910c-cc4f24da8a9b",
+   "name": "Mineral Royalty Act",
+   "evidence": "The Mineral Royalty Act is hereby repealed"
+  },
+  {
+   "by": "6a82b8a6-3a57-48b5-9566-83e34e46afdb",
+   "name": "Registration of Business Names Act",
+   "evidence": "The Registration of Business Names Act, 1931, is hereby repealed"
+  },
+  {
+   "by": "6a82b8a6-3a57-48b5-9566-83e34e46afdb",
+   "name": "Registration of Business Names Act",
+   "evidence": "repeal and replace the Registration of Business Names Act"
+  },
+  {
+   "by": "6a82b8a6-3a57-48b5-9566-83e34e46afdb",
+   "name": "Registration of Business Names Act",
+   "evidence": "repeal and replace the Registration of Business Names Act"
+  },
+  {
+   "by": "6bff760f-03d4-45d6-989d-5c4786f0535e",
+   "name": "Zambia Institute of Purchasing and Supply Act",
+   "evidence": "The Zambia Institute of Purchasing and Supply Act, is repealed"
+  },
+  {
+   "by": "6bff760f-03d4-45d6-989d-5c4786f0535e",
+   "name": "Zambia Institute of Purchasing and Supply Act",
+   "evidence": "repeal and replace the Zambia Institute of Purchasing and Supply Act"
   }
  ]
 }
