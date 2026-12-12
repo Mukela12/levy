@@ -2790,6 +2790,7 @@ def build_tool_registry(
         monthly_basic_pay: float,
         termination_reason: str,
         years_of_service: float | None = None,
+        monthly_allowances: float | None = None,
         start_date: str | None = None,
         termination_date: str | None = None,
         contract_type: str = "unspecified",
@@ -2830,6 +2831,7 @@ def build_tool_registry(
             breakdown = calculate_entitlements(
                 monthly_basic_pay=monthly_basic_pay,
                 years_of_service=years_of_service,
+                monthly_allowances=monthly_allowances,
                 termination_reason=termination_reason,
                 contract_type=contract_type,
                 notice_given_by_employer=notice_given_by_employer,
@@ -3456,6 +3458,10 @@ def build_tool_registry(
                     "monthly_basic_pay": {
                         "type": "number",
                         "description": "Monthly basic pay in ZMW (Kwacha), excluding allowances.",
+                    },
+                    "monthly_allowances": {
+                        "type": "number",
+                        "description": "Total monthly allowances in ZMW (housing, transport, lunch and any other fixed allowance, excluding bonus). Leave pay uses full pay, basic plus allowances (s.37, Fifth Schedule), and notice pay uses all wages (s.53(4)); gratuity and severance stay on basic pay. Send whenever the user gives allowances.",
                     },
                     "start_date": {
                         "type": "string",

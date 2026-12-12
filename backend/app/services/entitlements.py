@@ -5,10 +5,14 @@ ingested Act text):
 
   s.36     Annual leave — at least 2 days/month; on termination the employer
            pays wages for accrued, untaken leave (s.36(4)-(5)).
+  s.37     Leave is paid by the Fifth Schedule formula: (full pay x accrued
+           days) / 26, where s.3 "full pay" is basic pay plus allowances and
+           the cash equivalent of allowances in kind, excluding bonus.
   s.53     Notice of termination — where the contract is silent: 24h (<=1mo),
            14 days (1-3mo), 30 days (>3mo). An employer who skips notice pays
            the wages the employee would have earned in the notice period
-           (s.53(4)). Only the *employer* owes this; a resigning employee does
+           (s.53(4)); s.3 "wage" is all pay fixed by the contract, so
+           allowances count. Only the *employer* owes this; a resigning employee does
            not receive pay in lieu.
   s.54     Severance pay — fixed-term contract: a gratuity of >=25% of basic
            pay earned (s.54(b)-(c)); redundancy or death in service: 2 months'
@@ -89,6 +93,7 @@ def calculate_entitlements(
     *,
     monthly_basic_pay: float,
     years_of_service: float,
+    monthly_allowances: float | None = None,
     termination_reason: str,
     contract_type: str = "unspecified",
     notice_given_by_employer: bool | None = None,
@@ -115,16 +120,25 @@ def calculate_entitlements(
     if domestic and 0 < pay < DOMESTIC_MONTHLY:
         pay = DOMESTIC_MONTHLY   # every figure below rests on the lawful basic
 
-    # Transparent daily rate: annual basic / 365. Stated as an assumption so the
-    # user can reconcile it with an employer that divides by 26 working days.
-    daily_rate = _money(pay * 12 / 365) if pay else 0.0
+    allowances = max(0.0, float(monthly_allowances or 0))
+    full_pay = pay + allowances
+    # Leave: the Fifth Schedule formula (s.37), full pay / 26 a day. Notice:
+    # the wages for the notice days (s.53(4)), all contractual pay, at annual
+    # wages / 365 a day. Gratuity and severance stay on basic pay (s.54, s.73).
+    leave_daily = _money(full_pay / 26) if full_pay else 0.0
+    daily_rate = _money(full_pay * 12 / 365) if full_pay else 0.0
 
     items: list[LineItem] = []
     assumptions: list[str] = [
-        f"Daily rate computed as annual basic pay / 365 = K{daily_rate:,.2f}. "
-        "Some employers use a 26-working-day divisor, which yields a higher daily rate.",
-        "Figures use basic pay only; allowances and contractual top-ups are excluded.",
+        (f"Leave is paid by the Fifth Schedule formula (s.37): full pay of {_k(full_pay)} / 26 = "
+         f"{_k(leave_daily)} a day. Full pay (s.3) is basic pay plus allowances, excluding bonus."),
+        (f"Notice pay uses the wages for the notice days (s.53(4)): {_k(full_pay)} x 12 / 365 = "
+         f"{_k(daily_rate)} a day."),
+        "Gratuity, severance and redundancy figures use basic pay only, as ss.54, 55 and 73 provide.",
     ]
+    if not allowances:
+        assumptions.append("No allowances were given, so leave and notice pay use basic pay alone; "
+                           "give the monthly allowances (housing, transport, lunch) to include them.")
     if pay > given_pay:
         minimum = f"{ORDER_LABEL[DOMESTIC]}, {DOMESTIC_PARA['basic']}"
         assumptions.insert(0, (
@@ -162,9 +176,9 @@ def calculate_entitlements(
         items.append(LineItem(
             item="Accrued (untaken) leave pay",
             status="owed",
-            basis="Employment Code Act 2019, s.36(4)-(5)",
-            amount=_money(accrued_leave_days * daily_rate),
-            formula=f"{accrued_leave_days:g} untaken days x K{daily_rate:,.2f}/day",
+            basis="Employment Code Act 2019, s.36(5), s.37 and the Fifth Schedule",
+            amount=_money(full_pay * accrued_leave_days / 26),
+            formula=f"(full pay K{full_pay:,.2f} x {accrued_leave_days:g} days) / 26",
         ))
     else:
         items.append(LineItem(

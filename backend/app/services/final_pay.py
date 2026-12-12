@@ -14,6 +14,9 @@ Read from the text in Levy's library:
              over a specified period. "gratuity": paid on the expiry of a
              long-term contract, on the basic pay earned during the term.
     s.36(5)  accumulated leave is paid in wages when a contract ends.
+    s.37     leave is paid by the Fifth Schedule formula: (full pay x accrued
+             days) / 26; s.3 "full pay" is basic pay plus allowances and the
+             cash equivalent of allowances in kind, excluding bonus.
     s.38(6)  medical discharge: three months' basic pay for each completed year.
     s.51(1)  summary dismissal: wages and other accrued benefits up to the date
              of dismissal.
@@ -317,11 +320,11 @@ def calculate_final_pay(
                           "An overpayment made in error may be recovered (s.68(1)(e)).", f"{EC}, s.68(1)(e)"))
 
     # 2) Accrued leave.
-    daily_basic = basic * 12 / 365
     if accrued_leave_days is not None and float(accrued_leave_days) > 0:
         days = float(accrued_leave_days)
-        lines.append(Item("Accrued leave", "due", "owed", f"{EC}, s.36(5)", _money(days * daily_basic),
-                          f"{days:g} days x {_k(daily_basic)} a day (basic x 12 / 365)",
+        lines.append(Item("Accrued leave", "due", "owed", f"{EC}, s.36(5), s.37 and the Fifth Schedule",
+                          _money(wages * days / 26),
+                          f"(full pay {_k(wages)} x {days:g} days) / 26",
                           "Taxable: commutation of accrued leave is an emolument (" + PN + ", para 38).", taxable=True))
     elif accrued_leave_days is None and reason != "death":
         needs.append("Accrued leave days")
@@ -539,9 +542,11 @@ def calculate_final_pay(
 
     if wages and (salary or setoff_wanted):
         assumptions.append(f"Monthly wages {_k(wages)} = basic {_k(basic)}" + (f" + allowances {_k(allowances)}" if allowances else "") +
-                           ". Wages for part of a month are prorated by calendar days; gratuity and leave use basic pay only.")
+                           ". Wages for part of a month are prorated by calendar days; gratuity uses basic pay only.")
     if accrued_leave_days:
-        assumptions.append("Leave is valued at basic x 12 / 365 a day. An employer that divides by 26 working days pays more.")
+        assumptions.append("Leave is valued by the Fifth Schedule formula (s.37): full pay, basic plus allowances, "
+                           "x days / 26." + ("" if allowances else " No allowances were given, so this uses basic "
+                                             "pay alone; give the monthly allowances to include them."))
     if end.year > bands_year:
         flags.append(Flag("check", f"PAYE uses the {bands_year} bands; confirm the {end.year} bands with ZRA."))
     if reason != "death":

@@ -36,7 +36,7 @@ class TheResignationWithImmediateEffect(unittest.TestCase):
     def test_days_worked_are_earned(self):
         self.assertEqual(line(self.r, "Wages for days worked")["amount"], 1306.45)    # 2,700 x 15/31
         self.assertEqual(line(self.r, "Wages for days worked")["status"], "owed")
-        self.assertEqual(line(self.r, "Accrued leave")["amount"], 526.03)            # 8 x 2,000 x 12 / 365
+        self.assertEqual(line(self.r, "Accrued leave")["amount"], 830.77)            # (2,700 full pay x 8) / 26, Fifth Schedule
 
     def test_gratuity_runs_to_the_last_day(self):
         g = line(self.r, "Gratuity")
@@ -45,16 +45,16 @@ class TheResignationWithImmediateEffect(unittest.TestCase):
         self.assertTrue(any("effective date of termination" in f["message"] for f in self.r["flags"]))
 
     def test_tax_falls_on_wages_and_leave_only(self):
-        self.assertEqual(self.r["taxable_total"], 1832.48)
+        self.assertEqual(self.r["taxable_total"], 2137.22)
         self.assertEqual(line(self.r, "PAYE")["amount"], 0.0)                        # under K5,100
         self.assertEqual(line(self.r, "NAPSA (employee 5%)")["amount"], 65.32)
         self.assertEqual(line(self.r, "NHIMA (employee 1%)")["amount"], 9.68)
 
     def test_the_setoff_is_capped_at_the_money_due(self):
-        self.assertEqual(self.r["net_before_setoff"], 1757.48)
-        self.assertEqual(self.r["setoff"], 1757.48)                                  # not the full K2,700
+        self.assertEqual(self.r["net_before_setoff"], 2062.22)
+        self.assertEqual(self.r["setoff"], 2062.22)                                  # not the full K2,700
         self.assertEqual(self.r["net_payable"], 0.0)
-        self.assertEqual(self.r["balance_claimable"], 942.52)
+        self.assertEqual(self.r["balance_claimable"], 637.78)
 
     def test_the_setoff_cites_s53_5_and_never_s69_as_its_basis(self):
         s = line(self.r, "Notice not worked (set-off)")
@@ -181,3 +181,43 @@ class ToolDispatch(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LeaveUsesTheFifthScheduleFormula(unittest.TestCase):
+    """s.37 and the Fifth Schedule: leave benefits = (full pay x accrued days) / 26, full pay = basic + allowances."""
+
+    def test_untaken_leave_on_resignation(self):
+        r = calculate_final_pay(
+            monthly_basic_pay=5200, monthly_allowances=2040, termination_reason="resignation",
+            termination_date="31/08/2026", paid_through_date="31/08/2026", contract_type="permanent",
+            accrued_leave_days=13, employee_worked_notice=True, today=TODAY)
+        leave = line(r, "Accrued leave")
+        self.assertEqual(leave["amount"], 3620.0)                                    # 7,240 x 13 / 26
+        self.assertIn("Fifth Schedule", leave["basis"])
+
+
+class EntitlementsUseFullPayForLeaveAndWagesForNotice(unittest.TestCase):
+    """calculate_entitlements: leave on full pay / 26 (s.37), notice on all wages (s.53(4)), gratuity on basic."""
+
+    def setUp(self):
+        self.r = calculate_entitlements(
+            monthly_basic_pay=6000, monthly_allowances=1800, years_of_service=1.1667,
+            termination_reason="dismissal_with_notice", contract_type="fixed_term",
+            notice_given_by_employer=False, accrued_leave_days=13)
+
+    def item(self, name):
+        return next(i for i in self.r["line_items"] if i["item"].startswith(name))
+
+    def test_leave_is_full_pay_times_days_over_26(self):
+        self.assertEqual(self.item("Accrued")["amount"], 3900.0)                     # 7,800 x 13 / 26
+        self.assertIn("Fifth Schedule", self.item("Accrued")["basis"])
+
+    def test_notice_pay_includes_the_allowances(self):
+        self.assertEqual(self.item("Pay in lieu")["amount"], round(30 * round(7800 * 12 / 365, 2), 2))
+
+    def test_without_allowances_it_says_so(self):
+        r = calculate_entitlements(monthly_basic_pay=6000, years_of_service=2, termination_reason="redundancy",
+                                   accrued_leave_days=10)
+        self.assertTrue(any("No allowances were given" in a for a in r["assumptions"]))
+        leave = next(i for i in r["line_items"] if i["item"].startswith("Accrued"))
+        self.assertEqual(leave["amount"], round(6000 * 10 / 26, 2))
