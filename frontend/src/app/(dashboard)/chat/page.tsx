@@ -169,6 +169,29 @@ export default function NewChatPage() {
   const scrollContainerRef = useRef<HTMLDivElement>(null)
   const { user, session, loading: authLoading } = useAuth()
   const matter = useMatterChoice(user?.id)
+  // While the browser-check card shows, the welcome content moves down by
+  // its height on phones, so the card never covers the question box.
+  const checkRef = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const el = checkRef.current
+    const root = document.documentElement
+    if (!el) return
+    const sync = () => {
+      const open = !el.hidden && el.dataset.card !== 'hidden'
+      if (open) {
+        root.style.setProperty('--cp-check-h', `${Math.ceil(el.getBoundingClientRect().height)}px`)
+        root.dataset.checkOpen = ''
+      } else {
+        delete root.dataset.checkOpen
+      }
+    }
+    sync()
+    const size = new ResizeObserver(sync)
+    size.observe(el)
+    const attrs = new MutationObserver(sync)
+    attrs.observe(el, { attributes: true, attributeFilter: ['hidden', 'data-card'] })
+    return () => { size.disconnect(); attrs.disconnect(); delete root.dataset.checkOpen }
+  })
   const router = useRouter()
   // Browser check for signed-out visitors. Inert (and `enabled: false`) once
   // signed in, or if no site key is configured — in which case the backend
@@ -728,6 +751,7 @@ export default function NewChatPage() {
   const checkCard = turnstile.card
   const checkPanel = turnstile.enabled ? (
     <section
+      ref={checkRef}
       className="cp-check"
       data-card={checkCard}
       hidden={!turnstile.showing}
@@ -810,33 +834,13 @@ export default function NewChatPage() {
 
   const trialNudge =
     turnstile.enabled && trialLeft !== null ? (
-      <p className="mt-2 text-center text-[12px] text-white/40">
-        {trialLeft > 0 ? (
-          <>
-            {trialLeft} free {trialLeft === 1 ? 'question' : 'questions'} left today.{' '}
-            <button
-              type="button"
-              onClick={() => router.push('/auth/signup')}
-              className="text-emerald-400/90 hover:text-emerald-400 underline underline-offset-2"
-            >
-              Sign up free
-            </button>{' '}
-            to keep your chats and drafts.
-          </>
-        ) : (
-          <>
-            That is your free questions for today.{' '}
-            <button
-              type="button"
-              onClick={() => router.push('/auth/signup')}
-              className="text-emerald-400/90 hover:text-emerald-400 underline underline-offset-2"
-            >
-              Sign up free
-            </button>{' '}
-            to keep going.
-          </>
-        )}
-      </p>
+      <span className="cp-trial-note">
+        {trialLeft > 0
+          ? <>{trialLeft} free {trialLeft === 1 ? 'question' : 'questions'} left today. </>
+          : <>That is your free questions for today. </>}
+        <button type="button" onClick={() => router.push('/auth/signup')}>Sign up free</button>
+        {trialLeft > 0 ? ' to keep your chats and drafts.' : ' to keep going.'}
+      </span>
     ) : null
 
   const composerNote = trialNudge

@@ -689,6 +689,9 @@
 .cp-harness-composer > div { pointer-events: auto; max-width: 820px; margin: 0 auto; }
 .cp-jump-latest { position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translateX(-50%); display: inline-flex; align-items: center; gap: 6px; min-height: 36px; white-space: nowrap; padding: 0 14px; border-radius: 999px; border: 1px solid var(--cp-control-edge); background: var(--cp-surface); color: var(--cp-primary); font-size: 12.5px; box-shadow: 0 8px 24px -12px #0005; pointer-events: auto; }
 .cp-harness-foot { width: fit-content; max-width: 100%; margin: 8px auto 0; padding: 3px 10px; border-radius: 16px; background: var(--cp-surface); text-align: center; font-size: 12px; color: var(--cp-muted); line-height: 1.5; }
+.cp-trial-note { display: block; margin-top: 8px; text-align: center; font-size: 12px; line-height: 1.5; color: var(--cp-muted); }
+.cp-harness-foot .cp-trial-note { margin: 0; }
+.cp-trial-note button { color: var(--cp-primary); font: inherit; text-decoration: underline; text-underline-offset: 2px; }
 /* Brief aside (desktop) */
 .cp-brief-aside { display: none; }
 @media (min-width: 1024px) { .cp-brief-aside { display: flex; flex-direction: column; width: 300px; flex-shrink: 0; border-left: 1px solid var(--cp-line); background: var(--cp-side); overflow: hidden; } }
@@ -1043,6 +1046,8 @@
 @media (max-width:700px) {
   .cp-topbar { padding-inline: 16px; }
   .cp-harness-foot { display: none; }
+  /* The trial count is for guests, most of them on phones: it stays. */
+  .cp-harness-foot.has-note { display: block; margin-top: 6px; }
   .cp-harness-composer { padding-bottom: 4px; }
   .cp-in-focus { padding: 10px 14px 4px; margin-top: 10px; }
   .cp-in-focus .cp-focus-question { font-size: 14px; line-height: 1.5; }
@@ -1225,6 +1230,7 @@
    Empty and click-through until Cloudflare wants a tick or a check is slow. */
 .cp-check { position: fixed; z-index: 55; top: calc(var(--cp-topbar-h, 64px) + var(--safe-area-inset-top, env(safe-area-inset-top, 0px)) + 10px); left: 50%; transform: translateX(-50%); width: min(380px, calc(100vw - 20px)); display: flex; flex-direction: column; align-items: stretch; gap: 10px; pointer-events: none; text-align: left; }
 .cp-check[hidden] { display: none; }
+@media (max-width:700px) { :root[data-check-open] .cp-welcome-content { margin-top: calc(var(--cp-check-h, 0px) + 20px); } }
 .cp-check:not([data-card="hidden"]) { padding: 14px 12px 12px; border-radius: 16px; border: 1px solid var(--cp-line, rgba(255, 255, 255, 0.12)); background: var(--cp-surface, #111113); color: var(--cp-text, #f0f0ed); box-shadow: 0 18px 48px -18px rgba(0, 0, 0, 0.65); pointer-events: auto; }
 .cp-check-copy strong { display: block; font-size: 15px; font-weight: 600; line-height: 1.35; }
 .cp-check-copy p { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: var(--cp-muted, #9a9aa0); }

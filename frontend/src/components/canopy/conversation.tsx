@@ -164,7 +164,7 @@ export function CanopyConversation({ title, messages, loading, onSend, composer,
               </button>
             )}
             <CanopyComposer {...composer} onSend={onSend} compact />
-            <div className="cp-harness-foot">{footNote ?? 'Levy can make mistakes. Review sources and drafts.'}</div>
+            <div className={'cp-harness-foot' + (footNote ? ' has-note' : '')}>{footNote ?? 'Levy can make mistakes. Review sources and drafts.'}</div>
           </div>
         </div>
       </div>
