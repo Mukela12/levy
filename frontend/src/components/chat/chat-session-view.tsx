@@ -20,6 +20,7 @@ import { Loader2, Paperclip, X, ArrowUpToLine } from 'lucide-react'
 import { useUiVariant } from '@/lib/ui-variant'
 import { CanopyConversation } from '@/components/canopy/conversation'
 import { useChatTitle } from '@/components/chat/use-recent-sessions'
+import { useMatterChoice } from '@/components/matters/use-matter-choice'
 
 const EMPTY_MESSAGES: Message[] = []
 
@@ -33,6 +34,7 @@ export function ChatSessionView({ id }: { id: string }) {
   const attachments = useSessionAttachments(id)
   const { sessions, ensureLoaded, send } = useChatStream()
   const chatTitle = useChatTitle(user?.id, id)
+  const matter = useMatterChoice(user?.id, id)
 
   const [webSearch, setWebSearch] = useState(false)
   const [attachmentsOpen, setAttachmentsOpen] = useState(false)
@@ -182,6 +184,7 @@ export function ChatSessionView({ id }: { id: string }) {
             onUploadFile: user ? handleUploadFile : undefined,
             attachmentCount: attachments.attached.length,
             strip: chips,
+            matter,
           }}
         />
         <AttachmentsSheet

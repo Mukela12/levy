@@ -2,13 +2,14 @@
 
 import { useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
-import { ArrowUpRight, FileText, Lock, Printer, RotateCcw, Upload, X } from 'lucide-react'
+import { FileText, Lock, Printer, RotateCcw, Upload, X } from 'lucide-react'
 import { useAuth } from '@/components/auth/auth-provider'
 import { usePdfViewer } from '@/components/chat/pdf-viewer-context'
 import { CanopyPageLoader } from '@/components/canopy/loader'
 import { AuthorityCheckError, checkAuthoritiesFile, checkAuthoritiesText, type AuthorityCheck } from '@/lib/api'
 import { authoritySheet, sheetHtml, BOUNDARY, type SheetRow, type SheetTone } from '@/lib/authority-sheet'
 import { IS_APP } from '@/lib/routes'
+import { AuthorityRow } from '@/components/authorities/authority-row'
 
 const ACCEPT = '.docx,.pdf,.txt,.md'
 const MAX_FILE = 8 * 1024 * 1024
@@ -161,7 +162,7 @@ export default function AuthoritiesPage() {
                       <h2>{title} <span>{rows.length}</span></h2>
                       <ul>
                         {rows.map((r, i) => (
-                          <Row key={r.id} row={r} index={i} onOpen={() => r.open && pdf.open({ documentId: r.open.documentId, actName: r.open.title, pageStart: 1 })} />
+                          <AuthorityRow key={r.id} row={r} index={i} onOpen={() => r.open && pdf.open({ documentId: r.open.documentId, actName: r.open.title, pageStart: 1 })} />
                         ))}
                       </ul>
                     </div>
@@ -209,26 +210,6 @@ export default function AuthoritiesPage() {
         )}
       </div>
     </div>
-  )
-}
-
-function Row({ row, index, onOpen }: { row: SheetRow; index: number; onOpen: () => void }) {
-  return (
-    <li className="cp-ac-row" style={{ '--i': Math.min(index, 8) } as React.CSSProperties}>
-      <div className="cp-ac-row-top">
-        <span className={'cp-ac-chip is-' + row.tone + (row.serious ? ' is-serious' : '')}>{row.label}</span>
-        <span className="cp-ac-kind">{row.kind === 'case' ? 'Case' : 'Legislation'}{row.mentions > 1 ? ` · cited ${row.mentions} times` : ''}</span>
-      </div>
-      <h3>{row.cited}</h3>
-      <p className="cp-ac-detail">{row.detail}</p>
-      {row.context && <blockquote>{row.context}</blockquote>}
-      {(row.open || row.link) && (
-        <div className="cp-ac-links">
-          {row.open && <button type="button" onClick={onOpen}>{row.open.label}</button>}
-          {row.link && <a href={row.link.href} target="_blank" rel="noopener noreferrer">{row.link.label} <ArrowUpRight aria-hidden="true" /></a>}
-        </div>
-      )}
-    </li>
   )
 }
 

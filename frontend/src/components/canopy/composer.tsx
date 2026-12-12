@@ -9,7 +9,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
-import { ArrowUp, Globe, Library, Loader2, LogIn, Upload, UserPlus } from 'lucide-react'
+import { ArrowUp, Briefcase, Globe, Library, Loader2, LogIn, Upload, UserPlus } from 'lucide-react'
 import { ChoiceSelect } from './choice-select'
 import LordIcon from '@/components/ui/lord-icon'
 import { CANOPY_ICON } from './icons'
@@ -40,6 +40,8 @@ export interface CanopyComposerProps {
   /** Rendered above the textarea (attached-document chips). */
   strip?: React.ReactNode
   onDraftPresenceChange?: (hasDraft: boolean) => void
+  /** The Matter this chat works in (signed in only). With no matters yet, the + menu offers to start one. */
+  matter?: { value: string; options: Array<{ id: string; title: string }>; onChange: (next: string) => void; error?: string | null }
 }
 
 export function CanopyComposer({
@@ -58,6 +60,7 @@ export function CanopyComposer({
   compact = false,
   strip,
   onDraftPresenceChange,
+  matter,
 }: CanopyComposerProps) {
   const [message, setMessage] = useState('')
   const [webSearchInternal, setWebSearchInternal] = useState(false)
@@ -177,6 +180,7 @@ export function CanopyComposer({
       }}
     >
       {strip}
+      {matter?.error && <p role="alert" className="px-4 pt-3 text-sm text-destructive">{matter.error}</p>}
       {uploadError && <p role="alert" className="px-4 pt-3 text-sm text-destructive">{uploadError}</p>}
       {uploadingFile && <p role="status" className="px-4 pt-3 text-sm text-muted-foreground">Attaching your file…</p>}
       <label className="sr-only" htmlFor="cp-question">Your question about Zambian law</label>
@@ -264,6 +268,13 @@ export function CanopyComposer({
                       <span>From your library</span>
                     </button>
                   )}
+                  {matter && matter.options.length === 0 && (
+                    <Link role="menuitem" href="/matters?new=1" onClick={keepDraft}>
+                      <Briefcase size={15} />
+                      <span>Start a matter</span>
+                      <small>Keep a case&apos;s chats and drafts together</small>
+                    </Link>
+                  )}
                 </div>
               )}
             </div>
@@ -273,6 +284,15 @@ export function CanopyComposer({
               <ChoiceSelect aria-label="Question mode" value={mode ?? 'research'} onChange={(e) => onModeChange(e.target.value as ComposerMode)}>
                 <option value="research">Research</option>
                 <option value="review">Review draft</option>
+              </ChoiceSelect>
+            </div>
+          )}
+          {matter && matter.options.length > 0 && (
+            <div className="cp-mode cp-matter-pick">
+              <ChoiceSelect aria-label="Matter for this chat" value={matter.value} onChange={(e) => matter.onChange(e.target.value)}>
+                <option value="">No matter</option>
+                {matter.options.map((m) => <option key={m.id} value={m.id}>{m.title}</option>)}
+                <option value="__new">New matter…</option>
               </ChoiceSelect>
             </div>
           )}

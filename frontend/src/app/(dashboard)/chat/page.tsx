@@ -38,6 +38,7 @@ import { WelcomeScene } from '@/components/canopy/welcome-scene'
 import { CanopyComposer } from '@/components/canopy/composer'
 import { CanopyConversation } from '@/components/canopy/conversation'
 import { chatPath } from '@/lib/routes'
+import { useMatterChoice } from '@/components/matters/use-matter-choice'
 import { connectionMessage } from '@/lib/network'
 
 function getGreeting(): string {
@@ -167,6 +168,7 @@ export default function NewChatPage() {
   const messagesEndRef = useRef<HTMLDivElement>(null)
   const scrollContainerRef = useRef<HTMLDivElement>(null)
   const { user, session, loading: authLoading } = useAuth()
+  const matter = useMatterChoice(user?.id)
   const router = useRouter()
   // Browser check for signed-out visitors. Inert (and `enabled: false`) once
   // signed in, or if no site key is configured — in which case the backend
@@ -288,7 +290,7 @@ export default function NewChatPage() {
     const title = firstMessage.length > 60 ? firstMessage.slice(0, 57) + '...' : firstMessage
     const { data, error } = await supabase
       .from('chat_sessions')
-      .insert({ user_id: user?.id, title })
+      .insert({ user_id: user?.id, title, matter_id: matter?.value || null })
       .select('id')
       .single()
 
@@ -871,6 +873,7 @@ export default function NewChatPage() {
                 seed={inputSeed}
                 mode={reviewArmed ? 'review' : 'research'}
                 onModeChange={(m) => setReviewArmed(m === 'review')}
+                matter={matter}
                 strip={
                   stagedAttachments.length > 0 ? (
                     <div className="cp-chips" aria-label="Attached documents">

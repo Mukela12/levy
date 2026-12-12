@@ -16,6 +16,7 @@ import {
   Calendar, Users, Trash2, Check, Link2,
 } from 'lucide-react'
 import { CanopyPageLoader } from '@/components/canopy/loader'
+import { MatterAuthorities } from './matter-authorities'
 
 /** One matter. Rendered by /matters/[id] on the web and /matters/view/?id= in the app. */
 export function MatterDetailView({ id }: { id: string }) {
@@ -285,7 +286,7 @@ export function MatterDetailView({ id }: { id: string }) {
 
         {/* Drafts */}
         {drafts.length > 0 && (
-          <div className={card}>
+          <div className={card + ' mb-4'}>
             <div className={label}><FileText className="size-3.5" /> Drafts in this matter</div>
             <div className="flex flex-col gap-1">
               {drafts.map((d) => (
@@ -298,6 +299,8 @@ export function MatterDetailView({ id }: { id: string }) {
             </div>
           </div>
         )}
+
+        <MatterAuthorities matterId={id} hasWork={threads.length > 0 || drafts.length > 0} />
       </div>
     </div>
   )

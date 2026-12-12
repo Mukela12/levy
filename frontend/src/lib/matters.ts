@@ -122,3 +122,32 @@ export async function listMatterDrafts(matterId: string): Promise<MatterDraft[]>
     .order('created_at', { ascending: false })
   return (data as MatterDraft[]) || []
 }
+
+// The composer's Matter picker: open matters, newest first.
+export interface MatterChoice { id: string; title: string }
+
+export async function listMatterChoices(userId: string): Promise<MatterChoice[]> {
+  const { data } = await createClient()
+    .from('matters')
+    .select('id, title')
+    .eq('owner_id', userId)
+    .neq('status', 'closed')
+    .order('updated_at', { ascending: false })
+    .limit(30)
+  return (data as MatterChoice[]) || []
+}
+
+export async function getThreadMatter(sessionId: string): Promise<string | null> {
+  const { data } = await createClient().from('chat_sessions').select('matter_id').eq('id', sessionId).maybeSingle()
+  return (data as { matter_id: string | null } | null)?.matter_id ?? null
+}
+
+/** File a chat in a Matter (or take it out), with the drafts it already made. */
+export async function fileThreadInMatter(sessionId: string, matterId: string | null): Promise<void> {
+  const supabase = createClient()
+  const { error } = await supabase.from('chat_sessions').update({ matter_id: matterId }).eq('id', sessionId)
+  if (error) throw error
+  if (matterId) {
+    await supabase.from('artifacts').update({ matter_id: matterId }).eq('session_id', sessionId).is('matter_id', null)
+  }
+}

@@ -57,6 +57,11 @@ export default function MattersPage() {
   const [form, setForm] = useState({ title: '', matter_type: '', court: '', cause_number: '' })
   const visibleMatters = matters.filter(m => [m.title, m.matter_type, m.court, m.cause_number].filter(Boolean).join(' ').toLowerCase().includes(query.trim().toLowerCase()))
 
+  // "Start a matter" in the composer lands here with ?new=1: open the form.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('new') === '1') setCreating(true)
+  }, [])
+
   useEffect(() => {
     if (!user?.id) return
     listMatters(user.id).then((m) => {

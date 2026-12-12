@@ -947,6 +947,8 @@
 .cp-mode .cp-choice-trigger { background: transparent; border: 0; border-radius: 0; box-shadow: none; padding: 8px; gap: 7px; color: var(--cp-glass-muted); font-size: 13px; }
 .cp-web-toggle:hover, .cp-web-toggle:active { background: transparent; box-shadow: none; }
 .cp-web-toggle:focus-visible { outline: none !important; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.cp-matter-pick .cp-choice-trigger > span { max-width: 15ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width:700px) { .cp-matter-pick .cp-choice-trigger > span { max-width: 9ch; } }
 @media (max-width:370px) { .cp-mode .cp-choice-trigger { padding-inline: 3px; font-size: 12px; gap: 4px; } }
 @media (prefers-reduced-motion:reduce) { .cp-choice-trigger > svg { transition: none; } }
 
@@ -1468,6 +1470,17 @@ html[data-app] .cp-nav-new:active { filter: brightness(.92); }
 .cp-ac-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 8px 0 -6px; }
 .cp-ac-links button, .cp-ac-links a { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; font: 550 13px/1.4 var(--cp-font); color: var(--cp-primary); text-align: left; }
 .cp-ac-links button:hover, .cp-ac-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* A Matter's authorities, checked each time it opens (W3). */
+.cp-ac-from { display: inline-flex; align-items: center; min-height: 36px; font: 400 13px/1.4 var(--cp-font); color: var(--cp-muted); }
+.cp-matter-auth { margin-top: 24px; }
+.cp-matter-auth-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.cp-matter-auth-head h2 { display: flex; align-items: center; gap: 8px; margin: 0; font: 600 15px/1.4 var(--cp-font); color: var(--cp-text); }
+.cp-matter-auth-head h2 svg { width: 16px; height: 16px; color: var(--cp-muted); }
+.cp-matter-auth-again { display: inline-flex; align-items: center; gap: 6px; font: 550 13px/1.4 var(--cp-font); color: var(--cp-primary); }
+.cp-matter-auth-again svg { width: 14px; height: 14px; }
+.cp-matter-auth-note { margin: 0 0 10px; font: 400 14px/1.5 var(--cp-font); color: var(--cp-muted); }
+.cp-matter-auth-note button { color: var(--cp-primary); text-decoration: underline; text-underline-offset: 3px; }
+.cp-matter-auth-list { display: flex; flex-direction: column; gap: 8px; margin: 0 0 12px; padding: 0; list-style: none; }
 .cp-ac-links svg { width: 13px; height: 13px; }
 .cp-ac .cp-verify-boundary { margin-top: 28px; font-size: 13px; }
 @media (max-width: 600px) {

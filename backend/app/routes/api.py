@@ -2079,6 +2079,22 @@ def check_authorities_text(request: AuthorityCheckText, uid: str = Depends(requi
     return _authority_result(request.text)
 
 
+_MATTER_ID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.I)
+
+
+@router.get("/matters/{matter_id}/authorities")
+def matter_authorities(matter_id: str, uid: str = Depends(require_user)):
+    """Every authority the Matter's answers and drafts cite, checked now."""
+    from ..services import matter_authorities as ma
+    if not _MATTER_ID.match(matter_id or ""):
+        raise HTTPException(status_code=404, detail="Matter not found.")
+    _authority_throttle(uid)
+    result = ma.check(get_db(), matter_id, uid)
+    if result is None:
+        raise HTTPException(status_code=404, detail="Matter not found.")
+    return result
+
+
 @router.post("/authorities/check-file")
 async def check_authorities_file(file: UploadFile = File(...), uid: str = Depends(require_user)):
     """Check the Acts and cases cited in a Word file or PDF. The file is read

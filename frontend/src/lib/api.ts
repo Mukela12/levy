@@ -40,6 +40,8 @@ export interface AmendedSection {
 
 export interface CitationVerdict {
   text: string
+  /** In a Matter's check: the chat or draft that first cites it. */
+  source?: { kind: 'chat' | 'draft'; id: string; title: string } | null
   kind: 'case' | 'statute'
   status: 'verified' | 'not_found'
   document_id?: string
@@ -588,6 +590,12 @@ export async function checkAuthoritiesFile(file: File): Promise<AuthorityCheck> 
   body.append('file', file)
   const res = await fetch(`${API_URL}/api/authorities/check-file`, { method: 'POST', headers: await authHeaders(), body })
   return authorityResponse(res)
+}
+
+/** Every authority a Matter's answers and drafts cite, checked now. Nothing is stored. */
+export async function checkMatterAuthorities(matterId: string): Promise<AuthorityCheck & { chats: number; drafts: number }> {
+  const res = await fetch(`${API_URL}/api/matters/` + `${encodeURIComponent(matterId)}/authorities`, { headers: await authHeaders() })
+  return authorityResponse(res) as Promise<AuthorityCheck & { chats: number; drafts: number }>
 }
 
 // ─── Compare many: the same questions asked of 2 to 20 library documents ───
