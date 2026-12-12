@@ -1,0 +1,44 @@
+{
+ "answer": "Clause 9 is fine. Clauses 7 and 8 are not OK as written. Clause 7 is unlawful, and clause 8 goes further than the law allows. This is based on the Employment Code Act No. 3 of 2019, which is in force. I found no recorded amendment to ss.68 and 69, but please confirm against the official text.\n\n## Clause 7: Placement fee (K400). Remove it.\n\n[Employment Code Act No. 3 of 2019, Section 69] (Page 45) says:\n\n> \"An employer shall not make any deductions from wages payable to an employee or any amount paid to the employee as an advance of wages in consideration of, or as a reward for, providing employment for the employee or for retaining that employee in employment.\"\n\nYour clause deducts a fee \"for giving you this job\". That is the deduction s.69 prohibits. Signing the contract does not make it valid. Section 68 lists the only permitted deductions, and a placement fee is not among them.\n\nThe Code also limits fees charged to job seekers by employment agencies. Under [Section 118(2)(a)] (Page 61) an agency may not charge more than 5% of the employee's first wages, and then only for services relating to job seeking. You are the employer, not an agency, so that exception does not help you. Even if it did, K400 would exceed 5% of a cashier's first wages unless the salary were above K8,000.\n\n## Clause 8: Cash shortages. Rewrite it.\n\nSection 68(1)(g) does allow a deduction of \"an amount equal to any shortage of money or goods entrusted to the employee by the employer\". That permission has two conditions your clause leaves out:\n\n- The shortage must have \"arose through the employee's negligence or dishonesty\".\n- That must be \"proved through the employer's disciplinary process\".\n\n[Employment Code Act No. 3 of 2019, Section 68(1)(g)] (Pages 44–45)\n\nYour clause deducts \"any shortage … in full\", so it applies automatically. A till can be short because of a change-giving error, a shared till, a counterfeit note or a system fault. If you deduct without first holding a disciplinary process, the deduction is outside s.68. The employee could then claim the money back and complain to the Labour Office or the Industrial Relations Division.\n\nA compliant version would say:\n\n> \"Where a shortage of money or goods entrusted to the employee is found to have arisen through the employee's negligence or dishonesty, as proved through the Employer's disciplinary process, the Employer may deduct an amount equal to the shortage from the employee's wages.\"\n\nIn practice:\n- Give each cashier their own till, so you can show the shortage was theirs.\n- Keep cash-up records.\n- Give the employee a chance to respond before you decide.\n- Record the outcome in writing.\n- Record each deduction and its reason. [Section 71] (Page 45) requires you to keep these records.\n\n## Clause 9: PAYE, NAPSA and NHIMA. This is fine.\n\n[Section 68(1)(a)] covers \"taxation and other deductions under a written law\", and [Section 68(1)(b)] covers contributions to a registered social security or medical scheme. Two practical points:\n- As employer you must pay these contributions over to the fund or scheme. [Section 68(2)]\n- You must also pay the employer's own share of NAPSA and NHIMA. It is a separate cost to you and is not taken from the cashier's pay.\n\nIf you want to be more precise, you could name the rates. The deduction rates and the NAPSA ceiling change, so check the current figures with ZRA, NAPSA and NHIMA, or I can run a sample payslip for you.\n\n## Other things to check\n- The cashier's pay must meet the minimum wage for shop workers (SI 50 of 2023). I can check your salary figure against it if you give me the monthly basic pay.\n- A written contract also needs the other required terms, such as hours, leave, notice and probation.\n\nI can redraft clauses 7 to 9 in full if you want, or review the rest of the contract.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0826862,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act deductions from wages permitted shortage cash loss",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act employer shall not charge fee for employment recruitment placement deduction",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "68"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "69"
+   }
+  }
+ ],
+ "id": "draft-cashier-deductions",
+ "question": "I run a small supermarket in Chipata, Zambia, and I am hiring a cashier. These are three clauses from the contract I drafted. Are they OK?\n\n\"7. Placement fee: K400 will be deducted from your first salary as our fee for giving you this job.\n8. Cash shortages: any shortage found in your till at cashing-up will be deducted in full from your next salary.\n9. PAYE, NAPSA and NHIMA contributions will be deducted from your pay as required by law.\"",
+ "system": "levy",
+ "seconds": 25.5,
+ "asked": "2026-12-13T00:10:40"
+}

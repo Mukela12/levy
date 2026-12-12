@@ -1,0 +1,42 @@
+{
+ "answer": "**Probably not, on what I could find. The Act does repeal the Money-lenders Act, but only once it comes into force. I found no commencement order, so you aren't shown to be trading illegally today.**\n\n**1. The Act has been passed but is not shown to be in force.**\n- The Banking and Financial Services Act, 2026 (Act No. 9 of 2026) was assented to on 31 March 2026.\n- Section 1 says it \"shall come into operation on the date appointed by the Minister by statutory instrument.\" [Banking and Financial Services Act, 2026, Section 1] (Pages 11-12)\n- The library records no commencement order. I also searched the Parliament website and found only the Act itself, with no commencement instrument.\n- Until a commencement order is made, the Money-lenders Act remains the law that applies to you.\n\n**2. Your licence is protected when the Act does start.** The repeal is in section 214 of the 2026 Act. Even after commencement, you would not become illegal overnight:\n- Section 214(1) repeals the Banking and Financial Services Act (Cap. 387) and the Money-lenders Act (Cap. 398).\n- Section 214(2): \"a licence issued under the repealed Acts shall continue to be valid until expiry, cancellation or surrender as if the licence was issued under this Act.\"\n- Section 214(3): a pending licence application is dealt with under the new Act.\n- Section 214(4) and (5): existing rights and liabilities, and existing orders, notices and directives, continue.\n\n[Banking and Financial Services Act, 2026, Section 214] (Pages 123-124)\n\n**3. What I could not confirm.**\n- I have not seen what the new Act requires of a lender like you. That includes whether you will need a Bank of Zambia licence or a new licence class, and what deadline you would have to comply.\n- Section 214(2) deems a valid existing licence to be issued under the new Act. Whether you would then have to re-register, meet new capital or licensing conditions, or follow new conduct rules would depend on other provisions. I have not read those, and I did not check regulations.\n- I did not search the Government Gazette archive for a commencement instrument beyond the Parliament site. A Statutory Instrument could exist that I haven't seen.\n\n**What to do now.**\n- Keep your licence current. Under the current law it is what makes you lawful, and under section 214(2) it carries over until it expires.\n- Ask the Bank of Zambia, or check the Gazette, for any commencement order and transitional directives. The source to confirm with is the Bank of Zambia or the Government Printer.\n- I can read the licensing and money-lender provisions of the 2026 Act so you know what to prepare for. Say if you want that.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0852763,
+ "tools": [
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Banking and Financial Services Act, 2026"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Money-lenders Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Banking and Financial Services Act 2026 repeal Money-lenders Act commencement",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Banking and Financial Services Act 2026 commencement order statutory instrument appointed date",
+    "max_results": 6
+   }
+  }
+ ],
+ "id": "new-bfsa-2026-not-in-force",
+ "question": "I run a small money-lending business licensed under the Money-lenders Act. Someone told me the Banking and Financial Services Act 2026 repealed that Act and I am now trading illegally unless I get a Bank of Zambia licence. Is that right?",
+ "system": "levy",
+ "seconds": 26.1,
+ "asked": "2026-12-13T00:08:43"
+}

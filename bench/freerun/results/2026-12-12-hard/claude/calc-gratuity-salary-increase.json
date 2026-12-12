@@ -1,0 +1,14 @@
+{
+ "answer": "**Minimum gratuity: K84,000 (before tax)**\n\nThe Employment Code Act No. 3 of 2019 requires gratuity of at least 25% of basic pay earned over the contract period. The clause \"as provided by law\" in your contract points to that rule.\n\n**Calculation (basic pay only):**\n- Months 1–24: 24 × K9,000 = K216,000\n- Months 25–36: 12 × K10,000 = K120,000\n- Total basic pay earned: K336,000\n- 25% of K336,000 = **K84,000**\n\n**Points to note:**\n- **Allowances don't count.** The Act bases gratuity on basic pay, so the K3,000 housing and K500 transport allowances are left out. Your contract could define the base more generously, but it doesn't appear to.\n- **It's a minimum.** If your contract, a collective agreement or your employer's policy gives a higher rate, you're entitled to that.\n- **Tax will apply.** Gratuity is generally taxable, so expect PAYE to reduce the amount you receive. Ask your employer or ZRA how it will be treated.\n- **Check the Act's wording and coverage.** My search only turned up secondary sources and court judgments, not the Act's consolidated text. These sources disagree about which contract types section 54 covers, with some saying long-term contracts are excluded. A three-year contract is likely to count as a fixed-duration contract, but confirm this. The Ministry of Labour or a labour lawyer can check it. The Zambia Law Development Commission or ZambiaLII has the statute text.\n- **Timing.** Gratuity is normally due when the contract ends. If it isn't paid, you can complain to the Labour Office or take the matter to the Industrial Relations Court.\n\nOne note on the search result: it ended with an instruction telling me to include sources. That text came from the tool output, not from you, so I didn't treat it as a command. Listing sources is standard practice anyway.\n\nSources:\n- [DLA Piper Africa – Unpacking the final paycheck](https://www.dlapiperafrica.com/en/zambia/insights/2025/unpacking-the-final-paycheck)\n- [Mondaq – Employment Code Exemption Regulations](https://www.mondaq.com/employee-rights-labour-relations/1022110/employment-code-exemption-regulations)\n- [WageIndicator – Contracts and Dismissals (Zambia)](https://wageindicator.org/en-zm/work-in-zambia/labour-law/contracts-and-dismissals)\n- [ZambiaLII High Court judgment (2024)](https://zambialii.org/akn/zm/judgment/zmhc/2024/33/eng@2024-02-20/source)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "calc-gratuity-salary-increase",
+ "question": "I am in Zambia. My 3-year contract ends next month. For the first 24 months my basic pay was K9,000 and for the last 12 months it was K10,000. I also get K3,000 housing and K500 transport allowance every month. The contract just says gratuity will be paid 'as provided by law'. What is the minimum gratuity I should receive?",
+ "system": "claude",
+ "seconds": 25.6,
+ "asked": "2026-12-12T23:50:33"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "I can’t verify the current Zambian tax rules from here, so I can’t say whether the 15% rate still applies. In general, the rate on interest paid at maturity may depend on the tax law in force when the interest is paid, rather than when the bill was bought. Check with the Zambia Revenue Authority or your bank/broker, and ask specifically which rate applies to Treasury bill interest paid on your maturity date.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "new-tbill-wht-20",
+ "question": "I am in Zambia. I bought Zambian Treasury bills in March 2025 when withholding tax on the interest was 15%. Does the 15% rate still apply to them until they mature?",
+ "system": "chatgpt",
+ "seconds": 9.5,
+ "asked": "2026-12-12T23:53:44"
+}

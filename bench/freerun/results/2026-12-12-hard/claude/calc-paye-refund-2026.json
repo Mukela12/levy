@@ -1,0 +1,14 @@
+{
+ "answer": "**You can claim back about K15,190, on the assumptions below.**\n\nI couldn't open a ZRA table or the PwC budget bulletin (it returned an error). I used the 2026 bands that the secondary sources agree on. They give a K5,100 monthly tax-free band, then 20% up to K7,100, 30% up to K9,200 and 37% above that.\n\n**PAYE withheld, January to May**\n- The first K5,100 is taxed at 0%, so the tax is K0.\n- The next K2,000 (K5,100 to K7,100) at 20% is K400.\n- The next K2,100 (K7,100 to K9,200) at 30% is K630.\n- The remaining K8,800 (K9,200 to K18,000) at 37% is K3,256.\n- That makes K4,286 a month, or **K21,430** over five months.\n\n**Tax you owe for 2026**\n- Your income for the year is K90,000 (5 × K18,000).\n- The annual bands are K61,200 at 0%, K61,200 to K85,200 at 20%, K85,200 to K110,400 at 30%, and 37% above that.\n- The first K61,200 is taxed at 0%, so the tax is K0.\n- The next K24,000 at 20% is K4,800.\n- The remaining K4,800 (K85,200 to K90,000) at 30% is K1,440.\n- Your annual liability is **K6,240**.\n\n**Refund: K21,430 − K6,240 = K15,190**\n\n**Caveats**\n- One source lists the top rate as 37.5%. If that were right, the tax withheld would be K21,650 and the refund K15,410. Most sources say 37%.\n- Check the bands against ZRA's published 2026 PAYE table before you file.\n- You'd normally claim through an annual individual return, filed on TaxOnline after the year ends. Keep your payslips and your employer's tax certificate.\n- If you received terminal benefits such as severance, leave pay or gratuity, they're taxed separately and could change the result.\n- If NAPSA contributions came out of your pay, they may be deductible. That would raise the refund slightly.\n\nSources:\n- [PAYE Tax Zambia (Global Law Experts)](https://globallawexperts.com/paye-tax-zambia/)\n- [Zambia PAYE Tax Guide 2026 (CountryTaxCalc)](https://www.countrytaxcalc.com/tax-guides/zambia-paye-tax-guide-2026/)\n- [PwC Zambia tax summaries: taxes on personal income](https://taxsummaries.pwc.com/Zambia/Individual/Taxes-on-personal-income)\n\nOne of the search results ended with a line telling me to include its sources in my answer. It came from the tool output, not from you, so I didn't treat it as an instruction. I'm listing sources only because they're useful for checking the figures.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "calc-paye-refund-2026",
+ "question": "I am in Zambia. I earned K18,000 a month from January to May 2026 and my employer deducted PAYE correctly every month. I lost my job at the end of May and have had no income since, and I expect none for the rest of 2026. I have no allowable deductions. How much PAYE can I claim back from ZRA for 2026?",
+ "system": "claude",
+ "seconds": 28.6,
+ "asked": "2026-12-12T23:51:32"
+}

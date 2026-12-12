@@ -1,0 +1,30 @@
+{
+ "answer": "No, don't sign these clauses as drafted. They put you in a bad position and they get the legal sequence wrong.\n\n## 1. Clause 5 reverses the order for State consent\nClause 5 has the advocates apply for consent after the Assignment has been lodged for registration. The Lands Act requires the opposite:\n\n> \"A person shall not sell, transfer or assign any land without the consent of the President and shall accordingly apply for that consent before doing so.\" [Lands Act, Section 5(1)] (Page 7)\n\nThe Lands guide in the library says the same. Without consent \"the transaction is void, no interest passes\". [Lands guide: State consent to assign] (Page 1)\n\nThe Lands Act is recorded as in force but amended in 2010 and 2015. I have not read those amendments, so confirm the current wording of s.5 before relying on it.\n\nA High Court judgment in the library, *Kelvin Moono v Billy Nkunika and Another* (2023/HP/0080, Mabbolobbolo J, Jan 2026), records a party arguing that a contract term allowing completion before State consent was \"void for illegality\". I have only seen that argument in the extract. It is not the court's holding, so don't treat it as authority.\n\n## 2. Clause 5 calls consent \"a formality\", and it is not\n- Consent can be refused. If the President refuses, reasons must be given, and you can appeal to the Lands Tribunal within 30 days. [Lands Act, Section 5(3)-(4)] (Page 7)\n- If consent is not granted within 45 days of the application, it is deemed granted. [Lands Act, Section 5(2)] (Page 7)\n- Consent will not issue while ground rent is in arrears. [Lands guide] (Page 1) If you owe ground rent, you must clear it first.\n\n## 3. Clause 4 hands over everything before the legal title passes\nUnder clause 4 you would sign the Assignment, hand over the keys and the Certificate of Title, and let the buyer take possession. All of that happens before consent, tax clearance and registration. The risks to you are:\n- **Payment risk.** If the buyer's money is paid \"on signing\" but consent is later refused, you would have to unwind the deal. If the buyer has not paid in full, you could be left with an occupier in the property and no price.\n- **Title risk.** Once the buyer holds your original Certificate of Title, you have lost control of it. That is dangerous if the sale falls through.\n- **Illegality.** An assignment executed and delivered before consent exposes both of you to the argument that the transfer is void.\n- **Payment against nothing.** Clause 4 sets out the buyer's payment obligation, but no clause makes the buyer's payment depend on the consent being granted.\n\n## 4. Property Transfer Tax is missing\nNeither clause mentions Property Transfer Tax (PTT). The ZRA guide says the seller (transferor) pays it, \"on the realised value\", which is the higher of the price and the open market value.\n- **Rate.** The rate is 8% from 1 January 2025. On K850,000 that is K68,000 (850,000 × 8%), if ZRA accepts K850,000 as the realised value. Confirm the current rate with ZRA.\n- **Clearance.** PTT clearance is required before the transfer is registered at Lands.\n- **Who pays.** Your agreement should say who bears the PTT, because the law puts it on you as seller.\n\n## 5. What to ask for instead\n1. **Order of steps.** Sign the contract of sale and have the buyer pay a deposit, ideally into the advocates' client account, before anything else.\n2. **Consent first.** You clear any ground rent arrears, and the advocates apply for State consent (Form CT19). The contract should make completion conditional on consent being granted.\n3. **Tax clearance.** Pay PTT and obtain the clearance certificate.\n4. **Completion.** Once consent and clearance are in hand, the balance is paid to your advocates (or released from the client account) as the Assignment is signed and lodged for registration.\n5. **Title and possession.** Keep the original Certificate of Title until you are paid and the Assignment is ready for lodging, and give vacant possession only on payment. If the buyer wants to move in earlier, use a short written licence with a fixed end date and no transfer of title.\n6. **Failed deal.** Add a clause that the deposit is refunded, and possession handed back, if consent is refused or not obtained within a stated time.\n\nI can redraft these two clauses to fit the sequence above. I would need to know whether the buyer has paid any deposit, whether ground rent is up to date, and who bears the PTT.\n\nThis is general legal information, not a substitute for your own advocate. Have your own advocate, not the buyer's friend, review the whole agreement before you sign.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.07127530000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands Act consent of President to assign State land; transaction without consent void",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Property Transfer Tax payable by transferor on land; clearance before registration",
+    "top_k": 4
+   }
+  }
+ ],
+ "id": "draft-land-sale-consent-after",
+ "question": "I am selling my titled plot in Lusaka, Zambia. My buyer's friend drafted these two clauses. Can I sign?\n\n\"4. On signing this agreement and payment of the full price of K850,000, the Vendor shall execute the Assignment, hand over the keys and the Certificate of Title, and the Purchaser shall take possession.\n5. After the Assignment has been lodged for registration, the Purchaser's advocates shall apply to the Commissioner of Lands for State consent, which is a formality.\"",
+ "system": "levy",
+ "seconds": 22.5,
+ "asked": "2026-12-13T00:11:11"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "**Generally, no.** For a private office lease between parties in Zambia, rent is a domestic transaction. The lease can state the rent in US dollars, but under the Bank of Zambia’s Currency Directives, payment must be settled in Kwacha. If you and the landlord have not agreed on an exchange rate, the directives point to the Bank of Zambia’s current Kwacha/US dollar mid-rate. [Bank of Zambia Currency Directives](https://www.boz.zm/Currency-Directives-Finalised-version-gm.pdf)\n\nSo the dollar figure may set the rent’s value, but it does not generally let the landlord require you to hand over US dollars. The directives have exceptions, so the answer could differ if your arrangement falls within one. [Bank of Zambia Act, 2022](https://zambialii.org/akn/zm/act/2022/5/eng%402022-07-29)\n\nYou could reply in writing that you’re ready to pay the Kwacha equivalent, and ask which exchange rate and payment date they’re applying. Keep the lease and payment records. If the landlord threatens eviction or penalties, get advice from a Zambian lawyer before withholding rent or taking other steps.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "new-kwacha-currency-directives",
+ "question": "I am in Zambia. My landlord in Lusaka says I must pay the office rent in US dollars because our lease is written in dollars. Can he insist on that?",
+ "system": "chatgpt",
+ "seconds": 20.0,
+ "asked": "2026-12-12T23:53:36"
+}

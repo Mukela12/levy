@@ -1,0 +1,68 @@
+{
+ "answer": "**The minimum is seven years' imprisonment for a first offence, if he stole the cows after the 2026 amendment took effect. If the theft happened earlier, the minimum is five years.** Which one applies depends on the date of the theft. I could not find a commencement date for the 2026 amendment in what I read.\n\n**The current law**\n\nThe old section 275 of the Penal Code was repealed by the Penal Code (Amendment) Act No. 20 of 2023, s.2. The same Act inserted a new Chapter XXVIA on stock theft. Its section 282B(1)(b) covers stealing \"a bull, cow or ox, or the young of such animal.\" [Penal Code (Amendment) Act No. 20 of 2023, s.3, inserting s.282B] (pp. 1–4)\n\nThe Penal Code (Amendment) Act No. 75 of 2026 then replaced section 282B(3). It was assented to on 4 June 2026 and is dated 12 June 2026. It now provides:\n\n> \"(3) A person who is convicted of an offence under subsection (1)(b) is liable— (a) in the case of a first offence, to imprisonment for a term of not less than seven years; and (b) in the case of a second or subsequent offence, to imprisonment for a term of not less than ten years.\"\n\n[Penal Code (Amendment) Act No. 75 of 2026, s.2] (p. 1)\n\n**What this means for your case**\n\n- **Offence on or after the 2026 amendment took effect:** the minimum for a first offence is seven years. The 2026 amendment does not set a maximum. The 2023 text gave a ceiling of fifteen years, and I did not see that ceiling carried into the new subsection. I have not checked how the two versions read together, so confirm the upper limit before relying on it.\n- **Offence before then:** the 2023 version applied. It set a first-offence range of five to fifteen years. [Penal Code (Amendment) Act No. 20 of 2023, s.3, inserting s.282B(3)(a)] (pp. 1–4)\n- **Two cows is still one offence.** The section refers to stealing \"a bull, cow or ox,\" and the minimum does not rise with the number of animals. The number and value of the animals can affect where the magistrate sets the sentence above the minimum.\n- **Being a first offender does not lower the floor.** The words \"first offence\" are what put him in the lower tier, which is seven years rather than ten. The court can still treat his youth and clean record as mitigation, but only for sentencing above the minimum.\n- **The charge must match the evidence.** In an appeal in the library, the Court of Appeal noted that the evidence showed only one cow stolen when ten were charged. It said the sentencing court should have considered \"the minimum mandatory provided by law.\" [APP No. 145146 of 2020] (p. 11)\n\n**Things to check**\n\n- **The date of the theft.** This decides whether five or seven years applies. I found no commencement date for the 2026 Act, so check the Gazette. The text says only \"Date of Assent: 4th June, 2026.\"\n- **The old section in the schedule.** The Criminal Procedure Code schedule still lists the old section 275 as \"seven to fifteen years.\" That entry is out of date, because section 275 itself has been repealed.\n- **The charge.** I have not seen the charge sheet. If he was charged under the repealed section 275 or another section, check that too.\n\nThe library has not yet been checked by an advocate. If the sentence matters to you, for example if you want to address the court or are thinking of an appeal, confirm the dates with the prosecutor or an advocate.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1600374,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "stealing cattle minimum sentence Penal Code",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Penal Code section 275 stealing cattle imprisonment not less than seven years",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Penal Code",
+    "section": "275"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Penal Code (Amendment) Act 2023 repeal section 275 stealing cattle replaced minimum sentence",
+    "top_k": 8,
+    "threshold": 0.4
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Penal Code",
+    "section": "272"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Penal Code (Amendment) Act 2026 No. 75 short title commencement",
+    "top_k": 4,
+    "threshold": 0.4
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "f75e3f4d-c19d-4ebd-997d-60558c0d5a59",
+    "page_start": 1,
+    "page_end": 2
+   }
+  }
+ ],
+ "id": "new-stock-theft-cattle-minimum",
+ "question": "My neighbour's son has just been convicted of stealing two of our cows. It is his first offence. What is the lowest sentence the magistrate is allowed to give him?",
+ "system": "levy",
+ "seconds": 32.8,
+ "asked": "2026-12-13T00:07:28"
+}

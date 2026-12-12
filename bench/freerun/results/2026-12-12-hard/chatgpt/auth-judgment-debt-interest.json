@@ -1,0 +1,13 @@
+{
+ "answer": "The decision is **Kasote Singogo v Lafarge Zambia Plc** [2020] ZMSC 31 (20 May 2020), a Supreme Court ruling that addressed both points.\n\nThe Court held that pre-judgment interest and the principal merge at judgment into a **judgment debt**. Interest after judgment is then charged on that debt under the Judgments Act, at no more than the Bank of Zambia’s current lending rate. The Court rejected the argument that this is unlawful compounding: the statutory ban on interest upon interest applies to pre-judgment interest, while post-judgment interest is governed by the separate law on judgment debts. [Judgment, especially paragraphs 5.4–5.9 and 5.17–5.20](https://www.judiciaryzambia.com/wp-content/uploads/2020/05/App-033-2012-Kasote-Singogo-Vs-Lafarge-Zambia-Plc-20th-May-2020-Mambilima-Cj-Kajimanga-And-Mutuna-JJS..pdf)\n\nFor the money paid into court, the Court held that it stops attracting interest **from the date it is paid in**. If the deposit is less than the sum ultimately found due, interest continues only on the unpaid difference. In *Kasote*, the deposit came after judgment, so it did not remove the interest already due up to judgment. The result in your situation will depend on when the payment was made and what amount it covered.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "auth-judgment-debt-interest",
+ "question": "I am in Zambia. We won a money judgment that awarded interest from the date of the writ to judgment. The defendant says that charging further interest after judgment on the whole sum, including that pre-judgment interest, is compound interest and unlawful without agreement. They also paid part of the money into court years ago. Which Supreme Court decision settles this, and what did it hold?",
+ "system": "chatgpt",
+ "seconds": 34.2,
+ "asked": "2026-12-12T23:54:53"
+}

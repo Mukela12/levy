@@ -1,0 +1,74 @@
+{
+ "answer": "The Constitutional Court dismissed the petition and ordered each party to bear its own costs. The case is *Isaac Mwanza & 1 Other v Dolika Banda & 3 Others*, 2026/CCZ/008, decided in June 2026 by a seven-judge panel (Munalula, Shilimi, Chisunka, Mulongoti, Mwandenga, Mapani-Kawimbe and Yangailo). The Judiciary's listing is dated 18 June 2026: https://judiciaryzambia.com/2026-ccz-008-isaac-mwanza-1-other-vs-dolika-banda-3-others-jun-2026-coram-munalula-shilimi-chisunka-mulongoti-mwandenga-kawimbe-and-yangailo-jjc/\n\nI could not open the full PDF, so this summary comes only from the passages the library returned. The ruling is binding, since it is a Constitutional Court decision.\n\n**The petitioners' case**\n- They argued that Article 110 extends the presidential qualifications to a running mate. That includes the Article 100(1)(e) minimum of a Grade twelve certificate or its equivalent.\n- They said the requirement is mandatory and must be met separately by the running mate. They also said the Cambridge GCSE-type qualification Ms Banda relied on is not an equivalent. They cited *Bizwayo Nkunika v Lawrence Nyirenda and Electoral Commission of Zambia* on what counts as an equivalent.\n- They argued that the joint ticket is indivisible. If the running mate's nomination is defective, they said, the whole ticket falls. They cited Nigerian cases as persuasive authority only.\n\n**The respondents' case**\n- Ms Banda and Dr M'membe denied the allegation, and Ms Banda exhibited her qualifications in her affidavit.\n- They also argued the petition was incompetent. Their reason was that Article 52 cannot be used to challenge a running mate at the nomination stage. They relied on *Sishuwa Sishuwa and Another v Nkandu Luo and 16 Others*.\n\n**What the Court decided**\n1. **Competence.** The Court held the matter was properly before it. The petition was brought against both the running mate and the presidential candidate. The Court said this does not make the running mate a \"candidate\" who can be challenged under Article 52(4). It scrutinises her qualifications only because the presidential candidate, who is the proper subject of an Article 52(4) challenge, is before it (paras 53–54).\n2. **Burden of proof.** The Court applied the rule that \"he who alleges bears the burden to prove allegations\", citing *Phipson on Evidence* (para 54).\n3. **Evidence.** The petitioners' only evidence was two letters the first petitioner wrote to the Examinations Council of Zambia and the Zambia Qualifications Agency, demanding Ms Banda's certificates. The Court noted this was \"the only evidence from the petitioners and nothing else\". It observed that what appeared to fortify the petitioners' case was the 4th respondent's answer. That respondent (presumably the Electoral Commission) alleged that, according to those two bodies, she lacks a Grade twelve certificate or equivalent (paras 58–60).\n4. **Outcome.** The Court dismissed the petition and ordered each party to bear its own costs (paras 67–68). The passage ending in \"proof\" suggests the petition failed for not discharging the burden of proof. I did not read paragraphs 61–66, so I cannot give the Court's exact reasoning on that. Nor can I say whether it decided the substantive question of whether the Cambridge qualification is an equivalent.\n\nA later judgment, 2026 CCZ 0012 (*Isaac Mwanza v Electoral Commission of Zambia and Attorney General*), refers to this decision for the point that the running mate is presented as part of the joint presidential ticket during nomination. That is the Court's own later description of it. I have not checked for any appeal or later treatment beyond that.\n\nFor the exact wording of paras 55–66, please open the PDF through the Judiciary link above.",
+ "turns": 9,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2005961,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "M'membe Dolika Banda running mate Grade 12 nomination Constitutional Court",
+    "court": "Constitutional"
+   }
+  },
+  {
+   "tool": "news_search",
+   "input": {
+    "query": "Constitutional Court M'membe Dolika Banda running mate Grade 12 nomination",
+    "days": 60
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Constitutional Court judgment M'membe Dolika Banda nomination Grade 12"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "e619bb9f-507b-49dd-a4d9-3ee7f06955b2",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://judiciaryzambia.com/2026-ccz-008-isaac-mwanza-1-other-vs-dolika-banda-3-others-jun-2026-coram-munalula-shilimi-chisunka-mulongoti-mwandenga-kawimbe-and-yangailo-jjc/"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Isaac Mwanza v Dolika Banda running mate Grade twelve Article 110 petition dismissed held",
+    "top_k": 8,
+    "threshold": 0.4
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Dolika Banda Grade twelve certificate equivalent burden of proof petitioners failed to prove running mate qualification",
+    "top_k": 10,
+    "threshold": 0.4
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "petitioners letters to Examinations Council demanding certificates not proof; 1st respondent exhibited qualifications; petition dismissed for failure to discharge burden",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  }
+ ],
+ "id": "auth-concourt-dolika-banda-nomination",
+ "question": "What did the Constitutional Court decide in June 2026 on the challenge to the joint nomination of Fred M'membe and his running mate Dolika Banda over her Grade 12 qualification?",
+ "system": "levy",
+ "seconds": 38.0,
+ "asked": "2026-12-13T00:10:13"
+}

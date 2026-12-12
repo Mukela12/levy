@@ -1,0 +1,28 @@
+{
+ "answer": "You are owed **K135.00** in overtime for that week, at the statutory minimum.\n\n**How it works**\n- A security guard's overtime starts after **60 hours** a week. For other workers it starts after 48. You worked 66 hours, so 6 hours count as overtime.\n- Your hourly rate is K3,600 ÷ 240 hours = **K15.00**. The 240-hour divisor is the one used for guards [Employment Code Act No. 3 of 2019, s.75(4)(b)].\n- Overtime is paid at one and a half times the hourly rate [Employment Code Act, s.75(2)]. So 6 hours × 1.5 × K15.00 = **K135.00**.\n\n**Points to check**\n- The 60 hours are counted week by week. They are not counted over the month. Overtime for any other week is worked out separately.\n- This is the legal minimum. If your contract or a collective agreement gives a better rate or a lower threshold, you are owed that instead.\n- The calculator picked \"security guard\" from the General Wage Order (SI No. 48 of 2023). Your pay is already above that Order's own minimums, so its extra allowances (housing, transport, lunch) may not apply to you. The Order excludes employees whose conditions are more favourable than its gross pay.\n- The calculator's rules have not yet been checked by an advocate. If your employer refuses to pay, the Labour Office can help.\n\nI can also check a full payslip or a month of timesheets for you if you send the figures.",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0363649,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 3600,
+    "occupation": "security guard",
+    "employee_type": "guard",
+    "wage_order": "general",
+    "weekly_hours": [
+     66
+    ]
+   }
+  }
+ ],
+ "id": "calc-guard-overtime",
+ "question": "I work as a security guard and my basic pay is K3,600 a month. Last week I worked 66 hours, all on my normal working days (no rest day or public holiday). How much overtime pay am I owed for that week?",
+ "system": "levy",
+ "seconds": 9.5,
+ "asked": "2026-12-13T00:03:34"
+}

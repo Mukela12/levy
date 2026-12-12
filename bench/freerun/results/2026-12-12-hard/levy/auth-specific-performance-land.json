@@ -1,0 +1,81 @@
+{
+ "answer": "**The first buyer very probably wins, and yes, there is a Court of Appeal decision on almost identical facts.** It is *Moses Milambo (administrator of the estate of Alfred Siandavu) and Col. Joseph Keith Kamanga v Florence H. Mweemba*, CAZ Appeal No. 009/2020, judgment of 10 December 2021 (Chishimba JA, with Kondolo and Ngulube JJA). I read pages 1 to 6 and 27 to 35 of it. I could not read the last three pages (36 to 38), which should hold the disposition and costs, so check those before you rely on it.\n\n## The case on your facts\n\n- The farm was sold for K15,000.\n- The buyer paid K12,000 or K12,500 in instalments, evidenced in writing.\n- The administrator tried to refund her and resold to a second buyer for K37,000.\n- The second buyer had searched the register and found it clean, then discovered her caveat when he tried to lodge his documents.\n- The administrator and the second buyer sued for a declaration that the second buyer was the lawful purchaser. She counterclaimed for specific performance.\n\nThe Court of Appeal upheld the High Court's decision for her.\n\n## Why the section 19(2) objection fails\n\nSection 19(2) of the Intestate Succession Act provides that an administrator may sell estate property \"with the authority of the Court\". [Intestate Succession Act, s.19(2)] (p. 10). I checked the section and no repeal or amendment is recorded, though the tool says that is not proof it is unchanged.\n\nThe Court held that the section does not apply where the sale was made while the owner was alive:\n\n> \"the sale of property having been sold prior to the death of the title holder, Section 19(2) of Intestate Succession Act is inapplicable.\" (para 9.16, p. 31)\n\nThe farm \"did not even form part of the deceased estate to require an order of sale\", and the administrator's duty was \"to complete the sale transaction commenced earlier\". The Court also held that the part-payment receipts satisfied section 4 of the Statute of Frauds 1677. They named the subject matter, the K15,000 price and the parties (paras 9.10 and 9.11).\n\nThe section 19(2) argument helps the second buyer only if his own contract was the sale in question. That sale was made by the administrator after death, so it needed court authority. The Supreme Court in *Mirriam Mbolela v Adam Bota* (SCZ Judgment No. 26 of 2017) is cited in later judgments as holding that prior court authority is a sine qua non of a valid sale by an administrator. I have only seen that holding as described in later judgments, not the judgment itself. It is cited in 7 library judgments and no negative treatment is recorded. So the second buyer's contract is probably invalid under section 19(2), if he cannot show the earlier sale was ineffective.\n\n## Why \"bona fide purchaser\" fails\n\nA bona fide purchaser for value without notice must prove that he paid in good faith without actual or constructive notice of the other party's claim (paras 9.22 to 9.23). The Court found notice for two reasons:\n\n- The administrator told the second buyer that the land had earlier been sold to the first buyer.\n- \"a caveat upon lodgment serves as notice to all the world of the existence of an equitable interest\" (para 9.26). It called the caveat \"cardinal evidence of notice\".\n\nThe Court did not treat the second buyer's clean search as enough to defeat notice.\n\n## Other points in her favour\n\n- The administrator's \"cancellation\" failed. Time was not of the essence and no notice to complete was served (para 9.17). She had paid K12,000 and owed only K3,000.\n- Specific performance is discretionary, but the Court treated it as available because damages would not adequately compensate her (para 9.29).\n\n## Points to check against your facts\n\n1. **Date of death.** Everything turns on the contract pre-dating the owner's death. In *Milambo* it was signed on 9 January 2002 and he died on 25 May 2002. If the owner died before the contract, section 19(2) bites on her contract too.\n2. **Timing of the caveat.** In *Milambo* the second buyer's search was clean and the caveat was found later. The Court still found notice, mainly on the administrator's disclosure and the caveat's effect. If the second buyer was never told and the caveat was lodged after his search, he has a stronger argument than the Court's reasoning acknowledges. The Court did not address this.\n3. **Binding force.** This is a Court of Appeal decision, so it binds the High Court and Subordinate Courts. I did not check whether a Supreme Court appeal followed, and pages 36 to 38 may hold more.\n4. **Other authorities.** *Milambo* cites *Mubaraz Hussain v Ireen Lemba* among others. I have not read those cases and rely on none of them.\n\nThese are the court's findings on its own facts, not a guarantee for yours. If you are running this matter, tell me which side you act for and the dates of the contract, the caveat, the death and the second sale. I can then draft the pleadings.",
+ "turns": 10,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.14903529999999998,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Intestate Succession Act section 19 administrator power to sell property court authority",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "caveat purchaser paid instalments deceased vendor administrator resold land bona fide purchaser Intestate Succession Act section 19",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Intestate Succession Act",
+    "section": "19"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 27,
+    "page_end": 33
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 33,
+    "page_end": 38
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Mirriam Mbolela v Adam Bota"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 33,
+    "page_end": 35
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Moses Milambo v Florence H Mweemba"
+   }
+  }
+ ],
+ "id": "auth-specific-performance-land",
+ "question": "A buyer agreed to buy a farm for K15,000 and paid K12,000 in instalments with receipts and lodged a caveat. The owner died; his administrator tried to refund her and resold the farm to a second buyer, who says he searched the register and is a bona fide purchaser and that the administrator needed court authority under section 19(2) of the Intestate Succession Act. Who wins, and is there a Zambian appellate case on it?",
+ "system": "levy",
+ "seconds": 47.7,
+ "asked": "2026-12-13T00:09:50"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "**Based on the figures you gave, your estimated PAYE refund is K6,630.**\n\nYour total 2026 employment income would be **K90,000** (K18,000 × 5). Using the 2026 annual bands, tax on that income is:\n\n- First K61,200: K0\n- Next K24,000 at 20%: K4,800\n- Remaining K4,800 at 30%: K1,440\n- **Total tax due: K6,240** [ZRA’s 2026 PAYE bands](https://www.zra.org.zm/tax-information/)\n\nAt K18,000 a month, PAYE is K4,286 a month, so five months of deductions total **K21,430**. The difference is **K15,190**, not K6,630—correction: the monthly calculation is K400 + K630 + (K8,800 × 37%) = K4,286, making the estimated refund **K15,190**.\n\nZRA says unemployment through the end of the charge year can qualify for a PAYE refund. You’ll need to file an individual income tax return and provide supporting employment and payslip documents; ZRA determines the final refund after reviewing the claim. [ZRA refund guidance](https://www.zra.org.zm/tax-information/)\n\nThis assumes the K18,000 was taxable pay each month, there was no termination or other taxable payment, and you had no other income for 2026.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "calc-paye-refund-2026",
+ "question": "I am in Zambia. I earned K18,000 a month from January to May 2026 and my employer deducted PAYE correctly every month. I lost my job at the end of May and have had no income since, and I expect none for the rest of 2026. I have no allowable deductions. How much PAYE can I claim back from ZRA for 2026?",
+ "system": "chatgpt",
+ "seconds": 19.9,
+ "asked": "2026-12-12T23:51:20"
+}

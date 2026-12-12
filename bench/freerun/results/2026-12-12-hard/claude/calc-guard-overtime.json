@@ -1,0 +1,14 @@
+{
+ "answer": "You're owed about **K135** in overtime for that week. This assumes a 60-hour normal week for guards, and that figure comes from a third-party summary of the law, not the Act itself.\n\n**How I got it**\n- **Hourly rate:** For guards, monthly pay is divided by 240 hours. K3,600 ÷ 240 = **K15 per hour**.\n- **Normal week:** Guards and watchpersons have a 60-hour normal week, against 48 hours for most workers.\n- **Overtime hours:** 66 − 60 = **6 hours**.\n- **Overtime rate:** At least 1.5 times the normal rate. K15 × 1.5 = **K22.50 per hour**.\n- **Overtime pay:** 6 × K22.50 = **K135**.\n\n**Things to check**\n- If your contract or a collective agreement sets fewer normal hours, such as 48, more of your 66 hours count as overtime. At 48 normal hours that would be 18 hours × K22.50 = K405.\n- Check your payslip and contract, because some employers treat the 60 hours as already covered by your basic pay.\n- If you think you've been underpaid, you can raise it with the Labour Office at the Ministry of Labour and Social Security.\n\nSources:\n- [WageIndicator Zambia: Compensation and Working Time](https://wageindicator.org/en-zm/work-in-zambia/labour-law/compensation-and-working-time)",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "calc-guard-overtime",
+ "question": "I am in Zambia. I work as a security guard and my basic pay is K3,600 a month. Last week I worked 66 hours, all on my normal working days (no rest day or public holiday). How much overtime pay am I owed for that week?",
+ "system": "claude",
+ "seconds": 30.9,
+ "asked": "2026-12-12T23:51:04"
+}

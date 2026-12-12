@@ -1,0 +1,77 @@
+{
+ "answer": "**No, on the text of the amendment the 15% rate does not follow your bills to maturity.** The Income Tax (Amendment) Act No. 10 of 2025 set the rate at 20% for interest on Treasury Bills and Government bonds. The Act has no saving or transitional clause protecting securities bought earlier, so the rate that applies is the one in force when the interest is paid.\n\n**The change**\n- Section 4 of the Act amends the Charging Schedule, paragraph 7. It inserts a new item: \"tax required to be deducted from the payment of interest on Treasury Bills and Government bonds shall be at the rate of twenty percent\" [Income Tax (Amendment) Act, 2025 (No. 10 of 2025), s.4(a)(ii)] (p. 2).\n- The Act was assented to on 8 August 2025. The commencement date printed on it is 19 August 2025.\n- Before that, ZRA guidance put the withholding rate on this interest at 15% [ZRA Practice Note No. 1/2022] (p. 18).\n\n**Why your purchase date probably does not decide it**\n- A Treasury bill is sold at a discount. Section 82A deems the excess over the issue price to be interest \"when the treasury bill is presented for redemption or re-discount\" [ZRA Practice Note No. 1/2022, quoting s.82A(11)] (p. 18). On that wording, tax is withheld at redemption, so the rate at redemption is the one that matters.\n- ZRA has taken this approach before. In 2016 it applied a change to bonds \"maturing with effect from 1st January 2016 (and applies to both existing and future issuances)\" [ZRA Practice Note No. 1/2016] (p. 22). The 2020 Practice Note likewise speaks of securities \"maturing after 1st January 2020\" (p. 19).\n- These are practice notes on earlier amendments, not on the 2025 Act. I have not found a ZRA note applying the same approach to the 2025 change.\n\n**What this means for you**\n- A bill bought in March 2025 has a tenor of at most 364 days, so all of yours have already matured. Nothing is still running \"until maturity\".\n- If a bill matured before 19 August 2025, for example a 91-day bill, 15% should have applied.\n- If it matured on or after 19 August 2025, for example a 182-day or longer bill, 20% should apply on the text above. Check the redemption date on your statement.\n\n**What I could not confirm**\n- I could not read the library's separate \"Income Tax (Amendment) Act No. 20 of 2025\", so I can't say whether it changed this rate again.\n- I did not find a ZRA ruling or practice note on how the 2025 amendment applies to securities bought before it commenced.\n- I did not check the 2026 Practice Note or the 2027 Budget measures for this rate. The ZRA Practice Note No. 1 of 2026 page I opened was only a download page with no text.\n- For a large amount, confirm the position with ZRA or your bank or custodian, and look at the tax actually deducted on your redemption statement.\n\nYour tax position may also differ depending on whether you are an individual, a company or an exempt organisation. Tell me which, and I can say whether the withholding is the final tax.",
+ "turns": 10,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2553427,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "withholding tax interest on Treasury bills government securities rate",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "withholding tax interest Treasury bills government bonds 15% 2026 Income Tax Act amendment"
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "ZRA Practice Note 2026 withholding tax treasury bills government bonds interest rate transitional existing securities"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "2026 tax changes withholding tax interest government bonds treasury bills",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Practice Note No. 1 of 2026 Income Tax (Amendment) Act 2025 withholding tax interest treasury bills bonds rate"
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://www.zra.org.zm/download/practice-note-no-1-of-2026/"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2010%20of%202025%20-%20The%20Income%20Tax%20%28Amendment%29-Act.pdf",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Income Tax Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Income Tax (Amendment) Act No. 20 of 2025 Charging Schedule interest Treasury Bills Government bonds withholding rate",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  }
+ ],
+ "id": "new-tbill-wht-20",
+ "question": "I bought Zambian Treasury bills in March 2025 when withholding tax on the interest was 15%. Does the 15% rate still apply to them until they mature?",
+ "system": "levy",
+ "seconds": 62.9,
+ "asked": "2026-12-13T00:08:36"
+}

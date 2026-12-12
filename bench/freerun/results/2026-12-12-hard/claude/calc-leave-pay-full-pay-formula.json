@@ -1,0 +1,13 @@
+{
+ "answer": "**Short answer: about K2,600, based on your basic pay. It could be up to about K3,620 if your contract or company policy bases leave pay on total pay.**\n\nI did this from memory of the Employment Code Act No. 3 of 2019 and didn't check the text. Please confirm the points below.\n\n**1. Leave you earned**\n- The Act gives 2 days of leave per month of service, which is 24 days a year.\n- 1 March 2025 to 31 August 2026 is 18 full months.\n- 18 × 2 = 36 days earned.\n\n**2. Leave left**\n- 36 earned − 23 taken = **13 days untaken**.\n\n**3. Value of a day**\nThe usual method divides monthly pay by 26 working days.\n\n| Basis | Daily rate | × 13 days |\n|---|---|---|\n| Basic only (K5,200) | K200.00 | **K2,600** |\n| Total pay (K7,240) | about K278.46 | about K3,620 |\n\nTotal pay is basic plus the K1,560 housing, K300 transport and K180 lunch allowances.\n\n**Which figure applies**\n- Many Zambian employers pay out leave on basic pay, so K2,600 is the usual figure.\n- If your contract, company policy or past practice counts allowances as part of your pay for leave, you can ask for about K3,620.\n- Check your contract and leave policy for this.\n\n**Other points**\n- Any statutory deductions, such as PAYE and NAPSA, apply to the payout. The amount you receive will be lower than the gross figure.\n- If your contract gives more than 24 days a year, recalculate with that rate.\n- If you took any unpaid or special leave, or carried over leave, the figures change.\n- If the employer underpays you, you can raise it with the Labour Office in your district.\n\nIf you send me your contract's leave clause, I can recalculate.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "calc-leave-pay-full-pay-formula",
+ "question": "I am in Zambia. I joined a company on 1 March 2025 on a permanent contract and resigned with proper notice; my last day was 31 August 2026. I took 23 days of leave in that time. My pay is K5,200 basic, K1,560 housing allowance, K300 transport allowance and K180 lunch allowance a month. How much should they pay me for my untaken leave?",
+ "system": "claude",
+ "seconds": 14.7,
+ "asked": "2026-12-12T23:50:07"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "**I would not sign these clauses as written.** They put you at risk of handing over the plot, title and possession before the required consent and registration steps are complete.\n\nSection 5(1) of Zambia’s Lands Act says land must not be sold, transferred or assigned without the President’s consent, and that consent must be applied for beforehand. The law provides that consent is deemed granted if it is not granted within 45 days of filing an application; that does not make it a “formality” or guarantee approval. [Lands Act, section 5](https://www.parliament.gov.zm/sites/default/files/documents/acts/Lands%20Act.pdf#page=7)\n\nClause 5 has the sequence backwards: it says the buyer’s advocates apply only **after** the Assignment is lodged for registration. A published government guide also lists the State’s consent among the documents needed to register an assignment. [Doing Business 2020: Zambia](https://www.zda.org.zm/wp-content/uploads/2020/12/ZMB.pdf#page=24)\n\nClause 4 asks you to take the full K850,000 and then immediately give the buyer the signed Assignment, keys, Certificate of Title and possession. If consent is refused or registration runs into a problem, the clauses do not say how the transaction is unwound or how you recover the title or land.\n\nAsk a **Zambian conveyancing lawyer acting for you** to rewrite the clauses before you sign. The agreement should set out a consent and completion process, including how the money and signed documents are held while consent is pending, and when the title, keys and possession are released. The exact arrangement should be checked against your title and lease terms.\n\nThis is general information, not a legal opinion on your specific title or the full agreement.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "draft-land-sale-consent-after",
+ "question": "I am in Zambia. I am selling my titled plot in Lusaka, Zambia. My buyer's friend drafted these two clauses. Can I sign?\n\n\"4. On signing this agreement and payment of the full price of K850,000, the Vendor shall execute the Assignment, hand over the keys and the Certificate of Title, and the Purchaser shall take possession.\n5. After the Assignment has been lodged for registration, the Purchaser's advocates shall apply to the Commissioner of Lands for State consent, which is a formality.\"",
+ "system": "chatgpt",
+ "seconds": 21.8,
+ "asked": "2026-12-12T23:56:38"
+}

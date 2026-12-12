@@ -1,0 +1,13 @@
+{
+ "answer": "For a **Zambian parliamentary seat**, you petition the **High Court**. The Electoral Process Act says the petition must be filed **within 14 days after the result is duly declared**, at the High Court’s Principal or District Registry. The High Court must try and determine it **within 90 days of filing**. [Electoral Process Act, sections 100 and 106](https://media.zambialii.org/media/legislation/20660/source_file/03297b73867b84a0/zm-act-2016-35-publication-document.pdf#page=48)\n\nIf you lose, you can appeal to the **Constitutional Court**. The 2026 High Court Election Petition Rules set a **14-day appeal deadline** from the High Court’s decision. [High Court (Election Petition) Rules, 2026](https://zambialii.org/akn/zm/act/si/2026/31/eng%402026-05-15)\n\nThe declared winner holds the seat while the petition is pending in the High Court. The constitutional provision says so. If the High Court nullifies the election, the Speaker has treated that as ending the winner’s right to sit, even if an appeal follows. [Constitution, Article 73](https://zambialii.org/akn/zm/act/1991/1/eng%402025-12-18), [National Assembly ruling](https://www.parliament.gov.zm/node/10110)\n\nBecause the filing deadline is strict, speak to a Zambian election lawyer promptly. Keep and organize the evidence: a narrow margin alone does not establish malpractice; the petition needs evidence that meets the legal grounds for challenging the result.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 8,
+ "error": null,
+ "id": "mproc-parliamentary-petition",
+ "question": "I am in Zambia. I lost a parliamentary seat in Zambia by a few votes and I believe there was serious malpractice. Which court do I petition and by when, how long does the court have, and if I lose, where can I appeal? Does the winner sit in Parliament while the case runs?",
+ "system": "chatgpt",
+ "seconds": 37.4,
+ "asked": "2026-12-12T23:52:40"
+}

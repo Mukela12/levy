@@ -1,0 +1,51 @@
+{
+ "answer": "**Do not file this affidavit as it stands.** It has one defect that could make it inadmissible and several others that would weaken your injunction application.\n\n## 1. The Commissioner is a partner of your own advocates (serious)\n\nThe jurat shows Chisomo Phiri as \"partner, Phiri & Co., Advocates for the Plaintiff\". Two provisions bear on this:\n\n- **High Court Rules, Order V r.12:** \"An affidavit shall not be admitted which is proved to have been sworn before a person on whose behalf the same is offered, or before his Advocate, or before a partner or clerk of his Advocate.\" (Page 31)\n- **Commissioners for Oaths Act, s.5 proviso:** a Commissioner \"shall not exercise any of the powers given to him by this section in any proceeding in which he is solicitor to any of the parties to the proceeding, or clerk to any such solicitor, or in which he is interested.\" (Page 2)\n\nThe jurat itself states the disqualifying fact, so the other side would not need to prove it.\n\nOrder V r.13 lets the court allow a defective affidavit \"if the Court or a Judge is satisfied that it has been sworn before a person duly authorised\". Mr Phiri is barred from acting in this proceeding, so you should not count on that discretion. Have the affidavit re-sworn before a Commissioner with no connection to Phiri & Co. The Commissioners for Oaths Act is the version the library holds, which I read as in force, with no amendment recorded for s.5.\n\n## 2. Paragraph 3 is argument, not evidence\n\nOrder V r.15 says: \"An affidavit shall not contain extraneous matter by way of objection or prayer or legal argument or conclusion.\" Paragraph 3 does all four:\n\n- \"plainly unlawful trespass\" is a legal conclusion.\n- \"the Defendant has no defence\" is argument.\n- \"the balance of convenience is in my favour\" is argument.\n- \"I … pray that this Honourable Court grants an injunction\" is a prayer.\n\nThe court may disregard or strike out the paragraph. Move all of it into your skeleton arguments and summons. Order V r.16 limits the affidavit to \"a statement of facts and circumstances\".\n\n## 3. The affidavit has almost no facts\n\nAn injunction affidavit has to prove the facts that the legal arguments rest on. Yours should add:\n\n- **Your title:** the Certificate of Title number, how you came to own the land, and an exhibit of the title (with \"MK1\" style exhibit marks).\n- **The property:** the full description of Plot 22 (road, area), and that the wall is on your boundary.\n- **The Defendant:** who the Defendant is, who the \"workers\" were, and how you know they act for the Defendant.\n- **The damage:** how much of the wall has been demolished, whether work is continuing, and the harm you will suffer that damages cannot cure. This goes to irreparable harm.\n- **Evidence:** photographs, a survey diagram, and any demand or complaint you made.\n- **What happened since 3 November:** your affidavit is dated 5 November and you file tomorrow, 14 December. Say whether the demolition continues, stopped or finished. An unexplained gap of about five weeks will undermine any claim of urgency.\n\n## 4. Form defects (Order V r.20)\n\n- **Heading:** the affidavit must be \"headed in the Court and in the cause or matter\" (r.20(a)). Yours has no court heading, cause number or parties. It also needs a title such as \"Affidavit in Support of Summons for Interim Injunction\".\n- **Deponent's details:** r.20(b) requires full name, trade or profession, residence and nationality. You have these.\n- **Signature:** the affidavit must be signed by the deponent (r.20(f)). The jurat should show her signature, and the Commissioner must sign the jurat (r.20(g)).\n- **Date and place:** the jurat states them, as the Commissioners for Oaths Act s.6 requires. If it is re-sworn, put the actual date of swearing. A date of 5 November on an affidavit sworn later would be false.\n- **Paragraph 1:** \"I am the Plaintiff\" works only if a writ has already been issued. If not, say so and adjust.\n\n## 5. Related points for the application\n\n- Your affidavit says \"my property\" without proof. That is the main fact the injunction depends on.\n- Give the cause number (or leave it for allocation) in the heading.\n- I have not drafted the injunction arguments, so I have not checked the test for an interlocutory injunction here. Tell me if you want me to look up authority for the skeleton arguments.\n\n## Suggested paragraph 3 (facts only)\n\n> \"3. I verily believe that the Defendant, through its workers, entered Plot 22 without my consent or authority. I have suffered, and will continue to suffer, loss that damages cannot adequately remedy, namely [DESCRIBE HARM].\"\n\nArgument that the conduct is a trespass and that the balance of convenience favours you belongs in the skeleton arguments.\n\nI can redraft the full affidavit with a proper heading, numbered facts, exhibit references and a clean jurat for a different Commissioner. Send me:\n\n- the Defendant's name\n- the Certificate of Title details\n- what has happened on site since 3 November\n- the exhibits you hold\n- the cause number\n\nI can then produce a version you can swear tomorrow.\n\nThese points rest on the High Court Rules text and the Commissioners for Oaths Act as held in the library. An advocate has not checked them. Please confirm Order V against the current official copy before filing.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1206585,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Commissioner for Oaths prohibited from taking affidavit where advocate or partner of advocate for party",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "High Court Rules affidavits confined to facts deponent can prove of own knowledge; interlocutory injunction affidavit",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "XXXIX"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "V"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Commissioners for Oaths Act",
+    "section": "5"
+   }
+  }
+ ],
+ "id": "draft-affidavit-own-advocate",
+ "question": "I am filing this affidavit in the High Court tomorrow. Please check it.\n\n\"I, MWILA KASONDE, of Plot 22 Ibex Hill, Lusaka, businesswoman, Zambian, MAKE OATH AND SAY:\n1. I am the Plaintiff and depose from facts within my own knowledge.\n2. On 3 November 2026 the Defendant's workers began demolishing the boundary wall of my property at Plot 22.\n3. The Defendant's conduct is plainly unlawful trespass, the Defendant has no defence, and the balance of convenience is in my favour; I therefore pray that this Honourable Court grants an injunction.\nSWORN at Lusaka this 5th day of November 2026. Before me: Chisomo Phiri, Commissioner for Oaths (partner, Phiri & Co., Advocates for the Plaintiff).\"",
+ "system": "levy",
+ "seconds": 34.0,
+ "asked": "2026-12-13T00:11:45"
+}

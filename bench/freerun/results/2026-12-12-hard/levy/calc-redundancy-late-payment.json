@@ -1,0 +1,32 @@
+{
+ "answer": "**The minimum is K120,000.** That is K96,000 redundancy pay plus K24,000 in full wages for July to September.\n\n**1. Redundancy pay: K96,000**\n- Section 55(3)(a) gives a minimum redundancy payment of \"not less than two months' pay for every year served and other benefits the employee is entitled to as compensation for loss of employment\". [Employment Code Act No. 3 of 2019, s.55(3)(a)] (Pages 36-37)\n- The calculation is 2 months × K8,000 × 6 years = K96,000.\n- Your contract or a collective agreement can give more, and the better terms prevail. [s.55(3)(a); s.127, as quoted in *Chingati Msiska & Another v Yescash Zambia Ltd* (IRD)]\n\n**2. Full wages from 1 July to 30 September: K24,000**\n- Section 55(3)(b) required the redundancy payment \"not later than the last day of duty\". If the employer could not pay by then, it \"shall continue to pay the employee full wages until the redundancy package is paid\". [s.55(3)(b)] (Page 37)\n- Your last day of duty was 30 June and the package was paid on 30 September. That is three months of unpaid wages: 3 × K8,000 = K24,000.\n- With no allowances, \"full wages\" is the K8,000 basic.\n- The statute does not expressly say the continued wages are on top of the redundancy pay. On its wording they are, because they are a separate obligation that runs until the package is paid.\n\n**Exemption**\n- Section 55(3) is \"subject to section 57\". I have not read s.57 in this conversation, so I cannot say what it allows.\n- Since the company applied for no exemption, nothing in what you have told me reduces the amounts above.\n\n**Items that could take the figure above K120,000**\n- **Notice:** Section 55(2) required at least 30 days' notice of the redundancy to you or your representative. It also required notice to an authorised officer at least 60 days before the termination. If you were not given proper notice, pay in lieu may be owed. The calculator gives K7,890.30 for 30 days, but that is contested and depends on the facts. [s.53(4); s.55(2)]\n- **Accrued leave:** Untaken leave days are payable on exit. [s.36(4)-(5)] I need the number of days to compute this.\n- **Unpaid June salary:** Any June salary still outstanding is also owed.\n- **Contract terms:** Your contract may offer better terms than the statutory minimum.\n\nThese figures are an estimate on statutory minimums and have not been checked by an advocate.\n\nIf you tell me your untaken leave days and whether you got the required notice, I can add those lines. I can also search for case law on how the courts have treated s.55(3)(b).",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.06599440000000001,
+ "tools": [
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 8000,
+    "termination_reason": "redundancy",
+    "years_of_service": 6,
+    "contract_type": "permanent"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code redundancy payment delayed payment employer fails to pay within time terminal benefits continue to receive salary",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "calc-redundancy-late-payment",
+ "question": "I was declared redundant after exactly 6 years with the company. My basic pay was K8,000 a month with no allowances. My last day of duty was 30 June, but the company only paid my redundancy package on 30 September and did not pay me anything for July to September. It did not apply for any exemption. Under Zambia's Employment Code, what is the minimum I should have received in total?",
+ "system": "levy",
+ "seconds": 21.1,
+ "asked": "2026-12-13T00:04:20"
+}

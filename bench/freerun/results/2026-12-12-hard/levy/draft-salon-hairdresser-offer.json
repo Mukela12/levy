@@ -1,0 +1,47 @@
+{
+ "answer": "No, the letter is not lawful as written. Two terms fall below the Shop Workers Order, and the rest is fine. The calculator treated a hairdresser as Category 2 of the Shop Workers Order, SI No. 50 of 2023, in force from 1 January 2024. Please confirm that category against the Schedule.\n\n## What breaches the law\n\n1. **Basic pay of K1,500 is too low.** The Category 2 minimum is **K1,801.98 a month**, so you are short by K301.98. Under s.75(4)(a) of the Employment Code Act, the hourly rate is that basic divided by 208 hours, which is K8.66. Overtime, rest-day and night pay must use that rate. It is not a rate built on K1,500.\n\n2. **\"No housing allowance is payable\" is not allowed.** The Order says: \"An employer shall, where the employer does not accommodate an employee, pay the employee housing allowance at the rate of thirty percent of the employee's basic pay\" [SI No. 50 of 2023, para 10] (p. 8). On the minimum basic, that is **K540.59 a month**. I have not read the Employment Code provision on contracting out. It follows from the wording of para 10 that a clause waiving this allowance cannot override it.\n\nThe minimum monthly gross is therefore **K2,342.57**. Your offer is K842.57 short of that. That figure counts the K200 transport allowance, which you can avoid if your bus actually serves the worker.\n\n## What is fine\n\n- **Tips.** Letting the worker keep tips is not a problem. Tips should not be counted towards the minimum basic pay or the allowances.\n- **Free lunch.** I did not find a lunch allowance owed where you provide free meals, so the card shows none. The old 1997 order excused the allowance where the employer provides free meals. That order is repealed, so I am relying on the calculator for the current position.\n- **Transport.** The K200 allowance applies where the employee lives more than 3 km from work and no transport is provided [SI No. 50 of 2023, para 4]. The staff bus covers that, but only if it actually serves the worker's route and times. If it does not, the K200 is owed.\n- **Hours.** Monday to Saturday at 8 hours is 48 hours a week. That is exactly the weekly limit, so there is no overtime. Any hour beyond 48 in a week is overtime, so keep an eye on late finishes.\n\n## Also add to the letter\n\n- NAPSA: 5% from the employee and 5% from you, on gross earnings. You cannot recover your share from the worker.\n- NHIMA: 1% each, on basic pay.\n- Annual leave: at least 2 days per month of service [Employment Code Act, s.36(1)].\n- Notice, probation and termination terms under the Code.\n\nA compliant version would say: basic K1,801.98 (or higher), plus a housing allowance of at least K540.59, free lunch, and staff bus transport.\n\nThese figures are calculator outputs and have not been checked by an advocate. Confirm that no later wage order has replaced SI No. 50 of 2023. I can draft a corrected offer letter if you want one.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.067235,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 1500,
+    "wage_order": "shop_workers",
+    "occupation": "hairdresser",
+    "employee_type": "full_time",
+    "weekly_hours": [
+     48,
+     48,
+     48,
+     48
+    ],
+    "accommodation_provided": false,
+    "free_meals_provided": true,
+    "transport_provided": true,
+    "payslip": {
+     "basic": 1500,
+     "housing_allowance": 0,
+     "lunch_allowance": 0,
+     "transport_allowance": 0,
+     "overtime": 0
+    }
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Shop Workers minimum wage order housing allowance hairdresser salon"
+   }
+  }
+ ],
+ "id": "draft-salon-hairdresser-offer",
+ "question": "I own a hair salon in Kabwe, Zambia, and I'm hiring a hairdresser. Here is my offer letter. Is it legal?\n\n\"Position: Hairdresser, full time, Monday to Saturday, 8 hours a day.\nBasic pay: K1,500 per month. Tips from clients are yours to keep.\nLunch: provided free at the salon every working day.\nTransport: you will use the salon's staff bus.\nHousing: not provided, and no housing allowance is payable.\"",
+ "system": "levy",
+ "seconds": 22.1,
+ "asked": "2026-12-13T00:12:29"
+}

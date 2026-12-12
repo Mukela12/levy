@@ -1,0 +1,68 @@
+{
+ "answer": "**Yes. The dismissal can be unfair even though the pilot really was in breach.** The Court of Appeal awarded him **3 months' salary** as a global sum. That is not the 30-day notice pay.\n\nThe case is Col Henry Chiway v Corporate Air Limited, Court of Appeal Appeal No. 229 of 2021 (Kondolo SC, Majula and Chembe JJA, judgment delivered after hearings in September and October 2023). It is a Court of Appeal decision, so it binds the High Court and the Industrial Relations Division. I could not find any later case in the library that cites it, so I cannot say how later courts have treated it. I have not seen a neutral citation for it.\n\n## Why it was unfair despite the breach\n\n- **Breach and fairness are separate questions.** The Court found he was \"clearly in breach\" of clause 2(j) of his contract. That clause required a valid licence at all times and timely renewal. His renewed medical certificate was only issued on 10 December 2019, after he was dismissed on 9 December. He was therefore \"probably liable to be charged with gross negligence for which the penalty was summary dismissal\" (paras 7.22–7.28).\n- **The hearing is a statutory requirement.** The Court held that failing to charge him and let him exculpate himself \"offends the rules of natural justice but most important of all, it is contrary to section 52(3) of the Employment Code\" (para 7.9). Section 52(3) says an employer \"shall not terminate the contract of employment of an employee for reasons related to an employee's conduct or performance, before the employee is accorded an opportunity to be heard\" (para 7.8).\n- **The contract and disciplinary code did not need to prescribe a hearing.** They had no hearing procedure. The Court held the High Court had misapplied Zambia National Provident Fund v Chirwa. That case concerns procedures that sit only in conditions of service. Here the duty to hear was \"a mandatory provision of law\" (para 7.12).\n- **A proven breach does not cure the missing hearing.** He \"was entitled to be formally charged and also entitled to a hearing\" where he might have explained the delay or shown grounds for a lesser penalty (para 7.35).\n\nSo the Court dismissed his challenge to the reason for dismissal (grounds 2, 4 and 5). It still held the dismissal unfair and unlawful (grounds 1 and 3), because he was never heard.\n\n## What he got\n\n1. **Damages beyond the normal measure.** The Court said the normal measure is departed from \"where the circumstances and the justice of the case so demand\" (Swarp Spinning Mills, as quoted in the judgment at para 7.36). It found the following sufficient reason to go beyond it (paras 7.36–7.37):\n   - He was not charged and not heard.\n   - The notice was sent by email.\n   - The dismissal was \"abrupt, high-handed, demeaning and hurtful\".\n2. **Amount.** A global sum of 3 months' salary \"for unlawful dismissal and emotional distress\" (para 7.39).\n3. **Factors the Court noted.** His contract was a one-year renewable contract, almost half-run. The notice period was 30 days (para 7.38). The Court mentioned Mark Tink v Lumwana Mining, where it awarded 12 months' salary for abrupt, unlawful termination.\n4. **Interest.** At the average short-term deposit rate from the date of the complaint to the date of the appeal judgment, then 6% a year until payment.\n5. **Costs.** Costs to the appellant, taxed if not agreed.\n\nThe Court allowed his emotional distress ground (ground 6), citing Attorney General v Mpundu. It treated the demeaning email notification as part of that distress. It did not give a separate figure for it, because the 3 months is one global sum.\n\n## Practical points\n\n- The award is three times the 30-day notice period. The notice period is a floor, not a cap, when the employer's conduct is high-handed.\n- The Court noted that the contract allowed either 30 days' notice or \"immediate dismissal when there is just cause\". It did not award notice pay separately.\n- The sum was awarded on this contract's facts. A different court could award more or less.\n- I did not run the employment calculator. The judgment's figure is a court-set global sum, not a statutory formula, and the monthly salary is not stated in the pages I read.\n\nIf you want, I can search for later Court of Appeal or Supreme Court decisions applying s.52(3) to summary dismissal, or check the section's current status.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1389222,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "pilot summarily dismissed by email gross negligence expired licence not heard unfair dismissal damages"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code summary dismissal right to be heard wrongful dismissal procedural fairness",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 19,
+    "page_end": 31
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 25,
+    "page_end": 31
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Chiway v Corporate Air Limited",
+    "citation": "Appeal No. 229 of 2021"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 31,
+    "page_end": 31
+   }
+  }
+ ],
+ "id": "auth-unfair-dismissal-no-hearing",
+ "question": "A pilot was summarily dismissed by email for gross negligence because his licence had expired. He was never charged or heard. On appeal the court found he really was in breach of his contract. Can the dismissal still be unfair, and what damages did the court give? His notice period was 30 days.",
+ "system": "levy",
+ "seconds": 36.1,
+ "asked": "2026-12-13T00:09:34"
+}

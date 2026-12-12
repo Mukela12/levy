@@ -1,0 +1,14 @@
+{
+ "answer": "I couldn't find the night-work rate in the current law, so I can't give you a kwacha figure. The sites that hold the legal text blocked me, and I couldn't read the 2023 order itself.\n\n**What I found**\n- The Employment Code Act 2019 defines night as 18:00 to 06:00. Your 22:00 to 06:00 shifts fall entirely inside it, so all 160 hours count (20 shifts × 8 hours).\n- The 2011 General Order, as amended in 2012, gave night workers a fixed shift differential. [WageIndicator](https://wageindicator.org/en-zm/work-in-zambia/labour-law/compensation-and-working-time) quotes it as 100 kwacha, and it doesn't say whether that is per hour or per shift. That order has since been replaced.\n- The replacement is the Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023 (SI 48 of 2023). It has applied since 1 January 2024. I couldn't confirm whether it keeps a night premium or what the rate is.\n- One secondary source says Zambian law sets no fixed night-work percentage.\n\n**What to do**\n1. Check SI 48 of 2023 for a night-work or shift-differential clause. It's on [ZambiaLII](https://zambialii.org/akn/zm/act/si/2023/48) or in the [ILO NATLEX copy](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/118200/SI%2048%202023%20ZAMBIA.pdf). Both blocked me, but they may open for you.\n2. Check your employment contract and any collective agreement. A union agreement often sets a night allowance, and it must be at least as good as the legal minimum.\n3. Ask the Labour Office or your union. They can tell you the current rate and whether your factory falls under the General Order or a sector-specific one.\n\nIf you tell me the rate you find, I can work out the monthly total. The sums would be:\n- **Per hour:** rate × 160 hours.\n- **Per shift:** rate × 20 shifts.\n- **Percentage of pay:** your hourly rate (monthly wage ÷ 208) × the percentage × 160 hours.\n\nSources:\n- [WageIndicator: Compensation and Working Time (Zambia)](https://wageindicator.org/en-zm/work-in-zambia/labour-law/compensation-and-working-time)\n- [ZambiaLII: SI 48 of 2023](https://zambialii.org/akn/zm/act/si/2023/48)\n- [ILO NATLEX: SI 48 of 2023](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/118200/SI%2048%202023%20ZAMBIA.pdf)",
+ "turns": 11,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "calc-night-shift-differential",
+ "question": "I am in Zambia. I'm a machine operator in a factory paid the minimum wage for my grade. This month I worked 20 night shifts of 8 hours each, from 22:00 to 06:00, and no overtime. How much extra must my employer pay me for working at night this month?",
+ "system": "claude",
+ "seconds": 61.2,
+ "asked": "2026-12-12T23:52:21"
+}

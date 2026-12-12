@@ -1,0 +1,73 @@
+{
+ "answer": "**Short answer:** Go to the Constitutional Court. Start by petition (or originating summons if it is a pure question of interpretation). No fixed deadline applies, but you must move promptly, and filing five days after publication is well within that. If you win, the instrument is void to the extent of its inconsistency with the Constitution.\n\n## 1. Which court\n\nThe Constitutional Court. Article 128(1) gives it original and final jurisdiction over \"a matter relating to the interpretation of this Constitution\" and \"a matter relating to a violation or contravention of this Constitution\". It applies \"Subject to Article 28\" (the Bill of Rights), which is why your point that this is not a Bill of Rights claim matters. [Constitution, Art. 128(1)(a), (b)], quoted in *Bric Back Limited v Neil Kirkpatrick* (2021 CCZ 0002), p. 17.\n\nArticle 128(3) covers your situation directly. It says a person who alleges that \"an Act of Parliament or statutory instrument\" contravenes the Constitution \"may petition the Constitutional Court for redress\". [Art. 128(3)], quoted in *Leslie Mbula v Attorney General* (2023 CCZ 008). The Court has also said that Article 128 vests this jurisdiction \"solely\" in the Constitutional Court. [*Fredson Kango Yamba v The Principal Resident Magistrate* (2023 CCZ 003)]\n\nA Constitutional Court decision is not appealable to the Supreme Court. [Art. 128, as quoted in *Zambia Community Development Initiative Programme v Attorney General* (2022 CCZ 0025)]\n\n## 2. How to start\n\nThe default is a **petition in Form I** under the Constitutional Court Rules, 2016 (SI 37 of 2016), Order IV r.1. [Order IV r.1] It must disclose:\n- your name and address;\n- the facts relied on;\n- the constitutional provision allegedly violated (here, the specific local government Articles); and\n- the relief sought.\n\nIt must be signed by you or your advocate and filed with an affidavit verifying the facts. [Order IV r.1(2)–(4)]\n\nOrder IV r.2(2) says \"a matter relating to the interpretation of the Constitution shall be commenced by originating summons\". [Order IV r.2(2)] Your case could be framed either way:\n- **If the dispute is whether the minister's instrument contravenes the Constitution**, a petition under Art. 128(3) fits. This is the usual route for challenging an SI.\n- **If the dispute is only what the local government Articles mean**, an originating summons may be the correct form.\n\nMode of commencement has been litigated before this Court (see *Zambia Community Development Initiative Programme*, above). I have not read how it ruled, so check that case before choosing.\n\nNext steps:\n- The petition is sealed by the proper officer and is then deemed issued. [Order IV r.5]\n- The respondent must answer with an opposing affidavit within 14 days of service. You may reply within 7 days. [Order IV r.4]\n- Name the Attorney General as respondent, as in the other SI challenges in the library. [*John Sangwa v The Attorney General* (2021 CCZ 0012) challenged an SI]\n\nGaps in my research: I have not read the local government Articles themselves or the instrument. Plead the exact Articles and the parent-Act power the minister relied on. A strong argument is often that the SI goes beyond the power its parent Act gave the minister, as well as contradicting the Constitution.\n\n## 3. Deadline\n\nThe Constitution, the Constitutional Court Act and the Rules do not set a time limit for Art. 128(3) petitions. In *Richard Sakala v The Attorney General* (2024 CCZ 0014), the majority held that time \"is not open-ended\":\n\n> \"a petitioner must institute the petition promptly from the date the cause of action accrued. In this regard, there is no lower or upper time-limit as each case would be determined on its facts.\" [para 48]\n\nThe majority also relied on cases from other jurisdictions saying a petitioner must explain delay. Those are persuasive only, not binding. A dissent would have allowed filing \"at any time\". [paras 79–82] The Limitation Act, 1939 was held not to apply to a claim alleging breach of the Constitution. [paras 82–84, as quoted in the dissent]\n\nI found no later judgment in the library that treats *Sakala* as overruled. The calculator does not cover this petition, so there is no computed date. The practical advice is to file as soon as the petition and affidavit are ready. Five days after Gazette publication leaves nothing to explain.\n\n## 4. If you win\n\nArticle 1(1) provides that the Constitution \"is the Supreme law of the Republic of Zambia and any other written law … that is inconsistent with its provisions is void to the extent of the inconsistency\". [Art. 1(1), quoted in APP No. 034 of 2017] The Court has applied the same idea to Acts: \"if any other law is inconsistent with the Constitution that other law is, to the extent of the inconsistency, void\". [*Funjika*, quoted in APP No. 034 of 2017. I have only met this as a quotation, not read the case.]\n\nSo you should expect:\n- **A declaration** that the provisions (or the whole instrument) are inconsistent with the named Articles and void to that extent. If only parts conflict, the rest may survive.\n- **An order quashing the instrument**, if you ask for one. Petitioners have asked for declarations of invalidity and certiorari against legislation. [See the prayers quoted in 2025 CCZ 003, on the Minerals Regulation Commission Act, and in *Sangwa*]\n- **Possibly a suspended declaration.** The *Sangwa* petitioner asked that a declaration of nullity be suspended while a replacement was made. I have not read the outcome, so do not treat that as settled practice.\n\nWhether the Court limits the effect of voidness in time, or protects acts done under the instrument, is a point I have not researched. Ask for interim relief (a stay of the SI's operation) if the instrument is causing harm now.\n\n## Cautions\n- The Constitutional Court Rules, Sakala and the other authorities above are from the library. The rules are not yet checked by an advocate.\n- If the instrument also affects a Bill of Rights right, Art. 28 may send that part to the High Court. Keep the pleading confined to the local government Articles.\n- This is a significant public-law matter. Consider instructing counsel, or approaching the Legal Aid Board or a university law clinic.\n\nI can draft the petition, the verifying affidavit and skeleton arguments once you give me the instrument's number and title, the parent Act, and the Articles you rely on.",
+ "turns": 9,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1767482,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court original and final jurisdiction interpretation of Constitution contravention Article 128",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Rules petition time limit commencement of proceedings 2016",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution supremacy Article 1 inconsistent law void to extent of inconsistency",
+    "top_k": 4
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "constitutional_court",
+    "order": "IV"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Richard Sakala v Attorney General delay petition Article 128(3) Limitation Act does not apply promptly justify delay",
+    "court": "Constitutional",
+    "max_results": 4
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Act section 8 declaration statutory instrument contravenes Constitution void relief",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Sakala petition Article 128(3) no time limit but must be commenced promptly; delay must be justified; Limitation Act 1939 does not apply",
+    "top_k": 5,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Richard Sakala v The Attorney General"
+   }
+  }
+ ],
+ "id": "mproc-si-constitutional-challenge",
+ "question": "A minister published a statutory instrument in the Gazette five days ago. I think it conflicts with the Constitution's provisions on local government, not the Bill of Rights. Which court do I go to, how do I start the case, and is there a deadline? What happens to the instrument if I win?",
+ "system": "levy",
+ "seconds": 44.3,
+ "asked": "2026-12-13T00:07:09"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "On the facts you gave, the clearest statutory minimum is **K23,400**, plus any wages you earned up to your last day that remain unpaid:\n\n- **K21,000 gratuity:** 25% × K6,000 basic pay × 14 months. The Employment Code provides for prorated gratuity when a fixed-duration contract is terminated early. The Ministry of Labour says it is calculated on basic pay earned and is payable when a fixed-term contract ends early. ([Employment Code, sections 53–54](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf); [Ministry of Labour FAQ](https://www.mlss.gov.zm/wp-content/uploads/2023/10/FREQUENTLY-ASKED-QUESTIONS-AND-RESPONSES-HANDBOOK-WORKING-DOCUMENT-19TH-OCTOBER-2023.pdf))\n- **K2,400 notice pay:** 30 days’ pay because the contract lasted more than three months and had no notice clause. This assumes the K1,800 housing allowance was a regular cash part of your contractual monthly pay, so the calculation uses K7,800. ([Employment Code, section 53](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf))\n\nSince you used all your leave, there should be no unused-leave payment. Check whether the employer says a qualifying retirement-benefit scheme applies in place of the gratuity.\n\nThe employer also generally needs a valid reason to terminate the contract. A claim that the termination was unlawful could lead to further compensation, but that amount is not fixed by this calculation; pay for all 10 remaining months is not automatic. The Act says a complaint may be taken to court within 30 days of termination, so consider contacting the Labour Office promptly. ([Employment Code, sections 52 and 54](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf))",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "calc-fixed-term-early-termination",
+ "question": "I am in Zambia. I was on a 2-year fixed-term contract at K6,000 basic pay plus K1,800 housing allowance a month. After 14 months my employer ended the contract with immediate effect, not for misconduct, gave no notice and paid me nothing. The contract has no notice clause and I had used all my leave. Under Zambian law, what is the minimum they owe me?",
+ "system": "chatgpt",
+ "seconds": 40.9,
+ "asked": "2026-12-12T23:50:34"
+}

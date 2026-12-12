@@ -1,0 +1,13 @@
+{
+ "answer": "If he was convicted of **stealing two cows** under Zambia’s stock theft law, the magistrate’s lowest sentence for a first offence is **seven years’ imprisonment**. The Penal Code (Amendment) Act No. 75 of 2026 raised the minimum for first-time cattle theft from five to seven years. [Act No. 75 of 2026](https://zambialii.org/akn/zm/act/2026/75/eng%402026-06-12)\n\nThat assumes the conviction is under the cattle theft provision, and that the offence occurred after the amendment took effect. The number of cows does not change that minimum. His first-offender status is already reflected in the seven-year minimum; it does not let the magistrate go below it.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "new-stock-theft-cattle-minimum",
+ "question": "I am in Zambia. My neighbour's son has just been convicted of stealing two of our cows. It is his first offence. What is the lowest sentence the magistrate is allowed to give him?",
+ "system": "chatgpt",
+ "seconds": 26.6,
+ "asked": "2026-12-12T23:53:35"
+}

@@ -1,0 +1,44 @@
+{
+ "answer": "**Yes, there is a fatal problem. As drafted, the resolution should not be passed.** Both the loan and the guarantee are prohibited by section 103 of the Companies Act, 2017, and shareholder ratification does not cure that.\n\n## 1. The loan and the guarantee are both prohibited\n\nSection 103 applies to a \"public company\" [Companies Act, 2017, s.103(1)(a)] (pp. 69-70). Your company is listed, so it is a public company. The section says such a company shall not:\n\n- \"(a) make a loan to a director or related company; [or]\n- (b) give a guarantee or provide security in connection with a loan made by any person to a director or related company\" [s.103(2)] (p. 69).\n\n- **The K2,500,000 loan** falls under s.103(2)(a).\n- **The guarantee of Mr Banda's bank mortgage** falls under s.103(2)(b). That paragraph covers a loan \"made by any person\", so the bank's lending is caught.\n\n## 2. The exceptions do not help\n\n- **Lending businesses only.** The approval route in s.103(3)(b) is open only to a company \"whose ordinary business includes the lending of money or the giving of guarantees\". A manufacturer does not qualify. Even for a qualifying company, the exception requires prior written approval at a general meeting.\n- **Related companies.** s.103(3)(a) permits loans and guarantees to a related company. It does not cover a director personally.\n- **Small advances.** s.103(4) lets a company advance funds for expenditure incurred for the company's purposes or for the director's duties. The total is capped at 1% of net assets (assets less liabilities) per the last audited statement of financial position. A home purchase is neither of those purposes, and K2.5m plus a guarantee would almost certainly exceed the cap.\n\n## 3. Ratification at the AGM does not work\n\n- Section 103 contains no ratification exception for a company that does not lend as its ordinary business. Members cannot approve what the Act forbids.\n- Even for a lending company, the Act asks for prior approval. The exception does not provide for approval after the loan is made.\n- Ratifying \"at the next AGM\" would also mean the loan and guarantee had already been put into effect unlawfully. The resolution itself, and any steps taken on it, would be the breach.\n\n## 4. Consequences if it goes ahead\n\n- **Criminal liability.** The company and each officer in default commit an offence. The fine is up to 100,000 penalty units [s.103(5)(a)]. At K0.40 per unit (the current value set by SI No. 25 of 2024, which you should confirm), that is 100,000 × K0.40 = up to K40,000. This is a maximum, not a tariff.\n- **Personal liability.** The directors who authorised the loan or guarantee are \"jointly and severally liable to indemnify the company against any loss\" [s.103(5)(b)]. Each director who votes for it is therefore personally exposed for the full loss. This includes the guarantee if the bank calls on it.\n- **Interest.** Mr Banda is plainly interested in the transaction under s.108(1)(a) (p. 71). Beyond s.103, his conflict-of-interest duties would apply to the vote. I have not read the disclosure and voting provisions that follow s.108, so check them before the meeting.\n- **Disclosure.** If any relevant loan to an officer were made, s.250 would require particulars in the annual financial statements. If the company did not disclose it, the auditors would have to [s.250(1)-(2)] (pp. 150-151). A prohibited loan would therefore surface in the audited accounts.\n\n## 5. What I would advise the board\n\n1. **Do not pass the resolution.** Record that the board considered the proposal and declined it on the advice of the company secretary.\n2. **Mr Banda can finance the home himself.** A bank mortgage secured on the property and his own assets, with no company guarantee, is outside s.103.\n3. **Remuneration changes are a different matter.** If the board wants to help him, a salary or benefit adjustment through the normal remuneration process is not a loan. It still needs proper disclosure and independent approval, and I have not reviewed that route.\n4. **If the loan or guarantee has already been made,** take legal advice urgently on unwinding it. The exposure is the offence and the directors' indemnity liability.\n\n## Not checked\n\n- **Amendments.** s.103 is in an Act amended by the Companies (Amendment) Acts of 2020 and 2025. The status check records no change to s.103, but it says that is not proof. Please confirm against the official text before relying on it in minutes.\n- **Listing rules and articles.** I have not checked the Lusaka Securities Exchange listing rules on related-party transactions, or your articles of association. They may add further restrictions or approval requirements.\n- **Prescribed classes.** I have not looked at the prescribed classes in s.103(1)(c). They are not relevant here, since you are already caught as a public company.\n\nThese rules have not yet been checked by an advocate. For a transaction involving a director of a listed company, I recommend a written opinion from external counsel before the board meets.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1160295,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Companies Act 2017 loans to directors guarantee security prohibited approval of members",
+    "top_k": 10
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "company shall not make a loan to a director or give guarantee in connection with a loan",
+    "top_k": 10
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act, 2017",
+    "section": "103"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act, 2017",
+    "section": "109"
+   }
+  }
+ ],
+ "id": "draft-plc-director-home-loan",
+ "question": "I am company secretary of a Zambian listed manufacturing company (a public company). The board wants to pass this resolution. Any problem?\n\n\"RESOLVED that the Company lends K2,500,000 to Mr Chilufya Banda, a director, to buy his family home, at 5% interest repayable over ten years; that the Company guarantees Mr Banda's bank mortgage for the balance of the price; and that this resolution be ratified by the shareholders at the next AGM.\"",
+ "system": "levy",
+ "seconds": 28.6,
+ "asked": "2026-12-13T00:11:34"
+}

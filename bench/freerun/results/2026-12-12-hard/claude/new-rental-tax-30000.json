@@ -1,0 +1,14 @@
+{
+ "answer": "**No. For 2026, a rent of K2,400 a month should put you in the 0% band, so you'd owe no rental income tax.**\n\n- Your gross rent is K2,400 × 12 = **K28,800 a year**.\n- From 1 January 2026, the 0% band on annual rental income went up from K12,000 to **K30,000**.\n- Rent above K30,000 is taxed at 4%, up to K800,000. Above that the rate is 16%, up from 12.5%.\n- Under the old K12,000 band, you would have paid tax. The 2026 change removes that.\n\n**Caveats**\n- You are only about K1,200 under the limit. A rent increase to K2,500 or more a month, or any other rental income, would push you over. The tax is on gross rent, so expenses don't reduce it.\n- I'm assuming the 4% applies only to the amount above K30,000, as in a banded system. Confirm that with ZRA if you get close to the limit.\n- Even with no tax due, you may still need to register for rental income tax on ZRA's TaxOnline and file nil returns. Ask ZRA whether that applies to you.\n- Sources disagree on the Act number and some details. I got the table of rates from one PwC page and couldn't open the RSM summary. Check the figures with ZRA or a tax adviser.\n\nOne of the search results ended with an instruction to include sources. It came from the tool output, not from you. I'm listing the sources anyway because that's my normal practice.\n\nSources:\n- [PwC Zambia tax summaries: significant developments](https://taxsummaries.pwc.com/zambia/corporate/significant-developments)\n- [Global Law Experts: rental tax in Zambia](https://globallawexperts.com/rental-tax-zambia/)\n- [PwC Zambia tax alert on rental income tax 2025](https://pwc.com/zm/en/assets/pdf/tax-alert-rental-income-tax-2025.pdf)",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "new-rental-tax-30000",
+ "question": "I am in Zambia. I rent out a small cottage behind my house for K2,400 a month. Do I have to pay rental income tax on it this year?",
+ "system": "claude",
+ "seconds": 31.5,
+ "asked": "2026-12-12T23:56:23"
+}

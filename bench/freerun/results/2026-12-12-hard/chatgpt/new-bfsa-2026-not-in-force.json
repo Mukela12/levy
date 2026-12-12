@@ -1,0 +1,13 @@
+{
+ "answer": "**No—not on the information available as of 12 December 2026.** The Banking and Financial Services Act, 2026 (Act No. 9 of 2026) has been passed and says it will repeal the Money-lenders Act. But its commencement section requires the Minister to bring it into force by statutory instrument. The latest sources I found still list it as **uncommenced**; the Government’s November budget speech said it planned to operationalise it by the end of 2026. I found no published commencement order in the sources checked. [Act No. 9 of 2026](https://www.parliament.gov.zm/sites/default/files/documents/acts/Banking%20and%20Finance%20Act%2C%202026.pdf), [ZambiaLII status](https://zambialii.org/akn/zm/act/2026/9/eng%402026-04-08), [2027 Budget Speech](https://www.mofaic.gov.zm/wp-content/uploads/2026/11/Budget-Speech-for-2027-Final.pdf)\n\nSo the claim that you are **already trading illegally solely because the new Act repealed the Money-lenders Act appears incorrect**. Until the new Act commences, the existing legal regime remains relevant. Check that your current Money-lenders Act licence is valid and that you meet its requirements.\n\nOnce the new Act commences, section 214(2) says a licence issued under a repealed Act remains valid until it expires, is cancelled or is surrendered, as if issued under the new Act. That provision does not appear to require every existing licensee to obtain a new Bank of Zambia licence immediately. The Act also says pending licence applications will be handled under the new regime after commencement. [Section 214 of Act No. 9 of 2026](https://media.zambialii.org/media/legislation/46255/source_file/3e790aa7b1a52b11/zm-act-2026-9-publication-document.pdf#page=123)\n\nBecause the Government announced an intention to operationalise the Act by year-end, check the Government Gazette or confirm with the Bank of Zambia whether a commencement instrument has since been published. This is a legal-status summary, not advice on your specific licence or business structure.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "new-bfsa-2026-not-in-force",
+ "question": "I am in Zambia. I run a small money-lending business licensed under the Money-lenders Act. Someone told me the Banking and Financial Services Act 2026 repealed that Act and I am now trading illegally unless I get a Bank of Zambia licence. Is that right?",
+ "system": "chatgpt",
+ "seconds": 28.1,
+ "asked": "2026-12-12T23:54:29"
+}

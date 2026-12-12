@@ -1,0 +1,31 @@
+{
+ "answer": "**Minimum monthly basic pay for a truck driver: K4,000.** (A bus driver's minimum is K3,000.)\n[Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024 (SI No. 3 of 2025), para 4] (Page 2)\n\n**Cross-border subsistence allowance, per night.** The amount depends on whether the truck has a sleeping cabin. [SI No. 3 of 2025, para 15] (Page 2)\n\n- **No sleeping cabin, and you provide or pay for no accommodation:** at least **US$30 a night**. The Order's text is: \"not less than thirty United States dollars per night.\"\n- **Truck has a sleeping cabin:** at least **US$20 a night**. Para 15(2) applies \"despite\" the US$30 rule.\n\nNotes:\n- These are minimums. A contract or collective agreement can only improve on them.\n- The US$30 rate applies only if both conditions in para 15(1) are met: no accommodation provided or paid for, and no sleeping cabin. The text of para 15 does not say what is owed where you pay for accommodation for a driver whose truck has a cabin. I have not resolved that, so check the full Order.\n- The allowance is set in US dollars. I did not find a rule on converting it to kwacha, so confirm how you may pay it.\n- SI No. 3 of 2025 amends the 2020 Truck and Bus Drivers Order, which I do not hold. That Order may contain other allowances and conditions that apply to your drivers.\n- SI No. 3 of 2025 came into operation three months after its Gazette publication (para 1(2)). It is dated 31 December 2024. I did not check the exact Gazette date, but it should be in force by now.\n- At K4,000 basic pay, the hourly rate is K19.2308 (basic divided by 208 hours). Overtime is counted for each week over 48 hours.\n\nThese figures come from the instrument text in the library. They have not yet been checked by an advocate.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0592477,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 0,
+    "wage_order": "truck_driver",
+    "occupation": "long-distance truck driver"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "truck driver minimum wage night allowance sleeping across border long distance",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "new-truck-driver-minimum-pay",
+ "question": "I employ long-distance truck drivers. What is the minimum monthly basic pay I must give them, and what do I owe them per night when they sleep across the border?",
+ "system": "levy",
+ "seconds": 14.7,
+ "asked": "2026-12-13T00:08:16"
+}

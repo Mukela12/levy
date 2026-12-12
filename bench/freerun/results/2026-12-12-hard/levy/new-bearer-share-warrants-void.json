@@ -1,0 +1,29 @@
+{
+ "answer": "**No. On the text of the 2025 amendment, he cannot claim the shares or vote on the strength of the bearer warrant alone, provided he did not notify the company by about 30 June 2026.** That date is my own count of six months from 30 December 2025. The deadline calculator doesn't cover this rule, so please confirm it.\n\n## The current law\n\nThe Companies (Amendment) Act, 2025 (No. 23 of 2025) inserted s.142A and s.142B into the Companies Act, 2017. The Companies Act, 2017 is the Act in force. The old Companies Act, which had a section on share warrants to bearer, is repealed. The key provisions of s.142B are:\n\n- **Notification:** s.142B(1) says it came into operation on 30 December 2025. Under s.142B(2), a holder of a bearer share warrant \"shall, within six months from the commencement of this provision, notify the company, in writing, about the bearer share or bearer share warrant.\"\n- **Conversion:** On receiving that notice, the company must convert the warrant into shares issued under the Act and record in the register of members the holder's identity and the rights attached to the converted share (s.142B(3)). It must then lodge a notice of conversion with the Registrar (s.142B(4)).\n- **No rights before conversion:** s.142B(6) says \"A person shall not exercise any right attached to the bearer share or bearer share warrant, unless the bearer share or bearer share warrant is converted into a share issued under section 142.\" Voting is a right attached to the shares, so he cannot vote on an unconverted warrant.\n- **Void after the window:** s.142B(7) says that on expiry of the six months, a warrant \"that has not been converted into a share issued under this Act shall become void.\"\n- **No new warrants:** s.142A and s.142B(8) bar any new issue, and an issue is an offence. That does not apply to your old warrant.\n\n[Companies (Amendment) Act, 2025, Section 17, inserting ss.142A and 142B] (pp. 13-15)\n\n## Applying it to your facts\n\nToday is 13 December 2026, so the window has closed. If he never notified you in writing, his warrant is void under s.142B(7) and he cannot exercise any rights under it.\n\nThe old regime would have given him a different answer. Under the repealed Act, a bearer could surrender the warrant at any time and be entered as a member (s.69(3)), and the articles could give him a member's rights meanwhile (s.69(4)). The 2025 amendment replaced that regime. It did not preserve the old right to register at will.\n\n## Points to check\n\n1. **Did he notify you?** Look for any written notice from him before the deadline, including a letter or email to the company secretary or a director. Any such notice triggers the company's duty to convert and register him.\n2. **What \"void\" means for the shares.** Section 142B(7) voids the warrant. It doesn't say what happens to the shares it represented or to his payment for them. He may argue a contractual or restitutionary claim, for example under his subscription or investment agreement. I haven't found authority on this and the statute is silent, so it is open to argument. Expect a dispute if he turns up, and take advice before refusing him outright.\n3. **Commencement.** I took the 30 December 2025 date from s.142B(1) itself. I haven't looked for any separate commencement order.\n4. **Your register.** Check how the shares are recorded. If the register still shows the shares as held under a warrant, or in the former holder's name, take advice on how to regularise it. Any conversion lodged with the Registrar needs \"accurate, adequate and up-to-date information\" (s.142B(5)).\n\nThese are the statutory rules as retrieved from the library. They have not been checked by an advocate, and the position on the investor's underlying claim needs one.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0657717,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "share warrant to bearer Companies Act 2017",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act 2017"
+   }
+  }
+ ],
+ "id": "new-bearer-share-warrants-void",
+ "question": "Years ago our company issued share warrants to bearer to an investor. He never asked to be put on the register of members. Can he still turn up with the warrant and claim his shares or vote?",
+ "system": "levy",
+ "seconds": 23.8,
+ "asked": "2026-12-13T00:08:25"
+}

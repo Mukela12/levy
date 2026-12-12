@@ -1,0 +1,73 @@
+{
+ "answer": "**Short answer:** Yes, you need the court's permission (called \"leave\") before you can bring judicial review. You must apply for it promptly and in any event within three months of the decision. If the High Court refuses leave, you normally cannot appeal. You renew the application to the Court of Appeal within seven days.\n\n## 1. What rules govern it\n\n- Zambia's own High Court Rules do not set out a judicial review procedure. In *Road Development Agency v Agro Fuel Investments Ltd* (Court of Appeal, CAZ Appeal No. 114/2019), the court said judicial review is governed by Order 53 of the English Rules of the Supreme Court (White Book), 1999 Edition. It explained that our High Court Act does not provide the procedure (pp. 15–16).\n- The same case cites *Dean Mung'omba & Ors v Peter Machungwa & Ors* (Supreme Court) as holding that Order 53 is comprehensive and must be strictly followed. I have only seen that case as quoted there.\n- The route into the English rules is section 10 of the High Court Act, Cap. 27, as amended by Act No. 7 of 2011. A later judgment, *Attorney General v Rajan Mahthani* (App 4 of 2020, April 2025), confirms that section 10 \"enjoins us to rely on the RSC\" where our own law has a gap. I have not read the current wording of section 10 itself. The library copy is the pre-2011 text and is marked replaced.\n- Order LIII of our High Court Rules is now about commercial actions. It is not the judicial review order.\n\n## 2. Do you need permission first?\n\nYes. RSC Order 53 r.3(1) says: \"No application for judicial review shall be made unless the leave of the Court has been obtained in accordance with this rule.\" This is quoted in *Mehbub Ali Umarji Sansariya v The Director General of Immigration* (2025 HP 0714, High Court).\n\nLeave is usually sought ex parte, meaning without the other side present. The purpose is to filter out \"frivolous, vexatious or hopeless applications\" so that only an arguable case goes to a full hearing. If leave is granted, the High Court can direct that it operates as a stay of the decision. That happened in *The People v RTSA* (2022HP0983, High Court, 2024).\n\n## 3. How soon must you apply?\n\nOrder 53 r.4(1), as quoted in the 2025 High Court judgments in the library, reads:\n\n> \"An application for leave to apply for judicial review shall be made promptly and in any event within three months from the date when grounds for the application first arose unless the Court considers that there is good reason for extending the period within which the application shall be made.\"\n\n- **\"Promptly\" is its own test.** Three months is the outer limit, so a delay inside three months can still count against you.\n- **Time runs from when the grounds arose.** That is the decision date, not the date you found out about it. In *Ex parte Vinod Sadhu Uddi* (2025HP0869, High Court) the respondent argued exactly this. I have only seen that as counsel's argument, not as the court's ruling.\n- **Late applications need an extension first.** The court can extend time only for \"good reason\". Order 53/14/58 says the court looks at hardship, prejudice and the effect on good administration. In *Road Development Agency* the point was that an extension should be applied for first, on notice to the other side.\n- **Counting the days.** My deadline calculator does not cover judicial review, so I have not computed a date. Count from the date of the decision and apply well before three months are up. If you are near that limit or past it, apply for the extension straight away.\n\n## 4. If the judge refuses leave, can you appeal?\n\nNormally not. You renew the application instead.\n\n- In *Road Development Agency*, the Court of Appeal said an applicant refused leave \"should have proceeded as stipulated under Order 53 rule 3(4), Order 53 rule 14(22) and Order 59 rule 14(3)... by way of renewal of the application for leave before the Court of Appeal within seven days of the refusal\" (p. 15).\n- It also quoted Order 53 r.13: \"No appeal shall lie from an order made under paragraph (3) of rule 3 on an application for leave which may be renewed under paragraph (4) of that rule.\" It held an appeal was \"misconceived\" and that it had no jurisdiction to entertain it (p. 16).\n- A second Court of Appeal case (APP No. 190 of 2019) records arguments on the same point. It also refers to Order 53 r.3(4), which allows a renewed application to a single judge sitting in open court. The part I read shows counsel citing *Derrick Chitala v Attorney General* for the idea that the renewal goes to the appellate court. I have not read the full ruling.\n- I have not read RSC Order 53 r.3(4) or Order 59 r.14(3) in full. The seven-day and Court of Appeal route comes from how the Court of Appeal described them. Check the exact text and the current Court of Appeal practice before relying on the period.\n- Once leave is granted and the case is decided on its merits, a different route applies, and I have not covered it here. The *Rajan Mahthani* passage I saw dealt with the argument that leave is needed to appeal after a full hearing. It rejected the use of the English Supreme Court Act 1981 for that purpose. I have not read the rest of that judgment.\n\n## Practical points\n\n- The *Road Development Agency* court criticised the High Court judge for going into the merits on a leave application. The judge should only ask whether there is an arguable basis for judicial review (p. 16). Keep your leave papers focused on arguability and the grounds: illegality, irrationality and procedural unfairness.\n- Check whether the statute under which the department decided gives an internal appeal or review. A court may expect you to use that first. I have not researched that point.\n- Everything above comes from judgments applying the 1999 White Book. It is not checked by an advocate.\n\nIf you give me the decision date, the department and the type of decision, I can map the dates and draft the ex parte summons for leave, the supporting affidavit and the statement of grounds. I would also need to know whether a statutory appeal exists.",
+ "turns": 9,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1847648,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "judicial review leave to apply Order 53 time limit three months",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "judicial review leave refused appeal Court of Appeal renew application",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "53"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "c935597c-cb30-4ba6-a459-55657521c16f",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "High Court Act section 10 practice and procedure English rules where no provision; judicial review",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "refusal of leave to apply for judicial review renew application within ten days; no appeal from refusal of leave",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "page_start": 13,
+    "page_end": 20
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Derrick Chitala v Attorney General"
+   }
+  }
+ ],
+ "id": "mproc-judicial-review-leave",
+ "question": "A Zambian government department made a decision against my business and I want to challenge it by judicial review in the High Court. What rules govern it, do I need permission first and how soon must I apply, and if the judge refuses permission can I appeal?",
+ "system": "levy",
+ "seconds": 49.0,
+ "asked": "2026-12-13T00:07:33"
+}

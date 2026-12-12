@@ -1,0 +1,13 @@
+{
+ "answer": "Yes. **[Hachigonta v Investrust Bank Plc, Appeal No. 205 of 2020, [2021] ZMCA 106 (27 August 2021)](https://judiciaryzambia.com/wp-content/uploads/2021/09/APP-205-2020-Cecilia-Hachigonta-Vs-Investrust-BANK-PLC-Coram-Justice-Chisanga-JP-Mulongoti-And-Siavwapa-JJA.pdf)** is very close to those facts.\n\nThe bank argued that Hachigonta had no defence because she did not deny owing the loans. The Court of Appeal disagreed. Her proposed defence said the staff rates should continue after she left, and that the bank could not apply a later policy changing those rates to commercial rates without her agreement. The Court held that, on the documents before it, the bank’s clause allowing revision of the staff rate did not by itself establish that the parties had agreed to switch to commercial rates when employment ended. It found a “prima facie” defence worth looking into and set aside the default judgment.\n\nThe decision also discussed her counterclaim for withheld gratuity, but the Court said its interest-rate finding was enough to decide the appeal. So the case supports the point that admitting the loans does not necessarily dispose of a genuine dispute about the contractual interest rate or the amount claimed.\n\nIt is not a final ruling that the bank could never convert the rate: the Court set aside the default judgment so the dispute could be considered, and its reasoning turned on the loan and settlement wording in that case. The specific agreements and procedural history here will matter.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "auth-default-judgment-interest-dispute",
+ "question": "I am in Zambia. A bank got judgment in default against a former employee for staff loans. She admits taking the loans, but says the bank had no right to switch her from staff interest rates to commercial rates after she left, and she filed a defence and counterclaim. The judge refused to set the default judgment aside because she does not deny the debt. Is there an appellate decision on facts like these?",
+ "system": "chatgpt",
+ "seconds": 24.3,
+ "asked": "2026-12-12T23:54:45"
+}

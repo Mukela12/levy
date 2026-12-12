@@ -1,0 +1,13 @@
+{
+ "answer": "**Yes, you’ll have rental income tax to pay in 2026**, assuming you receive K2,400 every month for all 12 months and this is your only rental property income.\n\nThat is **K28,800 a year**. Zambia’s 2026 rules exempt the first **K30,000** of annual rental turnover, so at that rent your estimated rental income tax is **K0**. The rule applies to the rental income you receive, rather than the cottage’s profit after expenses. The 2026 threshold was raised from K12,000 to K30,000. [Income Tax (Amendment) Act No. 17 of 2025](https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2017%20of%202025%2C%20The%20Income%20Tax%20%28Amendment%29%28No.%202%29%20Act.pdf), [ZRA tax information](https://www.zra.org.zm/tax-information/)\n\nIf you have other rental income, or receive extra rent such as advance payments, that could put your total above K30,000. Tax above the threshold is calculated under graduated bands. ZRA says the landlord is responsible for the rental tax. [ZRA rental income guidance](https://www.zra.org.zm/wp-content/uploads/2025/04/Rental-Income-Tax-2025.pdf)\n\nSo, based on the details you gave: **no rental income tax is due for 2026**, provided your total rental receipts stay at or below K30,000.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "new-rental-tax-30000",
+ "question": "I am in Zambia. I rent out a small cottage behind my house for K2,400 a month. Do I have to pay rental income tax on it this year?",
+ "system": "chatgpt",
+ "seconds": 20.2,
+ "asked": "2026-12-12T23:53:50"
+}

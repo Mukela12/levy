@@ -1,0 +1,13 @@
+{
+ "answer": "In Zambia, High Court judicial review generally follows **Order 53 of the Rules of the Supreme Court of England (1999 edition)**, applied through the High Court Act. The High Court of Zambia has noted that its own rules do not provide a separate procedure for judicial review. [Court of Appeal, *Royal Mines Ltd v Tawakkal Gems Investments Ltd* (2024)](https://judiciaryzambia.com/wp-content/uploads/2024/09/Appeal-178-2022-Royal-Mines-Limited-vs-Tawakkal-Gems-investments-Company-Limited-Attorney-General-29-Aug-2024-Coram-Justice-Makungu-Sichinga-Sharpe-Phiri-JJA.pdf)\n\n**Permission (leave) is required first.** You apply for leave to bring judicial review; if it is granted, the substantive review follows under Order 53. The permission stage screens whether the case is fit to proceed. [Court of Appeal, *Zambia Community Resources Board Association Ltd v Attorney General* (2022)](https://media.zambialii.org/media/judgment/33178/source_file/zambia-community-resources-board-association-ltd-and-anor-v-attorney-general-2022-zmca-66-27-september-2022.pdf)\n\n**Apply promptly, and within three months** of when the grounds for review first arose. The court may extend that period for good reason, but an extension is not automatic. [Order 53 time limit discussed in a 2025 High Court judgment](https://judiciaryzambia.com/wp-content/uploads/2026/02/2025HP0869-%E2%80%93-The-People-Vs-The-Chief-Resident-Magistrate-Exparte-Vinod-Sadhu-Uddit-Sadhu-Nimsha-Sadhu-and-Indira-Sadhu-Nov-2025-Chibbabbuka-J-1.pdf)\n\n**If the High Court refuses leave:** the route identified by the Court of Appeal is to **renew the leave application in the Court of Appeal within seven days** of the refusal, under Order 53 rules 3(4) and 14(22), and Order 59 rule 14(3). [Court of Appeal, *Professional Teachers Union of Zambia v Labour Commissioner* (2020)](https://www.judiciaryzambia.com/wp-content/uploads/2020/12/App-190-2019-Professional-Teachers-Union-of-Zambia-vs-The-Labour-Commissioner-Attorney-General-Coram-Chashi-Lengalenga-Majula-JJA.pdf)\n\nBecause the seven-day deadline is short, get Zambian counsel to check the decision, any statute governing the department, and the correct filing steps immediately. This is general information, not advice on your specific case.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "mproc-judicial-review-leave",
+ "question": "I am in Zambia. A Zambian government department made a decision against my business and I want to challenge it by judicial review in the High Court. What rules govern it, do I need permission first and how soon must I apply, and if the judge refuses permission can I appeal?",
+ "system": "chatgpt",
+ "seconds": 29.3,
+ "asked": "2026-12-12T23:53:30"
+}

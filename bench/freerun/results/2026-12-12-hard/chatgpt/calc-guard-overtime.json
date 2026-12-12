@@ -1,0 +1,13 @@
+{
+ "answer": "For a **watchperson or guard**, Zambia’s Employment Code sets overtime at **1.5 times the hourly rate for hours over 60 in a week**. It calculates a full-time guard’s hourly rate by dividing monthly basic wages by 240. [Employment Code Act, sections 75(2) and 75(4)](https://www.parliament.gov.zm/sites/default/files/documents/bills/The%20Employment%20Code%20Bil%2C2019%2C%20NAB%203.%20pmd.pdf#page=47)\n\n- Hourly rate: K3,600 ÷ 240 = **K15**\n- Overtime: 66 − 60 = **6 hours**\n- Overtime rate: K15 × 1.5 = **K22.50 per hour**\n- **Overtime owed: 6 × K22.50 = K135**\n\nSo, based on the law’s guard-specific threshold, you are owed **K135 in overtime pay** for that week, in addition to your basic pay. A contract or applicable collective agreement may provide better terms.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "calc-guard-overtime",
+ "question": "I am in Zambia. I work as a security guard and my basic pay is K3,600 a month. Last week I worked 66 hours, all on my normal working days (no rest day or public holiday). How much overtime pay am I owed for that week?",
+ "system": "chatgpt",
+ "seconds": 26.1,
+ "asked": "2026-12-12T23:51:00"
+}

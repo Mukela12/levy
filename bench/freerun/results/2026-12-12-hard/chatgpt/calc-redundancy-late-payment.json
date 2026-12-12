@@ -1,0 +1,13 @@
+{
+ "answer": "**On the facts given, the minimum total is K120,000**, assuming the employer gave the required 30 days’ redundancy notice and there are no other accrued benefits.\n\n- **Redundancy payment:** 2 months’ basic pay × 6 years × K8,000 = **K96,000**. The Employment Code sets the minimum at two months’ pay per year served; with no allowances, the stated basic pay is the relevant monthly amount. [Employment Code Act, sections 54–55](https://www.zambiaimmigration.gov.zm/wp-content/uploads/2019/10/The-Employment-Code-Act-No.-3-of-2019.pdf#page=36)\n- **Wages while the package was unpaid:** because the package was not paid on the last day of duty, section 55(3)(b) required full wages to continue until it was paid. From 1 July through 30 September is three months: 3 × K8,000 = **K24,000**.\n\n**K96,000 + K24,000 = K120,000.** If the company paid only K96,000 in September, the additional amount due on these facts is **K24,000**.\n\nIf the company did **not** give at least 30 days’ notice of the impending redundancy, there may also be **K8,000** in pay for the notice period under sections 53 and 55, making the total **K128,000**. The Act provides a 30-day notice requirement, so whether that extra amount applies depends on what notice was given. No exemption was applied for, so the delayed payment does not remove the wage-continuation obligation.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "calc-redundancy-late-payment",
+ "question": "I am in Zambia. I was declared redundant after exactly 6 years with the company. My basic pay was K8,000 a month with no allowances. My last day of duty was 30 June, but the company only paid my redundancy package on 30 September and did not pay me anything for July to September. It did not apply for any exemption. Under Zambia's Employment Code, what is the minimum I should have received in total?",
+ "system": "chatgpt",
+ "seconds": 30.8,
+ "asked": "2026-12-12T23:51:03"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "Your final leave pay depends on your contract’s leave entitlement and how your employer calculates a day’s pay. **If your entitlement is 24 working days per year and all four monthly amounts count as “wage” for leave purposes**, the estimate is **K2,870**:\n\n- Service: 18 months, so leave accrued = 24 × 18 ÷ 12 = **36 days**\n- Less 23 days taken = **13 days owed**\n- Monthly pay: K5,200 + K1,560 + K300 + K180 = **K7,240**\n- Daily rate using 26 working days per month: K7,240 ÷ 26 ≈ **K278.46**\n- 13 × K278.46 ≈ **K3,620**\n\nCorrection: at that daily rate, the estimate is **K3,620**, not K2,870.\n\nThis is only an estimate. Zambia’s Employment Code Act provides for annual leave and payment for leave due on termination, but the calculation depends on your applicable leave entitlement and what counts as wages under your employment terms. Ask payroll for its leave balance and calculation, including the annual entitlement, the pay components used, and the daily-rate divisor.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "calc-leave-pay-full-pay-formula",
+ "question": "I am in Zambia. I joined a company on 1 March 2025 on a permanent contract and resigned with proper notice; my last day was 31 August 2026. I took 23 days of leave in that time. My pay is K5,200 basic, K1,560 housing allowance, K300 transport allowance and K180 lunch allowance a month. How much should they pay me for my untaken leave?",
+ "system": "chatgpt",
+ "seconds": 18.6,
+ "asked": "2026-12-12T23:50:11"
+}

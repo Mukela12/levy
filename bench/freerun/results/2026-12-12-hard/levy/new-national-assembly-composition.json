@@ -1,0 +1,30 @@
+{
+ "answer": "**The National Assembly now has up to 281 members.** Of these, 40 hold seats for women, youths and persons with disabilities. Those seats are filled from political party lists, not by constituency voting.\n\n## Composition\nArticle 68(1), as replaced by the Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025), says the Assembly consists of:\n- 226 Members of Parliament holding constituency-based seats.\n- 40 Members holding seats under the proportional representation electoral system (Article 47(2)(b)).\n- Not more than 11 nominated Members.\n- The Vice-President, the Speaker, and the First and Second Deputy Speakers.\n\n[Constitution of Zambia (Amendment) Act, 2025, s.5, new Article 68(1)] (pp. 3-4)\n\nThe number of nominated Members cannot exceed five percent of the constituency-based Members [Art. 68(2)].\n\nThe total is my own arithmetic: 226 + 40 + 11 + 4 = 281. It is a maximum, because the nominated seats are \"not more than\" 11. The old Article 68 had 156 elected members and up to 8 nominated members. That wording was repealed and replaced by the 2025 Act.\n\n## The 40 proportional representation seats\nArticle 68(1)(b) splits them as follows:\n- 20 for women.\n- 15 for youths.\n- 5 for persons with disabilities.\n\n[Constitution of Zambia (Amendment) Act, 2025, Art. 68(1)(b)(i)-(iii)] (pp. 3-4)\n\nThese seats are filled under the Electoral Process Act, as amended by the Electoral Process (Amendment) Act, 2026 (No. 12 of 2026):\n- **Party lists by category.** A party that qualifies for a seat must submit a list for each category: the number of women, youth and disability seats it obtained [s.36D(1)]. How seats are shared between parties follows the formula in s.36B. I have not read s.36B, so I cannot describe the formula.\n- **Youth list.** The candidates must be youths for the whole term of Parliament [s.36D(2)].\n- **Disability list.** It must contain alternates of the classes of disabilities. Candidates must hold a certificate of registration under the Persons with Disabilities Act [s.36D(3)].\n- **Nomination.** A nomination for a proportional representation seat is valid once the prescribed election fee is paid to the Electoral Commission. This differs from constituency candidates, who also need at least 15 registered voters to support them [Art. 71, as replaced].\n- **Publication.** The Commission publishes the names of those who obtained seats within seven days of receiving a party list [s.36G].\n- **Vacancies.** The Commission fills a vacancy within 90 days with the next candidate on that party's list. A vacancy within 180 days before a general election is not filled [s.36H(5), (11)]. The sponsoring party may also recall such a Member at any time [s.36H(2)].\n\n[Electoral Process (Amendment) Act, 2026, ss.36D, 36G, 36H] (pp. 12, 503-506)\n\n## Points to check\n- I did not check when the 2025 Act or the 2026 Electoral Process amendments came into force. Confirm the commencement of each before relying on the new composition for a particular election.\n- The same Act sets proportional representation seats for councils, using a ratio of 4:3:1 for women, youths and persons with disabilities [s.36E]. That is separate from the National Assembly.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.06422430000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "National Assembly composition members elected women youths persons with disabilities seats Constitution Article 68",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "68"
+   }
+  }
+ ],
+ "id": "new-national-assembly-composition",
+ "question": "How many members does Zambia's National Assembly now have, and how are the seats for women, youths and people with disabilities filled?",
+ "system": "levy",
+ "seconds": 22.6,
+ "asked": "2026-12-13T00:08:01"
+}

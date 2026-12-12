@@ -1,0 +1,43 @@
+{
+ "answer": "As written, the will is very probably not valid. It fails the Act's execution rule, which requires two witnesses present together when the testator signs.\n\n## What the Act requires\n\nA will is valid only if it is in writing, signed at the foot or end by the testator, and:\n\n> \"the signature referred to in paragraph (a) is made or acknowledged by the testator in the presence of two witnesses present at the same time who have also signed at the foot or end of the will.\"\n> [Wills and Administration of Testate Estates Act, s.6(1)(b)] (Pages 7-8)\n\nThe Act is in force, and I found no repealed or amended sections.\n\n## Where your mother's will fails\n\n- **The witnesses were not present at the same time.** Nalucha witnessed on 3 March 2026 with your mother. Kalaba signed a week later, on 10 March, at his house. Section 6(1)(b) needs both witnesses together when she signs or acknowledges her signature. Kalaba was not there on 3 March.\n- **The 10 March visit probably doesn't cure it.** Your mother might have acknowledged her signature to Kalaba on 10 March. But Nalucha wasn't there, so the two witnesses were still not together. A Supreme Court passage on this point is reproduced in a case in the library, *APP No. 012 of 2022*. It says the signature must be made or acknowledged \"in the presence of the witnesses simultaneously, and not at different times.\" I have only read that case as a library excerpt quoting a treatise, not the full judgment.\n- **The exceptions don't apply.** Section 6(4) allows less formal wills only for soldiers on active service, security forces on operations, and people who are dying and have given up hope of recovery. It does not cover an ordinary will made at home.\n\n## A second problem: Nalucha is a beneficiary and a witness\n\nSection 8 says a beneficiary who witnessed the will loses her gift, unless at least two other witnesses who are not beneficiaries also attested it. [Wills and Administration of Testate Estates Act, s.8] (Page 9). Here there is only one other witness. So even if the will were otherwise valid, Nalucha's gift of the Chilenje house would be at risk.\n\nKalaba is not a problem. He gets no gift, and an executor can be a competent witness [s.11] (Page 10). *APP No. 012 of 2022* also says that witnessing does not by itself mean a person was appointed executor.\n\n## What follows\n\nIf the will fails, your mother is treated as having died intestate, meaning without a valid will. The Intestate Succession Act then decides who inherits. For example, if she left no spouse, her estate goes to her children in proportions based on each child's age or educational needs [Intestate Succession Act, s.6(a)] (Page 7). I haven't read the full set of shares, so I can't say how the house would be divided without more facts. The \"equally to all my children\" wording would not bind anyone.\n\n## What you can do\n\n1. A court decides validity when the will is presented for probate at the High Court. Take it to a Lusaka advocate or the Legal Aid Board before anyone acts on it or moves into the house.\n2. If your mother is still alive, she can make a new will now. Both witnesses must be in the room together, watch her sign or hear her acknowledge her signature, and then sign. Choose witnesses who are not beneficiaries. This is the best fix.\n3. If she has died, check whether another copy or a properly witnessed will exists. Otherwise the family should plan for intestacy and agree on how to share the estate.\n\nIf you tell me whether your mother is alive and who survives her (spouse, children, parents), I can work through the intestacy shares or draft a replacement will.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0937091,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "will validity execution signed by testator attested by two witnesses present at the same time",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Wills and Administration of Testate Estates Act beneficiary witness attesting gift void",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Wills and Administration of Testate Estates Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Intestate Succession Act distribution of estate surviving spouse children percentage",
+    "top_k": 4
+   }
+  }
+ ],
+ "id": "draft-will-witness-daughter",
+ "question": "My mother wrote this will herself in Lusaka. Is it valid?\n\n\"I, Mutinta Hachoba, leave my house at Plot 14, Chilenje to my daughter Nalucha Hachoba. The rest of my estate goes equally to all my children. I appoint my brother Kalaba Hachoba as executor.\nSigned: Mutinta Hachoba, 3 March 2026.\nWitness 1: Nalucha Hachoba (signed 3 March 2026, with my mother).\nWitness 2: Kalaba Hachoba (signed 10 March 2026, when she took it to his house).\"",
+ "system": "levy",
+ "seconds": 25.7,
+ "asked": "2026-12-13T00:11:05"
+}

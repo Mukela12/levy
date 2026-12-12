@@ -1,0 +1,13 @@
+{
+ "answer": "As of **12 December 2026**, the minimum monthly basic pay for a truck driver is **K4,000**. For each night spent across the border on duty, the minimum allowance is:\n\n- **US$30** if the truck has no sleeping cabin and you do not provide or pay for accommodation.\n- **US$20** if the truck has a sleeping cabin.\n\nThese rates come from [Statutory Instrument No. 3 of 2025](https://www.mlss.gov.zm/wp-content/uploads/2025/01/SI-No.-3-of-2025_-Truck-and-Bus-drivers-Minimum-Wage.pdf); the K4,000 minimum took effect on 10 April 2025, as the Ministry confirms [here](https://www.mlss.gov.zm/?p=5141).\n\n**From 1 January 2027**, the international-trip allowance changes to **at least US$30 per night**. [The Ministry’s announcement](https://www.mlss.gov.zm/?m=202612) says the new allowance need not be paid if you provide both food and accommodation.\n\nThese are statutory minimums; a union agreement or employment contract may provide more.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "new-truck-driver-minimum-pay",
+ "question": "I am in Zambia. I employ long-distance truck drivers. What is the minimum monthly basic pay I must give them, and what do I owe them per night when they sleep across the border?",
+ "system": "chatgpt",
+ "seconds": 27.7,
+ "asked": "2026-12-12T23:54:21"
+}

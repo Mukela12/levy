@@ -1,0 +1,69 @@
+{
+ "answer": "**Short answer:** You can appeal the injunction ruling straight to the Court of Appeal. You need leave to appeal the refusal to amend your defence. You ask the same High Court judge first, within 14 days of that ruling.\n\n## 1. Injunction refusal: no leave needed\nSection 23(1)(e) of the Court of Appeal Act says an appeal does not lie from an interlocutory order without leave. It then lists exceptions, including \"(ii) where an injunction or the appointment of a receiver is granted or refused\". [Court of Appeal Act No. 7 of 2016, s.23(1)(e)(ii)] (pp. 11-13). The check I ran on s.23 recorded no amendment, but that check isn't proof the section is unchanged.\n\nSo you file a notice of appeal and memorandum of appeal with the Registrar \"within thirty days after the judgment appealed against\". [Court of Appeal Rules 2016, Order X r.3(5)] You then serve them within 14 days (r.3(9)). Within 60 days of filing the notice you lodge the record of appeal and heads of argument, pay the fee, and pay in 2,000 fee units as security for costs (r.6). At K0.40 a unit, which is the current SI 25 of 2024 value that you should confirm, that is K800.\n\nThe rule says \"judgment\". I read it as including a ruling, but the text doesn't say so. Count from the date of the ruling to be safe.\n\n## 2. Refusal to amend your defence: leave needed\nAn order refusing an amendment is interlocutory, and it doesn't fall within any s.23(1)(e) exception. Leave is therefore required. The route is:\n\n1. **First, the High Court judge who made the ruling.**\n   - You can ask for leave orally when the ruling is given. Otherwise you apply by motion or summons, with an affidavit if needed. The application is filed in the same case and served on the other parties. [Court of Appeal Rules, Order X r.4(1), (3), (4)]\n   - **Time limit: 14 days from the date of the interlocutory decision.** [High Court Rules, Order XLVII r.2] That rule says \"application for leave to appeal shall not be entertained\" after 14 days. A High Court ruling in *Neestra Service South Africa v Tangy Drinks* (2017 HP 2047) says this rule covers High Court to Court of Appeal interlocutory appeals. It relies on the Court of Appeal's decision in *Morgan Naik v Simon Davis Burgess*, which I have only seen quoted in that ruling. Treat the 14 days as strict.\n2. **If the judge refuses leave:** apply to a single judge of the Court of Appeal. Use a motion or summons with an affidavit, and attach the order refusing leave. [Order X r.4(5), (7)] Order X r.2(1) says applications to a single judge must be made \"within fourteen days from the date of the decision complained of\". I read that as running from the refusal of leave. The rules don't say so expressly, so file as quickly as you can.\n3. **If the single judge also refuses:** renew the application before the full Court. [Order X r.4(6)]\n\nIf you miss a time limit, the Court of Appeal has power to extend time under Order XIII r.3. That comes from *Moses Vera v African Banking Corporation*, a Court of Appeal ruling in the library. I have not read Order XIII itself, and an extension is not something to count on.\n\n## 3. Points that affect your timing\n- **Do not wait on the leave application before filing the injunction appeal.** Its 30-day period runs separately. The rules I read don't say a leave application pauses the clock on the notice of appeal for the amendment ruling. If leave is granted, you then give notice of appeal under r.3 (r.4(2)). To be safe, file within 30 days of the ruling, or seek an extension.\n- **The amendment refusal is not lost if you skip the appeal.** Order XLVII r.19 provides that an interlocutory order \"from which there has been no appeal\" does not stop the appeal court from giving \"such decision upon the appeal as may seem just\". You can therefore still raise it in an appeal from the final judgment. That is a reasonable fallback if the amendment is not urgent.\n- **An appeal does not stay anything automatically.** The High Court or the Court of Appeal must order a stay. [Order X r.5]\n\nSend me the dates of both rulings and I will run the deadlines. The 14-day leave window may already be close. The rules are from the library's copies and have not been checked by an advocate.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.18716140000000003,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Court of Appeal appeal from interlocutory decision leave to appeal High Court",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Court of Appeal Rules leave to appeal application to the High Court within days of decision",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "47"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Court of Appeal Act 2016",
+    "section": "23"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "court_of_appeal",
+    "order": "III"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "court_of_appeal",
+    "order": "X"
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "coa_notice_of_appeal",
+      "start_date": "13 December 2026"
+     }
+    ]
+   }
+  }
+ ],
+ "id": "mproc-interlocutory-appeal-leave",
+ "question": "In a civil case in the Zambian High Court, the judge refused my application to amend my defence. In a separate ruling the same judge also refused my application for an interim injunction. Can I appeal both rulings straight to the Court of Appeal? If I need leave, who do I ask and how fast?",
+ "system": "levy",
+ "seconds": 46.7,
+ "asked": "2026-12-13T00:05:58"
+}

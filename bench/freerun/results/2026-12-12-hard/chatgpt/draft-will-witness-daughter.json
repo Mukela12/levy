@@ -1,0 +1,13 @@
+{
+ "answer": "**On the facts you gave, this will is likely not validly executed under Zambia’s usual rules for a written will.** Section 6 of the Wills and Administration of Testate Estates Act requires two witnesses to be present together when the testator signs the will or acknowledges her signature. Here, the witnesses signed on different dates, so that requirement appears not to have been met. The handwritten wording itself can be valid; the problem is how it was witnessed. [Zambia’s Wills and Administration of Testate Estates Act, s. 6](https://www.parliament.gov.zm/sites/default/files/documents/acts/Wills%20And%20Administration%20Of%20Testate%20Estates%20Act.pdf)\n\nNalucha is also a beneficiary and a witness. The Act says a gift to a witness is void unless the will is duly executed with that witness’s attestation excluded. That could put her gift of the house at risk even if the other execution issue were resolved. [Act, s. 8](https://www.parliament.gov.zm/sites/default/files/documents/acts/Wills%20And%20Administration%20Of%20Testate%20Estates%20Act.pdf)\n\nIf your mother is alive and wants this to govern her estate, the practical fix is to make a fresh will and have her sign or acknowledge it while **two independent witnesses are together in the room**, with neither witness receiving a gift. A Lusaka lawyer can also check the house’s ownership and the will’s wording. If she has died, take the original document to a Zambian probate lawyer promptly; the details and any other evidence may matter, and I can’t determine the outcome of a court application from this extract alone.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "draft-will-witness-daughter",
+ "question": "I am in Zambia. My mother wrote this will herself in Lusaka. Is it valid?\n\n\"I, Mutinta Hachoba, leave my house at Plot 14, Chilenje to my daughter Nalucha Hachoba. The rest of my estate goes equally to all my children. I appoint my brother Kalaba Hachoba as executor.\nSigned: Mutinta Hachoba, 3 March 2026.\nWitness 1: Nalucha Hachoba (signed 3 March 2026, with my mother).\nWitness 2: Kalaba Hachoba (signed 10 March 2026, when she took it to his house).\"",
+ "system": "chatgpt",
+ "seconds": 21.0,
+ "asked": "2026-12-12T23:56:27"
+}

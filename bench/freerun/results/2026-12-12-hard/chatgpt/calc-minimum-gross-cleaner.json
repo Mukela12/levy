@@ -1,0 +1,13 @@
+{
+ "answer": "For a cleaner employed at an **office**, the minimum is **K2,513.10 per month**, assuming she is a regular monthly employee covered by the General Order:\n\n- Basic pay: **K1,487.00**\n- Housing allowance (30% of basic pay): **K446.10**\n- Transport allowance (lives more than 3 km away, and you provide no transport): **K200.00**\n- Lunch allowance (you provide no free, adequate meal): **K180.00**\n\nThe order lists cleaners in Category I and requires those allowances in the circumstances you described. Since she brings no tools, the **K150 tool allowance does not apply**; it applies when an employee must provide their own tools. [Zambia General Order, S.I. No. 48 of 2023](https://www.mlss.gov.zm/wp-content/uploads/2023/12/IS-NO.48.pdf)\n\nThis assumes her home is more than 3 km from the workplace by the relevant radius, and that no exemption or more favourable employment arrangement applies. The General Order has applied since 1 January 2024. [Order commencement and coverage](https://www.mlss.gov.zm/wp-content/uploads/2023/12/IS-NO.48.pdf)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "calc-minimum-gross-cleaner",
+ "question": "I am in Zambia. I employ a cleaner at my office on the legal minimum. She lives about 6 km away, I don't provide transport, housing or meals, and she brings no tools. What is the minimum total I must pay her each month, including allowances?",
+ "system": "chatgpt",
+ "seconds": 25.8,
+ "asked": "2026-12-12T23:51:26"
+}

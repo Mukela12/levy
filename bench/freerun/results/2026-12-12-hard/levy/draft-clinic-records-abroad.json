@@ -1,0 +1,65 @@
+{
+ "answer": "Yes. As written, two of the three clauses conflict with the Data Protection Act, 2021 (No. 3 of 2021), and the first is too thin to prove valid consent. The Act is in force, and I found no amendment recorded against ss.15 or 70. Confirm that against the official text before you rely on it.\n\n## 1. Clause 2 (servers in Johannesburg): the most serious problem\n\n- **General rule.** Section 70(1) says \"A data controller shall process and store personal data on a server or data centre located in the Republic.\" [Data Protection Act, 2021, s.70(1)] (Page 35)\n- **Sensitive data.** Section 70(3) says that \"Despite subsection (2), sensitive personal data shall be processed and stored in a server or data centre located in the Republic.\" [s.70(3)] (Pages 35-36)\n- **Health data is sensitive.** The definition of \"sensitive personal data\" includes \"a data subject's physical or mental health, or physical or mental condition\". [s.2] (Pages 5-10)\n- **HIV status.** On those words, HIV status and test results fall within that definition. That is my inference, because the definition does not name HIV.\n- **Consent does not cure it.** Section 70 has no consent exception in the text I read. Section 70(2) lets the Minister prescribe categories of data that may be stored abroad, but s.70(3) overrides that for sensitive data. A patient signing clause 2 therefore does not make the offshore storage lawful.\n- **What to do.** Move health records to a server or data centre in Zambia, or at least keep the sensitive categories here. I have not searched for any regulations or Commissioner guidance under s.70, so check for those before you finalise. Section 70 sets no penalty, and I have not read the Act's general offences and penalties provisions.\n\n## 2. Clause 3 (irrevocable consent): not enforceable\n\n- Under s.15(6), \"A data subject shall have the right to withdraw consent at any time.\" [s.15(6)] (Page 16)\n- Under s.15(3), before consenting, the patient must be told of the right to withdraw. [s.15(3)] The clause tells them the opposite.\n- Under s.60(1)(b), a data subject can ask for erasure when they withdraw consent and there is no other legal ground for the processing. [s.60(1)(b)] (Page 32)\n- **A limit on this.** Withdrawing consent does not automatically force the Clinic to erase clinical records. Processing \"necessary for... medical diagnosis, the provision of health or social care or treatment\" is permitted under s.14(1)(b), when done by or under a professional bound by secrecy [s.14(1)(b), (2)] (Page 15). Processing needed to perform a contract is permitted under s.13(b)(i). [s.13(b)(i)] (Pages 14-15)\n- **What to do.** Delete clause 3. Say that consent can be withdrawn and explain what happens to the records if it is. I have not checked any separate health-records retention rules. Those may also limit erasure.\n\n## 3. Clause 1 (consent to record data): too thin\n\n- **Proof of consent.** The controller must be able to \"demonstrate that the data subject has consented\". [s.15(4)]\n- **Plain language.** If consent sits in a document that covers other matters, the request must be \"clearly distinguishable from the other matters, in an intelligible and easily accessible form, using clear and plain language\". [s.15(5)] A single line in a general form risks failing this.\n- **No stated purpose.** Clause 1 gives no purpose, no retention period, no recipients (insurers, labs, referrals) and no Clinic identity or contact. Section 64 deals with information given to a data subject when data is collected directly from them. I only retrieved its heading, not its text, so check what it requires.\n- **Disclosure to others.** Before disclosing data to anyone else, the Clinic must obtain the data subject's consent and tell them when, to whom and why. It must also tell them what protections apply and how to complain. [s.53(2)-(3)] (Page 29) Breach is an offence, with a fine of up to 200,000 penalty units (200,000 × K0.40 = up to K80,000) or imprisonment for up to two years, or both. [s.53(5)] That is the court's maximum, not a tariff. The K0.40 unit value is set by SI No. 25 of 2024, so confirm it is still current.\n- **Better legal basis.** For treatment records, rely on s.14(1)(b) and s.13(b) rather than consent alone. Reserve consent for optional uses such as reminders, marketing or research. Do not tie those optional uses to receiving treatment.\n\n## 4. Other points\n\n- **Children and vulnerable adults.** The Clinic must not process their data unless a parent, guardian or person with parental responsibility consents. It must also make reasonable efforts to verify that consent. [s.17(2)-(3)] (Page 17) The form has no place for this.\n- **HIV-specific rules.** I searched the library and the official Parliament site and found no HIV-specific confidentiality provision I could read. Take the Clinic's professional-body and Ministry of Health obligations for HIV testing and results into account too. They are not covered here.\n- **Complaints.** Patients can complain to the Data Protection Commissioner. [s.68] (Page 35) Your form should tell them how.\n\n## Next step\n\nI can draft a replacement form with a purpose-specific consent, a withdrawal notice, a guardian section and a Zambia-hosting statement. Tell me where the Clinic could host the data in Zambia, or whether that is still undecided. This is research, not a legal opinion, and an advocate has not yet checked these rules.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.15896939999999998,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Data Protection Act consent of data subject withdraw consent",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Data Protection Act transfer of personal data outside Zambia",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "sensitive personal data health HIV status processing",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Data Protection Act 2021",
+    "section": "70"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Data Protection Act 2021",
+    "section": "15"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "HIV test result confidentiality disclosure of HIV status",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Zambia HIV status confidentiality health professional disclosure Act section",
+    "max_results": 5
+   }
+  }
+ ],
+ "id": "draft-clinic-records-abroad",
+ "question": "We are a private clinic and this is the consent form new patients sign. Is there anything wrong with it?\n\n\"1. I agree that the Clinic may record my medical history, test results (including my HIV status) and contact details.\n2. The Clinic keeps all patient records on its cloud system hosted on servers in Johannesburg, South Africa.\n3. This consent is irrevocable for as long as the Clinic holds my records.\"",
+ "system": "levy",
+ "seconds": 43.3,
+ "asked": "2026-12-13T00:11:18"
+}

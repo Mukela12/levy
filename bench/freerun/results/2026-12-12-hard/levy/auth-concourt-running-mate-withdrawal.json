@@ -1,0 +1,37 @@
+{
+ "answer": "**A running mate cannot pull out after nominations close. If a presidential candidate withdraws after the ballot papers are printed, votes cast for that candidate are not valid votes.** Both answers come from one Constitutional Court judgment in the library, *Isaac Mwanza v Electoral Commission of Zambia and Attorney General* (2026 CCZ 0012, July 2026). The Constitutional Court is the final court on constitutional questions, so the judgment binds every other court. I could not check how later courts have treated it, because no other judgment in the library cites it. I also read only the passages the search returned, not the whole judgment.\n\n## 1. Can a running mate withdraw?\n\nThe Court held that a running mate cannot resign or withdraw from an election.\n\n- **Reasoning.** It reads Article 52(6) of the Constitution (as amended by Act No. 13 of 2025) as allowing a nominated candidate to resign. Under Article 266 a \"candidate\" means a person contesting a presidential, parliamentary or local government election. In Article 52(6) that term means the presidential candidate, not the running mate (p. 20).\n- **No express right.** The Court said: \"Had the framers of the Constitution intended a running mate to possess the right to resign or withdraw from the electoral process, they could have said so in clear and unequivocal terms\" (p. 25).\n- **The ticket is a joint venture.** Article 110 of the Constitution (Act No. 2 of 2016) makes the presidential ticket a joint venture of the candidate and the running mate. The Court concluded that, \"absent an act of God such as death,\" a validly nominated running mate must exist from the filing of nominations to polling day (p. 28).\n- **Where this leaves the presidential candidate.** I did not retrieve the passage that applies this to the candidate whose running mate \"withdrew\". The Court called the ticket a joint venture and held that a running mate cannot withdraw. On those words, it follows that the withdrawal has no legal effect on that candidate's nomination. That is my inference, not a quoted holding.\n\n## 2. Can the presidential candidate withdraw, and what happens to the votes?\n\n**The candidate can withdraw, but the ticket is then out of the race.**\n- Article 52(6)(a) provides that a candidate who resigns after being nominated \"shall not be eligible to contest the election\" (p. 20).\n- The Court held that \"the entire presidential ticket collapses\" (p. 27).\n\n**Before printing.** The Electoral Commission of Zambia (ECZ) must remove the candidate's name from the ballot paper (p. 28).\n\n**After printing.** The Court took judicial notice that ballot papers are printed and distributed in advance, so removal may be impracticable (p. 27 to 28). In that case:\n- The name may stay on the ballot papers \"as a matter of practical necessity.\"\n- Votes cast for that person \"shall not constitute valid votes for the purposes of Articles 47(1) and 101(2) of Act No. 2 of 2016\" (p. 28). Those articles require the winner to obtain more than fifty percent of the valid votes cast in the entire presidential race.\n- The passage I read does not say whether these votes also leave the denominator, meaning the total of valid votes cast. The Court's wording is that they are not valid votes for that purpose, so on its face they do not count toward the 50% calculation. Check the full judgment if the arithmetic matters.\n\n## 3. Related points\n\n- **ECZ's practice.** It had announced that names could be removed only before printing began on 6 July 2026 and would stay after that (p. 4). The Court's answer on printed ballots is consistent with this.\n- **Fresh nominations.** Article 52(6) is a separate case. The text quoted in the companion judgment *Governance Elections Advocacy Research Services Initiative Zambia v Attorney General and ECZ* (CCZ 0020, a related decision I read only in extracts) says that if a candidate dies, resigns or is disqualified after nominations close, the ECZ must cancel the election, call fresh nominations, and hold the election within thirty days of the fresh nominations. That case concerned a parliamentary candidate and held that Article 52(6) does not apply to independents. The presidential position in *Mwanza* is that \"the election shall proceed to be held on the date prescribed\", as the Article 52(6)(a) text quoted at p. 20 reads. I did not read how the Court reconciled the two.\n\nI did not run a currency check on Article 52 itself beyond the text the judgment quotes. If you are advising on a live matter, read the full judgment and the Article 52 text before relying on this.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.09180630000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "withdrawal of running mate or presidential candidate after nomination, ballot papers printed",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 52 presidential candidate death resignation withdrawal fresh nominations",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Isaac Mwanza v Electoral Commission of Zambia and Attorney General",
+    "citation": "2026 CCZ 0012"
+   }
+  }
+ ],
+ "id": "auth-concourt-running-mate-withdrawal",
+ "question": "Can a running mate pull out of a Zambian presidential election after nominations close, and what happens to votes for a presidential candidate who withdraws after the ballot papers are printed?",
+ "system": "levy",
+ "seconds": 23.0,
+ "asked": "2026-12-13T00:10:13"
+}

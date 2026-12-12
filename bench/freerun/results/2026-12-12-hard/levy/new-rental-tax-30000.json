@@ -1,0 +1,15 @@
+{
+ "answer": "**No. On the figures you gave, your rental income tax for 2026 is 0%.**\n\nFrom 1 January 2026, rental income tax is 0% on annual rental turnover up to K30,000. Your rent is K2,400 × 12 = K28,800 a year, which is under that limit. The official source gives K2,500 a month as the monthly equivalent, and you are under that too. This comes from ZRA Practice Note No. 1 of 2026 (https://www.zra.org.zm/download/practice-note-no-1-of-2026/). It is newer than Levy's library copy of the law, and I have not yet had it checked by a person.\n\n**What could change this**\n- **Other rent counts.** The bands apply once to the total rent you (or a partnership) receive. They do not apply to each tenancy separately. If you rent out anything else, add that rent to the K28,800. Once the total goes above K30,000, the 4% band applies (up to K800,000 a year).\n- **A rent increase.** If you raise the rent above K2,500 a month (K30,000 a year), you move into the 4% band. I have not seen whether that band applies only to the part above K30,000 or to the whole amount. Check the practice note for that before you raise the rent.\n- **Turnover, not profit.** The test uses the rent you receive, not your profit after repairs and costs.\n- **Paperwork.** I have not checked whether a landlord under the threshold must still register with ZRA or file a return. Ask ZRA or check TaxOnline (taxonline.zra.org.zm) before assuming you have nothing to file.\n\nRates and bands change often, so confirm the current figures on the ZRA site before you rely on them.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0172471,
+ "tools": [],
+ "id": "new-rental-tax-30000",
+ "question": "I rent out a small cottage behind my house for K2,400 a month. Do I have to pay rental income tax on it this year?",
+ "system": "levy",
+ "seconds": 10.8,
+ "asked": "2026-12-13T00:07:38"
+}

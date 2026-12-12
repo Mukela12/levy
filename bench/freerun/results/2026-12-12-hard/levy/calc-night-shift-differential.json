@@ -1,0 +1,46 @@
+{
+ "answer": "Your employer must pay you a night shift differential of **K330.24** this month, on top of your basic pay.\n\n**How it is worked out**\n- Your grade is Category VII of the General Minimum Wage Order, which covers a \"qualified clerk or machine operator\". The minimum is K13.76 an hour, or K2,861.36 a month [Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023 (SI No. 48 of 2023), para 1(g)] (Page 5).\n- Each shift of 22:00 to 06:00 falls wholly inside the night window of 18:00 to 06:00. That gives 20 shifts × 8 hours = 160 night hours.\n- The differential is 15% of your hourly rate for each night hour: 160 h × 15% × K13.76 = **K330.24**. The calculator applied this under the night work paragraph of the General Order. I have not read that paragraph itself. The Shop Workers Order has the same wording, which reads: \"a shift differential at the rate of fifteen percent of the employee's hourly rate of pay for each hour worked between those hours\" [SI No. 50 of 2023, para 2] (Page 7).\n- Your total pay at the minimum would be K2,861.36 + K330.24 = **K3,191.60** gross before deductions. The calculator found no overtime. It assumed 40 hours a week, which is under the 48-hour trigger in s.75(1) of the Employment Code Act.\n\n**Points to note**\n- The differential is owed for every night hour worked. It is not discharged by giving you days off instead. It also applies when night work is the normal pattern of your job.\n- The allowances under the same Order are separate from the night pay, and the calculator could not confirm them for you. Housing is 30% of basic (K858.41) unless your employer houses you. Transport is K200 if you live more than 3 km from work and no transport is provided. Lunch is K180 unless free meals are provided.\n- I assumed you are a factory worker under the General Order and that your basic pay is exactly the Category VII minimum. If your basic pay is higher, the differential rises with it. It is 15% of your hourly rate, which is your basic divided by 208 hours under s.75(4). You can check this by sending me your basic pay.\n- The figures come from SI No. 48 of 2023 as the calculator holds it. If a later wage order has been gazetted, its rates replace these. The rules have not yet been checked by an advocate.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.09979020000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Minimum wage general workers order machine operator category monthly wage",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "night work additional pay fifteen percent Employment Code section 75",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 2861.36,
+    "wage_order": "general",
+    "occupation": "machine operator",
+    "category": 7,
+    "night_hours": 160,
+    "weekly_hours": [
+     40,
+     40,
+     40,
+     40
+    ]
+   }
+  }
+ ],
+ "id": "calc-night-shift-differential",
+ "question": "I'm a machine operator in a factory paid the minimum wage for my grade. This month I worked 20 night shifts of 8 hours each, from 22:00 to 06:00, and no overtime. How much extra must my employer pay me for working at night this month?",
+ "system": "levy",
+ "seconds": 20.6,
+ "asked": "2026-12-13T00:04:51"
+}

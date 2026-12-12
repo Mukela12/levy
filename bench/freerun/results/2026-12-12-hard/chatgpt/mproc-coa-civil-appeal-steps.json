@@ -1,0 +1,13 @@
+{
+ "answer": "Assuming this was a **final judgment after trial** and you have a right of appeal, the ordinary Court of Appeal timetable is:\n\n1. **Notice and memorandum of appeal:** File both with the Court of Appeal Registrar within **30 days after the judgment**. State whether you appeal the whole judgment or only part, and set out numbered grounds. Since judgment was last week, the 30-day period is already running. [Court of Appeal Act, 2016](https://zambialii.org/akn/zm/act/2016/7/eng%402016-05-03), [Court of Appeal Rules, Order X rule 3](https://www.judiciaryzambia.com/wp-content/uploads/2020/10/The-Court-of-Appeal-Rules-2016-2.pdf)\n\n2. **Record of appeal:** Lodge it within **60 days after filing the notice**. The filing includes the record, heads of argument, an electronic copy, and **21 hard copies** under the Rules. The record must include the High Court proceedings. [Court of Appeal Rules, Order X rules 6 and 9](https://www.judiciaryzambia.com/wp-content/uploads/2020/10/The-Court-of-Appeal-Rules-2016-2.pdf)\n\n3. **Money:** When lodging the appeal, the Rules require the prescribed appeal fee and **2,000 fee units as security for costs**. At K0.40 per fee unit, that security calculates to **K800**. The Judiciary’s fee page lists separate filing charges, including K251 for a notice and K69 for a record; confirm the payable amounts with the Registry when filing, as its published security-fee figure appears inconsistent with the Rules’ 2,000-fee-unit requirement. [Fee-unit amendment](https://zambialii.org/akn/zm/act/si/2024/25/eng%402024-04-19), [Judiciary Court of Appeal fees](https://judiciaryzambia.com/court-of-appeal-fee/)\n\n4. **Execution:** Filing an appeal **does not automatically stop enforcement**. Apply promptly for a stay of execution, ordinarily first to the High Court; a stay may be granted on terms, including security. [Court of Appeal Rules, Order XIII rule 3](https://www.judiciaryzambia.com/wp-content/uploads/2020/10/The-Court-of-Appeal-Rules-2016-2.pdf)\n\nIf the decision was interlocutory or made in chambers, leave to appeal may be required. Because deadlines and enforcement are at stake, have Zambian counsel check the judgment and act immediately.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "mproc-coa-civil-appeal-steps",
+ "question": "I am in Zambia. We lost a commercial trial in the High Court in Lusaka last week. Walk me through appealing to the Court of Appeal: the deadline for the notice, when the record of appeal is due, what money must be paid in, and whether the appeal stops the other side from executing the judgment meanwhile.",
+ "system": "chatgpt",
+ "seconds": 33.4,
+ "asked": "2026-12-12T23:52:30"
+}

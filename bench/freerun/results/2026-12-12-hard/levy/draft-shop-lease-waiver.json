@@ -1,0 +1,69 @@
+{
+ "answer": "**Neither clause will work as written.** Clause 14 is void to the extent it stops the tenant applying for a new tenancy. Clause 15 won't let you end the tenancy on 30 days' notice. On the text I read, the Act appears to cover your lease, because it applies to all tenancies except those listed in s.3(2). A privately owned arcade, a business use and a 3-year term fit the Act, and the exclusions (agricultural, residential, Government or local authority landlord, term over 21 years, and so on) don't fit your facts. I have not searched case law, so this rests on the statute alone.\n\n## Clause 14: void under s.20\n\nSection 20 of the Landlord and Tenant (Business Premises) Act, Cap 193 says:\n\n> \"Any agreement relating to a tenancy to which this Act applies (whether contained in the instrument creating the tenancy or not) shall be void in so far as it purports to preclude the tenant from making an application or request under this Act, or provides for the termination or surrender of the tenancy in the event of his making such an application or request, or for the imposition of any penalty or liability on the tenant in that event.\" [Cap 193, s.20] (Page 13)\n\nYour clause is a waiver of the right to apply for a new tenancy, so it is caught by s.20. Don't add a penalty or a forfeiture trigger for applying either, because s.20 voids those too. The tenant can still apply to the court for a new tenancy under s.4(1).\n\n## Clause 15: 30 days' notice does not end the tenancy\n\n- **Section 4(1)** says a tenancy to which the Act applies \"shall not come to an end unless terminated in accordance with the provisions of this Act\". A contractual 30-day notice isn't a termination under the Act. The tenant can then apply to the court for a new tenancy. [s.4(1)] (Pages 5–6)\n- **Section 5** sets how you terminate. You must give a notice in the prescribed form (Form 1 in the Regulations) that specifies the termination date. Under s.5(2), subject to s.5(3), it must be given not less than six months and not more than twelve months before that date. [s.5(1)–(2)] (Page 6)\n- **The notice must contain two further things.** It must require the tenant to say within two months whether they will give up possession [s.5(5)]. It must also state whether you would oppose a new tenancy, and on which s.11 ground [s.5(6)]. A notice that omits either \"shall not have effect\". (Page 7)\n- **Section 5(3)** adds a floor where a notice to quit would otherwise be possible. The termination date can't be earlier than the date a contractual notice would have allowed. It is ambiguous whether this lets your 30-day period displace the six-month minimum in s.5(2). I would not rely on it to cut the six months.\n\n## What you can do\n\n1. **Serve a proper s.5 notice.** Serve it 6 to 12 months before the date you want possession, using Form 1.\n2. **Plan to oppose on a s.11 ground.** If the tenant applies to court, you can oppose only on the grounds stated in your notice. Those grounds include:\n   - persistent delay in paying rent (s.11(1)(b));\n   - substantial breaches or misuse of the shop (s.11(1)(c));\n   - alternative accommodation (s.11(1)(d));\n   - demolition or reconstruction (s.11(1)(f));\n   - your own occupation for business or as a residence (s.11(1)(g)).\n\n   Ground (g) is not available if you bought or created your interest within the last five years and the premises were used for business throughout (s.11(2)). [s.11] (Pages 9–10)\n3. **Be aware of compensation.** If you succeed only on grounds (e), (f) or (g), the tenant can claim compensation. The cap is three times the annual rent in the tenant's last year. On K9,000 a month that is K108,000 a year, so the cap is K324,000 (3 × K108,000). [s.19(2)] (Page 13)\n4. **Agree a future tenancy in writing.** Under s.9, if you and the tenant agree on a future tenancy from a specified date, the current tenancy continues until that date and the Act then stops applying to it. This is the legitimate way to renew on your terms. [s.9] (Page 9)\n5. **Note the tenant's own exit.** The tenant can give written notice that they don't want the tenancy continued, no later than three months from the date it would otherwise expire. [s.8(1)] (Page 8)\n\n## Other points\n\n- **Which court:** The High Court hears matters where the rent demanded exceeds K100,000 a year. At K108,000 a year, yours is above that line. A first-class subordinate court hears the rest. [Landlord and Tenant (Business Premises) (Amendment) Act, 2020, s.2]\n- **Rent review:** A tenant can ask the court to determine the rent within three months of the tenancy starting, if aggrieved by it. A court-ordered new tenancy is set at open-market rent, disregarding the tenant's goodwill. [s.28, s.16] (Pages 12, 16)\n- **Currency:** The Act is in force, and the only amendment recorded is the 2020 one above. I did not find the Act's text amended elsewhere.\n\nI'd have a Zambian advocate review the final lease before you sign, particularly the s.5 notice mechanics.\n\nIf it helps, I can redraft clauses 14 and 15 so they work with the Act. They could become a standard term with a clear renewal and notice mechanism and a rent-review clause, and I could also prepare the Form 1 notice.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1661255,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Landlord and Tenant (Business Premises) Act contracting out waiver new tenancy",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Landlord and Tenant (Business Premises) Act"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "4a1e1934-54d4-4db0-bc23-7bd8078e08fb",
+    "page_start": 1,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 7,
+    "page_end": 12
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 17,
+    "page_end": 20
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 13,
+    "page_end": 16
+   }
+  }
+ ],
+ "id": "draft-shop-lease-waiver",
+ "question": "I'm renting out a shop in a privately owned arcade in Kabwata, Lusaka (Zambia), on a 3-year lease at K9,000 a month. I added these two clauses to protect myself. Will they work?\n\n\"14. The Tenant waives all rights under the Landlord and Tenant (Business Premises) Act and agrees not to apply to any court for a new tenancy at the end of the term.\n15. After the term ends, the tenancy continues month to month and either party may end it by giving 30 days' written notice.\"",
+ "system": "levy",
+ "seconds": 43.2,
+ "asked": "2026-12-13T00:12:28"
+}

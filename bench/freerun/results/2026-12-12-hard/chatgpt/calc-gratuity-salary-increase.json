@@ -1,0 +1,13 @@
+{
+ "answer": "Assuming this is a **36-month fixed-term contract** covered by Zambia’s Employment Code Act, the minimum gratuity is **K81,000**, calculated on basic pay only:\n\n- First 24 months: K9,000 × 24 = K216,000\n- Last 12 months: K10,000 × 12 = K120,000\n- Total basic pay earned: K336,000\n- Minimum gratuity: 25% × K336,000 = **K84,000**\n\nCorrection: the calculation is **K84,000**.\n\nThe K3,000 housing and K500 transport allowances are excluded from this calculation because the statutory rate is based on **basic pay earned**. The Ministry of Labour’s guidance says to total the basic salaries when they vary during the contract. [Employment Code Act, section 73](https://www.zambiaimmigration.gov.zm/wp-content/uploads/2019/10/The-Employment-Code-Act-No.-3-of-2019.pdf#page=45) · [Ministry of Labour FAQ](https://www.mlss.gov.zm/wp-content/uploads/2023/10/FREQUENTLY-ASKED-QUESTIONS-AND-RESPONSES-HANDBOOK-WORKING-DOCUMENT-19TH-OCTOBER-2023.pdf#page=27)\n\nOne qualification: the Act’s gratuity provisions have exceptions, including for some management, agricultural, domestic, and expatriate employees. If one applies to you, or your contract is covered by a different arrangement, the result may differ.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "calc-gratuity-salary-increase",
+ "question": "I am in Zambia. My 3-year contract ends next month. For the first 24 months my basic pay was K9,000 and for the last 12 months it was K10,000. I also get K3,000 housing and K500 transport allowance every month. The contract just says gratuity will be paid 'as provided by law'. What is the minimum gratuity I should receive?",
+ "system": "chatgpt",
+ "seconds": 20.8,
+ "asked": "2026-12-12T23:50:32"
+}

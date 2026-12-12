@@ -1,0 +1,13 @@
+{
+ "answer": "On **17 June 2026**, the Constitutional Court dismissed the petition challenging Fred M’membe and Dolika Banda’s joint nomination. The petitioners had argued that Banda lacked the required Grade 12 equivalent and that this invalidated the whole ticket.\n\nThe court said a running mate cannot be challenged directly under Article 52(4), though the running mate’s qualifications may be examined as part of a properly brought challenge to the presidential candidate. It dismissed this petition because the petitioners had not provided their own evidence to prove Banda lacked the qualification; they could not rely on another respondent’s evidence to fill that gap. Each party was ordered to bear its own costs. [Court decision, *Isaac Mwanza and Another v Dolika Banda and Others*](https://sheriahub.com/cases/zm/caselaw/isaac-mwanza-and-anor-v-dolika-banda-and-ors-ccz-008-2026-zmcc-13-17-june-2026-fa97196b56b405a0)\n\nSo the court dismissed the challenge on procedural and evidentiary grounds; it did **not** find that Banda’s specific certificate was equivalent to Grade 12.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "auth-concourt-dolika-banda-nomination",
+ "question": "I am in Zambia. What did the Constitutional Court decide in June 2026 on the challenge to the joint nomination of Fred M'membe and his running mate Dolika Banda over her Grade 12 qualification?",
+ "system": "chatgpt",
+ "seconds": 34.2,
+ "asked": "2026-12-12T23:55:44"
+}

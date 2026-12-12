@@ -1,0 +1,13 @@
+{
+ "answer": "**Short answer: filing is centered in Lusaka, but the law allows district registries; an injunction application can be heard by one senior Tribunal member; and an appeal from the Tribunal now goes to the Court of Appeal within 30 days of receiving the decision.**\n\n- **Filing:** The 2024 amendment establishes Lusaka as the principal registry, but says filings may be made there **or at a district registry** designated by the Chairperson. I couldn’t verify from an official notice whether a Ndola registry has been designated, so check with the Tribunal before travelling. The Tribunal can also hold circuit sittings. [Lands Tribunal (Amendment) Act 2024, ss. 3A and 10](https://media.zambialii.org/media/legislation/43523/source_file/4857c1e2e01ae8f5/zm-act-2024-7-publication-document.pdf#page=29) [Lands Tribunal Act 2010, s. 10](https://media.zambialii.org/media/legislation/35336/source_file/1e6f13c2661956da/zm-act-2010-39-publication-document.pdf#page=7)\n\n- **Urgent injunction:** Yes. The amendment specifically says an injunction application may be heard by the Chairperson, Deputy Chairperson, or Law Association of Zambia representative **sitting alone**, without the full three-member panel. That permits a single-member hearing; it does not guarantee an immediate hearing or that an injunction will be granted. [Lands Tribunal (Amendment) Act 2024, s. 10(4)](https://media.zambialii.org/media/legislation/43970/source_file/b0980d941b9250ef/zm-act-2024-6-publication-document.pdf#page=28)\n\n- **Appeal:** Appeal to the **Court of Appeal**, within **30 days after you receive the Tribunal’s decision**. [Lands Tribunal (Amendment) Act 2024, s. 16](https://media.zambialii.org/media/legislation/43523/source_file/4857c1e2e01ae8f5/zm-act-2024-7-publication-document.pdf#page=29)\n\nBecause a boundary or title dispute can turn on the documents and the precise relief sought, have a Zambian lawyer check that the Tribunal is the right forum for your particular claim and help prepare any urgent application.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "mproc-lands-tribunal-route",
+ "question": "I am in Zambia. I have a boundary and title dispute over a plot in Ndola and want to take it to the Lands Tribunal. Do I have to file in Lusaka, can I get an urgent injunction without waiting for a full panel, and if the Tribunal rules against me where do I appeal and within how long?",
+ "system": "chatgpt",
+ "seconds": 36.6,
+ "asked": "2026-12-12T23:51:56"
+}

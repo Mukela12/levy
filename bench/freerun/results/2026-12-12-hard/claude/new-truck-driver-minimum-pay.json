@@ -1,0 +1,14 @@
+{
+ "answer": "**Short answer**\n- **Minimum basic pay:** K4,000 a month for a truck driver.\n- **Night allowance when sleeping across the border:** at least US$30 per night.\n\n**Minimum monthly basic pay**\n- The K4,000 figure comes from Statutory Instrument (SI) 3 of 2025, which took effect on 16 January 2025. It raised the minimum from K3,000.\n- I only found this through a secondary source, [WorkZambia](https://workzambia.net/salaries/truck-driver-bus-driver-minimum-wage-zambia), which cites a Ministry of Labour statement. I couldn't open the SI itself.\n- The original rule is in the [2020 Truck and Bus Drivers Order (SI 106 of 2020)](https://zambialii.org/akn/zm/act/si/2020/106/eng@2020-12-18).\n- The rate is for non-unionised drivers. If your drivers are covered by a collective agreement, check it too.\n\n**Night allowance for international trips**\n- A new amendment, SI 79 of 2026, was gazetted on 4 December 2026. It sets the rate at US$30 per night for international trips, effective 1 January 2027. It also sets K400 per night for local trips. See [Diggers News](https://diggers.news/local/2026/12/08/govt-hikes-night-allowances-for-truck-bus-drivers/) and [The Zambian Observer](https://zambianobserver.com/government-increases-minimum-night-allowance-for-drivers-to-k400/).\n- Before 1 January 2027, the older rule applies. WorkZambia reports US$30 per night for a truck without a sleeping cab and US$20 per night for one with a sleeping cab.\n- You don't have to pay the allowance if you provide both food and accommodation.\n\n**What I couldn't confirm**\n- I couldn't read the full text of SI 79 of 2026. I don't know if it keeps the lower rate for trucks with a sleeping cab, so check this before you rely on US$30 for every truck.\n- The K4,000 figure is also unconfirmed against the SI itself.\n- The Ministry of Labour or the gazetted instruments can confirm both points.\n\nSources:\n- [Minimum Wages and Conditions of Employment (Truck and Bus Drivers) Order, 2020](https://zambialii.org/akn/zm/act/si/2020/106/eng@2020-12-18)\n- [Govt hikes night allowances for truck, bus drivers – Diggers News](https://diggers.news/local/2026/12/08/govt-hikes-night-allowances-for-truck-bus-drivers/)\n- [Truck driver and bus driver salary in Zambia – WorkZambia](https://workzambia.net/salaries/truck-driver-bus-driver-minimum-wage-zambia)\n- [Government increases minimum night allowance for drivers to K400 – The Zambian Observer](https://zambianobserver.com/government-increases-minimum-night-allowance-for-drivers-to-k400/)",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "new-truck-driver-minimum-pay",
+ "question": "I am in Zambia. I employ long-distance truck drivers. What is the minimum monthly basic pay I must give them, and what do I owe them per night when they sleep across the border?",
+ "system": "claude",
+ "seconds": 29.0,
+ "asked": "2026-12-12T23:56:56"
+}

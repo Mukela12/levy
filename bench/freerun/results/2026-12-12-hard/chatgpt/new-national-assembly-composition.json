@@ -1,0 +1,13 @@
+{
+ "answer": "Zambia’s National Assembly currently has **167 members**: 156 elected from constituencies, 10 nominated by the President, and the Speaker and First Deputy Speaker. The Constitution also provides for a Second Deputy Speaker, elected from among MPs who are not already presiding officers. [National Assembly of Zambia](https://www.parliament.gov.zm/about-parliament) · [Constitution of Zambia, Article 68](https://www.parliament.gov.zm/sites/default/files/documents/amendment_act/Constitution%20of%20Zambia%20%28Amendment%29%20Act%20No.%202%20of%202016.pdf)\n\nThere are **no separately reserved seats** for women, youths or people with disabilities in the Assembly. Women and young people can contest constituency seats, and the President may use the **10 nominated seats** to improve representation. The Constitution says the Assembly should be composed to reflect Zambia’s “diverse social and cultural character” and gender equality, but it does not assign those nominations a fixed quota for any group. [Constitution, Article 68](https://www.parliament.gov.zm/sites/default/files/documents/amendment_act/Constitution%20of%20Zambia%20%28Amendment%29%20Act%20No.%202%20of%202016.pdf)\n\nFor **people with disabilities**, the Constitution reserves **one of the 10 presidentially nominated seats** for a person representing persons with disabilities. That person is nominated by the relevant disability organisations and appointed by the President. [Constitution, Article 68(2)(h)](https://www.parliament.gov.zm/sites/default/files/documents/amendment_act/Constitution%20of%20Zambia%20%28Amendment%29%20Act%20No.%202%20of%202016.pdf)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "new-national-assembly-composition",
+ "question": "I am in Zambia. How many members does Zambia's National Assembly now have, and how are the seats for women, youths and people with disabilities filled?",
+ "system": "chatgpt",
+ "seconds": 16.8,
+ "asked": "2026-12-12T23:53:53"
+}

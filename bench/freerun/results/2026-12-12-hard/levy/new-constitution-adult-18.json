@@ -1,0 +1,37 @@
+{
+ "answer": "An 18-year-old is an adult under the Constitution as it stands today. Your notes reflect the old 2016 text, which has since been amended.\n\n**What your notes say (the 2016 text).** Article 266 as revised in 2016 defined \"adult\" as \"a person who has attained, or is above, the age of nineteen years\". It defined \"child\" as \"a person who has attained, or is below, the age of eighteen years\" [Constitution of Zambia, Article 266] (Page 120). That wording had an overlap, because an 18-year-old was both a \"child\" and not yet an \"adult\". The 2016 text also defined \"youth\" as starting at nineteen.\n\n**What changed.** Section 19 of the Constitution of Zambia (Amendment) Act, 2025 (Act No. 13 of 2025) deleted those definitions and put new ones in their place [Constitution of Zambia (Amendment) Act, 2025, Section 19] (Pages 7–8):\n\n- \"adult\" means a person who has attained the age of eighteen years.\n- \"child\" means a person who is below the age of eighteen years.\n- \"youth\" means a person who has attained the age of eighteen years, but is below the age of thirty-five years.\n\nOn those words, a person becomes an adult on their 18th birthday. The overlap is gone, and anyone under 18 is a child.\n\n**Caveats**\n- The library's status check confirms that Article 266 \"has been amended\" by the 2025 Act. The text above is the amending Act's own wording.\n- The 2025 Act's short title section (section 1) says nothing about a start date, and I did not find a separate commencement provision. I have not seen the Gazette or assent details, so I can't confirm the exact date the amendment took effect. Check the Government Gazette if the date matters, for example for a case about something that happened before the amendment.\n- The library's consolidated Constitution text still shows the old 2016 wording, so a copy of the Constitution that predates 2025 will still say nineteen.\n- This only covers the Constitution's own definitions. Other Acts, such as the Employment Code Act or the Children's Code Act, set their own ages for particular purposes. I have not checked those here.\n\nFor your notes, I'd replace \"adult at 19\" with \"adult at 18 (Article 266 as amended by Act No. 13 of 2025)\". I'd also note that the old 2016 figure was 19.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.076277,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution of Zambia definition of child person under eighteen years; adult age",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "266"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution of Zambia (Amendment) Act 2025 commencement short title assent",
+    "top_k": 4
+   }
+  }
+ ],
+ "id": "new-constitution-adult-18",
+ "question": "My civics notes say that under Zambia's Constitution you only become an adult at 19. Is an 18-year-old an adult or a child under the Constitution today?",
+ "system": "levy",
+ "seconds": 20.3,
+ "asked": "2026-12-13T00:08:02"
+}

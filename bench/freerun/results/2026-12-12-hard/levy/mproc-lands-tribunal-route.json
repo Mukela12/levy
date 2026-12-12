@@ -1,0 +1,71 @@
+{
+ "answer": "**Short answers:** you don't have to file in Lusaka if a district registry has been designated for Ndola, and I haven't confirmed that. An injunction application is heard by one presiding officer, not a full panel. An appeal from the Tribunal goes to the Court of Appeal within 30 days of receiving the decision.\n\n## 1. Where to file\n\nThe Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024) sets up a principal registry at Lusaka. It also lets the Chairperson designate district registries by Gazette notice. [Lands Tribunal Act, 2010, s.3A(1)-(2), inserted by Act No. 7 of 2024, s.3] (Page 1-2)\n\nA complaint or application \"shall be filed at the principal registry or a district registry\". [s.3A(3)] (Page 2)\n\n- **Lusaka is not compulsory.** You may file at the principal registry or at a district registry.\n- **I have not confirmed an Ndola registry.** Whether Ndola has been designated depends on a Gazette notice by the Chairperson, and I haven't seen one. Ask the Tribunal Registrar, or check the Gazette. If Ndola isn't designated, Lusaka is the only filing point.\n- **Sitting places are separate.** Section 10(1) of the principal Act says the Tribunal sits at places and times it determines. The library only returned that section's opening words, and the 2024 Act amends it. I haven't read its full current text, so I can't say whether hearings can be held in Ndola.\n\n**High Court alternative.** The Tribunal is not your only forum. A UNZA past-paper question in the library says the Supreme Court has held that the Lands Tribunal Act does not oust the High Court's jurisdiction as a court of first instance on land disputes. I have not read that Supreme Court decision and can't give you its name or citation. The High Court also sits in Ndola, so check this if filing in Lusaka is a burden.\n\nI also haven't read section 4 (the Tribunal's jurisdiction) in full. Confirm that your title and boundary claim falls within it. Your plot's tenure type (statutory or customary land) may matter.\n\n## 2. Urgent injunction without a full panel\n\nYes. For ordinary hearings the Tribunal is duly constituted with three members, including the Chairperson, Deputy Chairperson or the Law Association of Zambia representative. [s.10(3), as substituted by Act No. 7 of 2024, s.8] (Page 3)\n\nThe Act then makes an exception:\n\n> \"Despite subsection (3), an application for an injunction shall be heard by the Chairperson, Deputy Chairperson or the representative of the Law Association of Zambia sitting alone.\" [s.10(4), inserted by Act No. 7 of 2024, s.8] (Page 3)\n\n- The Act makes no mention of an ex parte (one-sided) application. The cases in the library show the Tribunal granting an ex parte interim injunction and later confirming it. Emmy Moonga v Matthews Malufu is one example, and Vanessa Chiboola Hope Lewis v Matthews Malufu (2023/HPA/034, High Court, May 2024) is another. Both were appeals to the High Court from a Tribunal injunction, decided before the 2024 amendment. They show how an injunction was granted and challenged.\n- Those cases turned on the usual injunction considerations: an interest in the land, irreparable harm, and balance of convenience. In one, the Tribunal said damages cannot adequately compensate the loss of an interest in land.\n- If the other side raises a preliminary issue, such as locus standi (standing to sue) or a limitation defence, expect it to be argued at the injunction stage.\n- Appeals from injunction rulings are live. The appellant in one of those cases challenged the Tribunal for granting the injunction before deciding his preliminary issue. I have not read the outcome, so I cannot tell you how that appeal ended.\n\n## 3. Appeal and deadline\n\nSection 16 was repealed and replaced in 2024:\n\n> \"A person aggrieved with a decision of the Tribunal may, within thirty days of the receipt of the decision, appeal to the Court of Appeal.\" [s.16, substituted by Act No. 7 of 2024, s.9] (Page 4)\n\n- **Court:** the Court of Appeal. The older rule sent appeals to the High Court. The two cases above were decided under that earlier rule, so don't treat them as a guide to the current route.\n- **Time:** 30 days from receipt of the decision, not from the date it was made.\n- **Counting:** the deadline calculator treats the day of receipt as day 0. For example, if you received the decision today (13 December 2026), the last day would be Tuesday 12 January 2027. That is only an illustration. Tell me the actual date you received the decision and I'll compute it.\n- **Rules not checked by an advocate.** Confirm any extension of time and any declared public holidays.\n\nWhether the 30-day time limit also covers appeals against interim injunction rulings is not stated in the Act, which refers to \"a decision\". I haven't researched this, so file within 30 days to be safe.\n\nI haven't seen the Court of Appeal Rules' procedure for these appeals, such as the notice and record requirements.\n\nThis is a research summary and not advice on your particular dispute. For a title and boundary dispute I recommend instructing an advocate in Ndola, or approaching the Legal Aid Board if cost is an issue.\n\nI can draft the complaint and an injunction application if you give me the parties' names, the plot details and the title position.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1785256,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands Tribunal jurisdiction boundary dispute registry sittings",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands Tribunal injunction interim order appeal to Court of Appeal",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "lands_tribunal_appeal",
+      "start_date": "13/12/2026"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands Tribunal (Amendment) Act, 2024 sit in any province single member interim injunction",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "39b82bac-85da-45fe-bcff-dd53ca14597b",
+    "page_start": 1,
+    "page_end": 9
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "page_start": 1,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Tribunal shall sit at such places and times as the Chairperson may determine; complaint filed with Registrar",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "mproc-lands-tribunal-route",
+ "question": "I have a boundary and title dispute over a plot in Ndola and want to take it to the Lands Tribunal. Do I have to file in Lusaka, can I get an urgent injunction without waiting for a full panel, and if the Tribunal rules against me where do I appeal and within how long?",
+ "system": "levy",
+ "seconds": 38.0,
+ "asked": "2026-12-13T00:05:11"
+}

@@ -1,0 +1,66 @@
+{
+ "answer": "**Short answers:** take it to the Industrial Relations Division of the High Court. You probably have about 90 days from the final appeal rejection, and you should file now. If you miss it, you can apply for leave to file late, but that is not guaranteed. A case that runs past one year does not automatically fail, because the Supreme Court has overruled the decisions that said so.\n\n## 1. Which court\n\nThe Industrial Relations Division of the High Court hears dismissal complaints. The action is called a \"Complaint\", you are the \"complainant\" and the employer is the \"respondent\". A Notice of Complaint with an affidavit is filed at an IRC registry, currently Lusaka, Ndola, Solwezi and Livingstone [High Court Fees guide, \"The Industrial Relations Court Division\"] (p. 18). The Division is a court of substantial justice and is not bound by the usual rules of evidence (same page).\n\n## 2. How long you have\n\n- The High Court fees guide says a complaint must be filed within 90 days from the event giving rise to it, or after exhausting all the administrative channels in the employer's organisation (p. 18).\n- A Court of Appeal judgment (APP No. 44 of 2019, p. 13) describes the 2008 amendment of s.85(3) of the Industrial and Labour Relations Act. Before it, the period was 30 days, extendable to three months after administrative channels were exhausted. The 2008 amendment moved it to 90 days.\n- For you, the 90 days should run from the rejection of your final internal appeal. About two months have passed, so little time is left.\n- Time is deferred only if you actually pursued the internal channels promptly. Another Court of Appeal judgment (APP No. 204 of 2019, p. 14) held that without such prompt engagement, time keeps running.\n- I could not read the current text of s.85(3) itself. The library's status check shows \"no change recorded\", but it says that is not proof the section is unamended. Please confirm the wording.\n- The deadline calculator does not cover employment complaints, so I have not computed an exact date. Use the date on your final rejection letter and count from it, taking the earliest reading. File this week if you can.\n\n## 3. If you miss the deadline\n\nThe 90-day period is not necessarily fatal. The fees guide says that if you cannot file within 90 days, you apply for leave to file out of time. You file a summons for leave with an affidavit giving the reasons for the delay, and a Judge hears it. If leave is granted, you then file the notice of complaint (p. 18). The Court of Appeal in APP No. 204 of 2019 (p. 14) confirms this is the remedy, but it is discretionary. Your reasons will matter, so keep every letter and proof of dates.\n\n## 4. Does the case fail if it takes more than a year?\n\nNo, not under current law.\n- Section 85(3)(b)(ii) says: \"The court shall dispose of the matter within a period of one year from the day on which the complaint or application is presented to it.\" (quoted in Mopani Copper Mines PLC v Esnart Tembo Katongo, CAZ APP No. 0048 of 2021, p. 5)\n- The Court of Appeal in *Guardall Security Group Limited v Reinford Kabwe* (CAZ APP No. 44 of 2019) had held that missing the one-year period stripped the court of jurisdiction.\n- The Supreme Court reversed that in *Citi Bank Zambia Ltd v Suhayl Dudhia* (SCZ Appeal No. 06 of 2022, 10 March 2023). It held that *Guardall* \"is bad law and is hereby reversed\". The Court of Appeal in Mopani (p. 7) quotes the Supreme Court as saying \"The court does not lose jurisdiction after one year\", and describes the main object of the court as doing \"substantial justice between the parties\".\n- The Supreme Court is the apex court, so this binds every lower court. A later Supreme Court judgment, *Emmanuel Tumba and 6 others v Zambia Bata Shoe Company* (2025), is listed as citing *Guardall*. I have not read it, so check it before relying on this point in a live matter.\n\nDelay is still a practical problem, because the statute still tells the court to finish within a year. Follow up on hearing dates.\n\n## Next steps\n1. Find the date on your final appeal rejection letter.\n2. Gather your dismissal letter, the appeal papers and the rejection.\n3. File the Notice of Complaint and affidavit. If you are already out of time, file the summons for leave first.\n4. Consider the Legal Aid Board or a law firm if the claim is large or contested.\n\nI can draft the notice of complaint and affidavit, or a summons for leave to file out of time, if you send me your employer's name, your dates and the reason given for the dismissal.\n\n*These rules are not yet checked by an advocate. Confirm the current limitation period before relying on any date.*",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1325611,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Roadmap: Industrial Relations complaint",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act complaint to Industrial Relations Court within ninety days exhausting internal appeal; court shall determine within one year",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Industrial and Labour Relations Act",
+    "section": "85"
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Guardall Limited v Reinford Kabwe"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "eb888ef4-900b-4102-a587-b683298d3e9d",
+    "page_start": 5,
+    "page_end": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Industrial and Labour Relations Act section 85 Court shall not consider a complaint unless presented within ninety days exhausted administrative channels",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "complaint out of time ninety days exhausted administrative channels leave to file out of time dismissal",
+    "area": "employment",
+    "max_results": 5
+   }
+  }
+ ],
+ "id": "mproc-ird-complaint-limits",
+ "question": "I was dismissed by my employer in Zambia. I appealed internally and my final appeal was rejected about two months ago. Which court do I take the case to, how long do I have, what if I miss the deadline, and does the court lose the case if it takes more than a year to decide?",
+ "system": "levy",
+ "seconds": 39.0,
+ "asked": "2026-12-13T00:05:15"
+}

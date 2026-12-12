@@ -1,0 +1,84 @@
+{
+ "answer": "**Short answer:** You have 7 days from the declaration to file in the Constitutional Court. The petition and its supporting documents must be served within 24 hours of filing. The respondent has 4 days to answer. The Court must hear the petition within 14 days of filing. A decision is final, so there is no appeal.\n\n**Check the date first.** I have no declaration date from you, so I have not run the deadline calculator. If the declaration was made in or soon after the August 2026 election, the 7-day window closed months ago. Please send the declaration date and I will compute the exact last day.\n\n**1. Deadline to file**\n- A person may petition the Constitutional Court \"within seven days of the declaration\" to nullify the election. The grounds are that the candidate was not validly elected, or that a constitutional or other legal provision on presidential elections was not complied with. [Constitution of Zambia (Amendment) Act No. 2 of 2016, Art. 101(4)] (p. 33)\n- If the petition follows a run-off, Article 103(1) is the same: seven days from the declaration of the President-elect. [Constitution of Zambia (Amendment) Act No. 2 of 2016, Art. 103(1)] (p. 34)\n- The Constitution itself sets this period. I have not read anything allowing the Court to extend it.\n\n**2. What must be filed with the petition**\nThe petition must state:\n- the petitioner's name and address;\n- the facts relied on;\n- the constitutional or other provisions allegedly breached; and\n- the relief sought.\n\nIt must be filed together with:\n- an affidavit verifying the facts;\n- skeleton arguments; and\n- a list of authorities, with copies of the authorities cited.\n\n[Constitutional Court (Amendment) Rules, 2021 (SI No. 29 of 2021), r.1] (p. 1)\n\nThe 2016 Rules also required witness statements. The 2021 Rules revoked and replaced that Order, and the 2021 list does not include them. I did not read the 2021 rule that revoked the old Order in full, so confirm that point against the Gazette.\n\n**3. Service**\n- The petition must be served on the respondent within 24 hours of filing. [SI No. 29 of 2021, r.2(1)] (p. 1)\n- If prompt personal service is not possible, you can show this to the Court, which may order substituted service. [SI No. 29 of 2021, r.2(2)] (p. 1)\n- Service is proved by an affidavit of service. [SI No. 29 of 2021, r.2(3)] (p. 2)\n\n**4. The respondent's answer**\n- The respondent has 4 days from service to file an answer. It must come with an opposing affidavit, skeleton arguments, and a list and copies of authorities. [SI No. 29 of 2021, r.3(1)] (p. 2)\n- The respondent must serve the answer on you within 24 hours of filing it. [SI No. 29 of 2021, r.3(2)] (p. 2)\n- You may reply within 24 hours of being served, with skeleton arguments. [SI No. 29 of 2021, r.4] (p. 2)\n- The old 2016 periods were 5 days to answer and 2 days to reply. They were replaced by the 2021 Rules and no longer apply.\n\n**5. Time for the Court to decide**\n- **First-round declaration:** the Court \"shall hear\" the petition within 14 days of filing. [Constitution of Zambia (Amendment) Act No. 2 of 2016, Art. 101(5)] (p. 33)\n- **After a run-off:** Article 103(2) also gives 14 days. The Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025), s.9 now makes it \"hear and determine\" within that period. [Constitution of Zambia (Amendment) Act, 2025, s.9] (p. 4)\n- I found no matching 2025 amendment to Article 101(5) in the pages I read. I could not read the last two pages of that Act, and the library records no change to Article 101. Confirm the current text of Article 101(5) with the official source.\n- The 14 days are strictly enforced. The Constitutional Court's ruling in *Hichilema and Mwamba v Lungu and Others*, quoted in Supreme Court Appeal No. 44 of 2019 (p. 19 to 20), is that the Court cannot hear a petition outside the 14 days. It treated the petition as dismissed for want of prosecution once the time lapsed. *Kanengo v Attorney General* (2022/CC/0024, p. 18) quotes the same passage. I have only seen this ruling quoted in those judgments, not read in full.\n- Prepare to be ready to proceed from the day you file.\n\n**6. Appeal**\n- No. The Constitutional Court's decision on a presidential petition is final. [Art. 101(7)] (p. 33); [Art. 103(4)] (p. 34)\n- The Court may declare the election valid or nullify it. Under Article 101(6) it may also disqualify the candidate from the second ballot. [Art. 101(6)] (p. 33)\n- If an election is nullified after a run-off, a fresh presidential election must be held within 30 days. [Art. 103(5)] (p. 35)\n- An attempt to re-open a final Constitutional Court ruling through the High Court did not succeed in Supreme Court Appeal No. 04 of 2019. I have only seen that case in passing, so treat it as a lead and not as authority.\n\nThe library holds these rules as scans and I read them from the extracted text. These time limits are short and strictly enforced, so check the Gazette copy of the Rules and the current Constitution before filing. I can draft the petition, affidavit, skeleton arguments and list of authorities once I have the declaration date and the parties' details.",
+ "turns": 10,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2226839,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "presidential election petition Constitutional Court Article 101 within seven days of declaration hear within fourteen days",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Rules presidential petition service affidavit answer respondent",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "101"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "34507df0-11e9-4205-af4d-10fd91404003",
+    "page_start": 1,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution of Zambia (Amendment) Act 2025 presidential election petition Article 101 103 Constitutional Court",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution of Zambia (Amendment) Act, 2025 Article 101 amended hear and determine election petition",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "page_start": 3,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court (Amendment) Rules 2021 scheduling of hearing presidential petition Court shall hear within",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "page_start": 7,
+    "page_end": 8
+   }
+  }
+ ],
+ "id": "mproc-presidential-petition",
+ "question": "Our party wants to challenge the declaration of the President-elect after the general election. What is the deadline to file, what must be filed with the petition and how quickly must it be served, how fast must the respondent answer, and how long does the court have to decide? Can the losing side appeal?",
+ "system": "levy",
+ "seconds": 54.6,
+ "asked": "2026-12-13T00:06:44"
+}

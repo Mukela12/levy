@@ -1,0 +1,13 @@
+{
+ "answer": "**Short answer: probably not both on the same basis.**\n\n- **Refusal to amend your defence:** This is ordinarily an interlocutory ruling, so you need leave to appeal. Apply first to the High Court judge who made the ruling, by motion or summons in the existing case. If that judge refuses leave, you can apply to a single Court of Appeal judge; if that application is refused, you may renew it before the Court. [Court of Appeal Rules 2016, Order III rule 4](https://www.judiciaryzambia.com/wp-content/uploads/2020/10/The-Court-of-Appeal-Rules-2016-2.pdf#page=32)\n\n- **Refusal of the interim injunction:** The Court of Appeal Act makes an exception for an order granting or refusing an injunction. On that basis, leave is generally **not** required to appeal that ruling. [Court of Appeal Act 2016](https://zambialii.org/akn/zm/act/2016/7/eng%402016-05-03)\n\n**Time matters:** the Court of Appeal Rules set a 30-day period for filing a notice of appeal. The Judiciary’s service charter says interlocutory appeals require leave, but the Act’s injunction exception appears to mean a refusal of an injunction does not. Because the rulings are separate, treat each appeal and its deadline separately; promptly ask a Zambian advocate or the High Court registry to confirm the filing route for the injunction ruling. If seeking leave to appeal the amendment ruling, apply to the High Court promptly and do not assume that filing the leave application extends the appeal deadline. [Rules, Order III rules 3–4](https://www.judiciaryzambia.com/wp-content/uploads/2020/10/The-Court-of-Appeal-Rules-2016-2.pdf#page=32) · [Judiciary Court of Appeal Service Charter](https://judiciaryzambia.com/wp-content/uploads/2023/07/Court-Of-Appeal-Service-Charter.pdf#page=7)\n\nThis is general information, not a review of your orders or the case record.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "mproc-interlocutory-appeal-leave",
+ "question": "I am in Zambia. In a civil case in the Zambian High Court, the judge refused my application to amend my defence. In a separate ruling the same judge also refused my application for an interim injunction. Can I appeal both rulings straight to the Court of Appeal? If I need leave, who do I ask and how fast?",
+ "system": "chatgpt",
+ "seconds": 34.4,
+ "asked": "2026-12-12T23:52:31"
+}

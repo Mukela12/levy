@@ -1,0 +1,55 @@
+{
+ "answer": "**Your untaken leave is worth about K2,222.47 before tax. That is 13 days at K170.96 a day.** The Employment Code Act says untaken leave is paid when the contract ends [Employment Code Act No. 3 of 2019, s.36(5)].\n\n**How the 13 days come out**\n- You served 1 March 2025 to 31 August 2026, which is 18 full months. Leave accrues at at least 2 days a month under s.36(1), so you accrued 36 days.\n- You took 23 days, which leaves 13 untaken. I worked out the 36 days myself, so check it against your contract and your leave records.\n- A contract can give more than 2 days a month, and then you would have more days owed.\n\n**How the daily rate comes out**\n- The calculator values a day on basic pay only: K5,200 × 12 ÷ 365 = K170.96. Your allowances (housing, transport, lunch) are not included.\n- Some employers divide by 26 working days instead. That gives a higher daily rate, about K200 a day. If yours does, ask for it. The Act's text on the divisor is not in the calculator output, so I can't say which method is required.\n\n**Tax on the leave pay**\n- Leave pay is taxable (ZRA Practice Note No. 1 of 2026, para 38).\n- The calculator ran your final month's wages of K7,240 (basic plus allowances) together with the leave pay. It assumes wages were paid up to 31 July, so August is still outstanding. Tell me if August was already paid.\n- On that basis, total gross is K9,462.47. After PAYE of K1,127.11, NAPSA of K362.00 and NHIMA of K52.00, the net is about K7,921.36.\n- NAPSA is taken on the wages only. Whether leave pay counts as earnings for NAPSA is not settled in my library, so confirm that with NAPSA.\n- The PAYE figure is an estimate. A cumulative adjustment for the year could change it.\n\n**Gratuity**\nYou are on a permanent contract, so there is no statutory gratuity unless your contract or a collective agreement provides one.\n\nAsk your employer for ZRA Form ITF/P13(2), the form recording your year's pay and tax, so your next employer deducts PAYE correctly.\n\nThe calculator rules have not yet been checked by an advocate. If the employer disputes the 13 days, I can search case law on accrued leave.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.07495550000000001,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "mode": "final_pay",
+    "monthly_basic_pay": 5200,
+    "monthly_allowances": 2040,
+    "employment_start_date": "1 March 2025",
+    "contract_start_date": "1 March 2025",
+    "termination_date": "31 August 2026",
+    "termination_reason": "resignation",
+    "contract_type": "permanent",
+    "employee_worked_notice": true
+   }
+  },
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 5200,
+    "termination_reason": "resignation",
+    "start_date": "1 March 2025",
+    "termination_date": "31 August 2026",
+    "contract_type": "permanent"
+   }
+  },
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "mode": "final_pay",
+    "monthly_basic_pay": 5200,
+    "monthly_allowances": 2040,
+    "employment_start_date": "1 March 2025",
+    "contract_start_date": "1 March 2025",
+    "termination_date": "31 August 2026",
+    "termination_reason": "resignation",
+    "contract_type": "permanent",
+    "employee_worked_notice": true,
+    "accrued_leave_days": 13
+   }
+  }
+ ],
+ "id": "calc-leave-pay-full-pay-formula",
+ "question": "I joined a company on 1 March 2025 on a permanent contract and resigned with proper notice; my last day was 31 August 2026. I took 23 days of leave in that time. My pay is K5,200 basic, K1,560 housing allowance, K300 transport allowance and K180 lunch allowance a month. How much should they pay me for my untaken leave?",
+ "system": "levy",
+ "seconds": 18.3,
+ "asked": "2026-12-13T00:03:59"
+}

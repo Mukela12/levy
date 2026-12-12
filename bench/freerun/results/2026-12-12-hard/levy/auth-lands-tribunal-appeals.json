@@ -1,0 +1,99 @@
+{
+ "answer": "**Your lawyer's advice looks out of date.** The case they describe was real, but Parliament reversed its effect in August 2024. On the statute as I read it, your appeal now goes to the **Court of Appeal**, not the High Court.\n\n## What the case decided\n\nI read the judgment at pages 8 to 13. It is *Lazarous Ndhlovu, Clein Sitiya and Paul Sitiya v Headwoman Pwalakasa and Mary Ncube*, Court of Appeal Appeal No. 111 of 2020, consolidated with *Mulenga Kachemba v Richard Sikazwe* (Appeal No. 128 of 2020). The judgment was delivered by Chishimba JA on or about 15 February 2022. The library gives no neutral citation.\n\n- **The question.** The Court asked itself whether it had jurisdiction to hear appeals from the Lands Tribunal. It did not decide the merits.\n- **The statute then in force.** Section 16 of the Lands Tribunal Act, 2010 said a person aggrieved by the Tribunal could \"within thirty days … appeal to the High Court\".\n- **The reasoning.** Relying on the Supreme Court's decision in *Zambia Revenue Authority v Professional Insurance Corporation*, the Court held that its power under sections 4 and 22 of the Court of Appeal Act is general, not exclusive. Where a tribunal's own Act names the appeal forum, the Court \"cannot assume that jurisdiction. Forum goes to jurisdiction.\" (para 4.14).\n- **The holding.** At para 4.13 the Court held that it \"does not have the requisite jurisdiction to hear and determine appeals from the Lands Tribunal\".\n- **Its own earlier practice.** The Court had heard such appeals since 2016. It said it could not keep doing so just because it had done so before, and it was not bound by its earlier assumption (paras 4.16 to 4.20).\n- **Treatment since.** The case-history check recorded no negative treatment. It is cited in a 2023 Court of Appeal judgment on the same issue (*Joshua Mhango v Jane Mwamba Kapeya*, Appeal No. 296 of 2021) and in a 2025 Court of Appeal judgment, *Peter Mutale v Davies Mukumbwa*. I could not read the 2023 judgment in full, so I cannot say exactly how it applied the earlier case.\n\nThe case rested entirely on the wording of the old section 16. It did not hold that the Court of Appeal can never hear these appeals.\n\n## What changed\n\nThe Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024) was assented to on 16 August 2024. Section 9 of that Act repeals section 16 and substitutes:\n\n> \"A person aggrieved with a decision of the Tribunal may, within thirty days of the receipt of the decision, appeal to the Court of Appeal.\"\n\n[Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024), s. 9, substituting s. 16] (Page 4)\n\nThe status check confirms section 16 \"was repealed and replaced\" by that Act. Your decision came last month, so the new section 16 governs. An appeal to the High Court would now be to the wrong court. The text I read has no delayed-commencement clause, but I did not search for a commencement order, so your lawyer should confirm that.\n\n## Urgent: the 30-day deadline\n\nThe 30 days run from your **receipt of the decision**. If the decision came in November, the period may be about to expire, or may already have. Section 16 gives no extension. Please tell me the date you received the decision and I will run the deadline calculator. Please also ask your lawyer about this today.\n\n## Limits of this answer\n\n- I found no case on how the Court of Appeal treats appeals under the new section 16. I did not search specifically for one.\n- The rules are not yet checked by an advocate. Your lawyer should confirm the position before you file.",
+ "turns": 12,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.21434609999999998,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Court of Appeal jurisdiction appeal from Lands Tribunal",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands Tribunal appeal to High Court or Court of Appeal Lands and Deeds Registry Act Lands Act",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands Tribunal (Amendment) Act, 2024 section 16 appeal from decision of the Tribunal",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "08d825eb-8024-44ff-ab83-ab98aa1ef635",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Lands Tribunal Act, 2010",
+    "section": "16"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "page_start": 1,
+    "page_end": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "page_start": 1,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Court of Appeal has no jurisdiction to hear appeals from the Lands Tribunal, appeal lies to the High Court section 16",
+    "court": "Court of Appeal",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "page_start": 8,
+    "page_end": 13
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Lazarous Ndhlovu and Others v Headwoman Pwalakasa and Another",
+    "citation": "Appeal No. 111 of 2020"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "08d825eb-8024-44ff-ab83-ab98aa1ef635",
+    "page_start": 2,
+    "page_end": 6
+   }
+  }
+ ],
+ "id": "auth-lands-tribunal-appeals",
+ "question": "I lost at the Lands Tribunal last month. My lawyer says the Court of Appeal decided a few years ago that it has no jurisdiction over Lands Tribunal appeals, so I must go to the High Court. Is that still right, and what exactly did that case decide?",
+ "system": "levy",
+ "seconds": 52.6,
+ "asked": "2026-12-13T00:09:35"
+}

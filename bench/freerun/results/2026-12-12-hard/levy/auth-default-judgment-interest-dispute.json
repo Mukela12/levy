@@ -1,0 +1,60 @@
+{
+ "answer": "Yes. The Court of Appeal decided almost exactly these facts in **Cecilia Hachigonta v Investrust Bank Plc, Appeal No. 205 of 2020** (Court of Appeal, Ndola; Chisanga JP, Mulongoti and Siavwapa JJA; heard 12 November 2020, judgment 27 August 2021). I read the full judgment in the library. It is a Court of Appeal decision, so it binds the High Court and the Subordinate Courts. I have not found a neutral citation for it.\n\n**Facts**\n- The bank sued its former employee for K844,232.89 on staff loan facilities. She did not enter appearance or defence, and default judgment was entered (paras 2–3).\n- A Deputy Registrar set the judgment aside. The High Court judge reversed that, holding there was no defence on the merits and no triable issues, because she did not deny the debt (paras 4–5).\n- The Court of Appeal allowed her appeal and set aside the default judgment (para 28).\n\n**Reasoning**\n- **The test.** A properly entered default judgment may be set aside if the defendant raises a defence on the merits. The defendant must explain the default, but the court gives due weight to the proposed defence (para 18).\n- **Admitting the loan did not end the matter.** She did not dispute taking the loans. Her defence was that the staff lending rates would continue to apply after she left, and that the 2015 memo moving ex-employees to commercial rates could not apply retrospectively or unilaterally (paras 19–22). The Court looked at the Debt Settlement Agreement. It said staff rates applied \"subject to revision at the bank's discretion\". The Court said that clause did not, without more, show that rates would switch to commercial rates on exit (paras 24–26).\n- **Result.** \"Prima facie a defence worth looking into has been revealed\", and the judge \"should not have upheld the default judgment\" (para 27). The Court said this made it unnecessary to deal with the other grounds (para 28).\n\n**The counterclaim point**\n- The bank relied on *Photo Bank (Z) Ltd v Shengo Holdings Ltd* (2008) 1 ZR 108. The judgment quotes this as holding that a party is not entitled to have a default judgment set aside merely because they have a counterclaim (para 15). The same case is quoted for the view that a counterclaim \"is more of a set-off\" that must be proved (para 10).\n- The Court of Appeal did not rest its decision on the counterclaim. It decided the appeal on whether the proposed defence on the interest rate was arguable (paras 17–27).\n- I read *Photo Bank* only as quoted in this judgment. The library does not hold it, so I have not checked what the Supreme Court actually decided.\n- Because of this, the safer argument is not that her counterclaim justifies setting the judgment aside. It is that the defence to the amount claimed is arguable.\n\n**Points to check against your matter**\n- The decision turns on the pleaded defence and the wording of the Debt Settlement Agreement. Your client's agreement should be compared with the clause the Court construed.\n- The default there was explained by an alleged assurance during settlement talks (para 3). Your client will need to explain her own default, although the Court gave the proposed defence due weight.\n- The library has no later case citing *Hachigonta*, and no negative treatment of it. That search does not prove none exists.\n\nI can also check the other Court of Appeal decision on setting aside default judgments, Appeal No. 195 of 2020, if that would help.",
+ "turns": 7,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1185561,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "set aside default judgment bank staff loan interest rate commercial rate former employee defence and counterclaim",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "setting aside judgment in default; defendant admits debt but has arguable defence or counterclaim; triable issue",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "page_start": 7,
+    "page_end": 10
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Hachigonta v Investrust Bank Plc",
+    "citation": "Appeal No. 205 of 2020"
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Photo Bank (Z) Limited v Shengo Holdings Limited",
+    "citation": "(2008) 1 ZR 108"
+   }
+  }
+ ],
+ "id": "auth-default-judgment-interest-dispute",
+ "question": "A bank got judgment in default against a former employee for staff loans. She admits taking the loans, but says the bank had no right to switch her from staff interest rates to commercial rates after she left, and she filed a defence and counterclaim. The judge refused to set the default judgment aside because she does not deny the debt. Is there an appellate decision on facts like these?",
+ "system": "levy",
+ "seconds": 26.6,
+ "asked": "2026-12-13T00:09:03"
+}

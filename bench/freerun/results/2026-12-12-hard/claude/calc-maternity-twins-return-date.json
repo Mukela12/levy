@@ -1,0 +1,14 @@
+{
+ "answer": "**You are due back at work on Tuesday, 16 June 2026.**\n\n- Zambia's Employment Code Act No. 3 of 2019 (section 41) gives 14 weeks of maternity leave. For multiple births, a WageIndicator summary says it can be extended to 18 weeks. Twins fall under that.\n- 18 weeks is 126 days. Counting from 10 February 2026 as day 1, your last day of leave is Monday, 15 June 2026. Your first day back is Tuesday, 16 June.\n- I couldn't open the Act's full text. The 18-week figure comes from the WageIndicator summary, and I didn't see the statutory wording. Please check section 41 or ask your HR department.\n- If your employer counts the leave differently, or your contract gives more than the statutory minimum, your date could differ. If your 18 weeks ran from a different start date, your return date would shift to match.\n\nSources:\n- [WageIndicator Zambia: Maternity and Work](https://wageindicator.org/en-zm/work-in-zambia/labour-law/maternity-and-work)",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "calc-maternity-twins-return-date",
+ "question": "I am in Zambia. I gave birth to twins on 10 February 2026 and my maternity leave started that day; I am taking all of it after the birth. Under Zambia's Employment Code, on what date am I due back at work?",
+ "system": "claude",
+ "seconds": 38.6,
+ "asked": "2026-12-12T23:51:20"
+}

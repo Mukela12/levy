@@ -1,0 +1,14 @@
+{
+ "answer": "Zambia's National Assembly now has **266 elected members**: 226 constituency seats and 40 reserved seats. This comes from Constitution Amendment Bill No. 7 of 2025, which passed 131 to 2 in Parliament and was signed by President Hichilema on 18 December 2025. Before that, there were 156 elected constituency seats.\n\n**How the seats are filled**\n- **226 constituency seats:** Voters elect these by first-past-the-post in single-member constituencies.\n- **40 reserved seats:** These are filled by proportional representation.\n  - **Women:** 20 seats\n  - **Youths:** 15 seats\n  - **Persons with disabilities:** 5 seats\n\nThe August 2026 general election was the first held under this system.\n\n**Caveats**\n- The final numbers differ from an earlier draft, which proposed 211 constituency seats and fewer reserved seats (up to 20 for women, 12 for youths and 3 for persons with disabilities).\n- I haven't confirmed the exact rules for how parties draw up the proportional lists. The Electoral Commission of Zambia or the Parliament website should have those.\n- The 266 covers elected members only. Nominated members and other ex-officio members are extra, and I haven't checked their current number.\n- Sources disagree on the act's number: some say No. 7 and one says No. 13 of 2025.\n\nSources:\n- [National Assembly of Zambia (Wikipedia)](https://en.wikipedia.org/wiki/National_Assembly_of_Zambia)\n- [Constitution of Zambia (Amendment) Act, No. 7 of 2025 (Wikipedia)](https://en.wikipedia.org/wiki/Constitution_of_Zambia_(Amendment)_Act,_No._7_of_2025)\n- [HH Signs Bill 7 into Law (Open Zambia)](https://www.openzambia.com/politics/2025/12/18/hh-signs-bill-7-into-law-ushering-in-new-era-of-inclusive-democracy)\n- [An Enlarged but Weakened Parliament? (ConstitutionNet)](https://constitutionnet.org/news/voices/enlarged-weakened-parliament-zambias-proposed-constitutional-amendments)\n- [Dabafinance: Zambia Lawmakers Approve Constitutional Changes](https://dabafinance.com/en/news/zambia-parliament-approves-constitution-amendment-bill-7)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "new-national-assembly-composition",
+ "question": "I am in Zambia. How many members does Zambia's National Assembly now have, and how are the seats for women, youths and people with disabilities filled?",
+ "system": "claude",
+ "seconds": 20.8,
+ "asked": "2026-12-12T23:56:16"
+}

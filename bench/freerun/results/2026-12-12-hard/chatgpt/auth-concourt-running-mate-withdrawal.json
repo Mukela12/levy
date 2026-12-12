@@ -1,0 +1,13 @@
+{
+ "answer": "**A running mate cannot withdraw after nominations close.** Zambia’s Constitutional Court ruled on 31 July 2026 that the law does not permit a running mate to resign or withdraw from the election. The presidential ticket is expected to have a validly nominated running mate through polling day, except in circumstances such as the running mate’s death. [*Isaac Mwanza v Electoral Commission of Zambia and Another*](https://sheriahub.com/cases/zm/caselaw/isaac-mwanza-v-electoral-commission-of-zambia-and-anor-2026-ccz-0012-2026-zmcc-21-31-july-2026-c14fc8b8e7b3c71d)\n\nFor a **presidential candidate**, the Court said withdrawal after nominations is possible under the law. If the ballot papers have not yet been printed, ECZ must remove the candidate’s name. If the papers have already been printed and removal is impracticable, the name may remain, but **votes cast for that candidate are invalid** and do not count toward the valid-vote total used to determine whether the winner has secured more than 50%. [Court judgment, paragraphs 74–78](https://sheriahub.com/cases/zm/caselaw/isaac-mwanza-v-electoral-commission-of-zambia-and-anor-2026-ccz-0012-2026-zmcc-21-31-july-2026-c14fc8b8e7b3c71d)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "auth-concourt-running-mate-withdrawal",
+ "question": "I am in Zambia. Can a running mate pull out of a Zambian presidential election after nominations close, and what happens to votes for a presidential candidate who withdraws after the ballot papers are printed?",
+ "system": "chatgpt",
+ "seconds": 25.6,
+ "asked": "2026-12-12T23:55:37"
+}

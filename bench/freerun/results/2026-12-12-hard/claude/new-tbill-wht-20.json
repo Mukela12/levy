@@ -1,0 +1,14 @@
+{
+ "answer": "I can't confirm this for you. The sources I could read disagree, and I couldn't open the Act itself.\n\n**What I found**\n- An earlier search summary said the Income Tax (Amendment) Act No. 10 of 2025 raised withholding tax on Treasury bill and government bond interest from 15% to 20%. That summary didn't give an effective date or say how the change treats bills bought earlier.\n- The PwC Worldwide Tax Summaries page still lists government bond coupon interest at 15%. It doesn't mention Treasury bills or any change.\n- I couldn't read the Act text. The PwC budget bulletin returned an access error, and the Parliament PDF failed a certificate check.\n\n**What this means for you**\n- I can't say whether 15% still applies to your March 2025 bills until they mature.\n- Withholding tax is usually set by the law in force when the interest is paid or discounted. Unless the Act has a savings or transitional clause, a new rate would normally apply to income paid after it takes effect. Check whether it has such a clause.\n- Treasury bills are short, at 91 to 364 days. A bill bought in March 2025 would have matured by about March 2026 at the latest. If that applies to you, the rate in force when you were paid is what counts. That may be the old rate if payment came before the change took effect.\n\n**How to check**\n1. Look at the withholding shown on your maturity statement from the Bank of Zambia or your broker.\n2. Read the withholding tax section and commencement or savings clause in Act No. 10 of 2025, on the Parliament of Zambia or ZambiaLII sites.\n3. Ask the Zambia Revenue Authority or your broker which rate applied to your payment date.\n\nIf you tell me the dates your bills matured, I can work out which rate would probably apply.\n\nSources:\n- [PwC Zambia withholding taxes](https://taxsummaries.pwc.com/zambia/corporate/withholding-taxes)\n- [PwC Zambia 2026 national budget bulletin](https://www.pwc.com/zm/en/assets/pdf/zambia-2026-national-budget-bulletin.pdf)\n- [Income Tax (Amendment) Act No. 10 of 2025](https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2010%20of%202025%20-%20The%20Income%20Tax%20(Amendment)-Act.pdf)\n- [ZambiaLII bill summary, Income Tax (Amendment) Bill No. 9 of 2025](https://zambialii.org/articles/2025-07-03/Maria/bill-summary-income-tax-amendment-bill-no-9-of-2025)",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "new-tbill-wht-20",
+ "question": "I am in Zambia. I bought Zambian Treasury bills in March 2025 when withholding tax on the interest was 15%. Does the 15% rate still apply to them until they mature?",
+ "system": "claude",
+ "seconds": 34.6,
+ "asked": "2026-12-12T23:56:27"
+}

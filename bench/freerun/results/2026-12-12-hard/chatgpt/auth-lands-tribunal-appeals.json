@@ -1,0 +1,13 @@
+{
+ "answer": "**No. For a decision you received last month, the ordinary appeal route is now to the Court of Appeal, within 30 days of receiving the Lands Tribunal’s decision.** Section 9 of the *Lands Tribunal (Amendment) Act No. 7 of 2024* replaced section 16 of the Lands Tribunal Act with that rule. The Act is dated 16 August 2024 and is recorded as having commenced that day. [Act No. 7 of 2024](https://zambialii.org/akn/zm/act/2024/7/eng%402024-08-16)\n\nYour lawyer is likely referring to *Lazarous Ndhlovu & 2 Others v Headwoman Pwalakasa & Another* (Appeal No. 112/2020), decided in 2022. The Court of Appeal held that, under the **then-existing** section 16, appeals from the Lands Tribunal went to the High Court, so the Court of Appeal lacked jurisdiction to hear them. A later Court of Appeal judgment described *Ndhlovu* that way. [*Ndhlovu* case summary](https://www.jibudocs.com/public/summaries/bc931b5b-7f52-c32c-79d3-5ec97615156c) · [2023 Court of Appeal judgment discussing it](https://judiciaryzambia.com/wp-content/uploads/2023/11/App-296-2021-Joshua-Mhango-1-Vs-Jane-Mwamba-Kapeya-02-November-2023-Coram-Chashi-Muzenga-Patel-JJA.pdf)\n\nSo *Ndhlovu* did **not** decide that the Court of Appeal can never hear Lands Tribunal appeals. Parliament changed the statutory route in 2024. Because you say you received the decision last month, the 30-day limit may be running now; ask your lawyer promptly to confirm the filing deadline, required appeal documents, and any step needed if the deadline has passed. This is general legal information, not advice on your particular case.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "auth-lands-tribunal-appeals",
+ "question": "I am in Zambia. I lost at the Lands Tribunal last month. My lawyer says the Court of Appeal decided a few years ago that it has no jurisdiction over Lands Tribunal appeals, so I must go to the High Court. Is that still right, and what exactly did that case decide?",
+ "system": "chatgpt",
+ "seconds": 28.2,
+ "asked": "2026-12-12T23:54:58"
+}

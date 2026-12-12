@@ -1,0 +1,13 @@
+{
+ "answer": "Yes. In *Col Henry Chiwaye v Corporate Air Limited* [2023] ZMCA 264, the Court of Appeal held that the pilot’s expired medical certificate put him in breach of his contract and could support a gross-negligence charge. But the employer still had to give him a hearing under section 52(3) of the Employment Code Act. Because he was dismissed without being charged or heard, the dismissal was unfair and unlawful. ([Court of Appeal judgment](https://judiciaryzambia.com/wp-content/uploads/2023/11/App-229-2021-Col-Henry-Chiwaya-Vs-Corporate-Air-Limited-26-Oct-2023-Coram-Kondolo-Sc-Majula-Chembe-JJA.pdf))\n\nThe contract’s notice period was 30 days, but the court awarded a **global sum of three months’ salary** for unlawful dismissal and emotional distress. It said the abrupt, high-handed and demeaning way the dismissal was handled justified going beyond the normal measure of damages. Interest was awarded at the average short-term deposit rate from the complaint date to judgment, then 6% per year until payment.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "auth-unfair-dismissal-no-hearing",
+ "question": "I am in Zambia. A pilot was summarily dismissed by email for gross negligence because his licence had expired. He was never charged or heard. On appeal the court found he really was in breach of his contract. Can the dismissal still be unfair, and what damages did the court give? His notice period was 30 days.",
+ "system": "chatgpt",
+ "seconds": 26.1,
+ "asked": "2026-12-12T23:55:11"
+}

@@ -1,0 +1,51 @@
+{
+ "answer": "**No, don't pin it as written.** Three of its four statements conflict with the Competition and Consumer Protection Act, 2010 (as amended in 2023), and two of them could expose you to penalties.\n\n## Problems, line by line\n\n**1. \"ALL SALES ARE FINAL. No refunds, no returns.\"**\n- The Act says a shop owner or occupier \"shall not cause to be displayed any sign or notice that purports to disclaim any liability or deny any right that a consumer has under this Act or any other written law.\" [Competition and Consumer Protection Act, 2010, s.48(1)] (Page 27)\n- The 2023 Amendment extended this to \"premises **or platform**\". [Competition and Consumer Protection (Amendment) Act, 2023, s.20] (Page 8). On its wording, a pinned Facebook post or WhatsApp catalogue notice is caught.\n- A blanket \"no refunds\" notice denies the refund and replacement rights in point 2 below.\n- **Penalty:** up to 150,000 penalty units for a person (150,000 × K0.40 = up to K60,000), or up to 10% of annual turnover for an enterprise. [Amendment Act, s.20(b)] (Pages 8–9) These are maximums, not fixed fines. The K0.40 unit value is set by SI No. 25 of 2024, so confirm it is still current.\n\n**2. \"Faulty items: store credit only, no cash refund or replacement.\"**\n- You must not supply a consumer with goods that are \"defective, not fit for the purpose for which they are normally used\". [s.49(1)] (Page 28)\n- If you do, you must, \"within seven days of the supply of the goods\", either refund the price, or replace the goods if practicable and the consumer so chooses. [s.49(3)] (Page 28)\n- The 2023 amendment inserted \"or an agreed reasonable time\" after \"seven days\". [Amendment Act, s.21(b)] (Page 9) The choice is the consumer's, not yours.\n- Supplying defective goods is an offence. The penalty is up to 500,000 penalty units for a person (500,000 × K0.40 = up to K200,000), or up to 10% of annual turnover for an enterprise. [Amendment Act, s.21(a)] (Pages 8–9)\n- Store credit only is therefore not compliant.\n\n**3. \"Tell us within 48 hours.\"**\n- I found no provision in the Act that sets a 48-hour limit. Cutting the claim period to 48 hours looks like another way of denying a right the Act gives.\n- It also risks being an unfair term. A contract term is unfair \"if it causes a significant imbalance in the parties' rights and obligations… to the detriment of the consumer\", and an unfair term \"shall not be binding\". [s.53(1)–(2)] (Pages 30–31)\n- A reasonable window for reporting a fault is fine, but I would not use 48 hours.\n\n**4. \"By buying from us you agree that we are not liable for any defects.\"**\n- This is the weakest line. It is a disclaimer of the kind s.48 prohibits, and it is probably an unfair term under s.53 that would not bind the buyer.\n- Under the English Sale of Goods Act 1893, which applies in Zambia, goods bought by description from a dealer carry an implied condition of \"merchantable quality\". Goods are also implied to be reasonably fit for a purpose the buyer has made known. [Sale of Goods Act 1893, s.14(1)–(2)]\n- That Act allows implied terms to be excluded by \"express agreement\", [s.55]. But that Act applies \"subject to… any Zambian Act on the same matter\", so the 2010 Act's rules on disclaimers and unfair terms take priority over any exclusion.\n\n**Consumers can also complain to the Commission** about defective goods, unfair terms and prohibited disclaimers. [s.54(c), (d), (f)] (Page 31)\n\n## What you can safely say\nYou can restrict returns where the product is not faulty, for example change of mind, or used or damaged by the buyer. A draft along these lines would work:\n\n> **RETURNS POLICY**\n> - Faulty or defective items: tell us as soon as you notice the fault, with photos if possible. We will refund the price or, if you prefer and a replacement is available, replace the item. Nothing in this policy limits your rights under Zambian consumer law.\n> - Change of mind: we do not accept returns for change of mind on items that are unused, in original packaging, and not tried or opened. [Choose your own window, e.g. 7 days.]\n> - Items damaged by the buyer through misuse, water or drops are not covered as faulty.\n> - Contact us on WhatsApp with your order details.\n\n## Caveats\n- I have not read the Act's definitions of \"consumer\" and \"enterprise\". A small seller on Facebook and WhatsApp is, on the face of it, supplying consumers, but I have not confirmed this.\n- The library's note on s.49 shows only the amendments above. I have not checked whether other provisions of the 2023 Act, or any regulations, add rules for online or distance sales.\n- This is research from the statute, not a lawyer's opinion. If you sell at volume, a short review by an advocate or the Competition and Consumer Protection Commission is worth the cost.\n\nI can turn the draft above into a formatted notice for your page if you want.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1558204,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Competition and Consumer Protection Act consumer goods defective refund replacement unfair terms exclusion of liability",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Sale of Goods Act 1893 implied condition merchantable quality fitness exclusion of implied terms",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Competition and Consumer Protection Act 2010"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "disclaimer displayed at trading premises goods sold not returnable; unfair contract term consumer",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Amendment Act 2023 section 49 repealed and replaced supply of defective goods refund replace consumer; section 48 disclaimer amended",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  }
+ ],
+ "id": "draft-online-shop-no-refunds",
+ "question": "I sell phone accessories through my Facebook page and WhatsApp catalogue, delivering in Lusaka and Kitwe. I want to pin this returns policy. Is it OK?\n\n\"RETURNS POLICY\n- ALL SALES ARE FINAL. No refunds, no returns.\n- If an item is faulty, tell us within 48 hours and we will give you store credit only. We do not refund cash or replace items.\n- By buying from us you agree that we are not liable for any defects.\"",
+ "system": "levy",
+ "seconds": 32.4,
+ "asked": "2026-12-13T00:12:06"
+}

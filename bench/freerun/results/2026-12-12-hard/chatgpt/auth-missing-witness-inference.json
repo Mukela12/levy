@@ -1,0 +1,13 @@
+{
+ "answer": "Not automatically. Zambia’s adverse inference for an uncalled witness is discretionary, not a rule that the court must presume the witness would have helped the accused.\n\nUnder **section 143(d) of the Evidence Act, Chapter 43**, a court may presume that evidence which could be produced but is not produced would, if produced, be unfavourable to the person who withheld it. The court considers whether the witness was available, whether their evidence was material, and why the party did not call them. The inference is not automatic and does not by itself decide the case.\n\nSo the mother’s or aunt’s absence may support an argument that the court should be cautious about the prosecution’s account of the first complaint, especially if their evidence could clarify what was said or when. But it does not require the court to presume their testimony would have supported the accused. Nor does their absence alone necessarily defeat the prosecution case.\n\nThe exact result can depend on the trial record and the court’s treatment of the first complaint. A Zambian criminal lawyer can assess whether the omission was material in this particular case.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "auth-missing-witness-inference",
+ "question": "I am in Zambia. In a defilement trial the prosecution never called the victim's mother or aunt, who received her first complaint. Defence counsel says the court must presume their evidence would have helped the accused. Is that right in Zambia?",
+ "system": "chatgpt",
+ "seconds": 12.1,
+ "asked": "2026-12-12T23:55:10"
+}

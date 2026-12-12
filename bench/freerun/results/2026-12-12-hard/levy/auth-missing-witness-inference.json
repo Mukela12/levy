@@ -1,0 +1,67 @@
+{
+ "answer": "**Partly right, but not as an automatic rule.** Zambian courts do draw an adverse inference where the prosecution fails to call a witness it should have called. The inference is not presumed every time a witness is left out. Its availability depends on the facts, and a defence submission that \"the court must presume\" overstates it.\n\n**What I could confirm**\n\n- *Chisepo v The People* (Supreme Court, Appeal No. 198 of 2014) fits your facts closely. There are two entries for it on the ZambiaLII index: [2015] ZMSC 166 (14 April 2015) and [2018] ZMSC 608 (10 May 2018). They are listed as separate judgments, and I could not tell why. According to the ZambiaLII summaries, the prosecution in this rape case did not call the prosecutrix's uncle, who first saw her and heard her complaint. The court treated that as a dereliction of duty and held that an adverse inference could be drawn that his evidence would have favoured the appellant. The summaries describe the inference as \"permissible\", not mandatory. The links are https://zambialii.org/akn/zm/judgment/zmsc/2015/166/eng@2015-04-14 and https://zambialii.org/akn/zm/judgment/zmsc/2018/608/eng@2018-05-10.\n- The same summaries say the court acquitted. That was not on the missing witness alone. The complainant had been untruthful on material points, there was no corroboration, and the appellant's account was plausible.\n- *Kabaila and another v The People* [1991] ZMSC 64 (Supreme Court, 6 March 1991) is also on the index. The summary says the prosecution's failure to call key witnesses \"undermined\" its case. That was again alongside other defects.\n- A High Court summary, *Brenda Tembo Mukalula v The People* [2018] ZMHC 567, describes a similar \"dereliction of duty\" approach. It is persuasive only.\n\nI have not read any of these judgments. I only have the Laws.Africa summaries, and the library has no judgment I could open on this point. *case_history* showed no library judgment citing *Chisepo*, so I could not check how later courts treat it. Please read the judgment before you cite it.\n\n**Where the defence submission is weak**\n\n1. **The inference is permissive.** On the summaries it is something the court may draw, and it depends on the omission being a real dereliction. Calling it a presumption the court \"must\" apply goes beyond what I found.\n2. **It works best where the evidence is otherwise thin.** In a defilement case that is typically a child's uncorroborated word, with no medical evidence and no early complaint evidence. One Supreme Court passage in the library (*APP No. 187 of 2020*, p. 1, counsel's quotation of the principle) says a dereliction of duty \"will operate in favour of the accused and result in an acquittal unless the evidence given on behalf of the prosecution is so overwhelming as to offset the prejudice\". That passage is quoted inside counsel's submissions. It does not name the case it comes from, so treat it as a lead and not as the court's own holding.\n3. **The omitted witness must be material and available.** The first-complaint witnesses were important in *Chisepo* because they were the only possible source of early-complaint corroboration. If the prosecution has other corroboration, such as medical findings, the accused's own admission, or circumstances that corroborate, the gap matters much less.\n4. **The prosecution can answer by showing the witness was unavailable, hostile or merely repetitive.** The prosecution is not generally bound to call every person who knows something. I did not find authority for that statement, so check it before relying on it.\n\n**The Court of Appeal defilement cases** that came up in my searches (for example *APP No. 168 of 2020* and *APP No. 144 of 2019*) concern corroboration and relatives' possible bias. They do not decide the missing-witness point. I have not read them in full.\n\n**Practical approach**\n\n- For the defence: argue the omission as a dereliction, show the witness was available, and show that the rest of the prosecution evidence is not overwhelming.\n- For the prosecution: show independent corroboration of the offence and of identity, and show why the omission is not material.\n\nThe deadline calculator does not apply to this question. If you want, I can look for *Chisepo*'s full text on the Judiciary's site, or search for the Supreme Court authorities on dereliction of duty more broadly.",
+ "turns": 9,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1684057,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "failure to call witness adverse inference defilement first complaint mother",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "prosecution failure to call material witness adverse inference",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "prosecution failed to call witness to whom first report made; adverse inference; evidence would have been favourable to accused",
+    "court": "Supreme",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "failure to call a witness not fatal unless prosecution case rests on witness, no duty to call every witness",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "2fcb0c77-2689-4e03-bbf2-dfd19f5baea1",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "search_case_index",
+   "input": {
+    "query": "failure to call witness adverse inference prosecution defilement"
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Chisepo v The People",
+    "citation": "Appeal No. 198 of 2014"
+   }
+  }
+ ],
+ "id": "auth-missing-witness-inference",
+ "question": "In a defilement trial the prosecution never called the victim's mother or aunt, who received her first complaint. Defence counsel says the court must presume their evidence would have helped the accused. Is that right in Zambia?",
+ "system": "levy",
+ "seconds": 40.4,
+ "asked": "2026-12-13T00:10:14"
+}

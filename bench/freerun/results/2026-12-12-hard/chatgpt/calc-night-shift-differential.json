@@ -1,0 +1,13 @@
+{
+ "answer": "Assuming your factory job is covered by Zambia’s **General Order**, your extra night shift differential is **K330.24 for the month**.\n\nA machine operator’s listed minimum hourly rate is **K13.76**. The Order requires an additional **15% of that rate for each hour worked between 18:00 and 06:00**. Your 20 shifts total 160 qualifying hours:\n\n**K13.76 × 15% × 160 = K330.24**. [2023 General Order, machine operator rate and night shift differential](https://www.mlss.gov.zm/wp-content/uploads/2023/12/IS-NO.48.pdf#page=6)\n\nThis is the extra amount, before any deductions. The General Order has exceptions, including where a sector has its own minimum wage order or your conditions are governed by a qualifying collective agreement, so those could affect which rule applies.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "calc-night-shift-differential",
+ "question": "I am in Zambia. I'm a machine operator in a factory paid the minimum wage for my grade. This month I worked 20 night shifts of 8 hours each, from 22:00 to 06:00, and no overtime. How much extra must my employer pay me for working at night this month?",
+ "system": "chatgpt",
+ "seconds": 22.6,
+ "asked": "2026-12-12T23:51:26"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "**Go to the Constitutional Court of Zambia**, not the High Court, for a direct challenge to the instrument’s constitutionality. Article 128 gives the Constitutional Court original jurisdiction over constitutional questions and expressly allows a person to petition it over a statutory instrument alleged to contravene the Constitution. The Bill of Rights route is different; your local-government provisions are in Part XI. ([Constitution, Article 128](https://www.ago.gov.zm/wp-content/uploads/2025/05/Constitution-of-Zambia-Amendment-2016-Act-No.-2_0.pdf#page=48); [Judiciary of Zambia](https://judiciaryzambia.com/constitutional-court/))\n\n**Start by filing a petition in the Court’s Lusaka Registry.** Under the Constitutional Court Rules, it should set out your name and address, the relevant facts, the constitutional provision you say is breached, and the relief you seek. File it with an affidavit verifying the facts, and attach the Gazette and instrument. A constitutional interpretation matter may instead be commenced by originating summons, so have a Zambian constitutional lawyer check the correct form for your pleaded claim. ([Constitutional Court Rules, Orders II and IV](https://zambialaws.com/consolidated-statutes/subsidiary-legislation/851-constitutional-court-act-subsidiary-legislation))\n\n**The deadline is 14 days from publication in the Gazette.** At five days after publication, you appear to be within the window, but act promptly: Article 128(3) sets that limit specifically for challenges to an instrument. ([Constitution, Article 128(3)](https://www.ago.gov.zm/wp-content/uploads/2025/05/Constitution-of-Zambia-Amendment-2016-Act-No.-2_0.pdf#page=48))\n\nIf the Court decides a provision is inconsistent with the Constitution, the instrument is **void from the date it was made**. ([Constitution, Article 128(5)](https://www.ago.gov.zm/wp-content/uploads/2025/05/Constitution-of-Zambia-Amendment-2016-Act-No.-2_0.pdf#page=48))\n\nThis is general legal information, not advice on your specific case. Because the filing period is short, take the Gazette, instrument, and the local-government provisions you rely on to a Zambian lawyer or the Court Registry immediately.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "mproc-si-constitutional-challenge",
+ "question": "I am in Zambia. A minister published a statutory instrument in the Gazette five days ago. I think it conflicts with the Constitution's provisions on local government, not the Bill of Rights. Which court do I go to, how do I start the case, and is there a deadline? What happens to the instrument if I win?",
+ "system": "chatgpt",
+ "seconds": 35.8,
+ "asked": "2026-12-12T23:53:16"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "As of **today, 18-year-olds are adults under Zambia’s Constitution**. The current Article 266 defines an “adult” as someone who has attained 18 and a “child” as someone below 18. Those definitions were changed by the [Constitution of Zambia (Amendment) Act No. 13 of 2025](https://constitution.gov.zm/files/Acts_No_13_of_2025_Constitution_of_Zambia.pdf).\n\nYour notes reflect the earlier wording: the 2016 Constitution set adulthood at 19, while defining a child as someone below 18. At 18, a person therefore wasn’t a “child” under that definition, even though they hadn’t yet reached the constitutional age of adulthood.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "new-constitution-adult-18",
+ "question": "I am in Zambia. My civics notes say that under Zambia's Constitution you only become an adult at 19. Is an 18-year-old an adult or a child under the Constitution today?",
+ "system": "chatgpt",
+ "seconds": 17.3,
+ "asked": "2026-12-12T23:54:01"
+}

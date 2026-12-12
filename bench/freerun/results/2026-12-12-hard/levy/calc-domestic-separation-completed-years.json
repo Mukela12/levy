@@ -1,0 +1,26 @@
+{
+ "answer": "The minimum separation benefit is **K3,300**. That is 3 months of basic pay at K1,100, because she has 7 completed years of service and the benefit is one month's basic pay for every two completed years. The 5 extra months don't count toward a further month. The calculator quotes Para 5(1) of the Domestic Workers Order (SI No. 49 of 2023):\n\n> \"A domestic worker shall, where a domestic worker's contract of employment is terminated, be entitled to separation benefits of not less than one month's basic pay for every two completed years of service and any other dues.\"\n\nI have not opened the Order itself, so this rests on the calculator's quotation.\n\n**Basis of the figure**\n- The K200 transport allowance is not counted, because the benefit is calculated on basic pay.\n- Gratuity does not apply here. The calculator says statutory gratuity under s.73 of the Employment Code Act attaches to long-term contracts, and it does not arise on a permanent contract. You say there is no gratuity contract, so this is a separate benefit. The Order's separation benefit is payable instead of gratuity, never together with it.\n\n**Other amounts owed in addition**\n1. **Outstanding wages** up to her last day worked, which includes the K200 transport allowance for those days.\n2. **Accrued leave pay** for any untaken leave. Leave accrues at 2 days a month under the Employment Code Act s.36(4)-(5). I need the number of untaken days to calculate this.\n3. **Notice, or pay in lieu of notice.** If you do not give her proper notice, the calculator estimates K1,084.80 (30 days at K36.16 a day). That figure assumes a 30-day notice period and a 365-day divisor. Some employers use a 26-working-day divisor, which gives a higher daily rate. Check what notice her contract requires. Whether pay in lieu applies depends on whether you give notice, so it is a contested item.\n\n**Practical points**\n- I ran the calculator with the reason for ending as \"mutual agreement\", which is the closest option. Ending employment because you are relocating is not redundancy under the Code's severance rules as the calculator applies them. If you want to treat it as redundancy, the figures could differ, and I can run that comparison.\n- Service of 7 years 5 months was entered as 7.42 years.\n- The K3,300 is a floor (\"not less than\"). A written contract or a more generous practice could raise it.\n\nThese are estimates of the statutory minimum. Confirm them against the written contract, and if the amounts are disputed, with a practitioner.\n\nIf you give me her untaken leave days and your notice arrangement, I can work out the full final payment.",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0334671,
+ "tools": [
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 1100,
+    "termination_reason": "mutual_agreement",
+    "years_of_service": 7.42,
+    "wage_order": "domestic",
+    "contract_type": "permanent"
+   }
+  }
+ ],
+ "id": "calc-domestic-separation-completed-years",
+ "question": "Our maid has worked for us for 7 years and 5 months. We pay her K1,100 a month plus K200 transport because she lives about 5 km away. We are relocating and ending her employment, and she is not on a gratuity contract. What is the minimum separation package Zambian law requires us to pay her?",
+ "system": "levy",
+ "seconds": 14.3,
+ "asked": "2026-12-13T00:03:55"
+}

@@ -1,0 +1,111 @@
+{
+ "answer": "The High Court hears your petition, but on the usual timeline the 14-day window to file it has probably already closed. I assumed a 13 August 2026 declaration, which is the general election date. You haven't given me the real declaration date, so check it.\n\n**1. Court and deadline**\n- Petitions against an MP's election go to the High Court. Article 73(1) says a person \"may file an election petition with the High Court to challenge the election of a Member of Parliament\" [Constitution of Zambia, Art. 73(1)] (p. 46).\n- You lodge it with the Registrar at the Principal Registry or a District Registry [Electoral Process Act No. 35 of 2016, s.100(2)(a)] (p. 48).\n- It must be presented \"not later than fourteen days after the date on which the result of the election to which it relates is duly declared\" [Electoral Process Act, s.100(3)] (p. 48).\n- The deadline calculator, run from 13 August 2026, gives a last day of Thursday 27 August 2026. That is about 108 days ago.\n- The calculator only says an extension of time could help. I found no provision in the Act that allows one for a petition, so I would not count on it.\n- If the result was declared on a different date, or if this was a by-election, the dates change. Send me the actual declaration date and I will recompute.\n\n**2. How long the court has**\n- Article 73(2) requires the petition to be heard within 90 days of filing. The Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025) inserted \"and determined\" after \"heard\". So the High Court must now hear and decide it within 90 days [Constitution (Amendment) Act, 2025, Amendment 7] (p. 4).\n- The Electoral Process Act says the same: tried and determined \"within ninety days from the date of filing\" [s.106(1)(b)] (p. 51).\n- If the petition is not determined in time because the petitioner failed to actively prosecute it, the court \"shall dismiss the petition for want of prosecution\" [s.106(2)]. You cannot let it drift.\n\n**3. What you must prove**\n- Section 97(2)(a) voids the election only if a corrupt practice, illegal practice or other misconduct was committed by the candidate, or with the knowledge and consent or approval of the candidate or their election or polling agent. It must also be shown that the majority of voters \"were or may have been prevented from electing the candidate… whom they preferred\" [s.97(2)(a)] (pp. 46-47).\n- Section 97(2)(b) covers non-compliance with the Act that \"affected the result of the election\". Section 97(4) saves an election an election officer's breach did not affect.\n- Section 97(3) lets the winner keep the seat if the misconduct was only by an agent and they prove they took all reasonable means to prevent it.\n- A narrow margin helps on non-compliance that affected the result. It does not on its own prove the \"majority of voters\" test for misconduct.\n\n**4. If you lose, where to appeal**\n- Appeals go to the Constitutional Court [Constitution, Art. 73(3)]. Article 128(1)(d) gives it jurisdiction over appeals relating to the election of MPs.\n- Under the Constitutional Court Rules, the notice and memorandum of appeal are filed with the Registrar \"within thirty days after the judgment appealed against\" [Order XI r.3(5)]. The record of appeal is lodged within 30 days after filing the notice [r.5]. An appeal does not stay the judgment unless a court orders it [r.7].\n- Order XI r.2 deals with leave to appeal. In Kaziche Phiri v Banda (CCZ, 2022), leave was only obtained after the 30 days had passed. I have not read how the Court dealt with that, so ask for leave at judgment.\n- I did not find a shorter election-specific appeal period for MP petitions. The five-day period in r.4 covers nomination appeals only. Confirm there is no other rule before relying on the 30 days.\n\n**5. Does the winner sit while the case runs?**\n- Yes. \"A Member of Parliament whose election is petitioned shall hold the seat in the National Assembly pending the determination of the election petition\" [Constitution, Art. 73(4)].\n- If the court finds the respondent was not duly elected and no one else was, the vacancy continues until filled [Electoral Process Act, s.108(4)]. The Commission gazettes any altered result [s.108(5)].\n\n**6. Procedural rules**\n- The High Court (Election Petition) Rules, SI No. 31 of 2026, apply to your petition. I have not read them.\n- In Victor Beleshi v Stephen Kampyongo (2026 CCZ A001), a petition filed on 28 August 2026 was dismissed without a hearing for not supplying copies of authorities under rule 9(3)(c). The Constitutional Court heard the appeal. I have not read how it ruled.\n- Procedural compliance in these petitions is strict.\n\nThe Electoral Process (Amendment) Act, 2026 is in the library. No change to s.100 or s.106 is recorded, but that is not proof they are unchanged. Nothing here has been checked by an advocate. Given the deadline, see a lawyer immediately.",
+ "turns": 14,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.3069552,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "parliamentary election petition Constitutional Court hearing within days appeal",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process Act petition member of Parliament seat vacant pending petition",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Electoral Process Act 2016"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Electoral Process Act 2016",
+    "section": "100"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "73"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process Act election of Member of Parliament void grounds corrupt practice illegal practice majority of voters not prevailed; trial of petition",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process (Amendment) Act 2026 election petition",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process Act appeal against High Court determination election petition Constitutional Court within days notice of appeal",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution of Zambia (Amendment) Act 2025 Article 73 heard and determined within ninety days",
+    "top_k": 4
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process Act section 107 appeal to Constitutional Court election petition High Court decision within seven days",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "constitutional_court",
+    "order": "XI"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "appeal election petition Member of Parliament Constitutional Court record of appeal filed within days of High Court judgment election petition appeal heard within",
+    "top_k": 6,
+    "threshold": 0.55
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "parliamentary_petition",
+      "start_date": "13 August 2026"
+     }
+    ]
+   }
+  }
+ ],
+ "id": "mproc-parliamentary-petition",
+ "question": "I lost a parliamentary seat in Zambia by a few votes and I believe there was serious malpractice. Which court do I petition and by when, how long does the court have, and if I lose, where can I appeal? Does the winner sit in Parliament while the case runs?",
+ "system": "levy",
+ "seconds": 56.3,
+ "asked": "2026-12-13T00:06:25"
+}

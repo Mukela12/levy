@@ -1,0 +1,14 @@
+{
+ "answer": "Under the Constitution today, an 18-year-old is not a child. Your notes' figure of 19 doesn't match what I found.\n\n- **Child:** Article 266 defines a child as a person below 18. In *The People v John Sinkamba and Others* (2025), the Constitutional Court held that anyone over 18 is not a child. The summary I found was inconsistent about the exact wording, so check the article itself on whether someone who is exactly 18 counts as a child.\n- **Adult:** I couldn't confirm that the Constitution defines an adult as 19 or older. One source I found said it does, but that source was garbled, so I wouldn't rely on it. If your notes say that, check the exact article and wording in the Constitution. The notes may be mistaken, or may be quoting a different law.\n- **Other laws:** Some laws still define a child differently. The Defence Act is one example.\n\nI only ran one search and didn't read the full judgment or the Constitution. For anything you'll be assessed on or rely on legally, check Article 266 in the official text and the Sinkamba judgment.\n\nSources:\n- [Case summary: The People v John Sinkamba and Ors (2025/CCZ/R001) [2025] ZMCC 14](https://zambialii.org/akn/zm/doc/case-summary/2025-11-20/case-summary-the-people-v-john-sinkamba-and-ors-2025cczr001-2025-zmcc-14-28-july-2025/eng@2025-11-20)\n- [Who Is Child? ConCourt Explains (Zambian Observer)](https://zambianobserver.com/who-is-child-concourt-explains/)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "new-constitution-adult-18",
+ "question": "I am in Zambia. My civics notes say that under Zambia's Constitution you only become an adult at 19. Is an 18-year-old an adult or a child under the Constitution today?",
+ "system": "claude",
+ "seconds": 23.3,
+ "asked": "2026-12-12T23:56:39"
+}

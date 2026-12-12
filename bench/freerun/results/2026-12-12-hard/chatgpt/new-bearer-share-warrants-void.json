@@ -1,0 +1,13 @@
+{
+ "answer": "**If he has not notified the company in writing by the deadline, he can no longer claim or vote on the strength of the warrant alone.**\n\nZambia’s Companies (Amendment) Act No. 23 of 2025 says a holder of an existing bearer share warrant had to notify the company in writing within six months after the relevant provision commenced on **30 December 2025**. The company then has to convert it into a share issued under the Act and record the holder’s identity. The warrant holder cannot exercise rights unless that conversion happens; an unconverted warrant becomes void when the six-month period expires. On those dates, the deadline was **30 June 2026**. [Official text of the amendment, section 142B](https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2023%20of%202025%2C%20The%20Companies%20%28Amendment%29%20Act.pdf)\n\nIf he **did** notify the company in time and the shares were converted, his rights depend on the resulting registered share and its class rights. If he did not, merely turning up with the old warrant should not entitle him to claim shares or vote under the transition provision.\n\nBefore the amendment, the 1994 Act allowed a bearer to surrender a warrant and be entered in the members’ register; whether the bearer could exercise member rights before registration depended on the company’s articles. [Companies Act, 1994, section 69](https://media.zambialii.org/media/legislation/19826/source_file/a1cb93721b69537e/1994-26.pdf)\n\nFor a live dispute, have a Zambian corporate lawyer check the warrant, the company’s articles, its records and whether any written notice was received by the deadline.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "new-bearer-share-warrants-void",
+ "question": "I am in Zambia. Years ago our company issued share warrants to bearer to an investor. He never asked to be put on the register of members. Can he still turn up with the warrant and claim his shares or vote?",
+ "system": "chatgpt",
+ "seconds": 28.6,
+ "asked": "2026-12-12T23:54:19"
+}

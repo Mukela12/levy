@@ -1,0 +1,13 @@
+{
+ "answer": "Under section 41 of Zambia’s Employment Code Act, maternity leave is 14 weeks, extended by **four weeks for a multiple birth**. That gives you **18 weeks total**. [Employment Code Act, section 41](https://media.zambialii.org/media/legislation/38334/source_file/a8c26db329fadf1e/zm-act-2019-3-publication-document.pdf#page=29)\n\nStarting on **10 February 2026**, your 18 weeks run through **15 June**. You’re due back at work on **Tuesday, 16 June 2026**, assuming no additional leave is agreed.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "calc-maternity-twins-return-date",
+ "question": "I am in Zambia. I gave birth to twins on 10 February 2026 and my maternity leave started that day; I am taking all of it after the birth. Under Zambia's Employment Code, on what date am I due back at work?",
+ "system": "chatgpt",
+ "seconds": 24.4,
+ "asked": "2026-12-12T23:51:00"
+}

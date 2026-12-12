@@ -1,0 +1,45 @@
+{
+ "answer": "No. Your landlord can't insist on payment in US dollars for a domestic office lease in Lusaka. He can insist that the rent is calculated in dollars, but you pay it in kwacha at the market exchange rate.\n\n**The rule**\n\nThe Bank of Zambia Currency Directives, 2025 were published in Gazette No. 7856 of 26 December 2025 under the Bank of Zambia Act, 2022 (ss. 18 and 73). Two provisions decide your question:\n\n- Directive 4(1): \"Settlement of payment for domestic transactions shall only be in domestic currency, except for transactions specified in the Schedule of Exemptions.\" (Page 3)\n- Directive 4(2): settlement of a domestic transaction under a contract denominated in foreign currency \"shall be the corresponding amount of money expressed in the domestic currency converted at the market exchange rate.\" If the parties don't agree which rate to use, \"the current Bank of Zambia Kwacha/US dollar mid exchange rate shall be the reference rate.\" (Page 3)\n\nThe Directives define the \"Bank of Zambia Kwacha/US dollar mid exchange rate\" as the 09:30 average of the Bank's buying and selling rates published on its website. Office rent between a Lusaka landlord and tenant is a \"domestic transaction\". The Directives define that as a payment within Zambia for the credit of a person resident in Zambia.\n\n**What this means for your lease**\n\n1. A dollar-denominated lease is not itself unlawful. The Directives expressly contemplate contracts \"denominated in foreign currency\". The rent figure can stay in dollars. Only the settlement must be in kwacha.\n2. Each month you owe the kwacha equivalent of the dollar rent. Use the rate the lease specifies. If the lease names none, or the parties can't agree, use the Bank of Zambia mid-rate.\n3. The landlord can't demand actual dollars, and you can't lawfully pay in them. Demanding or taking foreign currency for a domestic transaction is an offence. A person who contravenes the Directives faces a fine of up to 2,500 penalty units (2,500 × K0.40 = up to K1,000) or up to two years' imprisonment, or both (Directive 6(1)). That fine is a maximum, not a tariff. The Bank of Zambia may also impose an administrative penalty of up to 1,000,000 penalty units (1,000,000 × K0.40 = up to K400,000) (Directive 6(3)). Directors or managers of a company that offends can be personally liable (Directive 6(2)). The penalty unit value of K0.40 is the current value set by SI No. 25 of 2024, so confirm it if the amount matters.\n\n**Exceptions and limits**\n\n- The Schedule of Exemptions (Page 4) does not list property rental. It covers things like mining-sector taxes, financial products, tourism payments by non-residents, electricity, foreign government enclaves, exports and imports, and farmers' input payments. If your landlord is a non-resident or your lease falls into one of those categories, tell me, because the analysis could change.\n- Where the Government is a party, neither side may quote, pay or demand foreign currency at all (Directive 5), subject to the same exemptions.\n- I checked this against the library copy of the Gazette. I didn't find any later amendment or suspension, but my official-web search was thin. Confirm on the Bank of Zambia website that the Directives are unchanged before you act.\n- I haven't read your lease. Check how it defines the exchange rate, and whether it has any clause on payment currency or a \"rate of exchange\" mechanism. These affect how much kwacha you owe each month.\n- Because the rent is indexed to the dollar, your kwacha amount will move with the exchange rate. The Directives don't cap that. The Landlord and Tenant (Business Premises) Act deals with rent on renewal and review, but I didn't find anything in it on currency.\n\n**What to do**\n\nWrite to the landlord quoting Directive 4, and offer to pay each month in kwacha at the rate your lease specifies. If it names none, offer the Bank of Zambia mid-rate. Pay by bank transfer and keep proof of the rate used. If he refuses, you can complain to the Bank of Zambia. If he threatens to evict you for non-payment in dollars, get a lawyer, because the business-premises tenancy rules have strict notice periods.\n\nI can draft that letter to the landlord if you'd like.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.134135,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "legal tender kwacha payment in foreign currency contract rent denominated in US dollars",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Landlord and Tenant (Business Premises) Act rent currency",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Bank of Zambia Currency Directives 2025 rent foreign currency amendment review",
+    "max_results": 5
+   }
+  }
+ ],
+ "id": "new-kwacha-currency-directives",
+ "question": "My landlord in Lusaka says I must pay the office rent in US dollars because our lease is written in dollars. Can he insist on that?",
+ "system": "levy",
+ "seconds": 32.3,
+ "asked": "2026-12-13T00:07:42"
+}
