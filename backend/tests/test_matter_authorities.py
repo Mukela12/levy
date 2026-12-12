@@ -85,6 +85,15 @@ class MatterAuthorities(unittest.TestCase):
         self.assertEqual(by["High Court Rules (Cap. 27)"]["kind"], "draft")
         self.assertIsNone(by["Nowhere Act"])
 
+    def test_drafts_are_read_as_text_and_the_own_case_is_not_an_authority(self):
+        self.assertEqual(ma._plain("<p>Order VI r.1(1) &amp; <strong>s.51</strong></p><li>x</li>").split(),
+                         ["Order", "VI", "r.1(1)", "&", "s.51", "x"])
+        names = ma._case_names(["Writ action bundle: MUTALE PHIRI v ZAMCRETE SUPPLIES LIMITED", "Phiri v Zamcrete (QA)"])
+        self.assertTrue(ma._own_case("PHIRI v ZAMCRETE SUPPLIES LIMITED", names))
+        self.assertTrue(ma._own_case("Mutale Phiri v Zamcrete Supplies Limited", names))
+        self.assertFalse(ma._own_case("Phiri v Attorney General", names))
+        self.assertFalse(ma._own_case("Sale of Goods Act 1893", names))
+
     def test_someone_elses_matter_is_not_found(self):
         res, _ = self.run_check(owner=OTHER)
         self.assertIsNone(res)
