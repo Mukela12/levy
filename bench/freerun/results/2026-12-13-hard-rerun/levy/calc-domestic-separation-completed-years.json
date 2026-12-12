@@ -1,0 +1,34 @@
+{
+ "answer": "The minimum separation benefit is **K3,300**. That is three months of basic pay at K1,100, based on seven completed years of service. The figure is the legal minimum and does not include the other dues listed below.\n\n**The rule**\n- Paragraph 5(1) of the Domestic Workers Order says a domestic worker whose contract is terminated is entitled to \"separation benefits of not less than one month's basic pay for every two completed years of service and any other dues.\" [Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023 (SI No. 49 of 2023), para 5(1)] (Page 2)\n- Only completed years count. Seven years gives 3 months (7 ÷ 2, rounded down). The extra 5 months of service do not add a further month.\n- The calculation uses basic pay only. The K200 transport allowance is left out of the K3,300.\n- Paragraph 5(2) says she cannot receive both separation benefits and gratuity. Because she is not on a gratuity contract, only the separation benefit applies. [SI No. 49 of 2023, para 5(2)] (Page 2)\n\n**\"Any other dues\" are payable on top of the K3,300**\nThese are separate from the separation benefit. The calculator could not work out the first two without more facts from you.\n1. **Outstanding wages:** any unpaid pay up to her last day, including the K200 transport allowance for those days.\n2. **Accrued leave:** pay for any untaken leave. The calculator values it at full pay of K1,300 (basic plus transport) divided by 26, which is K50 a day. Leave accrues at 2 days a month under Employment Code Act s.36(4)-(5) and is paid under s.37. Tell me how many leave days are untaken and I will compute it.\n3. **Notice or pay in lieu of notice:** if you do not give the required notice, the calculator estimates about K1,282.20, which is 30 days at K42.74 a day. This follows Employment Code Act s.53(2) and (4). I assumed a 30-day notice period. Please check what her contract or the Act actually requires.\n\n**Points to note**\n- Relocation is not \"redundancy\" in the ordinary sense for a household. I treated this as termination with notice. I have not read any provision that gives a domestic worker redundancy pay, so the K3,300 is the benefit I can rely on.\n- The K1,100 basic pay is the 2023 minimum wage, so you are already paying the floor. [SI No. 49 of 2023, para 4(1)] (Page 2)\n- If you pay her more than this, or her written contract gives a better package, that package applies. These figures are minimums.\n- These figures have not been checked by an advocate, so confirm them before you pay.\n\nSend me the number of untaken leave days, the date she was last paid up to, and whether you will give notice. I will then total the full final payment.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1893773,
+ "tools": [
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 1100,
+    "termination_reason": "dismissal_with_notice",
+    "years_of_service": 7.4167,
+    "wage_order": "domestic",
+    "monthly_allowances": 200,
+    "contract_type": "permanent",
+    "napsa_contributed": true
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Domestic Workers Order separation benefits one month's basic pay for every two completed years"
+   }
+  }
+ ],
+ "id": "calc-domestic-separation-completed-years",
+ "question": "Our maid has worked for us for 7 years and 5 months. We pay her K1,100 a month plus K200 transport because she lives about 5 km away. We are relocating and ending her employment, and she is not on a gratuity contract. What is the minimum separation package Zambian law requires us to pay her?",
+ "system": "levy",
+ "seconds": 18.2,
+ "asked": "2026-12-13T01:11:33"
+}

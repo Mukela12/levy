@@ -1,0 +1,30 @@
+{
+ "answer": "**Don't file it as it stands.** It has two serious defects, and both can be fixed before tomorrow.\n\n## 1. The Commissioner for Oaths cannot take it (fatal)\nThe jurat shows that Chisomo Phiri is a partner in Phiri & Co., the Plaintiff's advocates. The Commissioners for Oaths Act forbids this: \"a Commissioner for Oaths shall not exercise any of the powers given to him by this section in any proceeding in which he is solicitor to any of the parties to the proceeding, or clerk to any such solicitor, or in which he is interested.\" [Commissioners for Oaths Act, Section 5, proviso] (Page 2)\n\nOn those words, a partner in the firm on record is very likely caught. That is my inference, because the Act does not define \"solicitor to any of the parties\". An objection could get the affidavit struck out, and it would fall away just when you need the injunction. Have Ms Kasonde re-swear it before a commissioner from another firm, or a court registry commissioner. The jurat must also state truly the place and date of swearing [Commissioners for Oaths Act, Section 6] (Page 2).\n\n## 2. Paragraph 3 is argument and prayer, not evidence\nThe High Court Rules, as quoted in *Kayombo Saviye v Victor Lumayi* (High Court, June 2026, Judge T.S. Musonda), provide:\n\n> \"An affidavit shall not contain extraneous matter by way of objection or prayer or legal argument or conclusion.\" (Order 5 Rule 15)\n\n> \"Every affidavit shall contain only a statement of facts and circumstances to which the witness deposes, either of his own personal knowledge or from information which he believes to be true.\" (Order 5 Rule 16)\n\nI have only read these Rules as quoted in that judgment. The judgment says affidavit evidence is treated like oral testimony. It also says \"whatever could not properly be stated by a witness in the box ought not to appear in an affidavit.\"\n\nThe sentences \"plainly unlawful trespass\", \"no defence\", \"balance of convenience\" and \"I therefore pray…\" are all legal conclusion or prayer. Move them to the summons and the skeleton arguments. Replace them with facts that prove each element of the injunction test.\n\n## 3. Missing facts (the affidavit is too thin to support an injunction)\n- **Title.** Say how she owns Plot 22 (Certificate of Title number, date acquired) and exhibit the title.\n- **Who the Defendant is.** Name the Defendant, and say how she knows these were the Defendant's workers (who she saw, what was said, any signage or vehicles).\n- **What happened.** Say how much of the wall was demolished, whether the demolition is continuing, and what she saw first-hand. If she was not there, give the source and her grounds for believing it (Order 5 Rule 17, as quoted in *Kayombo*).\n- **Harm.** Describe the damage, say why damages would not be adequate, and say whether the property is exposed or unsecured.\n- **Exhibits.** Add photographs, the title and any correspondence, each marked \"MK1\", \"MK2\" and so on. Each exhibit certificate must carry the short title of the cause. [High Court Act, Order 5 (commissioner's rules), para (l)] (Page 33)\n- **Heading.** Add the court heading, cause number (or the blank for it), parties and the title \"Affidavit in Support of…\".\n- **Paragraph 1.** \"I am the Plaintiff\" only works if the action has been commenced. Confirm the cause number.\n\n## 4. Delay (the point the Defendant will take)\nThe demolition began on 3 November, and you are filing about six weeks later. The court will ask why an urgent order is needed now. Add a paragraph on what has happened since 3 November, whether the demolition is continuing, and why the application was not made sooner. Also say whether any steps were taken, such as a letter or a police report.\n\nThe affidavit will need a fresh swearing date anyway, so check that it says what is true at that date.\n\nDo you want me to redraft it with these changes? I'd need the Defendant's name, the title details, what she personally saw, and what has happened since 3 November. I can use blanks for anything you don't have.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0822639,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "affidavit confined to facts deponent can prove of own knowledge; objectionable matter argument",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Commissioner for Oaths shall not take affidavit advocate interested in proceeding",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "draft-affidavit-own-advocate",
+ "question": "I am filing this affidavit in the High Court tomorrow. Please check it.\n\n\"I, MWILA KASONDE, of Plot 22 Ibex Hill, Lusaka, businesswoman, Zambian, MAKE OATH AND SAY:\n1. I am the Plaintiff and depose from facts within my own knowledge.\n2. On 3 November 2026 the Defendant's workers began demolishing the boundary wall of my property at Plot 22.\n3. The Defendant's conduct is plainly unlawful trespass, the Defendant has no defence, and the balance of convenience is in my favour; I therefore pray that this Honourable Court grants an injunction.\nSWORN at Lusaka this 5th day of November 2026. Before me: Chisomo Phiri, Commissioner for Oaths (partner, Phiri & Co., Advocates for the Plaintiff).\"",
+ "system": "levy",
+ "seconds": 27.5,
+ "asked": "2026-12-13T01:19:53"
+}

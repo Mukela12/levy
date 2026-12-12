@@ -1,0 +1,42 @@
+{
+ "answer": "They should pay you about **K3,620.00** for your untaken leave, based on 13 days.\n\n**How I got the 13 days**\n- From 1 March 2025 to 31 August 2026 you completed 18 months of service.\n- Annual leave accrues at two days for each completed month. The retrieved sources state this rate. One is a High Court Industrial Relations judgment, 2023 HPIR 0213, para 15, which quotes the Employment Code. The other is the repealed Minimum Wages and Conditions of Employment Act, s.5, so it is only background for the earlier law. I did not open the Code's own leave section (s.36), so check the two-day rate against your contract.\n- 18 months at 2 days is 36 days. After the 23 days you took, 13 days remain.\n\n**How the K3,620.00 is worked out**\n- Leave is paid on \"full pay\", which is basic pay plus allowances. Your full pay is K5,200 + K1,560 + K300 + K180 = K7,240 a month.\n- The Fifth Schedule formula (s.37) is full pay × days ÷ 26. That gives K7,240 × 13 ÷ 26 = **K3,620.00**, or K278.46 a day.\n- Section 36(5) of the Employment Code Act, 2019 covers payment for accumulated leave when a contract ends. The payment is \"wages to the employee for the period of such accumulated leave\" (quoted from the repealed Act in the Kabula judgment, p. 38). The calculator cites s.36(5), s.37 and the Fifth Schedule. The library records no amendment to s.36, but that is not proof it is unchanged.\n\n**Things that could change the figure**\n- If your contract gives more than two days a month, or you carried over or forfeited days, the 13 days changes. Tell me the actual leave balance and I will recalculate.\n- If the employer treats Sundays or public holidays differently, check your contract and payslips.\n- Salary for the days you worked in August is separate from this leave pay.\n- Gratuity on resignation is contested. If your contract provides for it, the calculator gives an indicative K23,404.68 (25% of basic pay earned), but treat that as unconfirmed. I can search for case law on it if you want.\n\nThis is legal information, not legal advice.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2006882,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code leave days accrue per month, payment of accrued leave on termination",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "36"
+   }
+  },
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 5200,
+    "monthly_allowances": 2040,
+    "start_date": "1 March 2025",
+    "termination_date": "31 August 2026",
+    "termination_reason": "resignation",
+    "contract_type": "permanent",
+    "accrued_leave_days": 13
+   }
+  }
+ ],
+ "id": "calc-leave-pay-full-pay-formula",
+ "question": "I joined a company on 1 March 2025 on a permanent contract and resigned with proper notice; my last day was 31 August 2026. I took 23 days of leave in that time. My pay is K5,200 basic, K1,560 housing allowance, K300 transport allowance and K180 lunch allowance a month. How much should they pay me for my untaken leave?",
+ "system": "levy",
+ "seconds": 23.9,
+ "asked": "2026-12-13T01:11:39"
+}

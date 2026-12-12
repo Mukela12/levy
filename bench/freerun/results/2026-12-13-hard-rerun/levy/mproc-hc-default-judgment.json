@@ -1,0 +1,89 @@
+{
+ "answer": "**No, you can't just file the appearance now. You first have to get the judgment set aside. There is no fixed deadline in the High Court Rules I read, but you should apply at once.**\n\n## 1. Filing the appearance now\nThe 2020 amendment to Order XI rule 1 says: \"The Court shall not accept an appearance after the entry of judgment in default of appearance, unless the judgment in default of appearance is set aside\" [High Court (Amendment) Rules, 2020, r.5, new Order XI r.1(3)] (p. 3). The original Order XI r.15 let a defendant appear \"at any time before judgment\", and the 1998 amendment had already added a bar on appearance after judgment.\n\nUnder the current Order XI r.1(1), the memorandum of appearance must be delivered together with the defence (and the lists of documents and witnesses). So the application to set aside should exhibit your draft memorandum of appearance and draft defence.\n\n## 2. Who signs the judgment\nA Judge signs it. The 2020 Rules amended Order XII r.1 by replacing \"Deputy or District Registrar\" with \"Judge\" [High Court (Amendment) Rules, 2020, r.6] (p. 3). The 2012 Rules had put the Registrar in. Authorities from before 2020 describe Registrar-signed judgments, such as *Allan Mulemwa Kandala v Zambia National Commercial Bank* (High Court, 2012 HPC 0381). I have not checked whether anything after 2020 changed this again. Confirm on the face of your judgment who signed it.\n\n## 3. The power to set it aside\n- **Order XII r.2:** \"Where judgment is entered pursuant to the provisions of this Order, it shall be lawful for the Court or a Judge to set aside or vary such judgment upon such terms as may be just.\"\n- **Order XX r.3:** \"Any judgment by default, whether under this Order or under any of these Rules, may be set aside by the Court or a Judge, upon such terms as to costs or otherwise as the Court or Judge may think fit.\"\n\nBoth are discretionary. A final judgment under Order XII r.1 is not an interlocutory decision (*Kandala*, p. 6).\n\n## 4. What you must show\nThe Court of Appeal (which binds the High Court) said in Appeal No. 205 of 2020 that where judgment in default of appearance and defence was properly entered, it \"may be set aside if the defendant raises a defence on the merits\". It added that while the defendant must \"explain their failure to enter appearance and defence, the court will accord due weight to the proposed defence\" (para 18, p. 7). So you need two things:\n\n1. **A defence on the merits.** This means an arguable defence. A mere counterclaim is not enough: the same judgment records the Supreme Court's *Photo Bank (Z) Limited v Shengo Holdings Limited*, as put by the respondent's counsel in that appeal, that a party \"is not entitled to have a judgment in default set aside merely because he or she has a counter-claim\". Judges also look at the defence critically. In Appeal No. 195 of 2020 the High Court discounted a defence it thought had minimal prospects.\n2. **An explanation for the default.** In *Esther Nalumwe v Davis Nyanguru* (High Court, 2024/HP/0359), the Judge quoted *Waterwells Limited v Wilson Samuel Jackson* (1984) ZR 98 as saying the defence on the merits is \"the more important point to consider\". She also held that an applicant should \"show good reason for the default as well as a good defence on merit\". I have not run *Waterwells* through case history. I am relying on the quotation in *Nalumwe*.\n\nDeliberately ignoring the writ counts against you. In Appeal No. 195 of 2020 the High Court refused relief because the defendant \"deliberately ignored Court proceedings and only took the matter seriously\" when enforcement began. That is the High Court's finding as recorded in the Court of Appeal's judgment. I did not read how the Court of Appeal ruled on it.\n\nIf the company was never properly served, or the writ was irregular, say so too. Service is governed by Order X, and a judgment under Order XII r.1 can only be entered \"upon an affidavit or certificate … of due service being filed\". Check whether the writ was accompanied by the documents required by Order VI r.1 as amended in 2020.\n\n## 5. Is there a fixed deadline?\nNone appears in Order XII r.2, Order XX r.3 or the 2020 amendment. The Rules I read set no number of days.\n\n- **Promptness still matters.** The High Court judge in Appeal No. 289 of 2023 stated the principle that a default judgment is set aside where there is \"no inordinate delay\" on the defendant's part and there is a defence on the merits. In Appeal No. 195 of 2020, a 7-day period appears in *Amanita Milling Limited v Nkhosi Breweries*, quoted there. That case concerned a party's absence at trial, not default of appearance. Don't treat it as your deadline, and don't rely on the \"no deadline\" point to wait.\n- **Limits on this answer.** I read only part of the Court of Appeal judgments, so I can't say whether any case sets a fixed period for default of appearance. I also didn't read the Rules on stays of execution. If the plaintiff is enforcing, ask for a stay of execution in the same application.\n\n## 6. Practical steps\n1. File a summons to set aside the judgment, citing Order XII r.2 and Order XX r.3.\n2. Support it with an affidavit that:\n   - explains how the default happened, and when the company first learned of the judgment;\n   - exhibits the draft defence and the documents behind it.\n3. Attach the draft memorandum of appearance and defence.\n4. File it as soon as possible.\n\nI can draft the summons, affidavit and draft defence if you give me the cause number, parties, sum claimed, the date and manner of service, and the reason for the default.",
+ "turns": 11,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2500068,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "judgment in default of appearance liquidated demand set aside High Court Rules",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "13"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "12"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "20"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "10"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "page_start": 2,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "11"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "setting aside default judgment good reason for default and good defence on the merits",
+    "max_results": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "f86e6c87-4c83-4518-86e1-71a0f87a8dea",
+    "page_start": 4,
+    "page_end": 9
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "page_start": 5,
+    "page_end": 9
+   }
+  }
+ ],
+ "id": "mproc-hc-default-judgment",
+ "question": "A final judgment in default of appearance for a liquidated sum was entered against my company in the High Court because we never entered appearance. Can we just file our appearance now, who signs such a judgment these days, and what must we show to get it set aside? Is there a fixed deadline in the rules?",
+ "system": "levy",
+ "seconds": 64.4,
+ "asked": "2026-12-13T01:13:34"
+}

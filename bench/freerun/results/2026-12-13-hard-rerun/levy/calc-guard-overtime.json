@@ -1,0 +1,28 @@
+{
+ "answer": "You are owed **K135.00** in overtime for that week.\n\n**How it works out**\n- A security guard's overtime starts after **60 hours a week**, not 48. You worked 66 hours, so 6 hours count as overtime.\n- Your hourly rate is your basic pay divided by 240 hours, the divisor for a guard: K3,600 ÷ 240 = **K15.00 an hour**.\n- Overtime is paid at 1.5 times the hourly rate: 6 hours × 1.5 × K15.00 = **K135.00**.\n- The basis is the Employment Code Act No. 3 of 2019, s.75(2) and s.75(4).\n\n**Points to note**\n- Overtime is counted week by week. Do not add up the month's hours and compare them to a monthly figure.\n- If your contract or a collective agreement sets a lower weekly overtime threshold, it can only improve on this. In that case you may be owed more.\n- The K135.00 is on top of your K3,600 basic pay. If your payslip shows less than K135.00 for this week's overtime, the employer has underpaid you.\n- The calculator treated you as a Category 2 worker (security guard) under the General Order, SI No. 48 of 2023. Please confirm that category against the Schedule.\n- The Order's housing, transport and lunch allowances may not apply to you, because your pay is above the Order's own gross figure. They are not part of this overtime calculation.\n\nThese rules have not yet been checked by an advocate. If the employer will not pay, you can raise it with the Labour Office.",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0366241,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 3600,
+    "occupation": "security guard",
+    "employee_type": "guard",
+    "wage_order": "general",
+    "weekly_hours": [
+     66
+    ]
+   }
+  }
+ ],
+ "id": "calc-guard-overtime",
+ "question": "I work as a security guard and my basic pay is K3,600 a month. Last week I worked 66 hours, all on my normal working days (no rest day or public holiday). How much overtime pay am I owed for that week?",
+ "system": "levy",
+ "seconds": 9.3,
+ "asked": "2026-12-13T01:11:54"
+}

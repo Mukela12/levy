@@ -1,0 +1,15 @@
+{
+ "answer": "**No, on the figures you gave, you owe no rental income tax for 2026.** Your rent is K2,400 a month, which is K28,800 a year (K2,400 × 12). That is under the K30,000 annual threshold, so the rate on it is 0%.\n\n**The rule.** From 1 January 2026, rental income tax is:\n- 0% on annual rental turnover up to K30,000 (K2,500 a month)\n- 4% above K30,000 up to K800,000\n- 16% above K800,000\n\nThis comes from ZRA Practice Note No. 1 of 2026 (https://www.zra.org.zm/download/practice-note-no-1-of-2026/). It was recorded in Levy's updates on 14 October 2026 and has not yet been checked by a person. I have not opened the practice note myself in this conversation.\n\n**What could change the answer:**\n- **The bands apply once to all your rent.** They cover the total rent you receive, not each tenancy. If you have other rental income, add it to the K28,800 before comparing it with K30,000.\n- **Rent increases or extra months.** If the cottage earns more than K30,000 in the year, for example through a rent rise or a second tenant, the 4% band applies. Check the exact basis with ZRA for that case. I have not read how the practice note applies the bands once you pass the threshold.\n- **Other income.** This covers rental income tax only. Your salary or business income is taxed separately.\n- **Changes from next year.** The Income Tax (Amendment) Bill, 2026 (Bill No. 82 of 2026) is before Parliament. It is a Bill, not law, and I have not read it. The 2027 Budget may also change the position for 2027 onwards.\n\n**Registration and returns.** I have not confirmed whether a landlord in the 0% band still has to register or file anything. Check this with ZRA through TaxOnline (taxonline.zra.org.zm) or your nearest ZRA office. Keep your tenancy agreement and rent receipts in case ZRA asks.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0181673,
+ "tools": [],
+ "id": "new-rental-tax-30000",
+ "question": "I rent out a small cottage behind my house for K2,400 a month. Do I have to pay rental income tax on it this year?",
+ "system": "levy",
+ "seconds": 12.1,
+ "asked": "2026-12-13T01:15:30"
+}

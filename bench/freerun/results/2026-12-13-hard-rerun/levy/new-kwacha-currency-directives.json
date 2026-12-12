@@ -1,0 +1,45 @@
+{
+ "answer": "**No. Under the current rules he cannot make you pay the rent in US dollars, even though the lease is written in dollars.** The lease can state the rent in dollars, but you pay it in Kwacha. The Kwacha amount is worked out at the market exchange rate. I found no exemption for office rent. I have not seen your lease, so the details below depend on its wording.\n\n**The rules**\n\n1. **Kwacha is the only legal tender.** The Bank of Zambia Act says \"The Kwacha and ngwee is the sole legal tender in the Republic.\" A person who contravenes the section commits an offence. The maximum penalty is 5,000,000 penalty units or five years' imprisonment, or both. The Bank can also impose an administrative sanction. [Bank of Zambia Act, 2022 (No. 5 of 2022), s.18(1), (4), (5)] (pp. 18–19). A penalty unit is currently K0.40, so 5,000,000 × K0.40 = K2,000,000 at most. That is the court's ceiling, not a tariff. Confirm the unit value if the amount matters.\n\n2. **The 2025 Currency Directives apply to domestic transactions.** These were made under ss.18 and 73 of the Act and published in the Gazette on 26 December 2025. A \"domestic transaction\" is a private or public transaction within Zambia involving payment to a person resident in Zambia. A lease between you and a Lusaka landlord fits that description. [Bank of Zambia Currency Directives, 2025, Gazette Notice No. 1719 of 2025, para 2] (p. 2).\n   - **Para 4(1):** \"Settlement of payment for domestic transactions shall only be in domestic currency, except for transactions specified in the Schedule of Exemptions.\"\n   - **Para 4(2)** deals with a contract that is denominated in foreign currency. It says payment is \"the corresponding amount of money expressed in the domestic currency converted at the market exchange rate.\" If you and the landlord have not agreed on a rate, the Bank of Zambia Kwacha/US dollar mid rate is the reference rate. The Directives define that rate as the 09:30 average of the Bank's buying and selling rates on its website. (p. 3)\n\n3. **The exemptions do not cover rent.** The Schedule lists mining taxes, tolls, foreign-currency financial products, certain mining transactions, tourism payments by non-residents, electricity trading, enclaves of foreign governments, exports and imports, agricultural exports, and farmers' input payments. I read the full Schedule and office rent is not on it. One possible exception is a landlord that is a foreign embassy or diplomatic body, which falls under \"enclaves of foreign governments and bodies\". [Directives, Schedule of Exemptions] (p. 4).\n\n**What this means for you**\n\n- **Dollar-denominated lease:** The dollar figure can stay as the reference for the amount. You pay the Kwacha equivalent at the agreed rate, or at the Bank of Zambia mid rate if the lease names none.\n- **Landlord demands dollars:** He risks an offence. A company convicted under the Directives can lead to its directors or managers being treated as having committed the offence too, unless they prove they did not know or consent. The penalty is up to 2,500 penalty units (K1,000) or two years' imprisonment, or both. The Bank can also impose an administrative penalty of up to 1,000,000 penalty units (K400,000). [Directives, para 6] (p. 3).\n- **Your own risk:** Paying in dollars when you are not required to could expose you too. Para 6 applies to \"a person who contravenes these Directives\", so it is not limited to landlords.\n\n**Practical steps**\n\n1. Write to the landlord. Offer the Kwacha equivalent, name the rate you are using, and cite s.18 of the Bank of Zambia Act and para 4(2) of the Directives.\n2. Pay by bank transfer and keep the rate evidence, such as a screenshot of the Bank of Zambia 09:30 mid rate for the payment date.\n3. Check what your lease says about the exchange rate, for example \"commercial bank selling rate\" or \"rate on the due date\". An agreed rate takes priority over the Bank of Zambia mid rate. Para 4(2) uses a \"market exchange rate\", which the Directives define as a commercial bank's retail rate. Read your lease on this point.\n4. If the landlord refuses to accept Kwacha, you can complain to the Bank of Zambia. The Bank can impose administrative sanctions under s.18(5).\n\n**Limits of this answer**\n\n- I read the Directives in the library copy of the Gazette. I did not search for later amendments or court decisions on dollar-denominated leases. Check with the Bank of Zambia or the Gazette for any change since December 2025. The check on s.18 of the Act showed no recorded amendment, but that is not proof it is unchanged.\n- I have not seen your lease. Its rent clause, any rate clause, and whether the landlord is a diplomatic body would all matter. For a dispute, a lawyer should read the lease.\n\nIf you send me the rent clause, I can tell you how the Directives apply to it. I can also draft the letter to your landlord.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1196227,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "legal tender Kwacha prohibition pricing rent in foreign currency",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Bank of Zambia Act 2022 legal tender foreign currency transactions in Zambia",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Bank of Zambia Act, 2022",
+    "section": "18"
+   }
+  }
+ ],
+ "id": "new-kwacha-currency-directives",
+ "question": "My landlord in Lusaka says I must pay the office rent in US dollars because our lease is written in dollars. Can he insist on that?",
+ "system": "levy",
+ "seconds": 29.0,
+ "asked": "2026-12-13T01:15:44"
+}

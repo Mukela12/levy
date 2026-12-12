@@ -1,0 +1,37 @@
+{
+ "answer": "**Do not sign these clauses as written.** They put the steps in the wrong order, and you would give up the price protection and the title documents before the transaction is legally safe.\n\n## The legal problem\n\nUnder the Lands Act, \"A person shall not sell, transfer or assign any land without the consent of the President and shall accordingly apply for that consent before doing so.\" [Lands Act, 1995, Section 5(1)] (Page 7). The Act records no amendment to s.5, but the library could not confirm that. Check it against the official text.\n\nThe library's Commissioner of Lands guide says that without State consent \"the transaction is void — no interest passes\" (Lands guide: State consent to assign, p. 1). The guide is a procedure note, not the statute. The text of s.5(1) I retrieved does not itself say \"void\", so on the statute's words the safe reading is that consent must come first.\n\nClause 5 does the opposite. It has the advocates apply for consent after the Assignment is lodged, and it calls consent \"a formality\". The Act makes consent a precondition and says you must apply for it \"before\" the sale. Consent is not guaranteed either. Under s.5(3), a refusal must come with reasons. Under s.5(4), an appeal goes to the Lands Tribunal. The library's guide also says consent will not issue while ground rent is in arrears.\n\n## What goes wrong for you under clause 4\n\n1. You hand over the keys, the Certificate of Title and a signed Assignment on signing. The only thing the purchaser's side then holds back is the application for consent, which is the step the law requires first.\n2. If consent is delayed or refused, the buyer is in possession and holds your original title. You would have to chase an unwinding.\n3. The clauses say nothing on the Property Transfer Tax (PTT) clearance from ZRA. Under the library's guide, PTT clearance is needed to lodge the Assignment for registration. The tax is 8% of the realised value from 1 January 2025. The sale is K850,000, so that is 8% × K850,000 = K68,000. The clauses do not say who pays it. The usual allocation is that the seller bears it, so settle it expressly.\n4. Nothing deals with ground rent arrears, which must be cleared before consent issues, or with who pays the consent fees.\n5. The clauses are silent on what happens to the money if consent is refused. They do not say whether the price is refunded, or whether the buyer can claim rent or a licence fee for the time in possession.\n\n## Safer sequence\n\nUse the order in the library's guides, and ask your own advocate to redraft clause 4 and clause 5 along these lines:\n1. Do a Digital Clearance search first. The buyer will do this, and you should expect it.\n2. Clear all ground rent.\n3. Apply for State consent (Form CT19) before any assignment or handover. Make the agreement conditional on consent being granted.\n4. The buyer pays a deposit, and the balance is paid into your advocate's client account or on an agreed completion date. Preferably the balance is not paid until consent is in hand.\n5. After consent, sign the Deed of Assignment and obtain PTT clearance. Lodge at the Lands and Deeds Registry with the original title, the Assignment, the consent and the PTT clearance.\n6. Hand over keys and possession on completion, with the title documents released only against payment in full or against your advocate's undertaking.\n7. Add a clause saying that if consent is refused or not obtained within an agreed time, the agreement ends and any money paid is refunded.\n\n## Caveats\n\n- I did not read the full contract, only these two clauses. Other clauses could cure or worsen the problem, such as default, risk, and the completion date.\n- The consent fee, the PTT rate and the process are volatile. Confirm current figures with ZRA and the Ministry of Lands through ZamPortal or ZILAS.\n- Have your own advocate review the whole agreement. The buyer's friend is not acting for you.\n- I can redraft clauses 4 and 5 into a conditional sale clause set if you want. Say if you want that.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0676054,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "consent of President to assign or sublet land Lands Act without consent void",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Guide: land title and State consent to assign",
+    "top_k": 4
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Lands Act",
+    "section": "5"
+   }
+  }
+ ],
+ "id": "draft-land-sale-consent-after",
+ "question": "I am selling my titled plot in Lusaka, Zambia. My buyer's friend drafted these two clauses. Can I sign?\n\n\"4. On signing this agreement and payment of the full price of K850,000, the Vendor shall execute the Assignment, hand over the keys and the Certificate of Title, and the Purchaser shall take possession.\n5. After the Assignment has been lodged for registration, the Purchaser's advocates shall apply to the Commissioner of Lands for State consent, which is a formality.\"",
+ "system": "levy",
+ "seconds": 23.3,
+ "asked": "2026-12-13T01:19:25"
+}

@@ -1,0 +1,89 @@
+{
+ "answer": "Both clauses are unsafe as drafted. Clause 2 is unenforceable, and clause 1 exposes you to a criminal offence. I've read the Rent Act (Cap 206), which governs residential lettings, and the Rent (Amendment) Act 2018. The 2018 amendment only changed the court definition. On your facts the Act appears to apply, because none of the s.3(2) exclusions fits: an employee's house, Government premises, board and lodging, or a lease of more than 21 years [Rent Act, s.3] (Page 6).\n\n## Clause 1: six months' rent in advance (K42,000)\n\n- **The cap is two months.** It is an offence for a landlord or agent to \"demand or accept an advance of rent exceeding two months' standard rent\" [Rent Act, s.10] (Page 9).\n- **The penalty.** The fine is up to 4,000 penalty units, which is 4,000 x K0.40 = up to K1,600 at the current unit value (confirm it if the amount matters). Imprisonment of up to 12 months is also possible.\n- **Repayment.** The convicting court may order the excess to be repaid to the tenant [Rent Act, s.10] (Page 9). If the standard rent is K7,000, the most you can take in advance is K14,000.\n- **Rollover every January and July.** The rule on advances applies to each demand, so the repeating six-month advance is exposed too.\n- **Change:** Take no more than two months in advance, then collect monthly or in arrears.\n\n## Clause 2: self-help remedies\n\n- **Seizing and selling goods.** The Act says: \"No distress for the recovery of rent in respect of any premises shall be levied except with the leave of the court\" [Rent Act, s.14] (Page 14). The court may permit distress for standard rent [Rent Act, s.4(h)] (Page 7). A contract term cannot replace that leave, so the clause is void in effect. A distress without leave would be illegal, and the tenant would have remedies such as replevin. Replevin means recovering seized goods through the courts. The High Court decision in *John Mukoma Kasanga and Another v Agritech Zambia Limited and Another* (2023/HP/2047B) discusses replevin where a distress is wholly illegal. I read only extracts of it.\n- **Entering the house.** There is no contractual right to enter and take possession. No order for possession or ejectment may be made unless the court finds a statutory ground, such as rent lawfully due and unpaid. For that ground the court must also consider an order reasonable [Rent Act, s.13(1)(a) and (2)] (Pages 10 and 12). Only the court can order the tenant out.\n- **Cutting water and electricity.** The Act makes it an offence to \"wilfully subject a tenant to any annoyance\" to compel him to vacate or pay more than the lawful rent. The fine is up to 1,000 penalty units (K400), with up to three months' imprisonment. I took this from the Parliament copy of the Act at https://www.parliament.gov.zm/sites/default/files/documents/acts/Rent%20Act.pdf, which does not show the section number clearly. Whether a utility cut-off counts as \"annoyance\" is my inference and the courts may read it either way. It is still a serious risk, and it could also breach any service-supply terms.\n- **Change:** Replace the clause with a right to give written notice of arrears and, after 14 days, apply to the Subordinate Court for an order for arrears, possession and, if you need it, leave to distrain.\n\n## Other points under the Act\n\n1. **Standard rent.** The landlord must apply to the court to determine the standard rent before letting or within three months of letting. Failure is an offence, with a fine of up to 2,000 penalty units (K800) or up to six months' imprisonment [Rent Act, s.8] (Page 9). You cannot recover rent above the standard rent [Rent Act, s.9] (Page 9). The K7,000 is therefore only safe once the standard rent is fixed or confirmed.\n2. **Rent increases.** An increase by notice is allowed only for higher rates or for improvements, at up to 15% a year of the expenditure [Rent Act, s.11] (Page 9). A clause allowing a general annual increase would not work. Check the 2018 amendment's effect on this before relying on it.\n3. **Premiums.** You cannot require a fine, premium or other sum on top of the standard rent as a condition of the letting [Rent Act, s.15] (Page 14). Keep any deposit modest and clearly refundable. I have not researched deposit limits.\n4. **Ending the tenancy.** To take the house back for your own or your family's use, you must give at least 12 months' notice to quit [Rent Act, s.13(1)(e)] (Page 11). Draft your termination clause around the s.13 grounds.\n5. **Which court.** At K7,000 a month the rent is K84,000 a year. That is below the K100,000 threshold, so a first-class Subordinate Court has jurisdiction rather than the High Court [Rent (Amendment) Act 2018, s.2].\n\nHave an advocate review the final agreement. I have not checked these figures or the draft against any other source, and the 2018 amendment text was not fully readable.\n\nI can redraft clauses 1 and 2 as compliant clauses. I can also add a clause on standard rent and arrears procedure if you like.",
+ "turns": 11,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2702368,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Rent Act residential tenancy rent in advance prohibited",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "distress for rent seize goods landlord without court order tenant",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "landlord cut off water electricity tenant harassment unlawful eviction",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Rent Act Chapter 206 dwelling-house standard rent premium advance payment of rent",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Rent Act"
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Rent Act Chapter 206 Zambia dwelling-house distress premium"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "page_start": 9,
+    "page_end": 14
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "b57b3cfc-f037-44a0-94fa-6c08a6d6afca",
+    "page_start": 1,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Rent (Amendment) Act, 2018 amends section of Rent Act",
+    "top_k": 4,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "page_start": 4,
+    "page_end": 8
+   }
+  }
+ ],
+ "id": "draft-house-lease-six-months-advance",
+ "question": "I'm letting out my 3-bedroom house in Chalala to a family. Here are the key clauses of my tenancy agreement. Anything I should change?\n\n\"Rent: K7,000 per month.\n1. The Tenant shall pay six (6) months' rent in advance (K42,000) on signing, and thereafter six months in advance every January and July.\n2. If any rent is more than 14 days late, the Landlord may, without going to court, enter the house, take and sell the Tenant's goods to cover the arrears, and switch off the water and electricity until the rent is paid.\"",
+ "system": "levy",
+ "seconds": 61.1,
+ "asked": "2026-12-13T01:20:28"
+}

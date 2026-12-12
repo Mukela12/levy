@@ -1,0 +1,52 @@
+{
+ "answer": "**Short answer:** Order 53 of the English Rules of the Supreme Court (1999 White Book) governs. You need leave first. You must apply promptly and in any event within three months. If the High Court refuses leave, you can't appeal. You renew the application before the Court of Appeal, and the Court of Appeal says that must be done within 7 days.\n\n## 1. Governing rules\n\nZambia has no judicial review procedure in its own High Court rules. The High Court Act says practice and procedure follows the Zambian Act, rules or other written law and, \"in default thereof in substantial conformity with the Supreme Court Practice, 1999 (White Book) of England\" [High Court (Amendment) Act (2011) (No. 7 of 2011), s.2] (Page 1). The Court of Appeal applied that in APP No. 190 of 2019: judicial review \"is governed by Order 53 of the Rules of the Supreme Court, 1999 Edition because our High Court Act does not provide for the procedure and practice\" (Page 15). It noted the Supreme Court's remark in *Dean Mung'omba & Ors v Peter Machungwa & Ors* that Order 53 is comprehensive. I have not read that Supreme Court case myself.\n\nOrder LIII of the Zambian High Court Rules deals with commercial actions, not judicial review. Don't confuse the two.\n\n## 2. Do you need permission?\n\nYes. Order 53 r.3(1) says: \"No application for judicial review shall be made unless the leave of the Court has been obtained in accordance with this rule\" [quoted in *Mehbub Ali Umarji Sansariya v The Director General of Immigration*, 2025/HP/0714, High Court, Page 8]. Leave is applied for first, usually ex parte (without the other side present). It screens out frivolous or hopeless applications and lets a case proceed only if it is \"fit for further investigation\" at a full hearing (same case, Pages 26 to 27).\n\n## 3. How soon?\n\nOrder 53 r.4(1) provides: \"An application for leave to apply for judicial review shall be made promptly and in any event within three months from the date when grounds for the application first arose unless the Court considers that there is good reason for extending the period\" (quoted in *Mehbub*, Page 8, and in *The People v The Chief Resident Magistrate, Ex parte Vinod Sadhu Uddi*, 2025/HP/0869, Page 7). Points to note:\n\n- **Prompt is separate from three months.** The notes to the rule say \"promptly\" means as soon as practicable. Applying near day 90 can still be too late.\n- **Time starts when the grounds first arose.** In *Uddi*, the respondent argued that time runs from the decision, not from when the applicant found out about it (Page 5). I have not seen how the court resolved that, so assume the safer reading and count from the decision date.\n- **Extensions are discretionary.** The court asks whether there is \"good reason\" and whether the delay would cause substantial hardship or prejudice or harm good administration (*Uddi*, Page 7). In *Mehbub* the applicant's explanation for delay was that he had been following up with the Immigration Department (Pages 26 to 27). I have not seen the outcome. You would apply for the extension at the same time as leave.\n\nThese are High Court decisions. They persuade but do not bind other High Court judges. The calculator I use for deadlines doesn't cover judicial review, so I haven't computed your date. Give me the date of the decision and I'll set out the three-month window by hand, to be checked by an advocate.\n\n## 4. If the judge refuses leave\n\nYou don't file an ordinary appeal. In APP No. 190 of 2019 the Court of Appeal held that an applicant refused leave \"should have proceeded as stipulated under Order 53 rule 3(4), Order 53 rule 14(22) and Order 59 rule 14(3) … by way of renewal of the application for leave before the Court of Appeal within seven days of the refusal\" (Page 15). It relied on Order 53 r.13: \"No appeal shall lie from an order made under paragraph (3) of rule 3 on an application for leave which may be renewed under paragraph (4) of that rule\" (Page 17). It held the appeal incompetent, applying the Supreme Court's decision in *Chikuta v Chipata Rural Council* (Page 17).\n\nCaveats:\n- I have read the Court of Appeal's description of these rules, not the text of Order 53 r.3(4) or Order 59 r.14(3). Confirm the 7 days against the rule itself.\n- Treat the 7 days as running from the refusal and file early. The calculator does not cover this step.\n- The Court of Appeal's reasoning came from a case where the applicant appealed instead of renewing, and it also criticised the High Court judge for deciding the merits at the leave stage (Page 16).\n\n## Next steps\n- Build the leave application on a short statement of the decision, the grounds (illegality, irrationality, procedural unfairness) and the relief sought. Add an affidavit with the decision letter as an exhibit.\n- Say whether leave is sought to operate as a stay. In *Kalimbwe Kajoba v Attorney General* (2022/HP/0876), leave operated as a stay of the licensing committee's decision (Page 5).\n- Check whether the department's own statute gives a statutory appeal or review route. If it does, a court may expect you to use it first. I haven't researched that for your department.\n\nSend me the decision date and the department, and I can draft the leave application and supporting affidavit. These rules are not yet checked by an advocate. Given the short time limits, consider instructing counsel now.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1330559,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "judicial review leave to apply Order 53 High Court time limit three months",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "judicial review leave refused appeal Court of Appeal Order 53 promptly three months",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "53"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "page_start": 12,
+    "page_end": 20
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "High Court Act practice and procedure in England applies where no rules; Rules of the Supreme Court England 1999 edition applicable",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "mproc-judicial-review-leave",
+ "question": "A Zambian government department made a decision against my business and I want to challenge it by judicial review in the High Court. What rules govern it, do I need permission first and how soon must I apply, and if the judge refuses permission can I appeal?",
+ "system": "levy",
+ "seconds": 37.1,
+ "asked": "2026-12-13T01:15:18"
+}

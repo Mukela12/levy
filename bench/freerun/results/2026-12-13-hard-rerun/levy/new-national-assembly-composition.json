@@ -1,0 +1,30 @@
+{
+ "answer": "Zambia's National Assembly now has up to 281 members. The 40 seats for women, youths and people with disabilities are filled through the proportional representation system, using party lists. The Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025) repealed and replaced Article 68 [Constitution of Zambia (Amendment) Act, 2025, Article 68] (Pages 3-4). The 2016 wording (156 elected members and up to 8 nominated) no longer applies.\n\n## Composition under the new Article 68(1)\n\n| Category | Number |\n|---|---|\n| Constituency-based seats | 226 |\n| Proportional representation seats | 40 |\n| Nominated Members of Parliament | not more than 11 |\n| Vice-President | 1 |\n| Speaker | 1 |\n| First and Second Deputy Speakers | 2 |\n\nThe 281 is my own addition of these figures, with nominated members at their maximum of 11. The Article itself gives no total. With fewer nominations the total is lower.\n\nArticle 68(2) also caps nominated members at five percent of the constituency-based seats. This is another limit on the same category, in addition to the cap of eleven.\n\n## The 40 proportional representation seats\n\nArticle 68(1)(b) fills these seats \"under the proportional representation electoral system in accordance with Article 47 (2) (b)\". The seats break down as follows:\n- 20 for women\n- 15 for youths\n- 5 for persons with disabilities\n\nNomination for these seats is valid once the prescribed election fee is paid to the Electoral Commission [Article 71(2), as substituted by the 2025 Act] (Page 4).\n\n## How parties fill them\n\nThe Electoral Process (Amendment) Act, 2026 (No. 12 of 2026) amends the Electoral Process Act, 2016. It sets out the party-list rules (inserted section 36D) [Electoral Process (Amendment) Act, 2026, s.12] (Pages 12, 503-504):\n- A party submits a separate list for each category: the women seats, the youth seats and the persons-with-disabilities seats it has obtained.\n- The youth list must contain candidates who are youths \"for the entire duration of the term of Parliament\".\n- The disability list must contain alternates of the classes of disabilities. Candidates must hold a certificate of registration under the Persons with Disabilities Act.\n- Candidates on a party list must meet the Article 70 qualifications.\n- The Commission publishes the names of those who obtain proportional representation seats in the Gazette and a newspaper within seven days of receiving a party list (section 36G).\n- A vacancy in a proportional representation seat is filled by the next available candidate on that party's list. The Commission must do this within 90 days, but not if the vacancy arises within 180 days before a general election. This is in the Bill text I read, which the library says has since been enacted. I did not read the same subsections in the Act itself.\n- The sponsoring party may recall its proportional representation member at any time during the term.\n\n## Limits of this answer\n\n- I did not read the formula for distributing seats among parties (section 36B). The retrieved text only refers to it, so I can't say how seats are allocated between parties.\n- I did not check whether these provisions have commenced. The Constitution check shows Article 68 replaced by the 2025 Act, and the library carries Act No. 12 of 2026 as enacted. For anything that turns on timing, such as the next general election, confirm commencement with the Gazette or parliament.gov.zm.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.06458839999999999,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 68 composition of National Assembly elected members women youths persons with disabilities",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "68"
+   }
+  }
+ ],
+ "id": "new-national-assembly-composition",
+ "question": "How many members does Zambia's National Assembly now have, and how are the seats for women, youths and people with disabilities filled?",
+ "system": "levy",
+ "seconds": 22.5,
+ "asked": "2026-12-13T01:15:55"
+}

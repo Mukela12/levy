@@ -1,0 +1,51 @@
+{
+ "answer": "**The lowest sentence is 7 years' imprisonment, if the theft happened after the 2026 amendment took effect.** Stealing a cow is the only thing that matters here, and the law makes no exception for a first offender.\n\n**What the law says**\n\n- The old stock theft section, s.275 of the Penal Code, was repealed by the Penal Code (Amendment) Act, 2023 (No. 20 of 2023). Stock theft is now in Chapter XXVIA, s.282B. A \"cow\" and \"the young of such animal\" are covered by s.282B(1)(b). [Penal Code (Amendment) Act No. 20 of 2023, s.3, inserting s.282B] (pp. 1-4)\n- Under the 2023 version, a first offence for a bull, cow or ox carried \"not less than five years and not exceeding fifteen years\". [Penal Code (Amendment) Act No. 20 of 2023, s.282B(3)(a)]\n- The Penal Code (Amendment) Act, 2026 (No. 75 of 2026) replaced s.282B(3). It now reads: \"(a) in the case of a first offence, to imprisonment for a term of not less than seven years; and (b) in the case of a second or subsequent offence, to imprisonment for a term of not less than ten years.\" [Penal Code (Amendment) Act No. 75 of 2026, s.2] (pp. 1-2)\n- The 2026 text sets a minimum but no maximum of its own, because it replaces only subsection (3). The 2023 ceiling of fifteen years was in the old subsection (3) and is not repeated in the new text. I have not read the unamended Act as a whole, so I cannot confirm what the upper limit now is.\n- The 2026 Act also lets the court order restitution of the stolen stock, under ss.179 and 180 of the Criminal Procedure Code Act. That could matter to you as the owner of the cows. [Penal Code (Amendment) Act No. 75 of 2026, s.2, new s.282B(5)]\n\n**Points to check**\n\n1. **Date of the theft.** The 7-year minimum applies only if the theft happened after the 2026 Act came into force. If it happened earlier, the 5-year minimum from the 2023 version would probably apply. I did not find the 2026 Act's commencement date in the library or confirm it online, so please confirm it. It is a one-line check with the court, the prosecutor or the Government Gazette.\n2. **Two cows.** Stealing two cows is still a single offence under s.282B(1)(b). I found nothing that raises the minimum for a second animal. A court may treat the number of cows as an aggravating factor when it chooses a sentence above the minimum.\n3. **Mitigation.** Being a first offender and young does not allow a sentence below the statutory minimum. In general it can only affect where the sentence falls above the minimum. I did not pull a case on this, and I did not check whether a subordinate court's sentencing powers affect the case.\n\nI haven't had an advocate check this. If the sentence is still to be passed, the prosecutor or the court registry can confirm the offence date and the version of s.282B that applies.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1165695,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "stealing cattle stock theft minimum sentence first offender Penal Code",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "stock theft cattle minimum sentence first offender",
+    "area": "criminal"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Penal Code Act",
+    "section": "275"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Penal Code Act",
+    "section": "282B"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Penal Code (Amendment) Act 2026 section 282B theft of stock amendment",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "new-stock-theft-cattle-minimum",
+ "question": "My neighbour's son has just been convicted of stealing two of our cows. It is his first offence. What is the lowest sentence the magistrate is allowed to give him?",
+ "system": "levy",
+ "seconds": 27.2,
+ "asked": "2026-12-13T01:15:32"
+}

@@ -1,0 +1,105 @@
+{
+ "answer": "**The first buyer wins, and there is a Court of Appeal case on almost identical facts.** It is *Moses Milambo and Another v Florence H. Mweemba*, CAZ Appeal No. 009/2020, delivered 10 December 2021 by Chishimba JA for Kondolo, Ngulube and Chishimba JJA. It is a Court of Appeal decision, so it binds the High Court and the courts below it. I found no later judgment in the library that overturns or departs from it. I did not read pages 37 and 38 of the judgment, which hold the costs ruling and the final order. Pages 25 to 36 hold the reasoning and the outcome on the main grounds.\n\n## The case on the facts\n\n- In January 2002 the owner agreed to sell a farm for K15,000, with no written contract. The buyer paid K12,000 to K12,500 against receipts.\n- The owner died in May 2002. The administrator was appointed in October 2002. In 2006 he sold the farm to a second buyer for K37,000, tried to refund the first buyer, and said she had failed to pay the balance.\n- The second buyer searched the register, found no encumbrance, paid and took the title. He later found the first buyer's caveat when he tried to lodge his deed of assignment.\n- The High Court ordered specific performance for the first buyer. The Court of Appeal upheld that order. At [9.30] it held specific performance \"the proper or appropriate order\", and at [9.27] it held that the second buyer was not a bona fide purchaser.\n\n## Why the section 19(2) argument failed\n\nSection 19(2) of the Intestate Succession Act provides that an administrator may sell estate property \"with the authority of the Court\". The Court of Appeal answered the argument in three steps:\n\n1. **The sale was made while the owner was alive.** The court held that \"Section 19(2) of Intestate Succession Act is inapplicable\" and that \"No order of sale was required from the court because the registered owner was alive at the time of the sale\" [9.16].\n2. **The farm was no longer estate property.** Having been sold earlier, it \"did not even form part of the deceased estate to require an order of sale\". The administrator's duty \"was to complete the sale transaction commenced earlier\" [9.16].\n3. **The point was not raised at trial.** The court also noted that the validity and authority issue was never pleaded below, and that issues not raised below cannot be raised on appeal [9.7 to 9.8].\n\nThe court corrected one point. The trial judge had said the later grant of administration \"validated\" the sale. That was a misstatement of the law, because the sale was valid from the start [9.12 to 9.13].\n\n## Why he was not a bona fide purchaser\n\n- A bona fide purchaser for value without notice is a buyer who had no actual or constructive notice of another party's claim. The person raising the defence carries the burden of proving it [9.22 to 9.23].\n- The court held that \"a caveat upon lodgment serves as notice to all the world of the existence of an equitable interest\" [9.26].\n- The administrator had also told the second buyer about the earlier sale. Both facts, the caveat and the disclosure, led the court to find notice [9.25].\n- A clean search before the caveat was lodged did not save the second buyer.\n- Under s.79 of the Lands and Deeds Registry Act, while a caveat is in force the Registrar \"shall not make any entry\" charging or transferring the protected interest. There is a proviso for instruments already accepted for registration. [Lands and Deeds Registry Act, s.79] (Page 28). The Act has been amended in 2010 and 2021, and I have not checked those amendments against s.79.\n\nThe refund attempt also failed. Time was not of the essence, no notice to complete was served, and the vendor had not supplied the documents the buyer asked for [9.17, 9.4]. The buyer's refusal to take the refund kept the contract alive.\n\n## Points that could change the result\n\n- **When the first sale was made.** The result above depends on the first sale being made by the owner before death, as in *Milambo*. Your facts say only that the owner died and the administrator then tried to refund. If the administrator himself sold to the first buyer after the death and without court authority, the Supreme Court line applies. *Mirriam Mbolela v Adam Bota* (SCZ Judgment No. 26 of 2017) is described in later judgments as holding that prior court authority is \"a sine qua non of a valid sale\" [quoted in *Brenda Muzyamba v Martha Muzyamba Sinabbomba and 21 Others*, SCZ, 2020]. I have not read *Mbolela* itself, only how later courts describe it. On that line, the first sale would itself be vulnerable.\n- **The resale to the second buyer.** The second buyer is exposed on his own sale too. Section 19(2) applies to the administrator's resale to him, and no court authority is mentioned. A Court of Appeal excerpt in *Rodney S Kapenda v Enock K Chitiya and Another* (CAZ Appeal No. 194 of 2021) records a finding that the estate had no title to pass where the administrator admitted she had no court order. I read only that excerpt.\n- **Notice.** In *Milambo* the court found notice from the caveat and from the administrator's disclosure. If your second buyer searched after the caveat was lodged, he has notice from the register. If he searched before, he needs other facts to show he had no notice, and he carries the burden.\n- **Specific performance is discretionary.** It is refused where damages are adequate or there is severe hardship [9.29]. The buyer's own conduct, including any delay in paying the balance of about K3,000, can matter. The court found time was not of the essence, and her lawyer had advised her to withhold payment until she received the documents.\n- **Equitable priority.** The trial judge reasoned that where the equities are equal, the first in time prevails [4.5]. The Court of Appeal upheld that outcome.\n\nIf you can confirm the date of the first sale relative to the death, I can say which line of authority governs.",
+ "turns": 13,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2224534,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Intestate Succession Act section 19 administrator sell property court authority",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "caveat lodged purchaser part payment deceased vendor administrator resold land second purchaser bona fide specific performance",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands and Deeds Registry Act caveat effect registration notice purchaser",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Intestate Succession Act",
+    "section": "19"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Mirriam Mbolela v Adam Bota"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 7,
+    "page_end": 12
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 24,
+    "page_end": 29
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 30,
+    "page_end": 38
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 36,
+    "page_end": 38
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Moses Milambo v Florence H Mweemba",
+    "citation": "CAZ Appeal No. 009/2020"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "page_start": 36,
+    "page_end": 36
+   }
+  }
+ ],
+ "id": "auth-specific-performance-land",
+ "question": "A buyer agreed to buy a farm for K15,000 and paid K12,000 in instalments with receipts and lodged a caveat. The owner died; his administrator tried to refund her and resold the farm to a second buyer, who says he searched the register and is a bona fide purchaser and that the administrator needed court authority under section 19(2) of the Intestate Succession Act. Who wins, and is there a Zambian appellate case on it?",
+ "system": "levy",
+ "seconds": 76.7,
+ "asked": "2026-12-13T01:18:21"
+}

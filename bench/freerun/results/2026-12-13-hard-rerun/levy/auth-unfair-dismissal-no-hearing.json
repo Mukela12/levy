@@ -1,0 +1,68 @@
+{
+ "answer": "**Yes. The dismissal can still be unfair, and the Court of Appeal awarded 3 months' salary.** The facts you describe match *Col Henry Chiway v Corporate Air Limited*, Court of Appeal of Zambia, Appeal No. 229 of 2021 (judgment of Kondolo SC, Majula and Chembe JJA, delivered after hearings on 21 September and 26 October 2023). The Court of Appeal binds the High Court, including its Industrial Relations Division, and the courts below it. I found no later judgment in the library that cites or overturns it, but I could not confirm its status on the case-history tool.\n\n**Why a real breach does not cure the missing hearing**\n- The pilot's medical certificate expired on 6 December 2019. He was dismissed on 9 December, and the renewed certificate was only issued on 10 December. The Court held he \"was clearly in breach of clause 2 (j)\" of his contract, and so was \"probably liable to be charged with gross negligence for which the penalty was summary dismissal\" [APP No. 229 of 2021, para 7.28] (p. 27).\n- The Court still held that failing to charge him and let him exculpate himself \"offends the rules of natural justice\" and is \"contrary to section 52 (3) of the Employment Code\" [para 7.9] (p. 22). Section 52(3) says an employer \"shall not terminate the contract of employment of an employee for reasons related to an employee's conduct or performance, before the employee is accorded an opportunity to be heard\" [para 7.8] (p. 22).\n- The Court treated the hearing as a mandatory provision of law, not a matter of the employer's own rules. So the *Yekweniwa Chirwa* line of cases, which the High Court had applied, was misapplied here [para 7.12] (p. 23).\n- The hearing mattered even though he was in breach. He \"might have been able to provide a satisfactory explanation for the delay or provide an explanation that could have resulted in a lesser penalty\" [para 7.35] (p. 29).\n- Conclusion: \"the Appellant was unfairly dismissed\" [para 7.13] (p. 23).\n\nOther Court of Appeal decisions in the library point the same way. One is APP No. 105 of 2023, where a worker dismissed without being charged had a dismissal that was wrongful. Another is *Emporium Fresh Foods Ltd v Kapya*, which says a summary dismissal without notice is only available where the employee has had due process. I have only read the passages the search returned from those two.\n\n**What the Court awarded**\n- **Normal measure**: the usual award for wrongful termination is salary for the notice period. The Court said that here, the pilot's notice period was 30 days [para 7.38] (p. 30).\n- **Departure from it**: the Court went beyond that measure. It relied on *Swarp Spinning Mills*, in which the Supreme Court said the normal measure is departed from \"where the circumstances and the justice of the case so demand\" [para 7.36] (p. 30). It cited the reasons below.\n  - The employer failed to charge him and blatantly disregarded the Employment Code.\n  - It notified him by email in a way that was \"abrupt, high-handed, demeaning and hurtful\".\n  - His fixed one-year contract had run almost half its course.\n- **Emotional distress**: the Court found that dismissal by email, with no charge and no hearing, was \"quite demeaning\" and caused emotional distress. It relied on *Attorney General v Mpundu* for the principle that damages can cover distress and inconvenience [paras 7.31 to 7.32] (p. 28).\n- **The award**: \"a global sum of 3 months' salary for unlawful dismissal and emotional distress\". This was a single sum covering both heads. It carries interest at the average short-term deposit rate from the date of the complaint to the date of the appeal judgment, then 6% a year until payment, with costs to the appellant [paras 7.39 to 7.40] (pp. 30 to 31).\n- **Comparison**: the Court noted its earlier *Mark Tink v Lumwana Mining* decision, which awarded 12 months' salary for abrupt, unlawful termination [para 7.37] (p. 30). I only saw this case as cited inside the judgment.\n\n**Practical points**\n- The employee's real breach did not defeat the claim. It did not make the dismissal fair, but the Court reached its award knowing about the breach [para 7.34] (p. 29).\n- The pilot lost his grounds that he had held a valid licence, and that negligence required proof of a tort. The Court said the negligence in issue was contractual, so \"all that needed to be proved was a breach of contract\" [para 7.29] (pp. 27 to 28).\n- I did not check whether section 52 of the Employment Code has been amended since the judgment, so confirm its current wording before relying on it.\n- The judgment text does not state the pilot's salary figure, so I cannot give the kwacha amount of the award.\n\nI can search for other Court of Appeal or Supreme Court decisions on enhanced damages after a dismissal without a hearing if you want them.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1406831,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "pilot summarily dismissed by email gross negligence expired licence not heard unfair dismissal damages notice",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "summary dismissal right to be heard before dismissal Employment Code Act section 52 wrongful dismissal damages",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 19,
+    "page_end": 31
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 25,
+    "page_end": 31
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Corporate Air Limited v Col Henry Chiway"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "page_start": 31,
+    "page_end": 31
+   }
+  }
+ ],
+ "id": "auth-unfair-dismissal-no-hearing",
+ "question": "A pilot was summarily dismissed by email for gross negligence because his licence had expired. He was never charged or heard. On appeal the court found he really was in breach of his contract. Can the dismissal still be unfair, and what damages did the court give? His notice period was 30 days.",
+ "system": "levy",
+ "seconds": 35.8,
+ "asked": "2026-12-13T01:17:33"
+}

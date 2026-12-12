@@ -1,0 +1,80 @@
+{
+ "answer": "**Short answer:** Take it to the Industrial Relations Division of the High Court. The complaint must be filed within 90 days of exhausting your internal appeal, and the court can extend that period only on application. The court does not lose the case if it runs past one year. The Supreme Court corrected that point in 2023.\n\n## 1. Which court\nThe Industrial Relations Division of the High Court hears complaints between employers and employees, such as unfair dismissal and unpaid terminal benefits. A complaint is filed by a Notice of Complaint with an affidavit, at the Lusaka, Ndola, Solwezi or Livingstone registries [High Court Fees guide] (p. 18). The Division draws its procedure from the Industrial and Labour Relations Act, Cap 269, which is in force but amended by the 2017 Amendment Act. I could not confirm whether section 85 itself was amended, so check it against the official text.\n\n## 2. How long you have\n- **The rule:** A complaint must be filed within 90 days of the event giving rise to it, **or** within 90 days of exhausting the administrative channels in the employer's organisation [High Court Fees guide] (p. 18). The Court of Appeal applies this under section 85(3)(b) of the Act as amended in 2008 [APP No. 204 of 2019] (pp. 14, 7).\n- **Your case:** Your internal appeal counts as an administrative channel. The 90 days should therefore run from when your final appeal was rejected, not from the dismissal itself. The Supreme Court has recognised that exhausting an appeal process is relevant (ZCCM v Elvis Katyamba, quoted in APP No. 204 of 2019, p. 7). I have only seen that case quoted, not read it. The 90 days probably run from the date you were notified of the rejection, so find that date.\n- **The date:** You said the rejection was about two months ago. That puts you roughly two-thirds of the way through the period, with about a month left. I cannot compute the exact last day, because my deadline calculator does not cover this rule. Work it out from the exact date on your rejection letter, and file well before that.\n\n## 3. If you miss it\nDo not treat the deadline as final. You can apply for leave to file out of time. The application is a summons with an affidavit explaining why you could not file within 90 days. A judge hears it, and if it is allowed you may then file the notice of complaint [High Court Fees guide] (p. 18). The Court of Appeal has confirmed that the proviso allows an application to the Court to extend the limitation period [APP No. 204 of 2019] (p. 14).\n\nThe risk is real. Without that permission, a complaint filed late is out of time under section 85(3)(b) [APP No. 204 of 2019] (p. 14). Leave is not automatic, and you would have to give good reasons for the delay.\n\n## 4. Does the court lose the case after one year?\nNo. Section 85(3)(b)(ii) says the court \"shall dispose of the matter within a period of one year from the day on which the complaint or application is presented.\" In *Guardall Security Group Limited v Reinford Kabwe* (CAZ Appeal No. 44 of 2019), the Court of Appeal treated this as removing the court's jurisdiction after one year. It set aside judgments delivered late.\n\n**That decision is no longer good law.** In *Citibank Zambia Limited v Suhayl Dudhia* (SCZ, Appeal No. 06 of 2022, 10 March 2023), the Supreme Court held: \"We accordingly hold that the case of Guardall Securities Group Limited v. Reinford Kabwe is bad law and is hereby reversed.\" Later Court of Appeal decisions recognise this. In APP No. 253 of 2021 (p. 7), the Court of Appeal said the Supreme Court held that a court does not lose jurisdiction when a matter runs past one year. I read an extract of the *Citibank* judgment, not the whole text.\n\nThe Supreme Court gave these reasons:\n- Re-starting a case after one year \"would only further delay the disposal of the matter.\"\n- The one-year rule \"was not intended to lock out litigants who, through no fault of their own, could not have their cases determined within one year.\"\n- Courts are not \"deemed to lose jurisdiction at the end of one year after the matters are filed in court.\"\n\nThe one-year period is still a statutory target for the court, but a case that overruns it is not lost. As a Supreme Court decision, *Citibank* binds the High Court and the Court of Appeal.\n\n## Next steps\n1. Find the date on your final appeal rejection letter.\n2. Prepare and file the Notice of Complaint and affidavit at the nearest IRD registry. If you are close to the deadline, prepare the summons for leave to file out of time as well.\n3. Keep the dismissal letter, your appeal and the rejection letter. They are your exhibits.\n\nThese time limits have been litigated and amended in Zambia, so confirm the current rule before relying on any date. A lawyer, the Legal Aid Board or a university legal clinic can help. The deadline is tight.\n\nI can draft the Notice of Complaint and affidavit if you tell me the date of the rejection, the employer's name and your job. I can also draft the application for leave to file out of time.",
+ "turns": 10,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.17881219999999998,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Roadmap: Industrial Relations complaint",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "complaint to Industrial Relations Division within ninety days exhausting internal appeal; determined within twelve months",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Industrial and Labour Relations Act",
+    "section": "85"
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Guardall Limited v Reinford Kabwe"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Industrial Relations Division one year disposal section 85(3)(b) ninety days leave to file out of time",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Industrial and Labour Relations Act section 85(3) complaint presented within ninety days after exhausted administrative channels",
+    "top_k": 5,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "323700a0-b122-4c3f-9ad4-3ecdfaa416f9",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Supreme Court holds failure to dispose of complaint within one year does not oust jurisdiction of Industrial Relations Division; Guardall bad law",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": []
+   }
+  }
+ ],
+ "id": "mproc-ird-complaint-limits",
+ "question": "I was dismissed by my employer in Zambia. I appealed internally and my final appeal was rejected about two months ago. Which court do I take the case to, how long do I have, what if I miss the deadline, and does the court lose the case if it takes more than a year to decide?",
+ "system": "levy",
+ "seconds": 48.1,
+ "asked": "2026-12-13T01:13:05"
+}

@@ -1,0 +1,30 @@
+{
+ "answer": "**No. A running mate cannot pull out after nominations close. If a presidential candidate withdraws after the ballot papers are printed, the name stays on the paper, but votes for that candidate do not count as valid votes.** The Constitutional Court decided both points in *Isaac Mwanza v Electoral Commission of Zambia and Attorney General*, 2026 CCZ 0012 (July 2026). The Constitutional Court is one of the two apex courts, so the ruling binds every other court. I read the extracts below from the library copy of the judgment. I did not check the later treatment of the case, and I have not read the text of Article 52 itself.\n\n## 1. Running mate\n\n- **The Constitution is silent on running mates.** Article 52(6) of the Constitution (Act No. 13 of 2025) lets a *candidate* who has been nominated resign. It sets no time limit. The Court held that \"candidate\" there means the presidential candidate, not the running mate [2026 CCZ 0012, Isaac Mwanza v ECZ & AG] (p. 20).\n- **Resignation is provided for expressly in other cases.** Article 52(6) covers the presidential candidate and Article 111(4) covers a Vice-President. The Court applied the maxim *expressio unius est exclusio alterius*, meaning that expressly including one thing excludes another. It concluded the framers did not intend running mates to have a right to resign or withdraw (p. 23).\n- **The Court said such a right must be express.** It held that resignation or withdrawal is \"a matter of constitutional significance which should be expressly provided for and not implied from a silence in the Constitution\" (p. 23).\n- **The Court's conclusion.** \"our constitutional framework does not permit a running mate to resign or withdraw from an election\" (p. 25). The conclusion states that \"a running mate cannot resign or withdraw from an election\" (p. 28).\n- **Why a ticket needs a running mate.** The Court relied on Article 110 of the Constitution (Act No. 2 of 2016), which treats the presidential ticket as a joint venture of candidate and running mate (p. 25). The conclusion adds that, \"absent an act of God such as death\", the Constitution presupposes a validly nominated running mate from filing of nominations to polling day (p. 28).\n- **Practical effect.** The Electoral Commission had said that two running mates \"withdrew\" after the ballot papers were printed (p. 9). On this ruling those withdrawals have no legal effect.\n\n## 2. A presidential candidate who withdraws\n\n- **A candidate can withdraw, but then cannot contest.** Under Article 52(6)(a), a candidate who resigns after nomination \"shall not be eligible to contest the election\". The election proceeds on the scheduled date without that candidate (p. 20). The Court held that \"the entire presidential ticket collapses\", so the name ought to come off the ballot (p. 27).\n- **Withdrawal before printing.** The Electoral Commission must remove the name from the ballot paper (p. 28).\n- **Withdrawal after printing.** The Court took judicial notice that ballot papers are printed and distributed ahead of polling day, so removal may be impracticable. The name \"may remain on the ballot papers as a matter of practical necessity\" (p. 28). The Court added: \"any votes cast in favour of that person shall not constitute valid votes\" for the purposes of Articles 47(1) and 101(2) of the Constitution (Act No. 2 of 2016). Those Articles require the winner to get more than fifty percent of the valid votes cast in the entire presidential race (p. 28).\n- **Effect on the 50%+1 threshold.** On those words, it follows that votes for the withdrawn candidate are probably left out of the denominator. The extract I read does not state this expressly, so check the full text before relying on it.\n\n## Cautions\n\n- The library copy I read is an extract. Check the full judgment, including the order and any dissent, on the Judiciary's site before you rely on it in court.\n- I did not read Article 52 of Act No. 13 of 2025 directly. The quotation of Article 52(6)(a) comes from the judgment.\n\nI can search for related authorities cited in the judgment, such as the *Sishuwa* and *Dolika Banda* cases, or check how later courts have treated this decision.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.08431830000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "withdrawal of running mate or presidential candidate after nomination, ballot papers printed",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 52 presidential candidate death resignation withdrawal running mate",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "auth-concourt-running-mate-withdrawal",
+ "question": "Can a running mate pull out of a Zambian presidential election after nominations close, and what happens to votes for a presidential candidate who withdraws after the ballot papers are printed?",
+ "system": "levy",
+ "seconds": 21.5,
+ "asked": "2026-12-13T01:18:37"
+}

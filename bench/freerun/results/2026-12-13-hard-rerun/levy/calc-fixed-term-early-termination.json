@@ -1,0 +1,54 @@
+{
+ "answer": "Your minimum is about K28,694: pay in lieu of notice of K7,693.20 plus prorated gratuity of K21,000.60. Any wages for days you worked but weren't paid come on top.\n\nA 2-year contract is a \"long-term contract\" under the Code. That is a contract \"for a period exceeding twelve months, renewable for a further term\" or for a specific project (definition quoted in Appeal No. 274 of 2022, p. 24). That puts you under the gratuity provisions, not the fixed-term severance provisions. The figures come from the entitlements calculator, using 14 months of service. You didn't give dates, so the calculator worked from 14 months (about 1.17 years).\n\n## What is owed\n\n**1. Pay in lieu of notice: K7,693.20**\n- Where the contract has no notice clause, an employer must give 30 days' notice for a contract of more than three months. For a contract of more than six months the notice must be in writing. [Employment Code Act No. 3 of 2019, s.53(2)(c)] (p. 35)\n- An employer who gives no notice must pay \"the wages that the employee would have received if the employee had worked during the notice period\". [s.53(4)] (p. 35)\n- The calculator uses full wages, basic plus the K1,800 housing allowance (K7,800 a month), at K256.44 a day for 30 days.\n- The only exception to notice is misconduct serious enough that it would be unreasonable to expect the employer to continue the relationship. [s.53(1)] You say this wasn't a misconduct case, so it doesn't apply.\n\n**2. Prorated gratuity: K21,000.60**\n- Where an employer ends a long-term contract under s.53, it \"shall pay the employee gratuity which is prorated according to the period of employment\". [s.53(6)] (p. 35)\n- Gratuity is not less than 25% of basic pay earned during the contract period. Where the contract is terminated, it is prorated to the period worked. [s.73(1)-(2)] (pp. 45-46)\n- The calculation is 25% × K6,000 basic × 14 months. Housing allowance is excluded because the statute says \"basic pay\". A Industrial Relations Division decision (2023 HPIR 0107) took the same approach, calculating gratuity on basic pay only.\n\n**3. Accrued leave: nil.** You have used all your leave.\n\n**4. Unpaid wages: not yet counted.** If you worked days in your last pay period that weren't paid, those wages are owed on top. Send me the days and I will add them.\n\n## Points to be aware of\n- **No severance pay.** The calculator treats severance as not applicable. Section 54(3) bars severance pay for employees on long-term contracts. This is quoted in Appeal No. 0024 of 2024, p. 13. I did not open the section itself.\n- **Not the full contract balance.** The statute sets out the notice and gratuity figures above, and those are the minimum. Whether you can claim the wages for the unexpired 10 months, or compensation for unfair dismissal, is a separate question. It depends on whether the termination was unfair or wrongful, and I have not researched that here.\n- **Higher contract terms.** If your contract promised a higher gratuity or longer notice, it prevails over these minimums.\n- **Possible NAPSA and NHIMA issues.** If your employer did not remit contributions, that is a separate liability.\n\nThese are statutory minimums, so please have a practitioner confirm them before you act. Industrial Relations Division complaints have time limits, so check yours soon. I can run the deadline calculator if you give me the termination date.\n\nI can also search case law on wrongful termination of a long-term contract, or draft a demand letter. For either, send me your start and end dates.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.24190739999999997,
+ "tools": [
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 6000,
+    "monthly_allowances": 1800,
+    "years_of_service": 1.1667,
+    "contract_type": "fixed_term",
+    "termination_reason": "dismissal_with_notice",
+    "notice_given_by_employer": false,
+    "accrued_leave_days": 0
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code fixed-term contract termination notice pay in lieu section 53 section 54 gratuity",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 6000,
+    "monthly_allowances": 1800,
+    "years_of_service": 1.1667,
+    "contract_type": "long_term",
+    "termination_reason": "dismissal_with_notice",
+    "notice_given_by_employer": false,
+    "accrued_leave_days": 0
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act section 73 gratuity long-term contract twenty-five percent; definition long-term contract",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "calc-fixed-term-early-termination",
+ "question": "I was on a 2-year fixed-term contract at K6,000 basic pay plus K1,800 housing allowance a month. After 14 months my employer ended the contract with immediate effect, not for misconduct, gave no notice and paid me nothing. The contract has no notice clause and I had used all my leave. Under Zambian law, what is the minimum they owe me?",
+ "system": "levy",
+ "seconds": 30.4,
+ "asked": "2026-12-13T01:11:45"
+}

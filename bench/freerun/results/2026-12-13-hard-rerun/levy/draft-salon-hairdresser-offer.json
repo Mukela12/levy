@@ -1,0 +1,40 @@
+{
+ "answer": "No, the offer letter is not legal as written. Two terms fall below the statutory floor, and the rest are largely fine.\n\nI assumed a hairdresser is a Category 2 worker under the Shop Workers Order. The calculator placed \"hair dresser\" and \"hairdresser\" in Category 2. Please confirm that against the Schedule. I could not read the Schedule's pay table itself, so the K1,801.98 figure comes from the calculator.\n\n## What is unlawful\n\n**1. Basic pay of K1,500 is too low.**\n- The minimum basic pay for a hairdresser under the Shop Workers Order is **K1,801.98 a month**. The Order is [Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023 (SI No. 50 of 2023), Schedule, para 1].\n- Your offer is K301.98 a month short. Because the Order is a statutory floor, a contract cannot go below it.\n- Every rate built on basic pay would also be understated. The Employment Code's hourly rate works out at K8.6634 (K1,801.98 ÷ 208 hours). Overtime, rest-day and public holiday pay must use that rate, not a rate built on K1,500. [Employment Code Act No. 3 of 2019, s.75(4)]\n\n**2. \"No housing allowance is payable\" is also unlawful.**\n- The Order says: \"An employer shall, where the employer does not accommodate an employee, pay the employee housing allowance at the rate of thirty percent of the employee's basic pay.\" [SI No. 50 of 2023, para 10] (Page 8)\n- You do not provide housing, so the allowance is owed.\n- On the minimum basic pay it is **K540.59 a month** (30% of K1,801.98). The employee cannot waive it in the contract.\n\n## What is fine\n\n- **Free lunch.** The Order's lunch allowance falls away where the employer provides meals free. The calculator treats a free meal as satisfying that obligation. I did not retrieve the current lunch paragraph itself. The only lunch text the search returned was from the repealed 1997 Order, so please check that paragraph in SI No. 50 of 2023.\n- **Staff bus.** The K200 transport allowance is owed only where the employee lives more than 3 km from work and no transport is provided. [SI No. 50 of 2023, para 4] A staff bus meets this, provided it actually serves the employee's route.\n- **Tips.** The tip arrangement is not a problem, but tips cannot count towards the minimum pay. The basic pay and housing allowance must be met from your own funds.\n- **Hours.** Monday to Saturday at 8 hours is 48 hours a week. That is exactly the ordinary limit, so overtime starts after 48 hours in a week. The overtime rule is counted week by week. I applied it as set out in the calculator's notes and did not read the section itself. If she works any hours beyond 48, overtime is owed at the correct hourly rate above.\n\n## A compliant offer\n\n| Item | Minimum |\n|---|---|\n| Basic pay | K1,801.98 |\n| Housing allowance (30%) | K540.59 |\n| **Minimum gross** | **K2,342.57** |\n\nThe gross is before deductions. NAPSA is 5% of gross earnings and NHIMA is 1% of basic pay, and each is also paid by you as employer. On these figures the employee's deductions are about K135.15 and PAYE is nil. That leaves net pay of about K2,207.42. Employer NAPSA and NHIMA cost you a further K135.15 a month, and you cannot recover them from the employee.\n\n## Other points\n\n- The calculator uses SI No. 50 of 2023, in force from 1 January 2024. If a later wage order has been gazetted, its figures replace these, so check the Gazette before you finalise the offer.\n- Under the Employment Code, annual leave accrues at not less than 2 days per month of service [s.36(1)]. The calculator states this as an assumption. Your letter says nothing on leave, notice or probation, and the Code expects written particulars to cover them.\n- I have not had the rules checked by an advocate.\n\nI can redraft the offer letter with compliant pay terms and the missing clauses if you want it. I would need her start date and your business name.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0628969,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 1500,
+    "wage_order": "shop_workers",
+    "occupation": "hairdresser",
+    "employee_type": "full_time",
+    "accommodation_provided": false,
+    "free_meals_provided": true,
+    "transport_provided": true,
+    "weekly_hours": [
+     48,
+     48,
+     48,
+     48
+    ]
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Shop Workers minimum wage order hairdresser housing allowance"
+   }
+  }
+ ],
+ "id": "draft-salon-hairdresser-offer",
+ "question": "I own a hair salon in Kabwe, Zambia, and I'm hiring a hairdresser. Here is my offer letter. Is it legal?\n\n\"Position: Hairdresser, full time, Monday to Saturday, 8 hours a day.\nBasic pay: K1,500 per month. Tips from clients are yours to keep.\nLunch: provided free at the salon every working day.\nTransport: you will use the salon's staff bus.\nHousing: not provided, and no housing allowance is payable.\"",
+ "system": "levy",
+ "seconds": 21.9,
+ "asked": "2026-12-13T01:20:47"
+}

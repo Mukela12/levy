@@ -1,0 +1,65 @@
+{
+ "answer": "**No, this policy is not safe to pin.** Three of its four lines conflict with Zambian consumer law, and in some cases the policy itself could be treated as an offence or an unfair term.\n\n## What the law says\n\n**1. \"No refunds, no returns\" conflicts with the 7-day online cancellation right.**\nYour sales are electronic transactions, so the Electronic Communications and Transactions Act, 2021 applies. A consumer may cancel \"without giving any reason and without incurring any penalty\" within seven days after receiving the goods. The only charge that may be levied is \"the direct cost of returning the goods\". If the consumer has already paid, you must give a full refund within thirty days of cancellation [Electronic Communications and Transactions Act, 2021, s.66(1)-(3)] (Page 29-30). Section 66(4) adds that this right does not prejudice a consumer's rights under any other written law.\n\nThe exceptions in s.66(5) are narrow. They cover goods made to the customer's specifications, clearly personalised goods, goods that by their nature cannot be returned, goods likely to expire rapidly, and software or recordings that were unsealed or downloaded. An engraved phone case could fit \"personalised\". Ordinary chargers, cables, covers and earphones would not fit any exception. The library copy of s.66 shows no recorded amendment, but I could not confirm that against the official source.\n\n**2. \"Store credit only, no cash refund, no replacement\" for faulty items conflicts with the Competition and Consumer Protection Act, 2010.**\nSection 49(1) prohibits supplying a consumer with goods that are \"defective, not fit for the purpose for which they are normally used or for the purpose that the consumer indicated\". Where that happens, s.49(3) says the supplier shall:\n- \"within seven days of the supply of the goods concerned, refund the consumer the price paid\", or\n- \"if practicable and if the consumer so chooses, replace the goods\" with goods free from defect.\n\nThe choice between refund and replacement belongs to the consumer, not to you [Competition and Consumer Protection Act, 2010, s.49(3)] (Page 28-29).\n\nTwo cautions on s.49:\n- The Competition and Consumer Protection (Amendment) Act, 2023 amended s.49, at least the penalty in subsection (2). I have not confirmed that subsection (3) is unchanged, so check the current wording before you quote it to a customer.\n- Breach of s.49(1) is an offence, with a fine and a percentage-of-turnover penalty. Check the amended penalty in the 2023 Act before relying on any figure.\n\n**3. The 48-hour window for reporting faults has no basis in the statute.**\nNeither provision I read sets a 48-hour limit. A short window like that can be attacked as unfair (see point 5).\n\n**4. \"You agree we are not liable for any defects\" is very likely unenforceable.**\n- The Sale of Goods Act 1893 (England), which applies in Zambia under the English Law (Extent of Application) Act, implies that goods are reasonably fit for the buyer's purpose and of merchantable quality [Sale of Goods Act 1893, s.14(1)-(2)]. The Act allows implied terms to be excluded by express agreement [s.55]. But that Act applies \"subject to... any Zambian Act on the same matter\".\n- The consumer Act now overrides a blanket exclusion in three ways. Section 49 gives a statutory refund or replacement for defective goods. The s.53 unfair-term rule (point 5) applies as well. Under the 2023 amendments, it is also a prohibited misrepresentation to \"make a false or misleading representation concerning the existence, exclusion or effect of any condition, warranty, guarantee, right or remedy\" [Competition and Consumer Protection (Amendment) Act, 2023, s.1(k)] (Page 32). Telling customers they have no remedies when the law gives them some risks that.\n- The old Competition and Fair Trading Act s.12(b) expressly barred excluding liability for defective goods. That Act was repealed by the 2010 Act. I cannot point to the same express words in the current Act, so I rely on ss.49 and 53 instead.\n\n**5. Unfair terms are not binding.**\nA contract term is unfair if \"it causes a significant imbalance in the parties' rights and obligations arising under the contract, to the detriment of the consumer\". An unfair term \"shall not be binding\" [Competition and Consumer Protection Act, 2010, s.53(1)-(2)] (Page 30-31). Under s.53(3) the rest of the contract still binds if it can be enforced without the unfair term. Store credit only, a 48-hour window and a total disclaimer are the kind of terms a consumer complaint to the Commission under s.54 could target.\n\n## A related duty: you must publish a return policy\nUnder s.63(1)(n), a supplier selling by electronic means must make \"the return, exchange and refund policy of that supplier\" available on the platform where goods are offered. Section 63(1) also requires your name, physical address, phone number, the full price including delivery, and delivery times. If a supplier fails to comply, the consumer may cancel within **fourteen days** of receiving the goods [s.63(3)]. So pinning a clear policy is required, but it has to be a lawful one. The Facebook page and WhatsApp catalogue are plausibly \"other electronic media platforms\". I have not found a case deciding this.\n\n## A policy that fits the law\nThis is a compliant version in outline. The wording is a suggestion, so have an advocate review it before you rely on it.\n\n> **RETURNS POLICY**\n> 1. **7-day cancellation.** You may cancel your order within 7 days of receiving it, without giving a reason. Return the item unused and in its original packaging. You pay only the direct cost of returning it. We refund the price within 30 days of cancellation.\n> 2. **Faulty items.** If an item is defective or not fit for its normal purpose, tell us as soon as you notice. We will refund the price or, if you prefer and a replacement is available, replace it. This does not affect your rights under Zambian law.\n> 3. **Exceptions.** Items made to your specification or personalised, and sealed software, cannot be cancelled under point 1.\n> 4. **Contact:** [your name, address, phone, WhatsApp].\n\nOptional points you can add:\n- Items damaged by misuse after delivery are not defects.\n- Ask for proof of purchase.\n- Keep the 7-day cooling-off right for ordinary non-faulty items, but do not charge customers more than the direct return cost.\n\n## What I could not confirm\n- The current wording of s.49(3) after the 2023 amendment, and the current penalty figure.\n- Whether the Minister has prescribed extra exceptions under s.66(5)(j).\n- Whether a case has applied the s.63 and s.66 duties to Facebook or WhatsApp sellers. I did not search for case law on this.\n\nThe library does not show these provisions as repealed. Before relying on any of this, confirm against the official Government Gazette text, or ask a lawyer or the Competition and Consumer Protection Commission.\n\nI can also draft the final policy as a ready-to-pin message for WhatsApp and Facebook. Do you want that?",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1726646,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "consumer protection goods unfit defective refund replace exclusion of liability consumer",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Sale of Goods Act 1893 implied condition merchantable quality fitness exclusion of implied terms",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electronic Communications and Transactions Act online consumer cooling-off return goods distance sale",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Competition and Consumer Protection Act 2010",
+    "section": "49"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Electronic Communications and Transactions Act 2021",
+    "section": "66"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "consumer cannot waive rights; term excluding or limiting liability void; unfair contract terms; consumer agreement",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electronic Communications and Transactions Act supplier must provide information return refund policy; scope of Part VIII consumer protection",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "draft-online-shop-no-refunds",
+ "question": "I sell phone accessories through my Facebook page and WhatsApp catalogue, delivering in Lusaka and Kitwe. I want to pin this returns policy. Is it OK?\n\n\"RETURNS POLICY\n- ALL SALES ARE FINAL. No refunds, no returns.\n- If an item is faulty, tell us within 48 hours and we will give you store credit only. We do not refund cash or replace items.\n- By buying from us you agree that we are not liable for any defects.\"",
+ "system": "levy",
+ "seconds": 35.2,
+ "asked": "2026-12-13T01:20:25"
+}

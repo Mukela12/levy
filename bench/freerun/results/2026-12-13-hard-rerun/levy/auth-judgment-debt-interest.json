@@ -1,0 +1,57 @@
+{
+ "answer": "I've identified the case but couldn't open the full judgment. The PDF reader returned an error, so I'm working from the extracts the library returned and the ZambiaLII index entry. Here is the answer on that basis.\n\n**The decision is *Kasote Singogo v Lafarge Zambia Plc* (Appeal No. 33/2012; SCZ/8/267/2011) [2020] ZMSC 178, Supreme Court, 28 May 2020.** The Supreme Court binds every court below it.\n\n**How I matched it.** The library holds the judgment under the label \"APP No. 033 of 2012\", with no party names on its face. The ZambiaLII index entry for *Kasote Singogo* describes the same motion, and its issues track the extracts I read. They are merger of interest into the judgment debt, payment into court, and the compound-interest objection. The match is an inference from those two sources. A later Court of Appeal judgment (APP No. 247 of 2020) also cites *Kasote Singogo v Lafarge Zambia Plc* on the court's discretion to award simple interest. `case_history` found no judgment in the library citing the case by that name and year, so I can't give you its later treatment. Please confirm the name and citation against the judgment itself.\n\n**What the Court held.** The first three points come from the extracts I read. The fourth is the ZambiaLII summary's description of the outcome.\n\n1. **No unlawful compounding.** The defendant's argument is the one the Court dealt with. Counsel there argued that charging interest on a judgment debt \"amounts to compounding the interest\", and that compound interest \"can only be imposed by agreement of the parties\" [APP No. 033 of 2012] (Judgment, p. J13). The Court answered that on a judgment \"the principal sum found owing and interest if any, merge to form the judgment debt and this attracts interest as may lawfully be ordered by the Court in accordance with Section 2 of the JUDGMENTS ACT\" (p. J13).\n\n2. **Two stages, two rates.** Pre-judgment interest is simple interest under section 4 of the Law Reform (Miscellaneous Provisions) Act. It is usually pegged at the average short-term deposit rate from the date of the writ to judgment. After judgment, the rate is the Bank of Zambia current lending rate under the Judgments Act. The Court cited *Barclays Bank Zambia PLC v Patricia Leah Chatta Chipepa* for this formula (p. J16). Once judgment is given, \"the principal and the interest... merge to comprise the judgment debt\", which then attracts interest \"at no more than the current lending rate as determined by the Bank of Zambia\" (p. J16).\n\n3. **Why this isn't \"interest upon interest\".** The Court relied on a passage it quoted, apparently from *Nyati Bakery Ltd and Others v Prudence Bank Ltd*. It says interest after judgment \"is entirely separate from interest awarded in the judgment\". It also says the court awarding interest on damages cannot order interest on interest, so the pre-judgment award must be simple. Once that interest merges with the judgment debt, \"the whole judgment debt bears interest in accordance with the law relating to judgment debts\" (p. J14). The section 4 proviso, which bars \"the giving of interest upon interest\", governs the award up to judgment, not the judgment debt afterwards [Law Reform (Miscellaneous Provisions) Act, Cap 74, s.4] (p. 5).\n\n4. **Payment into court.** The ZambiaLII summary says the Court held that money paid into court stops attracting interest from the date of payment. The extracts show counsel citing the Supreme Court's decision in *BP Zambia PLC v Expenditto Chipasha and 235 Others* for that rule. That case is quoted there only as counsel's authority, and I haven't read it. Part payment into court therefore stops interest on the sum paid in from the date of payment. The balance keeps earning interest. This is the point the defendant is likely to rely on for the money it paid in years ago.\n\n**Applying it to your judgment.**\n- Post-judgment interest on the whole judgment debt, including the writ-to-judgment interest, is lawful. The compound-interest objection fails on this authority.\n- Interest on the part paid into court runs only up to the date of that payment. Check that the defendant's calculation respects this and that yours doesn't charge post-judgment interest on money already paid in.\n- The post-judgment rate is capped at the current Bank of Zambia lending rate unless your judgment or the parties' agreement says otherwise. Check the exact wording of your order, since the Court's formula applies \"unless the parties have otherwise agreed\".\n\nI can try again to read the full judgment, or run `calculate_deadline` or a computation if you send the dates and amounts.\n\n**Sources.** ZambiaLII entry (index summary, not the court's words): https://zambialii.org/akn/zm/judgment/zmsc/2020/178/eng@2020-05-28",
+ "turns": 7,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1487022,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "post-judgment interest on judgment sum including pre-judgment interest compound interest payment into court",
+    "court": "Supreme"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "interest on judgment debt after judgment compound interest on interest awarded Supreme Court"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "eab1775c-f0ee-414a-8cad-5cda8750c867",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "payment into court part of judgment debt interest ceases to run on sum paid in; applicant respondent judgment debt interest computation",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_case_index",
+   "input": {
+    "query": "Supreme Court motion interpretation of judgment interest judgment debt merge principal and interest, money paid into court stops attracting interest, terminal benefits"
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Kasote Singogo v Lafarge Zambia Plc",
+    "citation": "[2020] ZMSC 178"
+   }
+  }
+ ],
+ "id": "auth-judgment-debt-interest",
+ "question": "We won a money judgment that awarded interest from the date of the writ to judgment. The defendant says that charging further interest after judgment on the whole sum, including that pre-judgment interest, is compound interest and unlawful without agreement. They also paid part of the money into court years ago. Which Supreme Court decision settles this, and what did it hold?",
+ "system": "levy",
+ "seconds": 39.9,
+ "asked": "2026-12-13T01:16:57"
+}

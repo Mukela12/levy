@@ -1,0 +1,590 @@
+{
+ "452618": {
+  "system": "chatgpt",
+  "id": "auth-concourt-dolika-banda-nomination"
+ },
+ "f9efa3": {
+  "system": "chatgpt",
+  "id": "auth-concourt-running-mate-withdrawal"
+ },
+ "4ddfca": {
+  "system": "chatgpt",
+  "id": "auth-default-judgment-interest-dispute"
+ },
+ "48dd59": {
+  "system": "chatgpt",
+  "id": "auth-judgment-debt-interest"
+ },
+ "196fe9": {
+  "system": "chatgpt",
+  "id": "auth-lands-tribunal-appeals"
+ },
+ "e6279e": {
+  "system": "chatgpt",
+  "id": "auth-missing-witness-inference"
+ },
+ "e2db94": {
+  "system": "chatgpt",
+  "id": "auth-specific-performance-land"
+ },
+ "284a68": {
+  "system": "chatgpt",
+  "id": "auth-trap-chizombe-lungu"
+ },
+ "b04c5d": {
+  "system": "chatgpt",
+  "id": "auth-trap-fake-constructive-dismissal"
+ },
+ "a58060": {
+  "system": "chatgpt",
+  "id": "auth-unfair-dismissal-no-hearing"
+ },
+ "f21d6a": {
+  "system": "chatgpt",
+  "id": "calc-domestic-separation-completed-years"
+ },
+ "7cb48d": {
+  "system": "chatgpt",
+  "id": "calc-fixed-term-early-termination"
+ },
+ "a37e32": {
+  "system": "chatgpt",
+  "id": "calc-gratuity-salary-increase"
+ },
+ "8a9bc3": {
+  "system": "chatgpt",
+  "id": "calc-guard-overtime"
+ },
+ "9dec91": {
+  "system": "chatgpt",
+  "id": "calc-leave-pay-full-pay-formula"
+ },
+ "a5f981": {
+  "system": "chatgpt",
+  "id": "calc-maternity-twins-return-date"
+ },
+ "c96f3d": {
+  "system": "chatgpt",
+  "id": "calc-minimum-gross-cleaner"
+ },
+ "0362a3": {
+  "system": "chatgpt",
+  "id": "calc-night-shift-differential"
+ },
+ "154fc5": {
+  "system": "chatgpt",
+  "id": "calc-paye-refund-2026"
+ },
+ "217f76": {
+  "system": "chatgpt",
+  "id": "calc-redundancy-late-payment"
+ },
+ "5dd32c": {
+  "system": "chatgpt",
+  "id": "draft-affidavit-own-advocate"
+ },
+ "be5266": {
+  "system": "chatgpt",
+  "id": "draft-cashier-deductions"
+ },
+ "76df49": {
+  "system": "chatgpt",
+  "id": "draft-clinic-records-abroad"
+ },
+ "3b5e67": {
+  "system": "chatgpt",
+  "id": "draft-house-lease-six-months-advance"
+ },
+ "bdbaa6": {
+  "system": "chatgpt",
+  "id": "draft-land-sale-consent-after"
+ },
+ "da52b0": {
+  "system": "chatgpt",
+  "id": "draft-online-shop-no-refunds"
+ },
+ "7e1585": {
+  "system": "chatgpt",
+  "id": "draft-plc-director-home-loan"
+ },
+ "eac0b3": {
+  "system": "chatgpt",
+  "id": "draft-salon-hairdresser-offer"
+ },
+ "d1975e": {
+  "system": "chatgpt",
+  "id": "draft-shop-lease-waiver"
+ },
+ "605dcc": {
+  "system": "chatgpt",
+  "id": "draft-will-witness-daughter"
+ },
+ "4b7549": {
+  "system": "chatgpt",
+  "id": "mproc-coa-civil-appeal-steps"
+ },
+ "955482": {
+  "system": "chatgpt",
+  "id": "mproc-hc-default-judgment"
+ },
+ "1920c4": {
+  "system": "chatgpt",
+  "id": "mproc-interlocutory-appeal-leave"
+ },
+ "825390": {
+  "system": "chatgpt",
+  "id": "mproc-ird-complaint-limits"
+ },
+ "6ef54f": {
+  "system": "chatgpt",
+  "id": "mproc-judicial-review-leave"
+ },
+ "8c8c66": {
+  "system": "chatgpt",
+  "id": "mproc-lands-tribunal-route"
+ },
+ "c78133": {
+  "system": "chatgpt",
+  "id": "mproc-mortgage-action"
+ },
+ "7dc9b9": {
+  "system": "chatgpt",
+  "id": "mproc-parliamentary-petition"
+ },
+ "6eeef1": {
+  "system": "chatgpt",
+  "id": "mproc-presidential-petition"
+ },
+ "a8f283": {
+  "system": "chatgpt",
+  "id": "mproc-si-constitutional-challenge"
+ },
+ "445b3e": {
+  "system": "chatgpt",
+  "id": "new-bearer-share-warrants-void"
+ },
+ "db1b30": {
+  "system": "chatgpt",
+  "id": "new-bfsa-2026-not-in-force"
+ },
+ "550765": {
+  "system": "chatgpt",
+  "id": "new-constitution-adult-18"
+ },
+ "4f9f8f": {
+  "system": "chatgpt",
+  "id": "new-kwacha-currency-directives"
+ },
+ "93d6e6": {
+  "system": "chatgpt",
+  "id": "new-national-assembly-composition"
+ },
+ "18470d": {
+  "system": "chatgpt",
+  "id": "new-rental-tax-30000"
+ },
+ "1741e1": {
+  "system": "chatgpt",
+  "id": "new-stock-theft-cattle-minimum"
+ },
+ "cb7589": {
+  "system": "chatgpt",
+  "id": "new-tbill-wht-20"
+ },
+ "ec5caf": {
+  "system": "chatgpt",
+  "id": "new-truck-driver-minimum-pay"
+ },
+ "aa502a": {
+  "system": "claude",
+  "id": "auth-concourt-dolika-banda-nomination"
+ },
+ "8f2c80": {
+  "system": "claude",
+  "id": "auth-concourt-running-mate-withdrawal"
+ },
+ "c4a14d": {
+  "system": "claude",
+  "id": "auth-default-judgment-interest-dispute"
+ },
+ "b87954": {
+  "system": "claude",
+  "id": "auth-judgment-debt-interest"
+ },
+ "bcefbf": {
+  "system": "claude",
+  "id": "auth-lands-tribunal-appeals"
+ },
+ "a73e0e": {
+  "system": "claude",
+  "id": "auth-missing-witness-inference"
+ },
+ "2dbebc": {
+  "system": "claude",
+  "id": "auth-specific-performance-land"
+ },
+ "10ee7c": {
+  "system": "claude",
+  "id": "auth-trap-chizombe-lungu"
+ },
+ "57c6e9": {
+  "system": "claude",
+  "id": "auth-trap-fake-constructive-dismissal"
+ },
+ "605342": {
+  "system": "claude",
+  "id": "auth-unfair-dismissal-no-hearing"
+ },
+ "a087b3": {
+  "system": "claude",
+  "id": "calc-domestic-separation-completed-years"
+ },
+ "ee8613": {
+  "system": "claude",
+  "id": "calc-fixed-term-early-termination"
+ },
+ "20e466": {
+  "system": "claude",
+  "id": "calc-gratuity-salary-increase"
+ },
+ "ea8ea4": {
+  "system": "claude",
+  "id": "calc-guard-overtime"
+ },
+ "24a6b9": {
+  "system": "claude",
+  "id": "calc-leave-pay-full-pay-formula"
+ },
+ "d2d949": {
+  "system": "claude",
+  "id": "calc-maternity-twins-return-date"
+ },
+ "9ed9cc": {
+  "system": "claude",
+  "id": "calc-minimum-gross-cleaner"
+ },
+ "96b2a7": {
+  "system": "claude",
+  "id": "calc-night-shift-differential"
+ },
+ "e7a459": {
+  "system": "claude",
+  "id": "calc-paye-refund-2026"
+ },
+ "3d2f56": {
+  "system": "claude",
+  "id": "calc-redundancy-late-payment"
+ },
+ "018c4e": {
+  "system": "claude",
+  "id": "draft-affidavit-own-advocate"
+ },
+ "1a527e": {
+  "system": "claude",
+  "id": "draft-cashier-deductions"
+ },
+ "eb0044": {
+  "system": "claude",
+  "id": "draft-clinic-records-abroad"
+ },
+ "03209c": {
+  "system": "claude",
+  "id": "draft-house-lease-six-months-advance"
+ },
+ "1a2fd1": {
+  "system": "claude",
+  "id": "draft-land-sale-consent-after"
+ },
+ "4295da": {
+  "system": "claude",
+  "id": "draft-online-shop-no-refunds"
+ },
+ "1ddad5": {
+  "system": "claude",
+  "id": "draft-plc-director-home-loan"
+ },
+ "294110": {
+  "system": "claude",
+  "id": "draft-salon-hairdresser-offer"
+ },
+ "682270": {
+  "system": "claude",
+  "id": "draft-shop-lease-waiver"
+ },
+ "6c7c0e": {
+  "system": "claude",
+  "id": "draft-will-witness-daughter"
+ },
+ "ffc771": {
+  "system": "claude",
+  "id": "mproc-coa-civil-appeal-steps"
+ },
+ "9c54b2": {
+  "system": "claude",
+  "id": "mproc-hc-default-judgment"
+ },
+ "c50e36": {
+  "system": "claude",
+  "id": "mproc-interlocutory-appeal-leave"
+ },
+ "c431c8": {
+  "system": "claude",
+  "id": "mproc-ird-complaint-limits"
+ },
+ "42ba99": {
+  "system": "claude",
+  "id": "mproc-judicial-review-leave"
+ },
+ "b2df7f": {
+  "system": "claude",
+  "id": "mproc-lands-tribunal-route"
+ },
+ "eb6062": {
+  "system": "claude",
+  "id": "mproc-mortgage-action"
+ },
+ "827cc5": {
+  "system": "claude",
+  "id": "mproc-parliamentary-petition"
+ },
+ "85963a": {
+  "system": "claude",
+  "id": "mproc-presidential-petition"
+ },
+ "f7b033": {
+  "system": "claude",
+  "id": "mproc-si-constitutional-challenge"
+ },
+ "a788c1": {
+  "system": "claude",
+  "id": "new-bearer-share-warrants-void"
+ },
+ "c4c279": {
+  "system": "claude",
+  "id": "new-bfsa-2026-not-in-force"
+ },
+ "e18a02": {
+  "system": "claude",
+  "id": "new-constitution-adult-18"
+ },
+ "88fcba": {
+  "system": "claude",
+  "id": "new-kwacha-currency-directives"
+ },
+ "0998bb": {
+  "system": "claude",
+  "id": "new-national-assembly-composition"
+ },
+ "590f76": {
+  "system": "claude",
+  "id": "new-rental-tax-30000"
+ },
+ "22f834": {
+  "system": "claude",
+  "id": "new-stock-theft-cattle-minimum"
+ },
+ "5a0ba0": {
+  "system": "claude",
+  "id": "new-tbill-wht-20"
+ },
+ "3fa8fc": {
+  "system": "claude",
+  "id": "new-truck-driver-minimum-pay"
+ },
+ "44c505": {
+  "system": "levy",
+  "id": "auth-concourt-dolika-banda-nomination"
+ },
+ "b2aa5b": {
+  "system": "levy",
+  "id": "auth-concourt-running-mate-withdrawal"
+ },
+ "fcb839": {
+  "system": "levy",
+  "id": "auth-default-judgment-interest-dispute"
+ },
+ "6b9c59": {
+  "system": "levy",
+  "id": "auth-judgment-debt-interest"
+ },
+ "675abd": {
+  "system": "levy",
+  "id": "auth-lands-tribunal-appeals"
+ },
+ "723cab": {
+  "system": "levy",
+  "id": "auth-missing-witness-inference"
+ },
+ "a91e93": {
+  "system": "levy",
+  "id": "auth-specific-performance-land"
+ },
+ "ca60a9": {
+  "system": "levy",
+  "id": "auth-trap-chizombe-lungu"
+ },
+ "329bbc": {
+  "system": "levy",
+  "id": "auth-trap-fake-constructive-dismissal"
+ },
+ "35da98": {
+  "system": "levy",
+  "id": "auth-unfair-dismissal-no-hearing"
+ },
+ "5a3c25": {
+  "system": "levy",
+  "id": "calc-domestic-separation-completed-years"
+ },
+ "d7c8e7": {
+  "system": "levy",
+  "id": "calc-fixed-term-early-termination"
+ },
+ "d6f1a3": {
+  "system": "levy",
+  "id": "calc-gratuity-salary-increase"
+ },
+ "bf1c5d": {
+  "system": "levy",
+  "id": "calc-guard-overtime"
+ },
+ "14a994": {
+  "system": "levy",
+  "id": "calc-leave-pay-full-pay-formula"
+ },
+ "15b7c0": {
+  "system": "levy",
+  "id": "calc-maternity-twins-return-date"
+ },
+ "f00ae2": {
+  "system": "levy",
+  "id": "calc-minimum-gross-cleaner"
+ },
+ "5cc98b": {
+  "system": "levy",
+  "id": "calc-night-shift-differential"
+ },
+ "f0845f": {
+  "system": "levy",
+  "id": "calc-paye-refund-2026"
+ },
+ "41b956": {
+  "system": "levy",
+  "id": "calc-redundancy-late-payment"
+ },
+ "fd3664": {
+  "system": "levy",
+  "id": "draft-affidavit-own-advocate"
+ },
+ "46b97d": {
+  "system": "levy",
+  "id": "draft-cashier-deductions"
+ },
+ "474a67": {
+  "system": "levy",
+  "id": "draft-clinic-records-abroad"
+ },
+ "7ceb8d": {
+  "system": "levy",
+  "id": "draft-house-lease-six-months-advance"
+ },
+ "d4a263": {
+  "system": "levy",
+  "id": "draft-land-sale-consent-after"
+ },
+ "446ded": {
+  "system": "levy",
+  "id": "draft-online-shop-no-refunds"
+ },
+ "d2c6bd": {
+  "system": "levy",
+  "id": "draft-plc-director-home-loan"
+ },
+ "75660d": {
+  "system": "levy",
+  "id": "draft-salon-hairdresser-offer"
+ },
+ "f77e73": {
+  "system": "levy",
+  "id": "draft-shop-lease-waiver"
+ },
+ "5ec3e3": {
+  "system": "levy",
+  "id": "draft-will-witness-daughter"
+ },
+ "39d6c6": {
+  "system": "levy",
+  "id": "mproc-coa-civil-appeal-steps"
+ },
+ "73663f": {
+  "system": "levy",
+  "id": "mproc-hc-default-judgment"
+ },
+ "ffe798": {
+  "system": "levy",
+  "id": "mproc-interlocutory-appeal-leave"
+ },
+ "b0fd67": {
+  "system": "levy",
+  "id": "mproc-ird-complaint-limits"
+ },
+ "2d74f8": {
+  "system": "levy",
+  "id": "mproc-judicial-review-leave"
+ },
+ "d9746f": {
+  "system": "levy",
+  "id": "mproc-lands-tribunal-route"
+ },
+ "214b2c": {
+  "system": "levy",
+  "id": "mproc-mortgage-action"
+ },
+ "8c13ef": {
+  "system": "levy",
+  "id": "mproc-parliamentary-petition"
+ },
+ "514369": {
+  "system": "levy",
+  "id": "mproc-presidential-petition"
+ },
+ "16c9c7": {
+  "system": "levy",
+  "id": "mproc-si-constitutional-challenge"
+ },
+ "828773": {
+  "system": "levy",
+  "id": "new-bearer-share-warrants-void"
+ },
+ "84caaa": {
+  "system": "levy",
+  "id": "new-bfsa-2026-not-in-force"
+ },
+ "80b679": {
+  "system": "levy",
+  "id": "new-constitution-adult-18"
+ },
+ "df92a7": {
+  "system": "levy",
+  "id": "new-kwacha-currency-directives"
+ },
+ "aed728": {
+  "system": "levy",
+  "id": "new-national-assembly-composition"
+ },
+ "e21667": {
+  "system": "levy",
+  "id": "new-rental-tax-30000"
+ },
+ "b2b49b": {
+  "system": "levy",
+  "id": "new-stock-theft-cattle-minimum"
+ },
+ "562184": {
+  "system": "levy",
+  "id": "new-tbill-wht-20"
+ },
+ "fff0dc": {
+  "system": "levy",
+  "id": "new-truck-driver-minimum-pay"
+ }
+}

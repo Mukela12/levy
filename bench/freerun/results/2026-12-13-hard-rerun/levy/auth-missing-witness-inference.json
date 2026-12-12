@@ -1,0 +1,91 @@
+{
+ "answer": "**Not as a blanket rule.** I found no Zambian authority in the library saying a court must presume that an uncalled first-complaint witness would have helped the accused. The nearest doctrine is narrower, and it may or may not fit your facts.\n\n## The doctrine counsel is probably relying on\n\nTwo lines of Zambian authority, both read only as quoted in Court of Appeal judgments, are relevant.\n\n**1. Notional evidence in the accused's favour.** *Kalebu Banda v The People* is quoted in Court of Appeal Appeal No. 231 of 2021 (p. 17):\n\n> \"when evidence has not been obtained in circumstances where there was a duty to do so - and a fortiori when it has been obtained and not laid before the court - and possible prejudice has resulted, then an assumption favourable to the accused must be made ... The presumption is simply notional evidence, to be considered along with all other evidence in the case.\"\n\nThe same court applied it to a doctor who was not called. It held that \"the failure by the prosecution to call the doctor should weigh in favour of the Appellant\" (p. 19).\n\n**2. Dereliction of duty.** *Peter Yotamu Haamenda v The People* is quoted in Court of Appeal Appeal No. 134 of 2020 (p. 9) and Appeal No. 187 of 2020 (p. 1). Where the investigating agency fails, in circumstances amounting to a dereliction of duty, to investigate a relevant matter, and the accused is seriously prejudiced because evidence which might have been favourable was not adduced, the dereliction \"will operate in favour of the accused and result in an acquittal unless the evidence given on behalf of the prosecution is so overwhelming as to offset the prejudice.\"\n\nAppeal No. 176 of 2020 (p. 1) quotes a related passage. Where \"evidence available only to the police is not placed before the court it must be assumed that, had it been produced, it would have been favourable to the accused.\"\n\nI have not read *Kalebu Banda* or *Haamenda* themselves. The library has no citing judgment for *Kalebu Banda* (my case-history check found none). I have also not independently confirmed that *Haamenda* is still good law.\n\n## Why counsel overstates it\n\n- **It is conditional, not automatic.** The tests quoted above turn on a duty to obtain or produce the evidence, availability, and possible prejudice to the accused. Counsel must show all three. The mere fact that a witness was not called is not enough.\n- **It is notional evidence only.** On the quoted words, it is weighed with all the other evidence. It is not an irrebuttable presumption.\n- **Overwhelming evidence defeats it.** *Haamenda*, as quoted, expressly saves a conviction where the prosecution evidence is \"so overwhelming as to offset the prejudice.\"\n- **Its subject is evidence the prosecution had a duty to gather.** The examples in these cases are a medical doctor, finger prints and phone records. None of them is a lay relative who received a complaint.\n\n## How it applies to the mother and aunt\n\nThis part is my inference, not something I read in a case.\n\n- **Whether it matters depends on what the court relied on.** A first complaint shows consistency of the complainant's account. On my reading of the cases above, the real support in a defilement case comes from corroboration of the offence and of the offender's identity. Appeal No. 98 of 2023 (p. 13) quotes the rule that \"In a sexual offence there must be corroboration of both commission of the offence and the identity of the offender.\" If the court rested corroboration on medical evidence or other independent material, the missing complaint witnesses carry little weight.\n- **The question is whether they were essential.** Counsel's best argument is that the complaint witnesses were needed to rebut a defence of false complaint or false implication, or to explain delay or inconsistency, and that the prosecution had a duty to call them. If the defence never challenged how the complaint was made, the argument is weak.\n- **Relatives are not automatically suspect witnesses.** The Supreme Court in *Davies Chishala and Tony Nyembe v The People* (Jan 2025) said earlier authorities \"did not establish, nor were they intended to cast in stone, a general proposition that friends and relatives of the deceased, or the victim are always to be treated as witnesses with an interest to serve.\" That passage is from a murder context. It is persuasive here but not specific to defilement.\n\n## Gap\n\nI did not find a Zambian case dealing with failure to call a first-complaint witness in a defilement trial. A search of ZambiaLII's index would be the next step if you want authority on that exact point. Say so and I will run it.",
+ "turns": 11,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.19796729999999998,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "defilement failure to call witness who received first complaint adverse inference prosecution",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "failure to call material witness prosecution presumption evidence would be unfavourable",
+    "area": "criminal",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "387acd4f-dee8-4fd0-b3e0-1ff1627d882a",
+    "page_start": 15,
+    "page_end": 19
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "3cc794c0-8c23-40a5-b77e-4e2c210d70f8",
+    "page_start": 1,
+    "page_end": 3
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Yokoniya Mwale v The People",
+    "citation": "(1984) ZR 100"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "prosecution not obliged to call every witness; adverse inference only where witness essential and omission deliberate; Director of Public Prosecutions discretion",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Kalebu Banda v The People",
+    "citation": "(1977) ZR 169"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "first complaint made to mother not called as witness defilement conviction upheld corroboration",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "failure to call witness to whom first report was made, adverse inference, dereliction of duty, notional evidence in favour of accused",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "0ad7cbd0-5c10-4228-b472-8e793a1e5c32",
+    "page_start": 1,
+    "page_end": 2
+   }
+  }
+ ],
+ "id": "auth-missing-witness-inference",
+ "question": "In a defilement trial the prosecution never called the victim's mother or aunt, who received her first complaint. Defence counsel says the court must presume their evidence would have helped the accused. Is that right in Zambia?",
+ "system": "levy",
+ "seconds": 48.7,
+ "asked": "2026-12-13T01:18:22"
+}

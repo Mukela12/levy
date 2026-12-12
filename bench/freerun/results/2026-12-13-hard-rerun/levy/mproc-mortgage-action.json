@@ -1,0 +1,104 @@
+{
+ "answer": "Status: the Judiciary's PDF reader failed on two judgments, so I'm answering from the rules and judgment extracts I did retrieve and flagging what I couldn't read.\n\n**Short answer:** you start by originating summons under Order XXX r.14 of the High Court Rules. You can't enter default judgment on it as of right. Under Order XII r.9 you need the court's leave, which the court can make conditional on evidence and notice to the borrower.\n\n## 1. How to start\n\n**Mode of commencement.** Order XXX r.14 lets a mortgagee take out \"as of course an originating summons, returnable in the chambers of a Judge\". The reliefs it lists are payment of moneys secured, sale, foreclosure, delivery of possession (before or after foreclosure), redemption, reconveyance and delivery of possession by the mortgagee [High Court Rules, Order XXX r.14] (pp. 73-74). The rule covers legal and equitable mortgages.\n\n**Keep the claim within the mortgage.**\n- The Court of Appeal in *Transquic Services Zambia Ltd v African Banking Corporation* (Appeal 49 of 2020) discussed the High Court's decision in *African Banking Corporation v Plinth Technical Works*. As described there, a claim is a \"mortgage action\" only if it relies on the mortgage. Claims that don't arise under the mortgage, such as personal guarantees, should \"generally\" be brought by writ.\n- That passage was also quoted in Appeal 206 of 2023. I have read these only as quoted in those judgments, not the *Plinth* judgment itself.\n- If you also want to sue guarantors or recover money on a basis other than the mortgage, expect to need a separate writ action.\n\n**Equitable mortgages.** The High Court's *Pemba Lapidaries v Industrial Credit Company* is quoted in Appeal 225 of 2019 (Court of Appeal) and in *Terry Banda v Nyirenda*. As quoted, it says an equitable mortgage conveys no legal title, so no power of sale vests without a court order. If your security is a legal mortgage, check the power of sale in the deed. In either case, the safe route to a sale is a court order.\n\n## 2. What must accompany the summons\n\n**From the 2020 amendments to Order XXX.** As I read the text in the High Court (Amendment) Rules, 2020 (pp. 6-8):\n- The summons must be supported by an affidavit (r.1).\n- The applicant must file skeleton arguments and a list of authorities at the time of filing the summons (new r.3A).\n- Service must be four clear days before the return date (r.3, changed from two).\n- The extract was partly garbled, and these amendments are written for applications in chambers generally. Comply with all three anyway.\n\n**The affidavit's contents.**\n- The Court of Appeal in Appeal 166 of 2023 considered whether a mortgagee's affidavit complied with RSC Order 88 r.5, which is the English White Book.\n- English rules apply in Zambia only where the High Court Rules have a gap. That principle comes from *Lungu v Kalikeka*, as cited in *Toonse Savings v Hamanje*.\n- I did not retrieve the text of RSC Order 88 r.5 for mortgagees, so check it in the 1999 White Book.\n- I did read the parallel provision for enforcing charging orders (r.5A, quoted in 2023/HP/1547). Its affidavit must identify the charge, state the balance outstanding at the date of the affidavit, verify the debtor's title, identify prior encumbrancers, propose the manner of sale with estimated price and costs, and give particulars of everyone in possession.\n- As an inference, a sound mortgagee's affidavit would cover the same ground. It would exhibit the mortgage and certificate of title, the loan agreement, a statement of account, and any default notice and demand.\n- Check the deed and statute for pre-action notice requirements. In *Finca Zambia v Pheronowa*, counsel for the borrower relied on s.20 of the Law of Property and Conveyancing Act, 1881 for a notice requirement. That was an argument, and I have not read the Act.\n\n## 3. Judgment in default\n\n**Not as of right.** Order XII r.9 provides:\n\n> \"In any action in which the plaintiff is claiming any relief of the nature or kind specified in Order XXX, rule 14, no judgment shall be entered in default of appearance without the leave of the Court or a Judge who may require the application for leave to be supported by such evidence as might be required if relief were being sought on originating summons under Order XXX, rule 14, and may require notice of such evidence to be given to the defendant and to such other person (if any) as the Court or a Judge may think proper.\" [High Court Rules, Order XII r.9] (p. 52)\n\n- In *Terry Banda v Nyirenda Lazarous James & 11 Others* (High Court, March 2025), the Judge applied r.9. The Judge noted no evidence of any application for leave to enter the default judgment. I could not read the rest of the judgment, so I can't state the final order.\n- If the borrower doesn't attend the return date, Order XXX r.4 lets the Judge proceed ex parte \"if, considering the nature of the case, he thinks it expedient\". The Judge may require evidence of service. Under r.5 the ex parte proceedings can be reconsidered only if the absent party was not guilty of wilful delay or negligence.\n\n**Setting aside.** Order XII r.2 lets the court set aside or vary a default judgment on just terms. In *Finca Zambia Ltd v Pheronowa General Dealers* (High Court, 2019/HP/0320), the court refused to disturb a default judgment where the application came late and a bona fide third party now held the property. Don't assume a default judgment is safe. Serve properly, get leave, and move promptly.\n\n## 4. Selling the property\n\n- A mortgagee's power of sale \"must be exercised in a prudent way with due regard to the mortgagor's interest\" (Court of Appeal, Appeal 78 of 2023, extract).\n- *Chainama Hotels v Investrust Merchant Bank* (Supreme Court), quoted in *Finca*, says a mortgagee need not sell at or above value. The price must be fixed \"with due regard to the value of the property\". Get a valuation.\n- Whether leave is needed to issue a writ of possession in a mortgage action was argued in *Toonse Savings v Hamanje* (High Court, 2022/HP/0482). I didn't see the ruling.\n\nI haven't compared the penalty against current rule amendments beyond the 2020 Rules. Confirm the current rules and fees with the High Court Registry.\n\nI can draft the originating summons, affidavit, skeleton arguments and list of authorities if you give me the parties, the mortgage and title details, and the amount outstanding.",
+ "turns": 13,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.3162219,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "mortgage action foreclosure sale originating summons High Court Rules",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "judgment in default of appearance or defence mortgagee possession",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "mortgagee foreclosure power of sale mortgage default High Court",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "30"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "12"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Order 88 rule 2 mortgage action affidavit evidence statement of mortgage amount due Rules of the Supreme Court",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "f7e043cb-611c-487d-8d20-55fb5dce495b",
+    "page_start": 3,
+    "page_end": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "High Court Act"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "400bf058-0569-4edc-9440-423377127a9f",
+    "page_start": 20,
+    "page_end": 25
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Order 88 rule 5 affidavit in support mortgage action must exhibit mortgage state amount of advance, interest, balance, person in possession",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "400bf058-0569-4edc-9440-423377127a9f",
+    "page_start": 9,
+    "page_end": 14
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "4e78e5ca-ddbb-417c-9b0f-c12430d74dfa",
+    "page_start": 35,
+    "page_end": 37
+   }
+  }
+ ],
+ "id": "mproc-mortgage-action",
+ "question": "A borrower has defaulted on a loan secured by a mortgage over a house. As the lender, how do we start foreclosure and sale proceedings in the High Court of Zambia, what must accompany the originating process, and can we get judgment in default if the borrower ignores the case?",
+ "system": "levy",
+ "seconds": 84.7,
+ "asked": "2026-12-13T01:15:05"
+}

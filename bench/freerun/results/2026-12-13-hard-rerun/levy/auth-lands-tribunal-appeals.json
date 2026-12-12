@@ -1,0 +1,99 @@
+{
+ "answer": "**No, that advice is out of date. Appeals from the Lands Tribunal now go to the Court of Appeal, not the High Court. Your 30-day window may be close to running out or may already have closed.**\n\n## What the case decided\n\nThe case is *Lazarous Ndhlovu, Clein Sitiya and Paul Sitiya v Headwoman Pwalakasa and Mary Ncube*, Court of Appeal Appeal No. 111 of 2020. It was heard with Appeal No. 128 of 2020 (*Mulenga Kachemba v Richard Sikazwe*). Chishimba JA delivered the judgment of a five-judge bench. The hearing dates were 26 January and 15 February 2022. The registry stamp reads 15 February 2022, so the judgment was probably delivered then.\n\nThe Court of Appeal is bound by the Supreme Court and the High Court is not bound by the Court of Appeal, so its holding binds the High Court and every court below it. The Supreme Court is not bound by it.\n\nThe Court raised the jurisdiction question itself. It held that it had no jurisdiction over Lands Tribunal appeals, for these reasons:\n\n- **Its general power.** Article 131(1) of the Constitution and sections 4 and 22 of the Court of Appeal Act give it power over appeals from quasi-judicial bodies. The Court said that power is \"general and not specific\".\n- **The Supreme Court's reasoning.** It relied on *Zambia Revenue Authority v Professional Insurance Corporation*, Appeal 34/2017. That case held the Court of Appeal's mandate over quasi-judicial bodies is \"not an exclusive one\".\n- **The Tribunal's own Act.** Section 16 of the Lands Tribunal Act, as it then stood, said appeals \"shall lie to the High Court\". The Court said: \"Where a quasi-judicial body's Act specifically stipulates the forum to appeal, we cannot assume that jurisdiction. Forum goes to jurisdiction.\" (pp. 8-12)\n- **Past practice.** It had been hearing these appeals since 2016 but said it could not keep assuming jurisdiction on that basis (para 4.17).\n\nI read pages 1-3 and 7-12 of the judgment. I did not read pages 4-6 and 13-14, so I have not seen its final orders or any directions on pending appeals.\n\n## Why it no longer applies\n\nParliament changed the statute after that decision. The Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024), assented to on 16 August 2024, repealed section 16 and substituted:\n\n> \"A person aggrieved with a decision of the Tribunal may, within thirty days of the receipt of the decision, appeal to the Court of Appeal.\" [Lands Tribunal (Amendment) Act, 2024, s.9 (substituted s.16)] (Page 4)\n\nThe *Ndhlovu* reasoning depended on section 16 naming the High Court. That statutory hook is gone, so the Court of Appeal is now the correct forum. The library records section 16 as replaced, and I saw no provision postponing commencement. I have not checked the Gazette for a commencement order.\n\nThe library records no negative treatment of *Ndhlovu*, and it was still cited as recently as 2025. It remains good authority for what the law was before August 2024. It is no longer the rule for decisions made now.\n\n## Your deadline\n\nThe 30 days run from your receipt of the decision. I don't have that date, so I ran the calculator on both ends of November:\n\n| Decision received | Last day to appeal |\n|---|---|\n| 1 November 2026 | Tuesday 1 December 2026 (passed) |\n| 30 November 2026 | Wednesday 30 December 2026 (17 days left) |\n\nIf you received the decision in the first half of November, time has probably run out. You would then need an extension of time. I have not read the Court of Appeal Rules on extensions, so I can't say whether or how one is available. If you received it later in November, you are probably still in time.\n\nFiling in the High Court would now be in the wrong court and would waste days. Tell your lawyer today about the 2024 amendment and the date you received the decision.\n\nIf you give me the exact date of receipt, I can compute the last day precisely. These rules have not yet been checked by an advocate.\n\nI also found a later Court of Appeal judgment on the same jurisdiction question, *Joshua Mhango v Jane Mwamba Kapeya* (2023). I could not open it, so I don't know what it held and haven't relied on it.",
+ "turns": 11,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.18151319999999999,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Court of Appeal jurisdiction appeals from Lands Tribunal High Court",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands Tribunal appeal to High Court Lands and Deeds Registry Act Lands Tribunal decision appeal",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Lands Tribunal Act, 2010",
+    "section": "16"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "08d825eb-8024-44ff-ab83-ab98aa1ef635",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "page_start": 1,
+    "page_end": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "08d825eb-8024-44ff-ab83-ab98aa1ef635",
+    "page_start": 3,
+    "page_end": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "page_start": 1,
+    "page_end": 3
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "page_start": 7,
+    "page_end": 14
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Lazarous Ndhlovu v Headwoman Pwalakasa",
+    "citation": "Appeal No. 111 of 2020"
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "lands_tribunal_appeal",
+      "start_date": "1 November 2026"
+     },
+     {
+      "rule": "lands_tribunal_appeal",
+      "start_date": "30 November 2026"
+     }
+    ]
+   }
+  }
+ ],
+ "id": "auth-lands-tribunal-appeals",
+ "question": "I lost at the Lands Tribunal last month. My lawyer says the Court of Appeal decided a few years ago that it has no jurisdiction over Lands Tribunal appeals, so I must go to the High Court. Is that still right, and what exactly did that case decide?",
+ "system": "levy",
+ "seconds": 50.8,
+ "asked": "2026-12-13T01:17:39"
+}

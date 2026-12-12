@@ -1,0 +1,31 @@
+{
+ "answer": "The minimum basic pay for a truck driver is K4,000 a month. The cross-border allowance is at least US$30 a night, or US$20 a night if the truck has a sleeping cabin.\n\n**Minimum basic pay**\n\nThe Truck and Bus Drivers (Amendment) Order, 2024 sets the minimum monthly basic pay for a truck driver at K4,000. A bus driver's minimum is K3,000. [Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024 (SI No. 3 of 2025), para 4] (Page 2)\n\nThe payroll calculator gives an hourly rate of K19.2308 on that basic pay (K4,000 divided by 208 hours). Overtime is counted week by week, for every hour over 48 in a week. That rate is what overtime is built on, so any hours beyond the weekly limit must be paid on top of the K4,000.\n\n**Allowance per night across the border**\n\nThe Order sets two rates depending on whether the truck has a sleeping cabin. [SI No. 3 of 2025, para 15] (Page 2)\n\n1. **No accommodation provided or paid for, and no sleeping cabin:** at least US$30 per night. Both conditions must be met for this rate to apply.\n2. **Truck has a sleeping cabin:** at least US$20 per night. The Order says this applies \"despite\" the first rule.\n\nThe Order does not say what the allowance is if you pay for the driver's accommodation and the truck has no cabin. I have not read the principal Order, SI No. 106 of 2020, so I can't tell you whether it fills that gap. Check that point against the Order itself.\n\n**Other points**\n- These figures are minimums. A contract or collective agreement can only improve on them.\n- The allowance is payable in US dollars. I have not checked whether the Order lets you pay the kwacha equivalent, so confirm that before paying in kwacha.\n- The principal Order also covers other allowances, such as risk allowance for abnormal or dangerous loads. The library does not hold it, so I have not checked those.\n- The calculator's figures are not yet checked by an advocate. Please have one confirm them before you rely on them.\n\nIf you give me your drivers' actual pay and weekly hours, I can check a payslip against these minimums.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0662599,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 0,
+    "wage_order": "truck_driver",
+    "occupation": "long distance truck driver"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "truck driver minimum wage long distance night allowance outside Zambia border",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "new-truck-driver-minimum-pay",
+ "question": "I employ long-distance truck drivers. What is the minimum monthly basic pay I must give them, and what do I owe them per night when they sleep across the border?",
+ "system": "levy",
+ "seconds": 15.5,
+ "asked": "2026-12-13T01:16:19"
+}

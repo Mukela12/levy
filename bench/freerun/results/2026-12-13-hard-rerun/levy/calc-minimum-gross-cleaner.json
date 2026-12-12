@@ -1,0 +1,30 @@
+{
+ "answer": "The minimum gross pay is **K2,313.10 a month** for a full-time cleaner. That is her basic pay plus three allowances. The figures come from the General Order, SI No. 48 of 2023, which has applied since 1 January 2024. The calculator reads the cleaner as Category 1 under that Order.\n\n| Item | Amount | Basis |\n|---|---|---|\n| Basic pay | K1,487.00 | SI 48 of 2023, Schedule, para 1 |\n| Housing allowance (30% of basic) | K446.10 | Schedule, para 8 |\n| Transport allowance | K200.00 | Schedule, para 3 |\n| Lunch allowance | K180.00 | Schedule, para 4 |\n| **Minimum gross** | **K2,313.10** | |\n\n- **Allowances:** The calculator applied all three because you provide no housing, transport or meals. Transport is owed because she lives more than 3 km from work (about 6 km). Tools do not add anything, since she brings none.\n- **Her deductions:** NAPSA at 5% of gross is K115.66. NHIMA at 1% of basic is K14.87. PAYE is nil at this level, using ZRA's 2026 bands. That leaves her about **K2,182.57** net.\n- **Your costs on top:** You also pay employer NAPSA of K115.66 and employer NHIMA of K14.87. You cannot recover either from her.\n- **Overtime:** The figure assumes normal hours. Any hours over 48 in a week must be paid as overtime. The minimum hourly rate is K7.15.\n- **Currency:** If a later wage order has been gazetted, its figures replace these. The calculator's NAPSA ceiling is not confirmed against NAPSA's own notice, but it does not affect a salary this size.\n\nThis is legal information from the calculator. An advocate has not yet checked these rules.",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.040119499999999995,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 0,
+    "wage_order": "general",
+    "occupation": "cleaner",
+    "lives_beyond_3km": true,
+    "accommodation_provided": false,
+    "free_meals_provided": false,
+    "transport_provided": false,
+    "provides_own_tools": false,
+    "employee_type": "full_time"
+   }
+  }
+ ],
+ "id": "calc-minimum-gross-cleaner",
+ "question": "I employ a cleaner at my office on the legal minimum. She lives about 6 km away, I don't provide transport, housing or meals, and she brings no tools. What is the minimum total I must pay her each month, including allowances?",
+ "system": "levy",
+ "seconds": 11.2,
+ "asked": "2026-12-13T01:12:14"
+}

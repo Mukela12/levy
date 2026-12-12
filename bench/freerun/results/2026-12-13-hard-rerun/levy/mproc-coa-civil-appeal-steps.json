@@ -1,0 +1,52 @@
+{
+ "answer": "You have 30 days from the judgment to file the notice of appeal. The appeal does not stay execution on its own, so you will need a separate stay order. I don't have your exact judgment date, so I assumed Tuesday 8 December 2026. Please give me the real date and I will recount.\n\n## 1. Notice of appeal\n- **File by Thursday 7 January 2027.** This is both the safe date and the last day in law.\n- **Rule:** the notice and memorandum of appeal must be filed with the Registrar \"within thirty days after the judgment appealed against\" [Court of Appeal Rules 2016 (SI 65 of 2016), Order X r.3(5)] (p. 30 to 41).\n- **Copies:** file 21 hard copies. Electronic filing is also permitted (r.3(6), (10)).\n- **Contents:** the notice must state whether you appeal the whole judgment or part of it. It must also give the names and addresses of the people to be served (r.3(3), (4)).\n- **Service:** serve the notice and memorandum on all parties directly affected within 14 days (r.3(9)).\n- **Memorandum of appeal:** the grounds must be concise, numbered and without argument. You cannot later add grounds without leave (r.9(2), (3)).\n- **Leave:** nothing in Order X requires leave for an appeal from the High Court on a trial judgment. Rule 4 only deals with leave where it is granted or refused.\n\n## 2. Record of appeal\n- **File by Friday 5 March 2027.** The last day in law is Monday 8 March 2027.\n- **Rule:** within 60 days after filing the notice of appeal, you must lodge the record of appeal and heads of argument [Order X r.6].\n- **Basis of the dates:** the 60 days run from the day you file the notice, not from the judgment. The dates above assume you file the notice on 7 January 2027. If you file earlier, the record falls due earlier, so recount from the actual filing date.\n- **Women's Day:** 8 March is Women's Day. The calculator did not treat it as extending the period, so file by 5 March.\n- **What to lodge:**\n  - 21 hard copies of the record, plus an electronic copy.\n  - Heads of argument with a list of authorities for each head (r.6(a), r.9(8)).\n  - The record's contents are set out in r.9(5). They include the judgment, the pleadings and the notes or transcript of the hearing, which the Registrar prepares for a fee (r.9(13)).\n- **Service:** serve the record and heads of argument on the respondent within 14 days of filing (r.9(9)).\n- **Consequence of delay:** if you miss the 60 days, the respondent may apply to dismiss the appeal for want of prosecution (r.7). Rule 6 is \"subject to an extension of time\", so apply early if you cannot meet it.\n\n## 3. Money to pay in\n- **Security for costs:** pay into Court \"two thousand fee units as security for the costs of the appeal\" [Order X r.6(c)]. At the current fee unit value of K0.40 (SI 25 of 2024), that is 2,000 × K0.40 = **K800**. Please confirm the unit value.\n- **Prescribed appeal fee:** you must also pay this under r.6(b). I did not retrieve the amount, so check the current fee schedule with the Registry.\n- **Further security:** the Court can order more security or security for past costs at any time. It can make compliance a condition of hearing the appeal (r.8(1)).\n- **Transcript fee:** you pay a fee for the Registrar's copy of the notes of hearing (r.9(13)).\n\n## 4. Does the appeal stop execution?\n**No.** Order X r.5 says: \"An appeal shall not operate as a stay of execution or of proceedings under the judgment appealed against unless the High Court, quasi-judicial body or the Court so orders.\"\n\n- **Where to apply:** the rule lets either the High Court or the Court of Appeal order a stay. In practice, apply to the High Court first, and to a single judge of the Court of Appeal if that fails. An application to a single judge must be made within 14 days of the decision complained of (Order X r.2(1)).\n- **Act now:** the other side can start execution as soon as it likes.\n- **Stay test:** High Court rulings in the library cite the English authority on stays pending appeal, and the applicant must show the appeal has reasonable prospects of success. One High Court ruling quotes Order 36 r.10 and Order 47 r.5 of the High Court Rules. I did not read those Orders myself, so confirm them before filing.\n- **Security as a condition:** a stay is often granted on terms, and the court may order security for costs as a condition. Be ready to offer security.\n- **Evidence:** support the application with an affidavit showing why, without a stay, the appeal would be rendered nugatory (pointless). Exhibit the notice and memorandum of appeal.\n\n## Next steps\n1. Confirm the judgment date and give me the date so I can recount.\n2. File the notice and memorandum of appeal as early as you can.\n3. Apply for a stay in the High Court straight away if the other side may execute.\n4. Order the transcript now, since it is the slowest part of the record.\n\nThe calculator's rules have not yet been checked by an advocate. I can draft the notice and memorandum of appeal, or the stay application with its affidavit and skeleton arguments, if you give me the parties, cause number and grounds.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.11624499999999999,
+ "tools": [
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "coa_notice_of_appeal",
+      "start_date": "8 December 2026"
+     },
+     {
+      "rule": "coa_record_of_appeal",
+      "start_date": "8 December 2026"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Court of Appeal Rules security for costs of appeal stay of execution notice of appeal",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "court_of_appeal",
+    "order": "XI"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "court_of_appeal",
+    "order": "X"
+   }
+  }
+ ],
+ "id": "mproc-coa-civil-appeal-steps",
+ "question": "We lost a commercial trial in the High Court in Lusaka last week. Walk me through appealing to the Court of Appeal: the deadline for the notice, when the record of appeal is due, what money must be paid in, and whether the appeal stops the other side from executing the judgment meanwhile.",
+ "system": "levy",
+ "seconds": 28.9,
+ "asked": "2026-12-13T01:13:34"
+}

@@ -1,0 +1,140 @@
+{
+ "answer": "You petition the High Court within 14 days of the declared result, and the High Court has 90 days to hear and decide it. An appeal goes to the Constitutional Court. The winner keeps the seat while the case runs.\n\n**1. Court and deadline**\n- You file in the High Court, at the Principal Registry or a District Registry. [Constitution, Art. 73(1)]; [Electoral Process Act No. 35 of 2016, s.100(2)(a)] (Page 48)\n- The petition must be signed by you and presented \"not later than fourteen days after the date on which the result of the election to which it relates is duly declared\". [Electoral Process Act, s.100(3)] (Page 48)\n- I don't know the date the result was declared, so I can't give you your deadline. The day of declaration is not counted. If the 14th day is a Sunday or public holiday, the period runs to the next day that isn't. For example, a result declared today (13 December 2026) would mean filing by Thursday 24 December to be safe on any reading, with the last day in law being Monday 28 December. Send me your declaration date and I'll run it exactly.\n- The Registrar must tell the Speaker and the Electoral Commission once you file. [s.100(4)] (Page 48)\n\n**2. How long the court has**\n- The petition must be heard within 90 days of filing. [Constitution, Art. 73(2)] (Page 46 of the full text)\n- The Electoral Process Act is stricter: the petition must be \"tried and determined\" within 90 days. [s.106(1)(b)] (Page 51)\n- If it is not decided in time because you failed to actively prosecute it, the court \"shall dismiss the petition for want of prosecution\". [s.106(2)] (Page 51) So you must press the case forward.\n- The Constitution (Amendment) Act No. 13 of 2025 (assented 18 December 2025) inserts \"and determined\" after \"heard\" in Art. 73(2). [s.7] (Page 4) A 2026 Constitutional Court judgment (Beleshi v Kampyongo, 2026 CCZ A001) still quotes Art. 73(2) without those words. I haven't confirmed when the 2025 amendment took effect, so treat 90 days as the time for the whole case.\n- In that case the Constitutional Court said the 90 days are \"spent\" once the High Court disposes of the petition. A retrial ordered on appeal runs outside the 90 days. (Paras 127–129)\n- That same case is a warning on procedure. A High Court judge dismissed the petition without a trial because the petitioner had not filed copies of his authorities under rule 9(3)(c) of the High Court election petition rules. The Constitutional Court set that dismissal aside (Paras 98–99, 130–131), but you should not rely on that outcome. Comply with every filing rule. I haven't read those rules themselves.\n\n**3. Appeal**\n- If you lose, you appeal to the Constitutional Court. [Constitution, Art. 73(3) and Art. 128(1)(d)]\n- Under the Constitutional Court Rules, 2016 (SI 37 of 2016), the notice of appeal and memorandum of appeal are filed within 30 days after the judgment. [Order XI r.3(5)] (Page 23) You then lodge the record of appeal and heads of argument within 30 days of filing the notice. [Order XI r.5] (Page 24)\n- The 5-day period in r.4 applies only to appeals on nominations, not to your case. (Page 24)\n- An appeal does not stay the High Court's judgment unless the High Court or the Constitutional Court orders it. [Order XI r.7] (Page 24)\n- I did not check whether the 2021 amendment rules (SI 29 of 2021) changed these periods, so confirm the appeal timeline.\n\n**4. Does the winner sit while the case runs?**\n- Yes. \"A Member of Parliament whose election is petitioned shall hold the seat in the National Assembly pending the determination of the election petition.\" [Constitution, Art. 73(4)] (Page 46)\n- If the High Court finds the respondent was not duly elected, it can declare someone else elected. If no one was duly elected, the vacancy \"shall be deemed to continue until duly filled\". [s.108(3)–(4)] (Pages 52–54)\n- If the court finds corrupt or illegal practices, it must prepare a report. The report goes to the Electoral Commission and the Director of Public Prosecutions. [s.108(6)–(7)]\n\n**What I did not cover:** the grounds on which an election can be nullified (including the margin-of-votes issue), and the High Court's petition rules on form, service and security for costs. The first covers whether \"serious malpractice\" is enough, and the second is where petitions fail on technicalities. Beleshi is recent and no other judgment in my library cites it yet.\n\nThe deadlines are not yet checked by an advocate, so confirm them with one before relying on them. Send me the declaration date and I'll compute the exact filing deadline.",
+ "turns": 17,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.3235319,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "parliamentary election petition Constitutional Court within seven days declaration hearing determined within sixty days",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "parliamentary_petition",
+      "start_date": "13 December 2026"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Electoral Process Act 2016"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process Act section 100 election petition High Court fourteen days; section 105 appeal Constitutional Court; effect of petition on member holding seat",
+    "top_k": 10,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 73 election petition High Court ninety days Member of Parliament seat vacant",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process (Amendment) Act, 2026 election petition",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "73"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Electoral Process Act 2016",
+    "section": "100"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Electoral Process Act 2016",
+    "section": "106"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Electoral Process Act appeal to Constitutional Court from High Court election petition determination within days; Constitutional Court appeal determined within",
+    "top_k": 6,
+    "threshold": 0.55
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Article 73 amended insertion of the words \"and determined\" immediately after the word \"heard\"",
+    "top_k": 4,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Rules appeal from High Court election petition Member of Parliament notice of appeal days",
+    "top_k": 6,
+    "threshold": 0.55
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "page_start": 22,
+    "page_end": 25
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "page_start": 1,
+    "page_end": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "34761dca-9909-4104-b88c-89d4790d4b94",
+    "page_start": 30,
+    "page_end": 33
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Victor Beleshi v Stephen Kampyongo",
+    "citation": "2026 CCZ A001"
+   }
+  }
+ ],
+ "id": "mproc-parliamentary-petition",
+ "question": "I lost a parliamentary seat in Zambia by a few votes and I believe there was serious malpractice. Which court do I petition and by when, how long does the court have, and if I lose, where can I appeal? Does the winner sit in Parliament while the case runs?",
+ "system": "levy",
+ "seconds": 66.4,
+ "asked": "2026-12-13T01:14:40"
+}

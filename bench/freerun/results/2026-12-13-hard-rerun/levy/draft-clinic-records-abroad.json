@@ -1,0 +1,52 @@
+{
+ "answer": "Yes, the form has three problems. Clauses 2 and 3 are the serious ones. All of this rests on the Data Protection Act No. 3 of 2021, which the library shows as in force with no recorded amendments.\n\n## 1. Clause 3 (\"irrevocable\") is unlawful\n\nThe Act gives the patient the right to withdraw consent at any time. A clause that makes consent irrevocable contradicts these provisions:\n\n- \"A data subject shall have the right to withdraw consent at any time.\" [Data Protection Act No. 3 of 2021, s.15(6)] (Page 16)\n- Before giving consent, \"the data subject shall be informed of the data subject's right to withdraw the consent.\" [s.15(3)] (Page 15). Your form says the opposite.\n- Once consent is withdrawn, data collected afterwards \"shall, subject to the provisions of this Act, be destroyed immediately.\" [s.15(7)] (Page 16)\n- A patient who withdraws consent also has a right to erasure where there is no other legal ground for processing. [s.60(1)(b)] (Page 32)\n\nA clause that contradicts the statute is unlikely to bind the patient. It also counts against you, because a consent that misstates the patient's rights is hard to call \"informed\". The Act defines consent as \"written, freely given, specific, informed and unambiguous\" [s.2] (Page 5).\n\nWithdrawal does not wipe out everything. Records can still be processed on other lawful grounds, for example medical diagnosis and treatment under s.14(1)(b), or a legal obligation to keep records. Your form should say so, rather than call the consent irrevocable.\n\n## 2. Clause 2 (Johannesburg cloud) is the biggest risk\n\n- **General rule.** A data controller \"shall process and store personal data on a server or data centre located in the Republic.\" [s.70(1)] (Page 35). The Minister may prescribe categories that can be stored abroad [s.70(2)].\n- **Sensitive data.** \"Despite subsection (2), sensitive personal data shall be processed and stored in a server or data centre located in the Republic.\" [s.70(3)] (Pages 35 to 36). Sensitive personal data includes \"a data subject's physical or mental health, or physical or mental condition\" [s.2] (Page 6). Medical history and HIV status fall within that.\n- **What this means for you.** Storing health records in Johannesburg looks inconsistent with s.70(3), whatever the patient signs.\n- **One possible counter-argument.** Section 71(4)(b) allows a transfer of sensitive personal data abroad \"where the data subject has explicitly consented to that transfer\" (Page 37). It speaks of transfer. Section 70(3) speaks of storage. The Act does not say whether explicit consent lets you store sensitive data abroad. Do not rely on that reading without advice from a data protection specialist or the Data Protection Commissioner.\n- **Your clause would not meet that test anyway.** It does not ask for consent. It simply states where the records are kept. For a cross-border transfer, s.71(1) also requires either approved standard contracts or intragroup schemes, or a Ministerial prescription, or the Commissioner's approval.\n\nI did not find any Ministerial prescription under s.70(2) or s.71(2) in the library. I also did not search the Gazette. Check whether one exists before deciding what to do.\n\n## 3. Clause 1 and the form as a whole\n\n- **Plain language.** If consent is given in a written declaration that also covers other matters, the request must be \"clearly distinguishable from the other matters, in an intelligible and easily accessible form, using clear and plain language.\" [s.15(5)] (Page 16). Do not bundle consent with admission terms or fee terms.\n- **Proof.** You must be able to demonstrate that the patient consented. [s.15(4)] Keep signed, dated copies.\n- **Lawful ground.** Section 14(1)(b) permits processing sensitive data where necessary for \"medical diagnosis, the provision of health or social care or treatment\", if done by or under the responsibility of a professional \"subject to secrecy and other obligations\" [s.14(2)] (Page 15). Your treatment records may therefore not depend on consent at all. Rest them on s.14(1)(b) and keep consent for things that really are optional, such as marketing, research, or sharing with third parties.\n- **Missing content.** The form does not state:\n  - who the controller is\n  - the purposes of processing\n  - how long records are kept\n  - who they are shared with, such as labs, insurers or the cloud provider\n  - how to withdraw consent\n  - how to access, correct or erase records\n\n  I have not read the Act's notice provisions in full, so check Part IV and Part IX for the exact requirements.\n- **HIV status.** Zambia may have specific confidentiality rules for HIV test results, for example under health legislation. My search found nothing on point in the library, so I cannot confirm any. Check this separately, and make sure the form does not authorise broader disclosure than those rules allow.\n- **Children and vulnerable patients.** Section 17 has separate rules for children and vulnerable persons (Page 1, heading only). I have not read its text. The form needs a guardian or parent consent route.\n\n## Recommended changes\n\n1. Delete clause 3. Replace it with: \"You may withdraw this consent at any time by writing to [CONTACT]. Withdrawal does not affect processing already done, or processing we are required or permitted by law to continue for your treatment and records.\"\n2. Redo clause 2. Either host health records in Zambia, or get specialist advice and Commissioner engagement before keeping them in Johannesburg. If you proceed with a transfer, give a separate, explicit transfer consent and have the s.71 safeguards in place.\n3. Add the controller's identity, purposes, retention, recipients and patient rights.\n4. Separate the optional consents (marketing, research, sharing) from treatment records.\n5. Add a guardian consent line.\n\nThese points rest on the statutory text I retrieved. The library holds no case law on them, and I have not checked the Commissioner's guidance. This is research, not formal advice. Have a Zambian practitioner review the final form.\n\nI can draft a replacement consent form on request. I would need the clinic's legal name, whether you can host in Zambia, who you share records with, and your retention period.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.142323,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Data Protection Act consent withdraw sensitive personal data health transfer outside Zambia",
+    "top_k": 10
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "HIV status confidentiality disclosure consent testing",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Data Protection Act 2021"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "data subject may withdraw consent at any time; consent freely given specific informed",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Data Protection Act processing of sensitive personal data health explicit consent section 14 \"sensitive personal data\" means",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  }
+ ],
+ "id": "draft-clinic-records-abroad",
+ "question": "We are a private clinic and this is the consent form new patients sign. Is there anything wrong with it?\n\n\"1. I agree that the Clinic may record my medical history, test results (including my HIV status) and contact details.\n2. The Clinic keeps all patient records on its cloud system hosted on servers in Johannesburg, South Africa.\n3. This consent is irrevocable for as long as the Clinic holds my records.\"",
+ "system": "levy",
+ "seconds": 36.7,
+ "asked": "2026-12-13T01:19:19"
+}

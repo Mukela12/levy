@@ -1,0 +1,43 @@
+{
+ "answer": "**An 18-year-old is an adult under the Constitution as amended. Your notes are out of date.**\n\n**What changed**\n- The Constitution as it stood in 2016 defined \"adult\" as a person who \"has attained, or is above, the age of nineteen years\". It defined \"child\" as a person who \"has attained, or is below, the age of eighteen years\". [Constitution of Zambia (1991, rev. 2016), Article 266] (Page 120) Your notes match this version. Under it, an 18-year-old fell into neither group cleanly.\n- The Constitution of Zambia (Amendment) Act, 2025 (Act No. 13 of 2025) deleted those definitions and substituted new ones for Article 266:\n  > \"adult\" means a person who has attained the age of eighteen years; \"child\" means a person who is below the age of eighteen years; … \"youth\" means a person who has attained the age of eighteen years, but is below the age of thirty-five years\n  \n  [Constitution of Zambia (Amendment) Act, 2025, Section 19] (Pages 7–8)\n\n**Result:** a person is a child until their 18th birthday and an adult from it. An 18-year-old is therefore an adult, and also a \"youth\" until they turn 35.\n\n**Caveats**\n- The library's status tool records that Article 266 \"HAS BEEN AMENDED\" by the 2025 Act. It does not show a commencement date for that Act. I did not open the Gazette to confirm when it took effect. If you need the exact date for an exam or a legal document, check the Gazette or parliament.gov.zm.\n- These definitions apply \"in this Constitution\". Other Acts may define \"child\" or \"adult\" differently for their own purposes. I have not checked them. The Children's Code Act, 2022 replaced the old Juveniles Act, for example.\n- Don't confuse this with voting age. The old Laws of Zambia text in the library gives 18 as the age to register as a voter. I have not checked the current voting-age provision.\n\nYou should correct your notes: \"adult = 18, child = below 18, youth = 18 to under 35\", citing Article 266 as amended in 2025.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0801718,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution of Zambia Article 266 interpretation \"child\" means a person below the age of eighteen years",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "age of majority eighteen years adult Zambia Constitution",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia (Amendment) Act, 2025"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "266"
+   }
+  }
+ ],
+ "id": "new-constitution-adult-18",
+ "question": "My civics notes say that under Zambia's Constitution you only become an adult at 19. Is an 18-year-old an adult or a child under the Constitution today?",
+ "system": "levy",
+ "seconds": 19.6,
+ "asked": "2026-12-13T01:16:04"
+}

@@ -1,0 +1,46 @@
+{
+ "answer": "**The minimum is K120,000.** That is K96,000 in redundancy pay plus K24,000 in continuing wages for July to September. This is a statutory estimate based on the figures you gave me.\n\n**1. Redundancy pay: K96,000**\n- The Employment Code entitles you to \"a minimum redundancy payment of not less than two months' pay for every year served and other benefits the employee is entitled to as compensation for loss of employment\" [Employment Code Act No. 3 of 2019, s.55(3)(a)] (Pages 36–37). Severance on redundancy is also fixed as \"a lumpsum of two months' basic pay for each year served\" [s.54(1)(d)] (Pages 35–36).\n- The calculation is 2 months × K8,000 × 6 years = K96,000.\n\n**2. Wages for July to September: K24,000**\n- The package was due on your last day of duty. If an employer cannot pay it by then, it \"shall continue to pay the employee full wages until the redundancy package is paid\" [s.55(3)(b)] (Pages 36–37).\n- You were paid on 30 September, so the wages run for three months: 3 × K8,000 = K24,000. You have no allowances, so full wages equal your basic pay.\n- An employer who cannot pay on time can apply to the Labour Commissioner for exemption from paying the redundancy payment as a lumpsum or on time [s.56(1)] (Pages 37–39). The Commissioner must decide within 30 days of receiving the application [s.56(4)]. This company applied for no exemption, so nothing displaced the s.55(3)(b) obligation to keep paying wages.\n\n**3. Items that could raise the total**\nThe calculator treated these as depending on facts I don't have.\n- **Accrued leave:** any untaken leave is payable on exit [s.36(4)-(5)]. It is calculated at K8,000 ÷ 26 = K307.69 a day.\n- **Pay in lieu of notice:** this is K7,890.30 (30 days at K263.01), and it is owed only if the company did not give the required notice. Section 55(2)(a) requires at least 30 days' notice of the impending redundancy.\n- **Unpaid wages up to 30 June:** any arrears for the period before your last day.\n- **Gratuity:** the Code's gratuity is for long-term and fixed-term contracts. Severance under s.54 is not paid to an employee on a long-term contract [s.54(3)]. If you were permanent, you would not get both.\n\n**Caveats**\n- Your contract or a collective agreement may give better terms, which prevail under s.127. In that case the contractual figure is your real entitlement.\n- Section 55(3) is expressed to be \"subject to section 57\". I have not read s.57, so check it before relying on this.\n- Section 55 shows no recorded amendment in the library, but confirm that against the official text.\n- PAYE and other deductions may apply to part of the money, so what reaches your bank may differ from K120,000.\n\nIf the company left out any of this, you can complain to the Industrial Relations Division of the High Court. Time limits apply, so confirm the current window soon. I can search for case law on s.55(3)(b), or draft a demand letter if you want one.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0900157,
+ "tools": [
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 8000,
+    "termination_reason": "redundancy",
+    "years_of_service": 6,
+    "monthly_allowances": 0
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code redundancy severance pay; payment of terminal benefits delayed, continues to earn wages until paid",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act section 57 employer unable to pay redundancy exemption application Commissioner",
+    "top_k": 3
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "55"
+   }
+  }
+ ],
+ "id": "calc-redundancy-late-payment",
+ "question": "I was declared redundant after exactly 6 years with the company. My basic pay was K8,000 a month with no allowances. My last day of duty was 30 June, but the company only paid my redundancy package on 30 September and did not pay me anything for July to September. It did not apply for any exemption. Under Zambia's Employment Code, what is the minimum I should have received in total?",
+ "system": "levy",
+ "seconds": 24.1,
+ "asked": "2026-12-13T01:12:03"
+}

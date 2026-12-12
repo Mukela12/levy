@@ -1,0 +1,30 @@
+{
+ "answer": "You can claim back about **K15,190** in PAYE for 2026, provided you stay unemployed until 31 December 2026.\n\n**Basis.** ZRA Practice Note No. 1 of 2026 says an employee who did not work or earn income for the whole charge year can apply to ZRA for an assessment on the annual bands, using ZRA's prescribed forms. The monthly PAYE tables assume 12 months of tax-free allowance, so someone who earns for only part of the year overpays. The difference between the tax paid and the annual-band tax is \"refundable to the employee or payable to ZRA\". The Note lists unemployment as a ground: \"A tax refund may arise upon cessation of employment, and the person remains unemployed until the end of the charge year.\" [ZRA Practice Note No. 1 of 2026, Part III, \"Refund of overpaid PAYE\", Example 8] (pp. 77–78)\n\n**Calculation (2026 charge year)**\n\n1. **Tax already paid.** The payroll calculator gives PAYE of K4,286 a month on K18,000, using the 2026 monthly bands. Five months is 5 × K4,286 = **K21,430**.\n2. **Annual income.** 5 × K18,000 = K90,000.\n3. **Tax on K90,000 using the annual bands.** These are the monthly bands × 12, the same method the Note uses in Example 8.\n   - First K61,200 at 0% = K0\n   - Next K24,000 at 20% = K4,800\n   - Next K4,800 (up to K90,000) at 30% = K1,440\n   - Total tax due: **K6,240**\n4. **Refund.** K21,430 − K6,240 = **K15,190**.\n\nI derived the annual bands from the monthly bands: K5,100 at 0%, then 20% on the next K2,000, 30% on the next K2,100 and 37% above that, each × 12. They reproduce the K4,286 monthly figure exactly. The 2026 Note's refund example is a worked example that still uses its 2024 figures, so I did not take the bands from it directly.\n\n**Conditions and caveats**\n\n- **Timing.** A refund can only be claimed at the end of the charge year, so ZRA will assess it only after 31 December 2026. This comes from PAYE Regulation 15(2), as described in ZRA Practice Note No. 1 of 2015 (p. 21). I read that Note, not the Regulation itself.\n- **Staying unemployed.** The refund depends on you having no other income for the rest of 2026. Any new job, casual work or other taxable income (for example rent above the K30,000 threshold) changes the figure. If you start a new job, give the new employer your P13 certificate so they can adjust the cumulative tax.\n- **Deductions.** I used K18,000 as your taxable pay each month and applied no deductions, as you instructed. Eligible deductions, such as professional subscriptions or donations to approved Public Benefit Organisations, would raise the refund.\n- **Unconfirmed figures.** The bands come from the calculator, which is based on ZRA's 2026 note. Confirm the figure with ZRA when you file. I have not had this checked by an advocate.\n- **Next step.** After 31 December, apply through ZRA (TaxOnline or your nearest ZRA office) with your payslips or tax deduction records and your employer's confirmation that you left at the end of May.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.07736040000000001,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 18000,
+    "wage_order": "none"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "PAYE refund overpaid tax employee annual return ZRA income tax credit",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "calc-paye-refund-2026",
+ "question": "I earned K18,000 a month from January to May 2026 and my employer deducted PAYE correctly every month. I lost my job at the end of May and have had no income since, and I expect none for the rest of 2026. I have no allowable deductions. How much PAYE can I claim back from ZRA for 2026?",
+ "system": "levy",
+ "seconds": 22.8,
+ "asked": "2026-12-13T01:12:17"
+}

@@ -1,0 +1,37 @@
+{
+ "answer": "**The will is very likely not validly executed, so it probably fails as a will. The cause is the way the two witnesses signed.**\n\n## What the Act requires\n\nSection 6(1) of the Wills and Administration of Testate Estates Act says a will is valid if it is in writing and:\n\n> \"(a) is signed at the foot or end, by the testator or by some other person in the testator's presence and by his direction; and (b) the signature referred to in paragraph (a) is made or acknowledged by the testator in the presence of two witnesses present at the same time who have also signed at the foot or end of the will.\" [Wills and Administration of Testate Estates Act, s.6(1)] (Page 7)\n\nI checked the status of s.6. The Act is in force and no amendment to the section is recorded. That is not proof the section is unchanged, so confirm it against the official text if the point matters.\n\n## Problems with this will\n\n1. **The witnesses were not present at the same time.** This is the fatal problem.\n   - Nalucha witnessed on 3 March 2026. Kalaba witnessed on 10 March 2026, at his house, a week later.\n   - Section 6(1)(b) needs the signature to be made or acknowledged \"in the presence of two witnesses present at the same time\".\n   - A Court of Appeal judgment in the library (APP No. 012 of 2022) quotes a treatise passage to the same effect. The passage says the signature \"must be made or acknowledged in the presence of the witnesses simultaneously, and not at different times\". I have only seen that passage as quoted in the judgment, so treat it as supporting commentary and not as the holding.\n   - On those words, it follows that two separate sittings a week apart do not satisfy s.6(1)(b). Your mother could not have been \"acknowledging\" her signature to both witnesses at the same moment.\n   - The Act has relaxed forms for people in the defence forces, security forces on operations, and people expecting imminent death (s.6(4)). Nothing in what you've told me suggests she fell into any of those groups.\n\n2. **The witnesses are beneficiaries.**\n   - Under s.8, a beneficiary who witnessed the will loses their gift. That applies to Nalucha, who is given the house. It does not apply if at least two other witnesses who are not beneficiaries attested the will and it was otherwise duly executed.\n   - Kalaba is the executor and is not named as a beneficiary, so s.8 does not cost him anything. An executor is a competent witness (s.11).\n   - Nalucha is also one of \"all my children\" taking the residue, so that gift is at risk too. Here only Kalaba is a non-beneficiary witness, so the s.8 proviso (c) rescue does not apply.\n   - Because Nalucha is a beneficiary and a witness, even a cured execution would put her gift at risk.\n   - Under s.9, a will is not invalid just because a witness is later found incompetent to prove its execution.\n\n3. **Smaller points to check.**\n   - The signatures must be \"at the foot or end\" of the will. Check where the three signatures sit on the page.\n   - Her own signature must have been made or acknowledged in front of both witnesses. The note that Nalucha signed \"with my mother\" suggests the 3 March signing was fine as far as it went. The 10 March signing is where it breaks down.\n\n## What this means in practice\n\n- If the will fails under s.6, it is not a valid will. Your mother's estate would then probably be treated as an intestate estate, meaning one with no valid will, and the law of intestacy would decide who inherits. That is a separate Act, which I have not searched in this answer. It could change who gets the Chilenje house, and the choice of executor would fall away.\n- It is not entirely settled until a court says so. The High Court (Probate Registry) decides whether to admit a will to probate. The result could differ if there are facts you haven't mentioned, for example if Kalaba was in fact present on 3 March and signed late.\n- Do not rely on this will to transfer the house. Speak to an advocate before any steps are taken on the estate, and consider whether the family can agree a distribution that a court would approve.\n\nIf your mother is still alive, she can make a new will properly. She should sign in front of two independent witnesses who are present together and who sign at the same time. Neither witness should be a beneficiary or the spouse of one.\n\nI can search for Zambian case law on non-simultaneous attestation, or on the intestacy position if the will fails.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.07523070000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Wills and Administration of Testate Estates Act execution of wills witnesses present at the same time attestation",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "beneficiary witness to will gift void attesting witness",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Wills and Administration of Testate Estates Act",
+    "section": "6"
+   }
+  }
+ ],
+ "id": "draft-will-witness-daughter",
+ "question": "My mother wrote this will herself in Lusaka. Is it valid?\n\n\"I, Mutinta Hachoba, leave my house at Plot 14, Chilenje to my daughter Nalucha Hachoba. The rest of my estate goes equally to all my children. I appoint my brother Kalaba Hachoba as executor.\nSigned: Mutinta Hachoba, 3 March 2026.\nWitness 1: Nalucha Hachoba (signed 3 March 2026, with my mother).\nWitness 2: Kalaba Hachoba (signed 10 March 2026, when she took it to his house).\"",
+ "system": "levy",
+ "seconds": 25.9,
+ "asked": "2026-12-13T01:19:27"
+}

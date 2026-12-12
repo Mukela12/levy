@@ -1,0 +1,95 @@
+{
+ "answer": "**Short answer:** Go to the Constitutional Court. Start by petition, and treat the deadline as urgent. Article 67(3) gives 14 days from Gazette publication, and about five have gone. If you win, the instrument is void from the date it was made.\n\n## 1. Which court\nYour case goes to the Constitutional Court, not the High Court. The High Court route under Article 28 applies only to Bill of Rights claims, and you have ruled that out.\n\n- Article 128(1) gives the Constitutional Court \"original and final jurisdiction\" over \"(a) a matter relating to the interpretation of this Constitution; (b) a matter relating to a violation or contravention of this Constitution\", subject to Article 28 (quoted in *Bric Back Limited v Kirkpatrick*, 2021 CCZ 0002).\n- Article 128(3) lets a person who alleges that \"an Act of Parliament or statutory instrument … contravenes this Constitution\" petition the Court for redress (quoted in *Leslie Mbula v Attorney General*, 2023 CCZ 008).\n- In 2023 CCZ 001 (para 47) the Court said Article 128 gives it general jurisdiction over all constitutional breaches except those under the Bill of Rights (Articles 11 to 26).\n- Article 1(5) says a matter relating to the Constitution \"shall be heard by the Constitutional Court\" (quoted in *Bowman Lusambo v Kanengo*, CCZ A002).\n\nI did not retrieve the local government articles themselves, so check which ones you will plead.\n\n## 2. How to start\n- You commence by petition in Form 1 of the Schedule. Constitutional Court Rules, 2016 (SI 37 of 2016), Order IV r.1 (Rules, p. 11). In *Tresford Chali v Judicial Complaints Commission* (2024 CCZ 0019), the Court quotes this provision.\n- The petition must disclose four things: your name and address, the facts relied on, the constitutional provision allegedly violated, and the relief sought. It must be signed by you or your advocate, and filed with an affidavit verifying facts (Order IV r.2 and r.4, as quoted in *Chali*).\n- Keep the petition short. In *Chali* the Court criticised a petition that \"contained evidence, legal arguments\" and called it \"manifestly incompetent\". Evidence belongs in the affidavit, and argument belongs in skeleton arguments.\n- The respondents will be the Attorney General and probably the minister. Order I, r.1 says that where the Rules are silent, the Court follows English Court of Appeal practice.\n- Plead Articles 1(1), 128(1)(a)–(b) and 128(3)(a), and Article 67. Ask for a declaration that the instrument, or the specific provisions, are inconsistent with the named local government articles and void.\n- Article 67(4) says the Court \"shall dismiss\" a challenge it finds frivolous or vexatious. Tie the petition to specific articles and specific provisions of the instrument.\n\n## 3. Deadline\n- **Article 67(3):** \"A person may challenge a statutory instrument, for its constitutionality, within fourteen days of the publication of the statutory instrument in the Gazette.\" It runs from Gazette publication, so you need the exact Gazette date.\n- **Other cases:** In *Richard Sakala v Attorney General* (2024 CCZ 0014), the Court noted that no time limit applies to Article 128(3) petitions generally. It then listed Article 67(3) among the provisions that do set a period. No later court has treated *Sakala* negatively in the library's records. I have not read the whole judgment.\n- **Status of the section:** No amendment of Article 67 is recorded in the amending Acts the library holds. That is not proof it is unchanged, so confirm against the official text.\n- **Calculation:** My deadline calculator does not cover this period, so I have not counted it. Do not rely on counting the last day. The Interpretation Act rules on counting days and weekends could shift it, and I have not checked them for this period. File as early as possible, within the next few days.\n- **Parliamentary challenge:** An MP who wants to challenge an instrument must follow the National Assembly Standing Orders (Article 67(6)). I have not read those.\n- **Late filing:** If you miss the 14 days, the Court may treat the challenge as out of time. I have not found authority on that, so do not plan around it.\n\n## 4. If you win\nArticle 67(5): \"Where the Constitutional Court decides that a provision of a statutory instrument is inconsistent with a provision of this Constitution, that statutory instrument is void from the date on which it was made.\"\n\n- The effect is retrospective. The instrument is void from the day it was made, not from the day of judgment. This is stronger than the general rule in Article 1(1), under which inconsistent law is void \"to the extent of the inconsistency\".\n- The wording \"a provision of a statutory instrument … that statutory instrument is void\" leaves open whether the whole instrument falls or only the offending part. I have not found a case on this, so argue it expressly in your relief.\n- Acts done under the instrument before judgment may raise knock-on questions. I have not researched them.\n- Article 67(2) separately makes an instrument void if it is not published in the Gazette within 28 days of being made. If the instrument was made more than 28 days before publication, plead that as an alternative ground.\n\nPlease confirm this with an advocate. The Legal Aid Board and university legal clinics are options if you need one. If you give me the instrument's number, its Gazette date and the local government articles you rely on, I can draft the petition and affidavit.",
+ "turns": 12,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.22417209999999999,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court original and final jurisdiction Article 128 violation or contravention of the Constitution",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Rules petition time limit ninety days commencement of proceedings",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Act 2016 declaration of invalidity of law inconsistent with Constitution",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Article 67 statutory instrument challenge Constitutional Court fourteen days publication Gazette",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "b5942fd4-1e19-4efc-912a-c7b098f15ea1",
+    "page_start": 28,
+    "page_end": 33
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "67"
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "constitutional_court",
+    "order": "1"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "128"
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Richard Sakala v The Attorney General"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Rules petition shall be accompanied by affidavit verifying facts, reliefs, filed with Registrar, service on Attorney General",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Act section 8 section 9 Court may declare statute void to extent of inconsistency, order effect of declaration",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  }
+ ],
+ "id": "mproc-si-constitutional-challenge",
+ "question": "A minister published a statutory instrument in the Gazette five days ago. I think it conflicts with the Constitution's provisions on local government, not the Bill of Rights. Which court do I go to, how do I start the case, and is there a deadline? What happens to the instrument if I win?",
+ "system": "levy",
+ "seconds": 53.5,
+ "asked": "2026-12-13T01:15:15"
+}

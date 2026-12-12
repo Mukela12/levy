@@ -1,0 +1,37 @@
+{
+ "answer": "You are due back at work on **Tuesday 16 June 2026**. Your last day of leave is Monday 15 June 2026.\n\n**How I got there**\n- Section 41(1) gives a female employee \"fourteen weeks maternity leave\", which can be taken after the delivery. [Employment Code Act No. 3 of 2019, Section 41(1)] (Page 29)\n- Section 41(2) says that in the case of a multiple birth the leave \"shall … be extended for a further period of four weeks\". Twins are a multiple birth. [Employment Code Act No. 3 of 2019, Section 41(2)] (Page 29)\n- That makes 14 + 4 = 18 weeks, or 126 days.\n- Your leave began on Tuesday 10 February 2026. Counting that day as day 1, day 126 is Monday 15 June 2026.\n- 18 weeks from a Tuesday ends on a Monday, so you resume on Tuesday 16 June.\n\n**Points that could change the date**\n- **Calendar weeks.** I counted weeks as calendar weeks, including weekends. The section does not say whether it means calendar weeks or working days. A contract or workplace policy that counts differently could move the date.\n- **More favourable terms.** Section 41(1) is \"subject to an agreement … more favourable to the employee\". If your contract, a collective agreement or your employer's policy gives longer leave, your date will be later.\n- **Premature birth.** Under section 41(5), a mother of a premature child gets an extension of the leave \"for a period that shall be recommended by a medical doctor\".\n- **Leave straight after maternity leave.** Under section 41(8), with your employer's approval, you may go straight on to sick, annual, compassionate or other leave to which you are entitled. This would delay your return, and the employer must approve it.\n- **Notice.** Under section 41(9) you should give your employer written notice of when your leave starts and when you will return.\n- **Your job on return.** Under section 41(7), you go back to the same job or a reasonably suitable one on terms no less favourable than before. Under section 43, your employer may not dismiss you or disadvantage you because of your pregnancy or maternity leave.\n\nI checked the status of section 41. The library records no repeal or amendment of it, but that is not proof it is unchanged. The library's amendment records may be incomplete, so confirm against the official text if the date matters.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.058309700000000006,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "maternity leave 120 days multiple births Employment Code",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "42"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "41"
+   }
+  }
+ ],
+ "id": "calc-maternity-twins-return-date",
+ "question": "I gave birth to twins on 10 February 2026 and my maternity leave started that day; I am taking all of it after the birth. Under Zambia's Employment Code, on what date am I due back at work?",
+ "system": "levy",
+ "seconds": 21.1,
+ "asked": "2026-12-13T01:12:12"
+}

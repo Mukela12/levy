@@ -1,0 +1,34 @@
+{
+ "answer": "The minimum gratuity is **K84,000**. It is 25% of the basic pay you earned over the contract, which is K336,000 (24 months at K9,000 plus 12 months at K10,000).\n\n**Why this figure**\n- Section 73(1) of the Employment Code Act says: \"An employer shall, at the end of a long-term contract period, pay an employee gratuity at a rate of not less than twenty-five percent of the employee's basic pay earned during the contract period.\" [Employment Code Act No. 3 of 2019, Section 73(1)] (Pages 45–46)\n- Your three-year contract is a long-term contract. The Act defines that as one exceeding twelve months (quoted in Appeal No. 274 of 2022, p. 24).\n- \"As provided by law\" in your contract points to this 25% floor. The contract can give you more, but not less.\n- Only **basic pay** counts. Your K3,000 housing and K500 transport allowances are left out. An Industrial Relations Division decision in the library (2023 HPIR 0107) calculated gratuity on basic pay only and excluded allowances. That is a first-instance decision.\n- Because your basic pay changed, the correct method is 25% of the total basic earned. It is not 25% of the final K10,000 multiplied by 36 months. That would give K90,000, which the statute does not require.\n\n**Points to check**\n- The calculator needs the contract dates. I assumed 1 February 2024 to 31 January 2027. The result does not depend on them, because it uses your total basic pay. If your pay differed in any month, such as an increase that started mid-month, the K336,000 figure would change slightly.\n- Gratuity is tax-exempt, according to the calculator's reference to ZRA Practice Note No. 1 of 2026, para 38.\n- If any gratuity was already advanced to you, it comes off the K84,000.\n- If the contract ends early under the Code, section 73(2) gives you gratuity prorated to the period you worked.\n\nI can search for case law if your employer disputes the basis, for example by arguing it should be paid on a different pay figure.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0523873,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "mode": "gratuity",
+    "monthly_basic_pay": 10000,
+    "basic_earned_in_period": 336000,
+    "contract_type": "long_term",
+    "contract_start_date": "01/02/2024",
+    "contract_end_date": "31/01/2027",
+    "as_of_date": "31/01/2027"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "gratuity fixed term contract twenty-five percent of basic pay earned"
+   }
+  }
+ ],
+ "id": "calc-gratuity-salary-increase",
+ "question": "My 3-year contract ends next month. For the first 24 months my basic pay was K9,000 and for the last 12 months it was K10,000. I also get K3,000 housing and K500 transport allowance every month. The contract just says gratuity will be paid 'as provided by law'. What is the minimum gratuity I should receive?",
+ "system": "levy",
+ "seconds": 17.9,
+ "asked": "2026-12-13T01:11:51"
+}

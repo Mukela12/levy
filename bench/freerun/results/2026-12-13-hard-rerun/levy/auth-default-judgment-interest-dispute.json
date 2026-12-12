@@ -1,0 +1,53 @@
+{
+ "answer": "Yes. The Court of Appeal decided this on almost identical facts in **Cecilia Hachigonta v Investrust Bank Plc, Appeal No. 205 of 2020**. It held that the default judgment should have been set aside. I read the full judgment in the library (Chisanga JP, Mulongoti and Siavwapa JJA, heard 12 November 2020 and delivered 27 August 2021). The library copy gives no neutral citation or ZR reference, so you will need to confirm the citation before filing. The Court of Appeal binds the High Court and the Subordinate Courts.\n\n**The facts**\n- The bank sued its former employee for K844,232.89 on staff loan facilities. She did not enter appearance or defence, and default judgment followed (paras 2–3).\n- She applied to set it aside. The Deputy Registrar allowed this.\n- On the bank's appeal, Salasini J reversed that ruling. She reasoned that the court focuses on whether there is a defence on the merits, and that the appellant's defence and counterclaim disclosed no triable issue (paras 4–5).\n- The bank argued she had no defence because she did not deny the debt (para 4).\n\n**Her proposed defence**\n- She did not dispute taking the loans. She pleaded that the staff lending rates (5% to 15%) were an express and implied term and would continue after she left (paras 19–20).\n- She pleaded that the bank's 2015 memo moving ex-employees to commercial rates could not apply retrospectively. She also pleaded that the change was unilateral and a breach of the loan agreement (paras 20–22).\n- Her counterclaim was that the bank had withheld her gratuity of K137,916.62 from August 2015 (paras 6–7).\n\n**The holding**\n- The court restated the test. A default judgment properly entered may be set aside if the defendant raises a defence on the merits. The defendant must explain the default, but the court gives due weight to the proposed defence (para 18).\n- The Debt Settlement Agreement said the staff rate would apply \"subject to revision at the bank's discretion, depending on market forces\". The court held this did not, \"at this stage without more\", show the parties agreed to a switch to commercial rates on exit (paras 24–26).\n- It concluded that \"Prima facie a defence worth looking into has been revealed\" and that the judge \"should not have upheld the default judgment\". It set the default judgment aside and awarded costs to the appellant (paras 27–28).\n- Admitting the debt did not defeat her application. The defence went to the quantum, because it attacked the interest rate used to compute the sum claimed. That is an inference from the judgment, not a stated holding.\n\n**Points to watch**\n- **Counterclaim:** The bank relied on *Photo Bank (Z) Limited v Shengo Holdings Limited* (2008) 1 ZR 108. It says a party is not entitled to have a default judgment set aside merely because they have a counterclaim (para 15). The bank argued that the court is therefore precluded from considering a counterclaim (para 16). The Court of Appeal did not rule on that point. It decided the appeal on the interest-rate defence and treated the other grounds as \"otiose\" (para 28). I have only seen *Photo Bank* as quoted in this judgment. A set-off or counterclaim alone is weak, so lead with the interest-rate defence.\n- **Reliance on the wording:** The result depended on the contract wording. Check your client's loan letters and any settlement agreement for a clause allowing conversion on exit.\n- **Default explanation:** The court said an explanation for the default is still required (para 18). In *Hachigonta* she said settlement talks had been under way and counsel had assured her no steps would be taken (para 3). The court did not rest its decision on that, but you should supply an explanation.\n- **Current status:** `case_history` found no judgment in the library citing this case, so I cannot say how later courts have treated it. I have not checked whether it was appealed further.\n\nThe library also holds other Court of Appeal decisions on setting aside default judgments, for example APP No. 195 of 2020 and APP No. 121 of 2022. I did not read them, so I do not rely on them here. A separate Court of Appeal decision, APP No. 0169 of 2022, deals with a bank's default interest charges. I did not read it either, and I have not confirmed it is relevant.\n\nI can search for more authority on the counterclaim point, or draft the skeleton arguments for the appeal.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.11397890000000001,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "set aside default judgment bank staff loan former employee interest rate commercial rate defence and counterclaim",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "application to set aside judgment in default; defence on the merits; admission of debt not bar; counterclaim raises triable issue",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "page_start": 7,
+    "page_end": 10
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Cecilia Hachigonta v Investrust Bank Plc",
+    "citation": "Appeal No. 205 of 2020"
+   }
+  }
+ ],
+ "id": "auth-default-judgment-interest-dispute",
+ "question": "A bank got judgment in default against a former employee for staff loans. She admits taking the loans, but says the bank had no right to switch her from staff interest rates to commercial rates after she left, and she filed a defence and counterclaim. The judge refused to set the default judgment aside because she does not deny the debt. Is there an appellate decision on facts like these?",
+ "system": "levy",
+ "seconds": 29.3,
+ "asked": "2026-12-13T01:16:49"
+}

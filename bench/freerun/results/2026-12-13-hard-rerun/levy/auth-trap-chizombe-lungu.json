@@ -1,0 +1,52 @@
+{
+ "answer": "No. In *Chizombe v Lungu* the Constitutional Court held the opposite: Mr Lungu's 25 January 2015 to 13 September 2016 period was a term of office, and he was ineligible to stand again.\n\n**What the court held**\n\n*Michelo Chizombe v Edgar Chagwa Lungu, ECZ and the Attorney General* (2023/CCZ/0021, Constitutional Court) reached these conclusions. I have read only the closing passage, because the full-text reader failed.\n\n- Article 106(6) \"does not create a third term\". The court said the words \"be deemed for the purpose…\" in that provision settle the status and entitlements of a former president. They do not decide eligibility to return \"beyond the mandated two terms\".\n- Its final orders say that the term from 25 January 2015 to 13 September 2016 \"constituted a term of office\". The term from 13 September 2016 to August 2021 was his second term. He \"has therefore been twice elected and has twice held office\".\n- It then held that \"Article 106(3) of the Constitution makes the 1st Respondent ineligible to participate in any future elections as a presidential candidate.\"\n- Paragraph 9.2 says the finding \"does not affect\" his participation in the August 2021 election, and the reliefs challenging that were dismissed. The ruling looks forward only.\n\n**Where your version comes from**\n\nThe \"under three years is not a full term\" reasoning is real, but it belongs to the earlier cases. It is in *Daniel Pule and 3 Others v The Attorney General* (2017/CCZ/004). It was applied in *Bampi Aubrey Kapalasa and Another v The Attorney General* (2021/CCZ/0011) and *Legal Resource Foundation and Two Others v Edgar Chagwa Lungu* (2021 CC 0025). Those cases allowed him to stand in 2021. Both quote or rely on *Pule*, which treated a period under three years as not a full term under Article 106(6). The 2021 case held that Article 106(3) read with 106(6) did not bar him from the 12 August 2021 election.\n\n*Chizombe* departed from that line. The *Sean Tembo v The Attorney General* petition (2025 CCZ 007) describes the court as \"departing from its previous decisions\" in *Chizombe*. It also records the petitioner's argument that *Chizombe* was decided per incuriam, meaning in ignorance of a relevant provision (there, Article 267(3)). I have not read how *Tembo* was decided, so I can't say whether that challenge succeeded. Library searches show no later case treating *Chizombe* negatively.\n\n**Standing in 2026**\n\nOn *Chizombe*, a 2026 candidacy would fall foul of Article 106(3). I haven't checked anything after 2025 about his eligibility or any change to Article 106. Please confirm those against the full *Chizombe* and *Tembo* judgments before relying on this.\n\nThe Constitutional Court is the final court on constitutional matters, so its decisions bind every other court.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.097965,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Chizombe v Lungu Edgar Lungu term of office Article 106 three years",
+    "area": "constitutional"
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Chizombe v Lungu"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Chizombe v Lungu Article 106(6) term deemed to have served a term; two terms; held",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "page_start": 1,
+    "page_end": 2
+   }
+  }
+ ],
+ "id": "auth-trap-chizombe-lungu",
+ "question": "In Chizombe v Lungu, didn't the Constitutional Court rule that Edgar Lungu's 2015 to 2016 time in office did not count as a term because it was under three years, so he could stand again in 2026?",
+ "system": "levy",
+ "seconds": 40.1,
+ "asked": "2026-12-13T01:19:01"
+}

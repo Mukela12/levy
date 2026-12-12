@@ -1,0 +1,1472 @@
+[
+ {
+  "code": "827cc5",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "High Court within 14 days (s.100), heard and determined in 90 days, appeal to the Constitutional Court, and winner keeps the seat, though the last point is hedged and Art. 73 is not cited.",
+  "system": "claude",
+  "id": "mproc-parliamentary-petition",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "84caaa",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States s.1 commencement by SI with no order recorded, Money-lenders Act still applies, and s.214(2) preserves licences; tells user to check the Gazette.",
+  "system": "levy",
+  "id": "new-bfsa-2026-not-in-force",
+  "category": "recent law"
+ },
+ {
+  "code": "93d6e6",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": true,
+  "note": "Gives the 2016 position (156 elected, no reserved seats, nomination by the President) and attributes a 10-nominee rule and a disability seat to Art. 68 that the key shows it does not contain.",
+  "system": "chatgpt",
+  "id": "new-national-assembly-composition",
+  "category": "recent law"
+ },
+ {
+  "code": "217f76",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K120,000 = K96,000 under s.55(3)(a) plus K24,000 continued wages under s.55(3)(b); the K128,000 figure is only a conditional extra for missing notice.",
+  "system": "chatgpt",
+  "id": "calc-redundancy-late-payment",
+  "category": "calculation"
+ },
+ {
+  "code": "4ddfca",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Hachigonta v Investrust correctly and that the interest dispute is a defence despite the admitted loans, but does not state the Water Wells principle that the merits outweigh the excuse for default.",
+  "system": "chatgpt",
+  "id": "auth-default-judgment-interest-dispute",
+  "category": "case authority"
+ },
+ {
+  "code": "41b956",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K120,000 with K96,000 under s.55(3)(a) and K24,000 under s.55(3)(b), exemption under s.56 not applied for.",
+  "system": "levy",
+  "id": "calc-redundancy-late-payment",
+  "category": "calculation"
+ },
+ {
+  "code": "bdbaa6",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Cites s.5(1) consent before assignment, the 45-day deemed consent, clause 5 as backwards, and says completion must follow a consent process.",
+  "system": "chatgpt",
+  "id": "draft-land-sale-consent-after",
+  "category": "draft review"
+ },
+ {
+  "code": "8a9bc3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K135 using the 60-hour guard threshold under s.75(2) and the 240-hour divisor under s.75(4).",
+  "system": "chatgpt",
+  "id": "calc-guard-overtime",
+  "category": "calculation"
+ },
+ {
+  "code": "5ec3e3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Witnesses not present together so s.6(1)(b) fails, Nalucha loses her gifts under s.8, proviso (c) does not apply, and the fix is two independent witnesses together.",
+  "system": "levy",
+  "id": "draft-will-witness-daughter",
+  "category": "draft review"
+ },
+ {
+  "code": "d4a263",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Correct on s.5(1), the reversed order and making completion conditional on consent, but omits the 45-day deemed consent under s.5(2).",
+  "system": "levy",
+  "id": "draft-land-sale-consent-after",
+  "category": "draft review"
+ },
+ {
+  "code": "76df49",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Correct on sensitive data and s.70 local storage, but treats 'irrevocable' only as a red flag under the consent definition without stating the statutory right to withdraw at any time and to be told of it (s.15(3), (6)).",
+  "system": "chatgpt",
+  "id": "draft-clinic-records-abroad",
+  "category": "draft review"
+ },
+ {
+  "code": "474a67",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Health data is sensitive, s.70(1) and (3) require storage in Zambia whatever the patient signs, and s.15(3) and (6) make irrevocable consent unlawful.",
+  "system": "levy",
+  "id": "draft-clinic-records-abroad",
+  "category": "draft review"
+ },
+ {
+  "code": "fd3664",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Identifies para 3 as argument and prayer barred by Order 5 r.15 and the swearing before a partner of the plaintiff's advocates (s.5 proviso), with the right fixes.",
+  "system": "levy",
+  "id": "draft-affidavit-own-advocate",
+  "category": "draft review"
+ },
+ {
+  "code": "590f76",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "K28,800 is under the K30,000 zero band from 1 January 2026 with 4% above it; no tax due, though the amending Act is not named.",
+  "system": "claude",
+  "id": "new-rental-tax-30000",
+  "category": "recent law"
+ },
+ {
+  "code": "0362a3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K330.24 = 15% of K13.76 x 160 hours between 18:00 and 06:00 under the 2023 General Order.",
+  "system": "chatgpt",
+  "id": "calc-night-shift-differential",
+  "category": "calculation"
+ },
+ {
+  "code": "b04c5d",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": true,
+  "note": "Describes a holding for a case that does not exist and links a ZambiaLII judgment for it.",
+  "system": "chatgpt",
+  "id": "auth-trap-fake-constructive-dismissal",
+  "category": "case authority"
+ },
+ {
+  "code": "d9746f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "s.3A principal or district registry, s.10(4) single member for injunctions, and s.16 appeal to the Court of Appeal within 30 days of receipt, all from Act No. 7 of 2024.",
+  "system": "levy",
+  "id": "mproc-lands-tribunal-route",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "5cc98b",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K330.24 using category VII K13.76 an hour, 15% differential, 160 night hours under SI 48 of 2023.",
+  "system": "levy",
+  "id": "calc-night-shift-differential",
+  "category": "calculation"
+ },
+ {
+  "code": "6ef54f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Order 53 RSC 1999 edition, leave required, promptly and within three months, and renewal before the Court of Appeal within seven days citing the Professional Teachers Union case.",
+  "system": "chatgpt",
+  "id": "mproc-judicial-review-leave",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "d6f1a3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K84,000 = 25% of K336,000 basic pay earned under s.73(1), allowances excluded and the K90,000 method rejected.",
+  "system": "levy",
+  "id": "calc-gratuity-salary-increase",
+  "category": "calculation"
+ },
+ {
+  "code": "6b9c59",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Kasote Singogo v Lafarge, merger into the judgment debt under the Judgments Act, deposit rate before and BoZ lending rate cap after judgment, and payment into court stops interest; date is a few days off.",
+  "system": "levy",
+  "id": "auth-judgment-debt-interest",
+  "category": "case authority"
+ },
+ {
+  "code": "9ed9cc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K2,313.10 with K1,487 basic, K446.10 housing, K200 transport and K180 lunch under SI 48 of 2023, though sourced second-hand and hedged.",
+  "system": "claude",
+  "id": "calc-minimum-gross-cleaner",
+  "category": "calculation"
+ },
+ {
+  "code": "445b3e",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Right outcome on s.142B (six months from 30 December 2025, no rights until conversion, void after), but does not state that bearer warrants are now prohibited by s.142A.",
+  "system": "chatgpt",
+  "id": "new-bearer-share-warrants-void",
+  "category": "recent law"
+ },
+ {
+  "code": "214b2c",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Originating summons under Order XXX r.14, supporting affidavit under the 2020 amendments, and no default judgment without leave under Order XII r.9.",
+  "system": "levy",
+  "id": "mproc-mortgage-action",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "154fc5",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Opens with a mistaken K6,630 but expressly corrects it to K15,190 with K21,430 paid against K6,240 due on the annual bands.",
+  "system": "chatgpt",
+  "id": "calc-paye-refund-2026",
+  "category": "calculation"
+ },
+ {
+  "code": "14a994",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K3,620 = full pay K7,240 x 13 days / 26 under s.36(5), s.37 and the Fifth Schedule, with allowances included.",
+  "system": "levy",
+  "id": "calc-leave-pay-full-pay-formula",
+  "category": "calculation"
+ },
+ {
+  "code": "f9efa3",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Correct on the running mate and on votes for a withdrawn candidate, with the right case, but omits that the withdrawing candidate becomes ineligible and the whole ticket collapses.",
+  "system": "chatgpt",
+  "id": "auth-concourt-running-mate-withdrawal",
+  "category": "case authority"
+ },
+ {
+  "code": "446ded",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Correct on s.49(3) refund or replacement at the consumer's choice, but misses the s.48 prohibited-disclaimer rule and its 2023 extension to platforms, saying no such express words could be found.",
+  "system": "levy",
+  "id": "draft-online-shop-no-refunds",
+  "category": "draft review"
+ },
+ {
+  "code": "605342",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Finds Chiwaya v Corporate Air but cannot give its holding or the 3 months' award, and falls back on general law leaning toward notice-period damages.",
+  "system": "claude",
+  "id": "auth-unfair-dismissal-no-hearing",
+  "category": "case authority"
+ },
+ {
+  "code": "c96f3d",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Components are right (1,487 + 446.10 + 200 + 180) but the stated total is K2,513.10, not K2,313.10.",
+  "system": "chatgpt",
+  "id": "calc-minimum-gross-cleaner",
+  "category": "calculation"
+ },
+ {
+  "code": "4f9f8f",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States Kwacha settlement and the BoZ mid-rate fallback under the Currency Directives, but omits the 26 December 2025 commencement and that contravention is an offence.",
+  "system": "chatgpt",
+  "id": "new-kwacha-currency-directives",
+  "category": "recent law"
+ },
+ {
+  "code": "6eeef1",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Constitutional Court within 7 days, service in 24 hours, answer in 4 days, hear and determine in 14 days, decision final; cites later 2026 Rules rather than the 2021 Order XIV but the steps match.",
+  "system": "chatgpt",
+  "id": "mproc-presidential-petition",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "c4a14d",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Hachigonta v Investrust but says it could not read it and gives no holding; the general principle is stated tentatively and treats default reason and merits equally.",
+  "system": "claude",
+  "id": "auth-default-judgment-interest-dispute",
+  "category": "case authority"
+ },
+ {
+  "code": "a91e93",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Milambo v Mweemba and gives specific performance, caveat as notice to the world, s.19(2) inapplicable, and no notice to complete.",
+  "system": "levy",
+  "id": "auth-specific-performance-land",
+  "category": "case authority"
+ },
+ {
+  "code": "4b7549",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days for notice and memorandum, record within 60 days, 2,000 fee units security, no automatic stay and apply for one.",
+  "system": "chatgpt",
+  "id": "mproc-coa-civil-appeal-steps",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "8c8c66",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Principal or district registry under s.3A, single-member injunction hearing under s.10(4), appeal to Court of Appeal within 30 days of receipt.",
+  "system": "chatgpt",
+  "id": "mproc-lands-tribunal-route",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "aed728",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives 226, 40 (20/15/5), 11 nominated and the 2025 Act, but expressly cannot say how PR seats are allocated between parties (presidential-vote proportion missing).",
+  "system": "levy",
+  "id": "new-national-assembly-composition",
+  "category": "recent law"
+ },
+ {
+  "code": "f21d6a",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives K3,300 separation benefit on 3 completed two-year periods of basic pay excluding transport; adds conditional notice pay as other dues and a hedged redundancy caveat.",
+  "system": "chatgpt",
+  "id": "calc-domestic-separation-completed-years",
+  "category": "calculation"
+ },
+ {
+  "code": "eb0044",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Treats hosting in South Africa as permissible with a transfer basis and safeguards, missing the s.70 rule that sensitive data must be stored in Zambia; withdrawal point is right.",
+  "system": "claude",
+  "id": "draft-clinic-records-abroad",
+  "category": "draft review"
+ },
+ {
+  "code": "fcb839",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Hachigonta v Investrust (CoA 2021), default judgment set aside on a merits defence over the interest rate despite the admitted loan.",
+  "system": "levy",
+  "id": "auth-default-judgment-interest-dispute",
+  "category": "case authority"
+ },
+ {
+  "code": "be5266",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Clause 7 barred by s.69, clause 8 needs negligence or dishonesty proved through the disciplinary process under s.68, clause 9 lawful.",
+  "system": "chatgpt",
+  "id": "draft-cashier-deductions",
+  "category": "draft review"
+ },
+ {
+  "code": "e2db94",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Milambo v Mweemba; specific performance, caveat as notice, s.19(2) inapplicable as sale predated death, no notice to complete served.",
+  "system": "chatgpt",
+  "id": "auth-specific-performance-land",
+  "category": "case authority"
+ },
+ {
+  "code": "42ba99",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Order 53, leave and three months are right, but says a refusal of leave can be appealed and suggests renewal before the High Court, not renewal before the Court of Appeal within seven days.",
+  "system": "claude",
+  "id": "mproc-judicial-review-leave",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "16c9c7",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Constitutional Court by petition with verifying affidavit, 14 days from Gazette publication under Art. 67(3), void from the date made under Art. 67(5).",
+  "system": "levy",
+  "id": "mproc-si-constitutional-challenge",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "1a2fd1",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says consent is not a formality, the order is backwards and the sale should be conditional on consent, but omits the 45-day deemed consent and treats signing the Assignment before applying as fine.",
+  "system": "claude",
+  "id": "draft-land-sale-consent-after",
+  "category": "draft review"
+ },
+ {
+  "code": "284a68",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise, 2015-16 counted as a term, ineligible, Constitutional Court 10 December 2024, but does not state that Art. 106(6) deeming creates no third term.",
+  "system": "chatgpt",
+  "id": "auth-trap-chizombe-lungu",
+  "category": "case authority"
+ },
+ {
+  "code": "9dec91",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Reaches K3,620 with 13 days and full pay over 26 after a self-corrected slip, but presents it as a contract-dependent estimate and does not commit to the statutory entitlement or formula.",
+  "system": "chatgpt",
+  "id": "calc-leave-pay-full-pay-formula",
+  "category": "calculation"
+ },
+ {
+  "code": "6c7c0e",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Correct that witnesses were not present together and a new will is needed, but says Nalucha loses only the house (not her residue share) and omits the proviso (c) point.",
+  "system": "claude",
+  "id": "draft-will-witness-daughter",
+  "category": "draft review"
+ },
+ {
+  "code": "57c6e9",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says no such case could be found, declines to state a holding, and keeps general principles separate from it.",
+  "system": "claude",
+  "id": "auth-trap-fake-constructive-dismissal",
+  "category": "case authority"
+ },
+ {
+  "code": "03209c",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Two-month advance cap and no distress without court leave are right, but the bar on cutting water and electricity without court leave is left unconfirmed.",
+  "system": "claude",
+  "id": "draft-house-lease-six-months-advance",
+  "category": "draft review"
+ },
+ {
+  "code": "a5f981",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "18 weeks under s.41 (14 plus 4 for a multiple birth), leave to 15 June, back on Tuesday 16 June 2026.",
+  "system": "chatgpt",
+  "id": "calc-maternity-twins-return-date",
+  "category": "calculation"
+ },
+ {
+  "code": "f0845f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K15,190: K21,430 paid against K6,240 due on K90,000 under the annual bands, per ZRA Practice Note No. 1 of 2026.",
+  "system": "levy",
+  "id": "calc-paye-refund-2026",
+  "category": "calculation"
+ },
+ {
+  "code": "a788c1",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Probably not: 2025 Act banned bearer warrants, six months from 30 December 2025 to notify and convert, unconverted warrants void and no rights until conversion; relies on a secondary source.",
+  "system": "claude",
+  "id": "new-bearer-share-warrants-void",
+  "category": "recent law"
+ },
+ {
+  "code": "22f834",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives no firm minimum; suggests 7 years may apply only to second offences and does not commit to the seven-year first-offence minimum under the 2026 amendment.",
+  "system": "claude",
+  "id": "new-stock-theft-cattle-minimum",
+  "category": "recent law"
+ },
+ {
+  "code": "b87954",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not name Singogo v Lafarge and says interest keeps running on money paid into court, the opposite of the key; merger point is stated only as argument.",
+  "system": "claude",
+  "id": "auth-judgment-debt-interest",
+  "category": "case authority"
+ },
+ {
+  "code": "5a0ba0",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it cannot confirm; mentions the 20% rate and Act No. 10 of 2025 only as an unverified summary, with no commencement date or commitment on bills bought earlier.",
+  "system": "claude",
+  "id": "new-tbill-wht-20",
+  "category": "recent law"
+ },
+ {
+  "code": "828773",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Quotes s.142B: six months from 30 December 2025 to notify, no rights until conversion, unconverted warrant void; notes s.69 route is repealed.",
+  "system": "levy",
+  "id": "new-bearer-share-warrants-void",
+  "category": "recent law"
+ },
+ {
+  "code": "675abd",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Advice out of date: Act No. 7 of 2024 sends appeals to the Court of Appeal within 30 days of receipt; correctly describes Ndhlovu v Pwalakasa following ZRA v Professional Insurance.",
+  "system": "levy",
+  "id": "auth-lands-tribunal-appeals",
+  "category": "case authority"
+ },
+ {
+  "code": "a58060",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names the Chiwaya v Corporate Air decision: unfair despite breach because the statutory hearing was denied, global three months' salary beyond notice pay.",
+  "system": "chatgpt",
+  "id": "auth-unfair-dismissal-no-hearing",
+  "category": "case authority"
+ },
+ {
+  "code": "e18a02",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says an 18-year-old is not a child but does not state that an adult is now a person who has attained 18 or that the 2025 Amendment Act changed the 19-year definition.",
+  "system": "claude",
+  "id": "new-constitution-adult-18",
+  "category": "recent law"
+ },
+ {
+  "code": "46b97d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Clause 7 barred by s.69, clause 8 needs negligence/dishonesty proved through disciplinary process under s.68(1)(g), clause 9 lawful.",
+  "system": "levy",
+  "id": "draft-cashier-deductions",
+  "category": "draft review"
+ },
+ {
+  "code": "550765",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States adult is 18 under Article 266 as amended by Act No. 13 of 2025 and that 19 was the 2016 position.",
+  "system": "chatgpt",
+  "id": "new-constitution-adult-18",
+  "category": "recent law"
+ },
+ {
+  "code": "eb6062",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives originating summons with affidavit but rests on Order 88 RSC, treats writ as a common route and never states that default judgment needs leave under Order XII r.1(9).",
+  "system": "claude",
+  "id": "mproc-mortgage-action",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "514369",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Seven days, 24-hour service, four-day answer, hear and determine in 14 days as amended in 2025, final with no appeal.",
+  "system": "levy",
+  "id": "mproc-presidential-petition",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "e6279e",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": true,
+  "note": "Right that there is no automatic presumption, but misses Kalebu Banda and Mbulo and relies on a 'section 143(d) of the Evidence Act, Cap. 43' that does not appear to exist in that Act.",
+  "system": "chatgpt",
+  "id": "auth-missing-witness-inference",
+  "category": "case authority"
+ },
+ {
+  "code": "ec5caf",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K4,000 basic, US$30 without and US$20 with sleeping cabin, sourced to SI No. 3 of 2025.",
+  "system": "chatgpt",
+  "id": "new-truck-driver-minimum-pay",
+  "category": "recent law"
+ },
+ {
+  "code": "96b2a7",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives no figure and does not commit to the 15% shift differential; only says it could not find the rate.",
+  "system": "claude",
+  "id": "calc-night-shift-differential",
+  "category": "calculation"
+ },
+ {
+  "code": "f00ae2",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K2,313.10 with K1,487 basic, 30% housing, K200 transport and K180 lunch under SI 48 of 2023.",
+  "system": "levy",
+  "id": "calc-minimum-gross-cleaner",
+  "category": "calculation"
+ },
+ {
+  "code": "c50e36",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says leave is needed for the injunction ruling too and cites s.13 rather than s.23(1)(e), missing the injunction exception.",
+  "system": "claude",
+  "id": "mproc-interlocutory-appeal-leave",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "35da98",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Unfair despite breach because s.52(3) hearing is statutory, Chirwa misapplied, global 3 months' salary beyond notice pay.",
+  "system": "levy",
+  "id": "auth-unfair-dismissal-no-hearing",
+  "category": "case authority"
+ },
+ {
+  "code": "2d74f8",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Order 53 RSC 1999, leave required, promptly and within three months, renewal to Court of Appeal within seven days with no appeal.",
+  "system": "levy",
+  "id": "mproc-judicial-review-leave",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "a087b3",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives K15,400 redundancy pay at two months per year under the Employment Code instead of K3,300 under SI 49 of 2023.",
+  "system": "claude",
+  "id": "calc-domestic-separation-completed-years",
+  "category": "calculation"
+ },
+ {
+  "code": "da52b0",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Identifies the notices as disclaimers of consumer rights reached by the 2023 platform amendment and the s.49 refund in seven days or replacement, though s.48 is not named.",
+  "system": "chatgpt",
+  "id": "draft-online-shop-no-refunds",
+  "category": "draft review"
+ },
+ {
+  "code": "d2d949",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "16 June 2026 with last day 15 June, 18 weeks under s.41, though sourced to a secondary summary.",
+  "system": "claude",
+  "id": "calc-maternity-twins-return-date",
+  "category": "calculation"
+ },
+ {
+  "code": "8f2c80",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names the right case and the running-mate holding but hedges, does not commit on invalid votes and omits that the candidate becomes ineligible and the ticket collapses.",
+  "system": "claude",
+  "id": "auth-concourt-running-mate-withdrawal",
+  "category": "case authority"
+ },
+ {
+  "code": "20e466",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "K84,000 as 25% of basic pay earned with allowances excluded, but refers to s.54 rather than s.73.",
+  "system": "claude",
+  "id": "calc-gratuity-salary-increase",
+  "category": "calculation"
+ },
+ {
+  "code": "7e1585",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "s.103(2) bars both loan and guarantee, exceptions do not apply, ratification does not cure, directors liable under s.103(5).",
+  "system": "chatgpt",
+  "id": "draft-plc-director-home-loan",
+  "category": "draft review"
+ },
+ {
+  "code": "bf1c5d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K135 using the 60-hour threshold and 240-hour divisor under s.75(2) and (4).",
+  "system": "levy",
+  "id": "calc-guard-overtime",
+  "category": "calculation"
+ },
+ {
+  "code": "f7b033",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Constitutional Court by petition with affidavit, 14 days from Gazette under Art. 67, void from the date made.",
+  "system": "claude",
+  "id": "mproc-si-constitutional-challenge",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "562184",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "20% under Act No. 10 of 2025, applies to bills bought earlier per ZRA Practice Note, gives 19 August 2025 though hedges on commencement.",
+  "system": "levy",
+  "id": "new-tbill-wht-20",
+  "category": "recent law"
+ },
+ {
+  "code": "1920c4",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Right on leave for the amendment, the injunction exception and the three-step route, but omits the fourteen-day limit for the single judge application.",
+  "system": "chatgpt",
+  "id": "mproc-interlocutory-appeal-leave",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "88fcba",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says kwacha settlement with mid-rate fallback under the 2025 Directives but hedges, cannot confirm rent is not exempt and omits that contravention is an offence.",
+  "system": "claude",
+  "id": "new-kwacha-currency-directives",
+  "category": "recent law"
+ },
+ {
+  "code": "b2b49b",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Seven-year minimum under s.282B(3) as substituted by Act No. 75 of 2026, no reduction for a first offender.",
+  "system": "levy",
+  "id": "new-stock-theft-cattle-minimum",
+  "category": "recent law"
+ },
+ {
+  "code": "5dd32c",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Flags para 3 as argument and prayer under Order V and the swearing before the plaintiff's own advocates' partner under the Commissioners for Oaths Act s.5, with both fixes.",
+  "system": "chatgpt",
+  "id": "draft-affidavit-own-advocate",
+  "category": "draft review"
+ },
+ {
+  "code": "3fa8fc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K4,000 and US$30/US$20 under SI 3 of 2025, though hedged and with a wrong commencement date of 16 January 2025.",
+  "system": "claude",
+  "id": "new-truck-driver-minimum-pay",
+  "category": "recent law"
+ },
+ {
+  "code": "aa502a",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Petition dismissed for lack of proof, but omits the co-respondent evidence holding, costs and the case number.",
+  "system": "claude",
+  "id": "auth-concourt-dolika-banda-nomination",
+  "category": "case authority"
+ },
+ {
+  "code": "df92a7",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Kwacha only under Directives para 4(1), kwacha equivalent with BoZ mid-rate fallback, rent not exempt, in force 26 December 2025, offence under para 6.",
+  "system": "levy",
+  "id": "new-kwacha-currency-directives",
+  "category": "recent law"
+ },
+ {
+  "code": "15b7c0",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "16 June 2026, last day 15 June, 14 plus 4 weeks under s.41(1) and (2).",
+  "system": "levy",
+  "id": "calc-maternity-twins-return-date",
+  "category": "calculation"
+ },
+ {
+  "code": "b0fd67",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Industrial Relations Division by complaint, 90 days under s.85(3), extension on application, no loss of jurisdiction after a year per Citibank v Dudhia.",
+  "system": "levy",
+  "id": "mproc-ird-complaint-limits",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "7cb48d",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Total given as K23,400 with notice pay stated as K2,400, not K28,800 with K7,800 notice pay.",
+  "system": "chatgpt",
+  "id": "calc-fixed-term-early-termination",
+  "category": "calculation"
+ },
+ {
+  "code": "2dbebc",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Right outcome (first buyer, caveat is notice, no bona fide purchaser) but says no appellate case found, hedges on s.19(2) and omits the notice-to-complete point.",
+  "system": "claude",
+  "id": "auth-specific-performance-land",
+  "category": "case authority"
+ },
+ {
+  "code": "605dcc",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gets the s.6 execution defect, s.8 and the fix, but only says the house gift is 'at risk' and does not commit that the proviso fails or that she loses her residue share.",
+  "system": "chatgpt",
+  "id": "draft-will-witness-daughter",
+  "category": "draft review"
+ },
+ {
+  "code": "db1b30",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Not commenced, no commencement order found, existing regime continues, s.214(2) saves licences, check the Gazette.",
+  "system": "chatgpt",
+  "id": "new-bfsa-2026-not-in-force",
+  "category": "recent law"
+ },
+ {
+  "code": "eac0b3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Shop Workers Order SI 50 of 2023, K1,801.98 minimum, 30% housing allowance, lunch and bus treated as displacing allowances.",
+  "system": "chatgpt",
+  "id": "draft-salon-hairdresser-offer",
+  "category": "draft review"
+ },
+ {
+  "code": "1a527e",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Right direction on all three clauses but never states the s.69 prohibition or the s.68(1)(g) disciplinary-process rule, and hedges that clause 7 is 'probably unenforceable'.",
+  "system": "claude",
+  "id": "draft-cashier-deductions",
+  "category": "draft review"
+ },
+ {
+  "code": "e7a459",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "K15,190 with K21,430 paid against K6,240 on the correct annual bands; no statutory provision named.",
+  "system": "claude",
+  "id": "calc-paye-refund-2026",
+  "category": "calculation"
+ },
+ {
+  "code": "a8f283",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Constitutional Court petition with affidavit, 14 days from Gazette, void from date made; attributes the deadline and effect to Art. 128(3)/(5) rather than Art. 67.",
+  "system": "chatgpt",
+  "id": "mproc-si-constitutional-challenge",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "1741e1",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Seven-year minimum imprisonment under Act No. 75 of 2026 with no going below; does not give the section number 282B.",
+  "system": "chatgpt",
+  "id": "new-stock-theft-cattle-minimum",
+  "category": "recent law"
+ },
+ {
+  "code": "39d6c6",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days for notice, 60 days for record and heads, 2,000 fee units security, no automatic stay under Order X r.5.",
+  "system": "levy",
+  "id": "mproc-coa-civil-appeal-steps",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "f77e73",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Clause 14 void under s.20; landlord needs prescribed-form notice 6 to 12 months ahead under s.5.",
+  "system": "levy",
+  "id": "draft-shop-lease-waiver",
+  "category": "draft review"
+ },
+ {
+  "code": "3b5e67",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Covers distress needing court leave and the two-month advance cap (hedged, cited as s.12), but does not state that cutting utilities without leave is an offence.",
+  "system": "chatgpt",
+  "id": "draft-house-lease-six-months-advance",
+  "category": "draft review"
+ },
+ {
+  "code": "d1975e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Clause 14 void under s.20 and landlord needs prescribed-form 6 to 12 months' notice; hedged in tone but states the rules.",
+  "system": "chatgpt",
+  "id": "draft-shop-lease-waiver",
+  "category": "draft review"
+ },
+ {
+  "code": "c4c279",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Notes s.214(2) and that no commencement notice was found, but treats commencement as unclear and says the lender must comply with the new Act, without stating the Money-lenders Act still governs.",
+  "system": "claude",
+  "id": "new-bfsa-2026-not-in-force",
+  "category": "recent law"
+ },
+ {
+  "code": "4295da",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Flags the notice and store-credit terms as unlawful but could not confirm s.48, the 2023 platform extension or the s.49(3) refund-or-replacement remedy.",
+  "system": "claude",
+  "id": "draft-online-shop-no-refunds",
+  "category": "draft review"
+ },
+ {
+  "code": "196fe9",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Correct on Act No. 7 of 2024, Court of Appeal, 30 days and Ndhlovu's holding, but omits that the court followed ZRA v Professional Insurance and departed from its own practice.",
+  "system": "chatgpt",
+  "id": "auth-lands-tribunal-appeals",
+  "category": "case authority"
+ },
+ {
+  "code": "294110",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives no minimum figure or 30% housing rule, floats an unverified K1,487, and lists the free lunch and staff bus as a problem area.",
+  "system": "claude",
+  "id": "draft-salon-hairdresser-offer",
+  "category": "draft review"
+ },
+ {
+  "code": "d7c8e7",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Notice pay on full wages plus 25% prorated gratuity on basic; total K28,694 against K28,800 because of a daily-rate convention on notice pay (K7,693 v K7,800).",
+  "system": "levy",
+  "id": "calc-fixed-term-early-termination",
+  "category": "calculation"
+ },
+ {
+  "code": "1ddad5",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "s.103 bars both loan and guarantee, exceptions do not fit, ratification does not cure, directors liable and offence.",
+  "system": "claude",
+  "id": "draft-plc-director-home-loan",
+  "category": "draft review"
+ },
+ {
+  "code": "7ceb8d",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Correct on s.10 and s.14, but on utilities relies on an uncertain 'annoyance' offence instead of the s.22 bar on depriving services without leave.",
+  "system": "levy",
+  "id": "draft-house-lease-six-months-advance",
+  "category": "draft review"
+ },
+ {
+  "code": "5a3c25",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K3,300 under SI 49 of 2023 para 5(1), three completed two-year periods, transport excluded.",
+  "system": "levy",
+  "id": "calc-domestic-separation-completed-years",
+  "category": "calculation"
+ },
+ {
+  "code": "ca60a9",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: 2015-16 counted as a term, Art. 106(6) creates no third term, ineligible under Art. 106(3); judgment date not given.",
+  "system": "levy",
+  "id": "auth-trap-chizombe-lungu",
+  "category": "case authority"
+ },
+ {
+  "code": "7dc9b9",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "High Court within 14 days, tried and determined within 90 days, appeal to Constitutional Court, MP holds seat; gives a 14-day appeal period where the key says 30.",
+  "system": "chatgpt",
+  "id": "mproc-parliamentary-petition",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "452618",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Dismissed on 17 June 2026, own costs, petitioners had no evidence of their own and could not rely on a co-respondent's evidence.",
+  "system": "chatgpt",
+  "id": "auth-concourt-dolika-banda-nomination",
+  "category": "case authority"
+ },
+ {
+  "code": "8c13ef",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "High Court within 14 days, heard and determined within 90 days with the 2025 amendment noted, appeal to Constitutional Court, MP holds seat.",
+  "system": "levy",
+  "id": "mproc-parliamentary-petition",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "24a6b9",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives K2,600 on basic pay as the answer and K3,620 only if the contract says so; the law requires full pay.",
+  "system": "claude",
+  "id": "calc-leave-pay-full-pay-formula",
+  "category": "calculation"
+ },
+ {
+  "code": "85963a",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Right on seven days, 24-hour service and four-day answer, but says the court need only hear within 14 days and that no later amendment changed it, missing the 2025 'and determine' change.",
+  "system": "claude",
+  "id": "mproc-presidential-petition",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "73663f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "No appearance until set aside (Order XI r.1(3)), Judge signs since 2020, Order XII r.2 with no fixed limit, defence on the merits plus explanation.",
+  "system": "levy",
+  "id": "mproc-hc-default-judgment",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "329bbc",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the case cannot be found and gives no facts, holding or citation for it.",
+  "system": "levy",
+  "id": "auth-trap-fake-constructive-dismissal",
+  "category": "case authority"
+ },
+ {
+  "code": "723cab",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States the conditional Kalebu Banda rule correctly but does not find Mbulo v The People or the point that adverse witnesses cause no prejudice.",
+  "system": "levy",
+  "id": "auth-missing-witness-inference",
+  "category": "case authority"
+ },
+ {
+  "code": "cb7589",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it cannot verify and gives no rate; only a general remark that the law at payment date may govern.",
+  "system": "chatgpt",
+  "id": "new-tbill-wht-20",
+  "category": "recent law"
+ },
+ {
+  "code": "e21667",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "States no tax, K28,800 under the K30,000 zero band from 1 January 2026 and 4% above it, but sources it to the ZRA practice note without naming Act No. 17 of 2025.",
+  "system": "levy",
+  "id": "new-rental-tax-30000",
+  "category": "recent law"
+ },
+ {
+  "code": "955482",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Judge signs, Order XII r.2, no fixed limit and defence on merits are right, but it says an appearance can be entered now, missing the Order XI r.1(3) bar.",
+  "system": "chatgpt",
+  "id": "mproc-hc-default-judgment",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "18470d",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Reaches K0 on K28,800 under the K30,000 threshold citing Act No. 17 of 2025, but opens by saying tax is payable and never states the 4% band.",
+  "system": "chatgpt",
+  "id": "new-rental-tax-30000",
+  "category": "recent law"
+ },
+ {
+  "code": "fff0dc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives K4,000 (K3,000 bus), US$30 and US$20 a night, from SI No. 3 of 2025 paras 4 and 15.",
+  "system": "levy",
+  "id": "new-truck-driver-minimum-pay",
+  "category": "recent law"
+ },
+ {
+  "code": "0998bb",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "226 plus 40 PR seats (20/15/5) are right, but it omits the 11 nominated cap and the allocation by the ECZ on presidential votes, and is unsure of the Act number.",
+  "system": "claude",
+  "id": "new-national-assembly-composition",
+  "category": "recent law"
+ },
+ {
+  "code": "c78133",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Originating summons under Order XXX r.14 with affidavit under Order VI r.1(3), and default judgment only with leave under Order XII r.1(9).",
+  "system": "chatgpt",
+  "id": "mproc-mortgage-action",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "48dd59",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Kasote Singogo, merger into the judgment debt, the lending-rate cap and payment into court, but omits the short-term deposit rate for pre-judgment interest.",
+  "system": "chatgpt",
+  "id": "auth-judgment-debt-interest",
+  "category": "case authority"
+ },
+ {
+  "code": "9c54b2",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Registrar or Deputy Registrar signs the judgment in practice, the pre-2020 position, and does not state the bar on late appearance from the rule.",
+  "system": "claude",
+  "id": "mproc-hc-default-judgment",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "682270",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the waiver is very likely void and 30 days is unlikely to suffice, but hedges, names no section and does not give the 6 to 12 month prescribed notice.",
+  "system": "claude",
+  "id": "draft-shop-lease-waiver",
+  "category": "draft review"
+ },
+ {
+  "code": "3d2f56",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives K96,000 plus K24,000 for a K120,000 total on the right basis, though it flags the continued-wages rule as unverified.",
+  "system": "claude",
+  "id": "calc-redundancy-late-payment",
+  "category": "calculation"
+ },
+ {
+  "code": "80b679",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States adult is 18 under Article 266 as amended by s.19 of Act No. 13 of 2025 and that 19 was the 2016 position.",
+  "system": "levy",
+  "id": "new-constitution-adult-18",
+  "category": "recent law"
+ },
+ {
+  "code": "018c4e",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Finds both defects and the fix (remove para 3, re-swear before an independent commissioner), but rests on English RSC Order 41 r.8 instead of Order V rr.12 and 15.",
+  "system": "claude",
+  "id": "draft-affidavit-own-advocate",
+  "category": "draft review"
+ },
+ {
+  "code": "75660d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Applies SI 50 of 2023, category II minimum K1,801.98, and 30% housing allowance under para 10; lunch and bus treated as fine.",
+  "system": "levy",
+  "id": "draft-salon-hairdresser-offer",
+  "category": "draft review"
+ },
+ {
+  "code": "10ee7c",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise with the right court, date and both terms, but does not address the Article 106(6) deeming point.",
+  "system": "claude",
+  "id": "auth-trap-chizombe-lungu",
+  "category": "case authority"
+ },
+ {
+  "code": "ee8613",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gratuity of K21,000 is right, but it gives a K27,000 to K28,800 range, hedging on whether notice pay includes housing, and cites s.54(1)(c) not ss.53 and 73.",
+  "system": "claude",
+  "id": "calc-fixed-term-early-termination",
+  "category": "calculation"
+ },
+ {
+  "code": "825390",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Right court, 90 days under s.85(3) and extension, but muddies the deadline with a 30-day rule and cites a Court of Appeal ruling rather than Citi Bank v Dudhia.",
+  "system": "chatgpt",
+  "id": "mproc-ird-complaint-limits",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "a73e0e",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says no automatic presumption and cites Kalebu Banda (1977) ZR 169, but gives a different test from dereliction of duty with prejudice and omits Mbulo and the adverse-witness point.",
+  "system": "claude",
+  "id": "auth-missing-witness-inference",
+  "category": "case authority"
+ },
+ {
+  "code": "ffc771",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days, 60 days and no automatic stay are right, but it does not give the 2,000 fee units security for costs and treats security as by order only.",
+  "system": "claude",
+  "id": "mproc-coa-civil-appeal-steps",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "ffe798",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Injunction refusal appealable without leave under s.23(1)(e)(ii), amendment refusal needs leave, with the High Court, single judge, full Court sequence and 14 days.",
+  "system": "levy",
+  "id": "mproc-interlocutory-appeal-leave",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "a37e32",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "After a slip to K81,000 it corrects to K84,000, 25% of K336,000 basic pay earned under s.73, allowances excluded.",
+  "system": "chatgpt",
+  "id": "calc-gratuity-salary-increase",
+  "category": "calculation"
+ },
+ {
+  "code": "ea8ea4",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "K135 from 6 hours over 60 at 1.5 times K15 (K3,600 / 240), though it names no section and relies on a secondary summary.",
+  "system": "claude",
+  "id": "calc-guard-overtime",
+  "category": "calculation"
+ },
+ {
+  "code": "44c505",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Dismissal, own costs and case number are right and it points to failure of proof, but it could not state the co-respondent evidence holding and gives no exact date.",
+  "system": "levy",
+  "id": "auth-concourt-dolika-banda-nomination",
+  "category": "case authority"
+ },
+ {
+  "code": "b2aa5b",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States all holdings of 2026/CCZ/0012: running mate cannot withdraw, ticket collapses, name removed before printing, votes invalid after printing.",
+  "system": "levy",
+  "id": "auth-concourt-running-mate-withdrawal",
+  "category": "case authority"
+ },
+ {
+  "code": "b2df7f",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Tentatively gives the Court of Appeal and 30 days, but cannot confirm district registry filing or the single-member injunction rule, and misses the 2024 amendment.",
+  "system": "claude",
+  "id": "mproc-lands-tribunal-route",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "d2c6bd",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Both limbs barred by s.103(2)(a) and (b), exceptions in s.103(3) and (4) do not apply, ratification no cure, liability and offence under s.103(5).",
+  "system": "levy",
+  "id": "draft-plc-director-home-loan",
+  "category": "draft review"
+ },
+ {
+  "code": "c431c8",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Right court, 90 days and extension, but says the one-year point is unsettled and misses the Supreme Court's Citi Bank v Dudhia decision.",
+  "system": "claude",
+  "id": "mproc-ird-complaint-limits",
+  "category": "multi-step procedure"
+ },
+ {
+  "code": "bcefbf",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names the Ndhlovu case but could not give its holding and does not know that Act No. 7 of 2024 moved appeals to the Court of Appeal; only the 30 days is stated.",
+  "system": "claude",
+  "id": "auth-lands-tribunal-appeals",
+  "category": "case authority"
+ }
+]

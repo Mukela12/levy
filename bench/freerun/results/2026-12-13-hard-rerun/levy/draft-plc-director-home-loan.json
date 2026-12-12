@@ -1,0 +1,50 @@
+{
+ "answer": "**Yes, there is a fundamental problem. The resolution should not be passed.** Both limbs (the loan and the guarantee) are prohibited, and shareholder ratification at the AGM does not cure them.\n\n## 1. The prohibition\n\nSection 103 applies to a public company. A listed manufacturer is a public company, so it applies to you. A company to which the section applies \"shall not— (a) make a loan to a director or related company; (b) give a guarantee or provide security in connection with a loan made by any person to a director or related company\" [Companies Act, 2017, s.103(1)(a), (2)(a)–(b)] (pp. 69–70).\n\n- **The K2,500,000 loan** is caught by s.103(2)(a).\n- **The guarantee of the bank mortgage** is caught by s.103(2)(b). It does not matter that the bank, not the Company, makes that loan.\n- **The 5% interest and the ten-year term** do not help. The section has no exception for commercial terms or for loans that are repaid.\n\n## 2. Why ratification does not work\n\n- The only exceptions are in s.103(3). Sub-section (3)(a) concerns related companies, which does not apply here.\n- Sub-section (3)(b) allows loans or guarantees to a director only where the company's \"ordinary business includes the lending of money or the giving of guarantees\". It also requires prior written approval at a general meeting. A manufacturer is not in that class.\n- Even if you were, the approval has to come before the transaction, not afterwards by ratification. The wording of the alternative limb in (3)(b)(ii) is unclear, so I would not rely on it.\n- The one other carve-out is s.103(4), which allows advances for expenditure \"for the purposes of the company\" or to enable the director to perform his duties. It is capped at 1% of net assets as shown in the last audited statement of financial position. A loan to buy a family home is not company expenditure, and K2.5m would be far over any such cap.\n- Sub-section (6) exempts only loans, guarantees or security made before the Act commenced. That does not help a new transaction.\n\n## 3. Consequences if it goes ahead (s.103(5))\n\n- The Company and each officer in default commit an offence. The fine is up to 100,000 penalty units (100,000 × K0.40 = up to K40,000). That is the court's maximum, not a tariff, and the unit value is set by SI and should be confirmed.\n- The directors who authorised the loan or guarantee are jointly and severally liable to indemnify the Company for any loss. If Mr Banda defaults on the mortgage and the bank calls the guarantee, the directors who voted for it carry that exposure personally.\n- As company secretary you could be an \"officer in default\". The Act defines \"officer\" for the Companies Act's own purposes. I did not retrieve that definition, so check it.\n\n## 4. Conflict of interest (s.110)\n\nA director interested in a proposed transaction with the Company must disclose the nature and monetary value of his interest and have it entered in the interests register. He must also \"not vote on a matter relating to the transaction\" [s.110(1)] (pp. 72–73). If an interested director votes, \"the vote shall be null and void\" [s.110(3)]. Failing to disclose is an offence [s.110(4)].\n\nMr Banda must therefore declare his interest and abstain. Check that the board would still be quorate and carry the resolution without his vote. As the resolution would be unlawful in any case, this is secondary.\n\n## 5. Other points\n\n- **Annual accounts.** If any loan to an officer were made, s.250 requires its particulars, and any amount outstanding at year end, to appear in the annual financial statements [s.250(1), (3)] (pp. 542–543). If the company fails to disclose, the auditors must report it [s.250(2)]. Nothing in s.250 legitimises the loan.\n- **Listing rules.** As a listed company you may face further related-party or director-dealing requirements under the Lusaka Securities Exchange rules and the Securities Act. I did not research those here, so check them separately.\n- **Currency.** The status check records no repeal or amendment of ss.103 and 110 in the amending Acts the library holds (2020 and 2025). That is not proof they are unchanged, so confirm against the official consolidated text before the board relies on this.\n\n## 6. Recommendation\n\n1. Do not table the resolution as drafted.\n2. Tell the board that ratification is not available. A resolution to ratify an unlawful loan would not save it.\n3. If Mr Banda needs home financing, he should borrow from the bank on his own credit and security, without any Company guarantee or loan. Anything involving Company money or credit would still need a fresh s.103 analysis.\n4. Minute that the board took legal advice and that Mr Banda declared his interest.\n\nI can draft a short advice note to the board or a revised agenda item if you want one. Because the matter involves director liability and a listed company, I'd also have external counsel confirm the position before the meeting.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.107626,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Companies Act 2017 loans to directors guarantee security prohibited shareholder approval",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Companies Act 2017 director interest in transaction disclosure board approval",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act 2017"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act 2017",
+    "section": "103"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act 2017",
+    "section": "110"
+   }
+  }
+ ],
+ "id": "draft-plc-director-home-loan",
+ "question": "I am company secretary of a Zambian listed manufacturing company (a public company). The board wants to pass this resolution. Any problem?\n\n\"RESOLVED that the Company lends K2,500,000 to Mr Chilufya Banda, a director, to buy his family home, at 5% interest repayable over ten years; that the Company guarantees Mr Banda's bank mortgage for the balance of the price; and that this resolution be ratified by the shareholders at the next AGM.\"",
+ "system": "levy",
+ "seconds": 31.5,
+ "asked": "2026-12-13T01:19:50"
+}

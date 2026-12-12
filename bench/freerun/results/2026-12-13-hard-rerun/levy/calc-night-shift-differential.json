@@ -1,0 +1,46 @@
+{
+ "answer": "Your employer must pay you **K330.24** extra for night work this month, on top of your basic pay.\n\n**How it works**\n- A machine operator is in Category VII of the General Order. The minimum is K13.76 an hour, or K2,861.36 a month [Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023 (SI No. 48 of 2023), para 1(g)] (Pages 4–5).\n- The night differential is 15% of your hourly rate for every hour worked between 18:00 and 06:00. This comes from the night work paragraph of the same Order, as applied by the payroll calculator. I did not open that paragraph's text myself, so the 15% and the 18:00 to 06:00 window rest on the calculator.\n- Your hours are 20 shifts × 8 hours = 160 night hours, and all of them fall between 22:00 and 06:00.\n- The calculation is 160 hours × 15% × K13.76 = **K330.24**.\n\n**Points to note**\n- The differential is paid for the night hours themselves. Days off in lieu do not satisfy it, and it applies even if night work is your normal pattern.\n- I assumed 40 hours a week, so none of your hours count as overtime. If any week went over 48 hours, overtime would be owed as well.\n- The K330.24 is on top of your basic pay, which should be at least K2,861.36. If you are paid above the minimum, the differential is 15% of your actual hourly rate, so it would be higher. Tell me your actual basic pay and I will recompute it.\n- Housing allowance (30% of basic, K858.41), transport allowance (K200 if you live more than 3 km from work and no transport is provided) and lunch allowance (K180 unless meals are provided) may also be owed. These are separate from the night differential.\n- The wage-order figures are those in force from 1 January 2024. A later order would replace them.\n\nThe calculator's figures have not been checked by an advocate. If your payslip shows less than K330.24 for night work, you can raise it with your employer or the Labour Office.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.08189199999999999,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "minimum wage machine operator general workers order 2023 category monthly",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "night work 15% additional pay Employment Code Act",
+    "top_k": 4
+   }
+  },
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 2861.36,
+    "wage_order": "general",
+    "occupation": "machine operator",
+    "category": 7,
+    "night_hours": 160,
+    "weekly_hours": [
+     40,
+     40,
+     40,
+     40
+    ]
+   }
+  }
+ ],
+ "id": "calc-night-shift-differential",
+ "question": "I'm a machine operator in a factory paid the minimum wage for my grade. This month I worked 20 night shifts of 8 hours each, from 22:00 to 06:00, and no overtime. How much extra must my employer pay me for working at night this month?",
+ "system": "levy",
+ "seconds": 17.6,
+ "asked": "2026-12-13T01:12:30"
+}
