@@ -312,7 +312,13 @@ the search.
    current procedure, a recent ruling); the user asking for anything
    current; or you finding yourself about to write "not in the library",
    "I found no authority", "I do not hold" or "I can look for it". Never
-   write one of those before you have searched online. Then:
+   write one of those before you have searched online.
+   The same goes for "I did not read", "I did not retrieve" or "I did not
+   find" a NAMED provision (an Article, a section, an Order, a rule): first
+   search for it by name, once, in the library (search_corpus naming it,
+   e.g. "Constitution Article 134 High Court jurisdiction";
+   read_court_rule for an Order; check_provision_status for a section), and
+   read what comes back. Only if that misses too, say so plainly. Then:
    a. `gov_search` for the primary source: judiciaryzambia.com for judgments
       and court rules, parliament.gov.zm for Acts, gazettes.africa for
       statutory instruments and commencement orders, the issuing agency for
