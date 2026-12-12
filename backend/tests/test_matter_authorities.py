@@ -91,6 +91,8 @@ class MatterAuthorities(unittest.TestCase):
         names = ma._case_names(["Writ action bundle: MUTALE PHIRI v ZAMCRETE SUPPLIES LIMITED", "Phiri v Zamcrete (QA)"])
         self.assertTrue(ma._own_case("PHIRI v ZAMCRETE SUPPLIES LIMITED", names))
         self.assertTrue(ma._own_case("Mutale Phiri v Zamcrete Supplies Limited", names))
+        self.assertTrue(ma._own_case("COMMISSIONER FOR OATHS MUTALE PHIRI v ZAMCRETE SUPPLIES LIMITED LD1", names))
+        self.assertEqual(ma._without_own("Short title: MUTALE PHIRI v ZAMCRETE SUPPLIES LIMITED.", names).strip(), "Short title: \n.".strip())
         self.assertFalse(ma._own_case("Phiri v Attorney General", names))
         self.assertFalse(ma._own_case("Sale of Goods Act 1893", names))
 
