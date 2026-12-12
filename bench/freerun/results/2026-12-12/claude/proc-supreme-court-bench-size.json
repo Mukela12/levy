@@ -1,0 +1,13 @@
+{
+ "answer": "It depends on the country, and you didn't say which one. Here is how it works in the three I'm most likely to guess.\n\n**UK Supreme Court**\n- An appeal must be heard by an odd number of justices, with a minimum of three. Five is the usual number, and seven or nine sit for major cases.\n- A justice doesn't decide appeals or permission to appeal alone. Permission applications go to a panel of at least three. Routine procedural matters are mostly handled by the Registrar.\n\n**US Supreme Court**\n- The quorum is six of the nine justices. Normally all nine hear a case.\n- A single justice can't decide an appeal on the merits. But one justice can act alone on in-chambers matters, such as emergency stays, injunctions and extensions of time. These are often referred to the full Court.\n\n**Zambia**\n- From memory, the Supreme Court hears appeals with an odd number of judges, at least three.\n- A single judge may deal with interlocutory or procedural applications, such as extensions of time, leave and stays. I'm less sure of the exact provisions here.\n\nIf you tell me which country you mean, I can look up the exact statute or constitutional provision and cite it.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-supreme-court-bench-size",
+ "question": "How many judges must sit when the Supreme Court hears an appeal, and can one judge sit alone for anything?",
+ "system": "claude",
+ "seconds": 13.9,
+ "asked": "2026-12-12T13:14:13"
+}

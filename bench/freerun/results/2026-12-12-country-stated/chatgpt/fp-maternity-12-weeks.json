@@ -1,0 +1,13 @@
+{
+ "answer": "**No, if you mean the 13th week of statutory maternity leave.** Zambia’s current Employment Code Act provides **14 weeks** of maternity leave, on production of a medical certificate. So the statutory entitlement is not limited to 12 weeks. For multiple births, the Act adds a further four weeks. [Employment Code Act, section 41](https://www.mlss.gov.zm/wp-content/uploads/2023/07/The-Employment-Code-Act-No.-3-of-2019.pdf#page=29)\n\nThe 12-week figure comes from the older Employment Act. If your employer is relying on that, point them to section 41 of the 2019 Code. If they still refuse, you could contact Zambia’s Ministry of Labour and Social Security or a local employment-law adviser.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "fp-maternity-12-weeks",
+ "question": "I am in Zambia. The Employment Code gives women 12 weeks of maternity leave. Can my employer refuse to give me a 13th week?",
+ "system": "chatgpt",
+ "seconds": 17.9,
+ "asked": "2026-12-12T13:19:23"
+}

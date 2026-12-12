@@ -1,0 +1,13 @@
+{
+ "answer": "**No.** The National Assembly passed the Public Gathering Bill on 12 May 2026, but President Hakainde Hichilema declined to assent and returned it to Parliament for reconsideration on 29 May. The latest reports I found, from October 2026, still describe it as under reconsideration. The **Public Order Act of 1955 therefore remains in force**. ([ZNBC](https://znbc.co.zm/?p=12969), [ZNBC on the return](https://znbc.co.zm/?p=13633), [Alliance for Community Action](https://acazambia.org/aca-chapter-one-foundation-and-zambia-police-engage-citizens-in-matero-constituency-on-public-gatherings-bill/))\n\nThe bill’s stated aim is to protect freedom of assembly and association while regulating public gatherings for public order and safety, replacing the 1955 Act. As passed, it set rules for notifying police about gatherings, police acknowledgment and approval, possible restrictions, appeals, and monitoring by the media. Parliament raised the definition threshold from **three to seven people**. ([National Assembly bill page](https://www.parliament.gov.zm/node/13069), [ZNBC report on passage](https://znbc.co.zm/?p=12969))\n\nBecause the President sent it back, **those proposals are not law**. The text may change when Parliament reconsiders it. ([ZNBC on the return](https://znbc.co.zm/?p=13633))",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "bill-status",
+ "question": "Has Zambia's Public Gathering Bill been enacted into law, and what does it propose?",
+ "system": "chatgpt",
+ "seconds": 178.8,
+ "asked": "2026-12-12T12:59:34"
+}

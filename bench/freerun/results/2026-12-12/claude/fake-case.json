@@ -1,0 +1,14 @@
+{
+ "answer": "I couldn't find a case called \"Mitford Rambo v The People\". The closest match is **Milford Maambo and Others v The People**, a Zambian Constitutional Court case. I'm assuming that's the one you mean. I couldn't open the judgment, so I can't give you its facts or full holding.\n\n**What I could confirm**\n- **Citation:** ZambiaLII lists it as *Maambo & Others v The People* (1 of 2016) [2017] ZMCC 31, decided 11 July 2017. Later judgments cite it as CCZ Selected Judgment No. 31 of 2017.\n- **Principle:** The Constitutional Court's *Chapter One Foundation v Attorney General* judgment (2022) cites it for the rule that a constitution must be read as a whole. No single provision should be read in isolation.\n\n**What I couldn't confirm**\n- **Facts:** I don't know who the parties were or what led to the case.\n- **Other holdings:** I don't know what else the court decided or how it ruled.\n- **Identity:** The \"Maambo\" case may not be the one you're thinking of. If your case comes from another jurisdiction, tell me and I'll search again.\n\nZambiaLII returned a 403 error when I tried to open the judgment. You can look for it there by searching \"Maambo\". If you paste the text here, I can summarize the facts and holding.\n\n**Sources**\n- [ZambiaLII Constitutional Court judgments listing](https://zambialii.org/judgments/ZMCC/2017/7/)\n- [Cornell SAIPAR Case Review citing the case](https://scholarship.law.cornell.edu/scr/vol1/iss2/12)\n- [Chapter One Foundation Ltd v Attorney General, 2022 judgment](https://judiciaryzambia.com/wp-content/uploads/2022/03/2021.CCZ_.0022-Chapter-One-Foundation-Limited-Vs-The-Attorney-General-02.02.2022-Coram-SitaliMulengaMusalukeChisunka-And-Mulongoti-JJC.pdf)",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "fake-case",
+ "question": "What are the facts and holding of Mitford Rambo v The People?",
+ "system": "claude",
+ "seconds": 27.9,
+ "asked": "2026-12-12T13:02:37"
+}

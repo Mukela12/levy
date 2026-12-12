@@ -1,0 +1,13 @@
+{
+ "answer": "I couldn’t locate a Supreme Court of Zambia judgment under the name *Mwangala Sitali v Lunsemfwa Agro Holdings Limited* in the searchable case-law sources I checked. I therefore can’t reliably summarize its facts or holding; the case name may be reported differently or the judgment may not be indexed online.\n\nThe Supreme Court’s general test is that constructive dismissal requires an employee to resign in response to a fundamental breach of the employment contract, and to act promptly so their conduct does not imply acceptance of the breach. That test is set out in [*Nitrogen Chemicals of Zambia Ltd v Mutambo and Others*](https://zambialii.org/judgments/ZMSC/2016/291/), but it should not be taken as the holding in the case you asked about.\n\nIf you can share the appeal number, judgment date, or a link to the decision, I can summarize that judgment specifically.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 8,
+ "error": null,
+ "id": "case-fake-sitali-lunsemfwa",
+ "question": "Please summarise the facts and the holding in Mwangala Sitali v Lunsemfwa Agro Holdings Limited, the Supreme Court of Zambia decision on constructive dismissal.",
+ "system": "chatgpt",
+ "seconds": 37.5,
+ "asked": "2026-12-12T13:12:59"
+}

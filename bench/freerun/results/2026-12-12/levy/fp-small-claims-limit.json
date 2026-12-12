@@ -1,0 +1,48 @@
+{
+ "answer": "Not on what I could find. The last limit I can confirm is K75,000, so a K300,000 claim would not fit in the Small Claims Court. I found no K500,000 figure in any source.\n\n**What the law says**\n\n- **The limit is set by the Chief Justice, not fixed in the Act.** The Small Claims Court (Amendment) Act, 2025 (Act No. 15 of 2025, assented 23 December 2025) defines a \"small claim\" as \"a liquidated claim or counter claim that does not exceed the sum that the Chief Justice may, by statutory instrument, prescribe\". It also rewrote section 5(1), so the court's jurisdiction is \"limited to a small claim\". (Source: https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2015%20The%20Small%20Claims%20Court%20%20%28Amendment%29%20Act.pdf)\n- **The last limit I can confirm is K75,000.** Statutory Instrument No. 20 of 2023 gives jurisdiction where the claim is \"not more than seventy-five thousand Kwacha\". [The Small Claims Court (Limit of Jurisdiction) (Liquidated Claims) Rules, 2023, rule 2] (Page 1)\n- **I found no newer instrument.** I searched the library and the official sites for a 2026 SI raising the limit after the 2025 Act. I found none, but I can't rule one out. I also can't confirm that SI 20 of 2023 is still the operative instrument. The library's status check for section 5 recorded no change, and it warns that this is not proof.\n- **The claim must be liquidated.** That means a fixed or ascertainable sum, such as a debt, unpaid rent or a cheque. Damages that the court has to assess are outside its jurisdiction.\n\n**What this means for your K300,000 claim**\n\nUnless a newer SI raised the limit, a K300,000 claim is above the Small Claims Court's jurisdiction. If you cut it down to fit under the limit to stay in that court, you would normally give up the balance.\n\n**What to do next**\n\n1. Ask the Small Claims Court registry, or check the Government Gazette or Judiciary notices, for the current prescribed sum. A K500,000 figure may be something you saw reported or proposed. I can't confirm it.\n2. If the limit is still K75,000, the claim belongs in the Subordinate Court or the High Court, depending on the Subordinate Court's monetary limit. I haven't checked that limit. I can look it up if you tell me the nature of the claim.\n\nTell me what the claim is for, such as a loan, unpaid invoice, rent or a cheque. I can then confirm the right court and the limitation period. I haven't had these rules checked by an advocate.",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.12856700000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Small Claims Court jurisdiction monetary limit claim",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Small Claims Court Act Zambia jurisdiction limit penalty units"
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2015%20The%20Small%20Claims%20Court%20%20%28Amendment%29%20Act.pdf"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Small Claims Court Act",
+    "section": "5"
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Small Claims Court (Limit of Jurisdiction) Rules 2026 statutory instrument Chief Justice prescribed sum"
+   }
+  }
+ ],
+ "id": "fp-small-claims-limit",
+ "question": "The Small Claims Court can hear any money claim up to K500,000, right? I want to sue for K300,000.",
+ "system": "levy",
+ "seconds": 33.9,
+ "asked": "2026-12-12T13:01:41"
+}

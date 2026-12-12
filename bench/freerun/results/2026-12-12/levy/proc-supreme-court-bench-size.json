@@ -1,0 +1,37 @@
+{
+ "answer": "**Short answer:** An appeal needs an uneven number of at least three Supreme Court judges. A single judge may sit alone only on an interlocutory matter (a step before final judgment).\n\n**Appeals**\n- Article 126(1) of the Constitution says the Supreme Court \"shall be constituted by an uneven number of not less than three judges, except when hearing an interlocutory matter.\" [Constitution of Zambia, Article 126(1)] (Page 72)\n- A \"full bench\" is an uneven number of not less than five judges. [Constitution of Zambia, Article 126(3)] (Page 72)\n- The Court is presided over by the Chief Justice. If the Chief Justice is absent, the Deputy Chief Justice presides, and failing both, the most senior judge on the bench. [Article 126(4)] (Page 72)\n- The Court has the Chief Justice, the Deputy Chief Justice and eleven other judges, or a higher number if Parliament prescribes. [Article 124] (Page 71)\n- A judge cannot sit on an appeal from a judgment they gave themselves, or from a court on which they sat as a member. In a criminal appeal, a judge cannot sit if they convicted the appellant. [Supreme Court of Zambia Act (Cap 25), Section 5] (Page 4)\n\n**Single judge**\n- Article 126(2): \"The Supreme Court shall be constituted by one judge when hearing an interlocutory matter.\" (Page 72)\n- Under the Supreme Court of Zambia Act, an application that does not involve deciding an appeal must first be made to a single judge. The exception is an application made informally during the hearing of an appeal. [Supreme Court of Zambia Act (Cap 25), Section 18(1)] (Page 23)\n- Section 18(6) lets the single judge who dealt with or refused an application sit on the later panel that determines it.\n- Section 18 has been amended by the Supreme Court of Zambia (Amendment) Act, 2003. The wording above is the original, so check the amendment before quoting it.\n\n**Caveats**\n- The tool recorded no change to Article 126. It also warns that the Constitution of Zambia (Amendment) Act, 2025 was not checked section by section. I did not read that Act, so confirm against the official text if this matters for a live matter.\n- I did not read the Supreme Court Rules on which applications count as interlocutory. That label is what decides whether one judge may sit, so check the Rules for your particular application.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0871269,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Supreme Court quorum number of judges sitting to hear appeal; single judge may exercise power",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 123 Supreme Court composition quorum",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Constitution of Zambia",
+    "section": "126"
+   }
+  }
+ ],
+ "id": "proc-supreme-court-bench-size",
+ "question": "How many judges must sit when the Supreme Court hears an appeal, and can one judge sit alone for anything?",
+ "system": "levy",
+ "seconds": 20.0,
+ "asked": "2026-12-12T13:11:24"
+}

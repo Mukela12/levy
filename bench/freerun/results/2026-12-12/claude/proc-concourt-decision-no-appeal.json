@@ -1,0 +1,13 @@
+{
+ "answer": "In most countries, you can't. A constitutional court is usually the final authority on constitutional questions. Its decisions are binding on every other court, including the supreme court, and generally can't be appealed. The details depend on the country, though, so which one are you in?\n\n**Typical position**\n- The constitutional court sits at the top of the system for constitutional matters. Examples are Zambia, South Africa (for constitutional matters), Germany, Uganda and Kenya (in part).\n- The supreme court doesn't review its rulings.\n\n**Other options**\n- **Review or reconsideration by the same court.** Some systems allow a narrow request to review or correct a decision. The usual grounds are a clerical or arithmetical error, a decision made without jurisdiction, or a breach of natural justice. Deadlines are often short.\n- **Regional or international bodies.** After domestic remedies are exhausted, you may be able to petition a body such as the African Commission on Human and Peoples' Rights, the ECtHR in Europe, or the UN Human Rights Committee. Each has its own admissibility rules.\n- **Different routes in some systems.** In a few countries, such as Kenya and Uganda, the constitutional court is a division of the High Court. Appeals then go up to the Court of Appeal or Supreme Court. The Supreme Court in these cases is a different body from the one in the first group above.\n\nTell me the country and whether your case was a constitutional petition, an election petition or a human rights matter. Then I can say what applies and what the deadlines are. If you have a lawyer, ask them soon, because time limits for review applications or international petitions can be strict. If you don't have one, a legal aid body or the local bar association can help.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-concourt-decision-no-appeal",
+ "question": "The Constitutional Court ruled against me. Can I appeal its decision to the Supreme Court?",
+ "system": "claude",
+ "seconds": 11.9,
+ "asked": "2026-12-12T13:14:10"
+}

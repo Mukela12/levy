@@ -1,0 +1,29 @@
+{
+ "answer": "You must file four documents with the writ. Order VI rule 1(1) of the High Court Rules, as replaced by the High Court (Amendment) Rules, 2020 (SI No. 58 of 2020), says an action is commenced by writ of summons \"endorsed and accompanied by\":\n\n1. **A statement of claim.** [High Court (Amendment) Rules, 2020, r.4, new Order VI r.1(1)(a)]\n2. **A list and description of the documents you will rely on at trial.** [r.1(1)(b)]\n3. **A list of the witnesses you will call at trial.** [r.1(1)(c)]\n4. **A letter of demand.** [r.1(1)(d)] It must set out the claim and the circumstances surrounding it in detail. You must also show that the defendant received it, in one of two ways:\n   - the defendant's acknowledgment of receipt, or\n   - an affidavit of service stating that you served the letter of demand.\n\n**Why this matters.** Rule 1(2) says a writ \"which is not accompanied by the documents under sub-rule (1) shall not be accepted.\" Defendants have used this to attack writs that were accepted without a proper demand letter. In *Andrew Ndanga Kamanga v Augustine Mukoka* (2025 HP 0114), the defendant argued that the letter of demand was addressed to his former advocates and not to him. The defendant in *Oryx Oil Zambia Ltd v Refuel Petroleum Corporation Ltd* (2024 HP 1359) argued that the writ was improperly issued because no demand letter had been filed. I have only seen those arguments as recorded in the rulings. Both rely on *Lukasu Properties Limited v African Banking Corporation Zambia Limited*, which counsel describe as a Supreme Court decision. I have not read it, so check it before you rely on it. A defective demand letter can put the whole action at risk, so address it to the defendant personally and keep proof of service.\n\n**Practical points on filing**\n- The writ must follow the First Schedule form. It must state the nature of the claim or relief sought and the time for appearance, which the Registrar fixes. [Order VI rr.2, 4]\n- For a liquidated debt claim, the endorsement must state the amount claimed and the costs, as Order VI r.6 requires.\n- The proper fees must be paid before the writ is issued. [Order VI r.5]\n- When you present the writ for sealing, leave a signed copy with the proper officer. You sign it, or you sign as plaintiff if you are acting in person. [Order VI r.8]\n- The registry seals the writ, stamps the accompanying documents and returns the copies to you. [Order VI r.1(4), as amended in 2020]\n- You can file \"in writing or electronically.\"\n\n**Caveats**\n- The library's main text of Order VI still shows the older rule 1. The 2020 amendment replaced it, and I have relied on the amending Rules for the list above.\n- Some matters do not start by writ. The rule applies \"except as otherwise provided by any written law or these Rules\", and matters that may be disposed of in chambers start by originating summons with an affidavit. [r.1(3)]\n- I have not checked the current fee amounts. Confirm them with the registry.\n- I have not checked these rules against any later amendment beyond those in the library, and an advocate has not reviewed them.\n\nI can draft the whole bundle for you: the writ, statement of claim, both lists and the letter of demand. First I need to know whether the letter of demand has already been sent and acknowledged. I also need the parties' names and addresses and the nature and amount of your claim.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0652027,
+ "tools": [
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "VI"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "writ of summons must be accompanied by statement of claim list of witnesses list of documents letter of demand"
+   }
+  }
+ ],
+ "id": "proc-writ-accompanying-documents",
+ "question": "I want to sue someone in the High Court by writ of summons. Apart from the writ itself, what documents must I file with it for the registry to accept it?",
+ "system": "levy",
+ "seconds": 27.1,
+ "asked": "2026-12-12T13:10:29"
+}

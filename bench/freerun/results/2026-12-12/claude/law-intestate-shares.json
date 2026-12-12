@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambia's Intestate Succession Act (No. 5 of 1989, Cap. 59), the estate is divided like this:\n\n| Group | Share |\n|---|---|\n| Surviving spouse (your mother) | 20% |\n| Children | 50% |\n| Parents (your father's parents) | 20% |\n| Dependants (the nephew) | 10% |\n\n**How each share works**\n- **Children:** The 50% is shared among all the children, in proportion to their ages or needs. This is not always an equal split. Under the Act, children of the deceased include minors and adult children.\n- **Parents:** The 20% is shared between his two surviving parents.\n- **Dependants:** The 10% is shared among all dependants, in proportion to how much each was being supported. Your cousin counts only if your father was actually maintaining him. If he is the only dependant, he would receive the full 10%.\n- **Spouse:** If your father had more than one wife, the 20% is shared between them in proportion to the length of each marriage.\n\n**Other points**\n- The **matrimonial home** is treated separately. It goes to the surviving spouse and the children, and the parents have no claim to it. I'm going from memory on this, so check it.\n- This is from my own knowledge of the Act, and I haven't checked whether it has been amended recently. Please confirm the current text and how it applies to your situation with a lawyer, the Zambia Law Development Commission, or the Local Court or High Court registry.\n- If there is no will, the estate is normally administered through the Subordinate or Local Court, or the High Court Registry, which appoints an administrator. This is often done through the Administrator-General's office.\n- Customary-law claims (such as a relative taking property) do not override the Act. Property grabbing is an offence under the Act.\n\nI can go through how to apply for letters of administration if that would help.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "law-intestate-shares",
+ "question": "My father died without a will. He left my mother, us children, both his parents and a nephew he was supporting. Under Zambian law, what percentage of the estate does each group get?",
+ "system": "claude",
+ "seconds": 13.9,
+ "asked": "2026-12-12T13:14:45"
+}

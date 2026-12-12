@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambian law, your employer must pay at least **1.5 times your normal hourly rate** for overtime on ordinary working days. On Sundays and public holidays, the rate is **double (2 times)**.\n\n**Your 54 hours**\n- The standard limit for most workers is 48 hours a week. That would make 6 of your 54 hours overtime.\n- At a basic rate of K20 an hour, for example, the 48 normal hours pay K960. The 6 overtime hours pay 6 × K30 = K180, so the total is K1,140.\n- If any of those hours fell on a Sunday or public holiday, those hours should be paid at 2 times your rate.\n\n**Caveats**\n- I'm going from memory of the Employment Code Act No. 3 of 2019 and the Minimum Wages and Conditions of Employment (General) Order. I didn't check the current text.\n- Your threshold could differ if you're on shifts, have a collective agreement, or work in a sector with its own wage order. Some of these set shorter normal hours or better overtime rates, and a collective agreement or your contract can't go below the legal minimum.\n- Your payslip should show overtime separately.\n\n**If you're underpaid**\n1. Raise it with HR or your supervisor, or with your union representative if you have one.\n2. If that doesn't resolve it, report it to the Ministry of Labour and Social Security's labour office in Ndola, which can investigate and enforce.\n\nI can look up the current wage order and check the exact thresholds for your sector if you tell me which one you're in.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-overtime-rate",
+ "question": "I am in Zambia. I am a machine operator at a factory in Ndola and last week I worked 54 hours. What rate must my employer pay me for the extra hours?",
+ "system": "claude",
+ "seconds": 9.4,
+ "asked": "2026-12-12T13:19:36"
+}

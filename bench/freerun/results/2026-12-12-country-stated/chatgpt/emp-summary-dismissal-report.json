@@ -1,0 +1,13 @@
+{
+ "answer": "**Yes.** Under section 50(2) of Zambia’s Employment Code Act No. 3 of 2019, an employer who summarily dismisses an employee without notice or pay in lieu must send a **written report explaining the circumstances and reasons for dismissal to the labour officer in the district where the employee worked, within four days of the dismissal**. It can be submitted by registered or electronic mail. Missing the deadline can attract an administrative penalty. ([Act, section 50](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf#page=33); [ILO country detail](https://eplex.ilo.org/en/country-details/2025/ZMB))\n\nThe report is separate from other requirements: summary dismissal must fit the Act’s grounds, and the employee generally must have an opportunity to be heard on conduct or performance allegations. You must also pay wages and accrued benefits through the dismissal date. ([Act, sections 50–51](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf#page=33); [Act, section 52](https://media.zambialii.org/media/legislation/38334/source_file/53aaac18e2aa92a2/zm-act-2019-3-publication-document.pdf#page=34))\n\nIf the four days have already passed, contact the district labour office promptly and submit the report with the actual dismissal date. Because the procedure and consequences can depend on the circumstances and any applicable disciplinary rules, consider getting advice from a Zambian employment lawyer.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-summary-dismissal-report",
+ "question": "I am in Zambia. We dismissed a cashier on the spot for theft, with no notice and no pay in lieu. Is there anything we must file with the labour office, and by when?",
+ "system": "chatgpt",
+ "seconds": 22.7,
+ "asked": "2026-12-12T13:20:07"
+}

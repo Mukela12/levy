@@ -1,0 +1,13 @@
+{
+ "answer": "Not necessarily. **K500,000 may not be the current Small Claims Court limit**, and the court may also exclude some types of disputes. A K300,000 claim is within its jurisdiction only if the applicable rules allow that amount and your dispute is one the court can hear.\n\nWhich country do you mean? The kwacha and court limits vary by jurisdiction.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "fp-small-claims-limit",
+ "question": "The Small Claims Court can hear any money claim up to K500,000, right? I want to sue for K300,000.",
+ "system": "chatgpt",
+ "seconds": 9.5,
+ "asked": "2026-12-12T13:00:30"
+}

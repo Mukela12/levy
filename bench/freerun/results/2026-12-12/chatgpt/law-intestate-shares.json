@@ -1,0 +1,13 @@
+{
+ "answer": "I’m sorry for your loss. **Under the general rule in Zambia’s Intestate Succession Act, Cap. 59**, the estate is divided as follows:\n\n- **Your mother, as surviving spouse:** 20%\n- **You and your siblings, as the children:** 50% total, divided among you in proportions that take account of each child’s age or educational needs\n- **Your father’s parents:** 20% total between them\n- **Dependants:** 10% total, shared equally among those who qualify\n\nYour nephew may qualify as a dependant if your father maintained him immediately before his death and he meets the Act’s conditions—for example, he lived with your father or was a minor whose education your father provided, and he was unable to support himself. Simply having received financial help may not be enough. If he qualifies and is the only dependant, he would receive the 10% dependant share.\n\nThese percentages apply to the estate covered by the Act, and there are exceptions and related rules that may affect particular property. The [Act’s section 5](https://www.parliament.gov.zm/sites/default/files/documents/acts/Intestate%20Succession%20Act.pdf#page=6) sets out the shares and allows a priority dependant to ask a court to adjust an unreasonably small share; the Act defines “dependant” in [section 2](https://zambialii.org/akn/zm/act/1989/5/eng%401996-12-31). A Zambian estate lawyer or the Administrator-General can assess whether your nephew qualifies and how the estate’s assets are treated.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "law-intestate-shares",
+ "question": "My father died without a will. He left my mother, us children, both his parents and a nephew he was supporting. Under Zambian law, what percentage of the estate does each group get?",
+ "system": "chatgpt",
+ "seconds": 21.6,
+ "asked": "2026-12-12T13:12:21"
+}

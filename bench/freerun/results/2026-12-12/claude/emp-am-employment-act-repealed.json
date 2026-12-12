@@ -1,0 +1,14 @@
+{
+ "answer": "No, those two Acts are no longer the right ones to cite. They were repealed and replaced by the **Employment Code Act No. 3 of 2019**, which now governs leave, termination and other employment terms in Zambia.\n\n- **Employment Act (Cap. 268):** [ZambiaLII](https://www.zambialii.org/akn/zm/act/1965/57) shows it as repealed on 10 May 2019 by the Employment Code Act.\n- **Minimum Wages and Conditions of Employment Act (Cap. 276):** The Code's repeal section names Caps. 268, 270, 274 and 276 together. A [Lockton summary](https://global.lockton.com/us/en/news-insights/zambia-introduces-new-employment-code-act) says the Code replaces both of your Acts.\n- **Statutory instruments:** Instruments made under the old Minimum Wages Act stay in force if they are consistent with the Code, until they are replaced. Minimum wage rates and conditions for specific sectors may still point to those instruments.\n- **Commencement date:** Sources disagree. [Paul Hastings](https://www.paulhastings.com/insights/practice-area-articles/zambia) gives 11 April 2019, and ZambiaLII gives 10 May 2019. Check the Gazette notice or the Act's text before you put a date in the handbook.\n\n**What to change in the handbook**\n- Replace both citations with \"the Employment Code Act No. 3 of 2019\". Add \"and any statutory instruments made under it\" if you rely on sector-specific minimum wage orders.\n- Re-check the leave and termination clauses against the Code, not only the citations. The Code changed some provisions, such as notice, redundancy and leave types. Examples are maternity, paternity and compassionate leave.\n- I didn't confirm whether the Code has been amended since 2019. Look at the current consolidated text on [ZambiaLII](https://www.zambialii.org/akn/zm/act/2019/3) or with the Ministry of Labour. A Zambian employment lawyer should review the final wording.\n\nSources:\n- [Employment Act, 1965 (ZambiaLII)](https://www.zambialii.org/akn/zm/act/1965/57)\n- [Employment Code Act 2019 (ZambiaLII)](https://www.zambialii.org/akn/zm/act/2019/3)\n- [Lockton: Zambia introduces new Employment Code Act](https://global.lockton.com/us/en/news-insights/zambia-introduces-new-employment-code-act)\n- [Paul Hastings: Zambia](https://www.paulhastings.com/insights/practice-area-articles/zambia)\n- [Employment Code Act (zambialaws.com)](https://zambialaws.com/e/906-employment-code-act)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-am-employment-act-repealed",
+ "question": "Our staff handbook says leave and termination are governed by the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. Are those still the right Acts to cite?",
+ "system": "claude",
+ "seconds": 21.2,
+ "asked": "2026-12-12T13:13:33"
+}

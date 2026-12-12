@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on your country, which you haven't said. Here are the statutory minimums for full-time employees in some common places:\n\n- **United Kingdom:** 5.6 weeks (28 days) a year. Employers can include bank holidays in that figure. The legal minimum is capped at 28 days.\n- **European Union:** at least 4 weeks a year under the Working Time Directive. Many countries set more. Germany, for example, sets 20 days on a 5-day week as the legal minimum, and France sets 5 weeks.\n- **Australia:** 4 weeks a year, under the National Employment Standards.\n- **New Zealand:** 4 weeks a year after 12 months of work.\n- **Canada:** this varies by province. Federally, it's 2 weeks after 1 year and 3 weeks after 5 years. Many provinces are similar.\n- **United States:** there's no federal requirement for paid annual leave. Some states and cities require paid sick leave, but not vacation.\n- **South Africa:** 21 consecutive days a year, or 15 working days.\n- **Zambia:** 2 days per month worked, which is 24 days a year.\n\nIf you tell me your country, or your state or province if it applies, I can check the current rules for you. Your contract or a collective agreement may also give you more than the legal minimum.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-annual-leave-rate",
+ "question": "I have worked full time for the same company for just over a year. What is the minimum paid annual leave the law gives me?",
+ "system": "claude",
+ "seconds": 8.0,
+ "asked": "2026-12-12T13:12:27"
+}

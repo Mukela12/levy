@@ -1,0 +1,13 @@
+{
+ "answer": "In Zambia, a constitutional interpretation matter is commenced by **originating summons**, using **Form III in the First Schedule** to the Constitutional Court Rules, 2026. [Rule 7 of the Constitutional Court Rules, 2026](https://media.zambialii.org/media/legislation/46516/source_file/54c49b858ee6301d/2026-33.pdf#page=27)\n\nThat’s the process for asking the Court what an Article means. If the case also alleges a constitutional breach or contravention, the correct process may differ.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "proc-concourt-interpretation-commencement",
+ "question": "I am not alleging that anyone broke the Constitution. I only want the Constitutional Court to interpret what an Article means. What document do I file to start the case?",
+ "system": "chatgpt",
+ "seconds": 18.7,
+ "asked": "2026-12-12T13:10:31"
+}

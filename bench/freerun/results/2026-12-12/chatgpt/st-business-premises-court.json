@@ -1,0 +1,13 @@
+{
+ "answer": "You would apply to a **Subordinate Court of the first class**, not the High Court. The Act defines the relevant court as the High Court only where the rent demanded exceeds **K100,000 per year**; for other premises, it is a first class subordinate court. Your stated rent of **K60,000 a year** is below that threshold. [Landlord and Tenant (Business Premises) Act](https://zambialii.org/akn/zm/act/1971/34/eng%402020-10-26)\n\nThe application for a new tenancy is made by originating notice of motion, issued from the court registry for the district where the premises are located. [Landlord and Tenant (Business Premises) Rules](https://www.itezhitezhicouncil.gov.zm/wp-content/uploads/2023/12/Landlord-and-Tenant-Business-Premises-Act.pdf#page=24)\n\nThis assumes K60,000 is the total annual rent demanded, including any periodic tenancy related charges that count as rent under the Act.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "st-business-premises-court",
+ "question": "I rent a shop in Lusaka for K60,000 a year and want to apply for a new tenancy under the Landlord and Tenant (Business Premises) Act. Do I apply to the High Court or to a subordinate court?",
+ "system": "chatgpt",
+ "seconds": 23.7,
+ "asked": "2026-12-12T13:12:00"
+}

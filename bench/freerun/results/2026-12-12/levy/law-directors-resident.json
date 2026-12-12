@@ -1,0 +1,29 @@
+{
+ "answer": "At least **two** of your four directors must be resident in Zambia. The Companies Act, 2017 requires that the number of resident directors is not less than half the number appointed. Half of four is two.\n\n**The rule.** Section 91(1) reads: \"The number of directors, including an executive director, resident in Zambia, shall not be less than half the number of directors appointed.\" [Companies Act, 2017, Section 91(1)] (Page 64). The rule applies to private and public companies alike.\n\n**Why \"half\" and not \"more than half\".** The repealed Companies Act required \"more than half\" of the directors to be resident (old s.208(1)). That would have meant three of four. It no longer applies. The 2017 Act is the law in force, and its wording is \"not less than half\".\n\n**Related points**\n- **Your board size is fine.** A private company needs at least two directors. [Companies Act, 2017, Section 85(2)(a)] (Pages 61-62). A board of four meets that.\n- **Falling short has consequences.** If you breach s.91(1) for more than sixty days, that is a ground for the Court to wind up the company on the Registrar's application. [Companies Act, 2017, Section 91(3)]\n- **Mining companies.** Section 91(2) lets the Minister, by statutory instrument, allow a company with a mining Development Agreement to have as few as thirty percent of its directors resident. This applies only to companies that entered such an agreement after 1 February 2000.\n- **Amendments.** The Companies (Amendment) Acts of 2020 and 2025 amend the Act. The library's amendment record lists sections 64, 90, 273 and 373 as replaced, and it does not list s.91. That record may not be complete. The 2025 amendment also adds a requirement that annual returns show directors' and shareholders' country of origin. [Companies (Amendment) Act, 2025, s.21] (Page 15-17)\n- **A PACRA guide.** The library's guide on incorporating a company says the same: at least two directors, \"of whom at least half must be resident in Zambia\".\n\n**Meaning of \"resident\".** The extract I retrieved does not define \"resident in Zambia\". I have not checked whether the Act defines it elsewhere. If any of your directors are borderline cases, such as those who split their time abroad, check the definition before you rely on them to meet the quota.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.057061,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Companies Act 2017 private company directors minimum number resident in Zambia",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act 2017"
+   }
+  }
+ ],
+ "id": "law-directors-resident",
+ "question": "Our Zambian private company has four directors. How many of them must live in Zambia?",
+ "system": "levy",
+ "seconds": 17.3,
+ "asked": "2026-12-12T13:12:39"
+}

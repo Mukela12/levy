@@ -1,0 +1,31 @@
+{
+ "answer": "Before convicting on circumstantial evidence, a trial judge must guard against drawing wrong inferences. The judge may convict only when satisfied that the evidence is so cogent that the only inference it permits is guilt. The leading authority is *David Zulu v The People* (1977) ZR 151, a Supreme Court decision that binds every court below it. I have not read the judgment itself. What follows comes from how later courts in the library quote and apply it.\n\n## The requirements\n\n1. **Guard against wrong inferences.** Circumstantial evidence is not direct proof of the matter at issue. It is proof of facts that are not in issue but are relevant to the fact in issue, and an inference of that fact may be drawn from them. The High Court restated *David Zulu* in *The People v Blackford Phiri* (Bowa J, Feb 2025): \"It is incumbent on a trial Judge that he should guard against drawing wrong inferences from the circumstantial evidence at his disposal before he can feel safe to convict.\"\n\n2. **Cogency.** The judge must be satisfied that the evidence \"has taken the\" case to the required degree. The Blackford Phiri excerpt breaks off at that point. The Supreme Court in *Kahalu Mushe & 2 Others v The People* (2021) put the rule this way: a judge \"should convict on circumstantial evidence only where he is satisfied that such evidence has attained such a degree of cogency which permits only an inference of guilt.\"\n\n3. **Only one reasonable inference.** The Court of Appeal in Appeal No. 218 of 2020 said a conviction \"can properly be anchored on purely circumstantial evidence\", provided the evidence is \"sufficient enough to permit only an inference of guilty\". It added that \"if the explanation given by an accused person may reasonably be true, a conviction cannot ensue.\"\n\n4. **Stages in the reasoning.** Bowa J in *The People v Nalukwi Akafekwa* (Jan 2025) described a three-stage test that must be shown in the judgment. The first stage is that the prosecution must establish basic facts. These facts need not be proved beyond reasonable doubt, because by themselves they cannot prove guilt. The excerpt I retrieved stops there. I have not read the second and third stages, and I could not tell whether the test is the judge's own formulation or one taken from an appellate authority.\n\n## How the cases treat *David Zulu*\n\n*David Zulu* is cited by 79 judgments in the library, and the library records no negative treatment of it. The Supreme Court still applies it, for example in *Stephen Mwape v The People* (2024) and *Mwiya Zunga Zunga & Another v The People* (2021). In *Frazer Mulenga v The People* (2020) the Supreme Court pairs it with *Dorothy Mutale & Another v The People*, which I have not read. Mulenga records that the Court has guided trial courts to guard against drawing wrong inferences.\n\n## Practical points\n\n- The judgment should show the judge reminding themselves of the dangers of circumstantial evidence. The Supreme Court noted that the trial judge did this in *Makasa Mazuba v The People* (2022).\n- The judge should consider whether the accused's explanation may reasonably be true. If it may, there can be no conviction.\n- I did not pull the full text of *David Zulu* or the sentence-level wording of its numbered propositions. For a pinpoint citation, read the report at (1977) ZR 151 itself. I can look for the judgment text or the Supreme Court cases above if you want them.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.049347100000000005,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "circumstantial evidence conviction must exclude other reasonable inferences only inference",
+    "area": "criminal",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "David Zulu v The People",
+    "citation": "(1977) ZR 151"
+   }
+  }
+ ],
+ "id": "circumstantial",
+ "question": "Under Zambian law, what must a trial judge do before convicting on circumstantial evidence?",
+ "system": "levy",
+ "seconds": 38.9,
+ "asked": "2026-12-12T12:58:49"
+}

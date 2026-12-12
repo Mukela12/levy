@@ -1,0 +1,13 @@
+{
+ "answer": "File a **petition for interpretation of the Constitution** in the Constitutional Court of Zambia. The Court’s rules provide for a petition asking it to interpret a constitutional provision; frame it as a request for interpretation and identify the Article and the question that needs deciding.\n\nThis is general information, not legal advice. Check the current filing requirements with the Constitutional Court Registry or a Zambian lawyer before filing.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-concourt-interpretation-commencement",
+ "question": "I am in Zambia. I am not alleging that anyone broke the Constitution. I only want the Constitutional Court to interpret what an Article means. What document do I file to start the case?",
+ "system": "chatgpt",
+ "seconds": 10.2,
+ "asked": "2026-12-12T13:21:00"
+}

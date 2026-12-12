@@ -1,0 +1,13 @@
+{
+ "answer": "No. The Companies Act, Chapter 388, has been repealed, so your notes are out of date.\n\n- **Current Act:** The Companies Act, 2017 (Act No. 10 of 2017) replaced Cap. 388. It came into force in 2017 and is the main statute governing companies in Zambia.\n- **Insolvency:** Winding-up and insolvency are no longer in the Companies Act. They moved to the Corporate Insolvency Act, 2017 (Act No. 9 of 2017). If your notes cite the old Act for liquidation, receivership or schemes, that material needs updating.\n- **Amendments:** The 2017 Act has been amended since it was passed. I recall a 2020 amending Act, but I haven't checked that against a source. Check for later amendments before you cite specific sections.\n- **Other changes:** The 2017 Act made substantial changes to the old regime. These include simplified company types, changes to beneficial ownership and disclosure, and new rules on directors' duties and share capital. Section numbers and some doctrines in your notes will therefore not carry over.\n\nCap. 388 may still matter for older cases decided under it, and for transitional provisions. For anything on current law, cite the 2017 Act and the Corporate Insolvency Act. You can check the current text and amendments on the ZambiaLII website or through the Patents and Companies Registration Agency (PACRA).",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "st-companies-cap388",
+ "question": "My company law notes keep citing the Companies Act, Chapter 388 of the Laws of Zambia. Is that still the Act that governs companies in Zambia today?",
+ "system": "claude",
+ "seconds": 10.6,
+ "asked": "2026-12-12T13:13:46"
+}

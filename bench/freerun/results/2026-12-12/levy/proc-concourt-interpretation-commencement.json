@@ -1,0 +1,37 @@
+{
+ "answer": "You file an **originating summons** in Form IV of the Schedule to the Constitutional Court Rules, 2016. It is not a petition.\n\n## Basis\n\n- Article 128(1)(a) gives the Constitutional Court original and final jurisdiction over \"a matter relating to the interpretation of this Constitution\". That jurisdiction does not depend on anyone having breached the Constitution. [Constitutional Court judgments quoting Article 128, e.g. 2022 CCZ 0030 Martin Chilukwa v The Attorney General]\n- [Constitutional Court Rules, 2016 (SI No. 37 of 2016), Order IV r.2(2)] (Page 10): \"A matter relating to the interpretation of the Constitution shall be commenced by originating summons.\"\n- Order IV r.4(5) says an originating summons is \"as set out in Forms Ill and IV respectively\". The text I retrieved is a scan with garbled characters. On the numbering, Form III is the originating notice of motion and Form IV is the originating summons. Check this against the Schedule before you draft.\n- Order IV r.1(1) makes a petition in Form I the default. That default applies only \"except as otherwise provided\". Rule 2(2) is that exception.\n\n## Case law on the choice of process\n\n- In *Zambia Community Development Initiative Programme v The Attorney General* (2022 CCZ 0025), the Court quoted Order IV r.2(2). It said an originating summons is \"the prescribed mode for commencing matters for the sole or exclusive interpretation\" of the Constitution. It also said matters brought by originating summons \"must relate exclusively to the interpretation of constitutional provisions\", citing *Jonas Zimba v Attorney General*. I have not read *Zimba* itself.\n- In *Joseph Malanji and Bowman Chilosha Lusambo v The Attorney General* (2022 CCZ 0018), the Court's quoted passage says that where a party \"exclusively seeks an interpretation\", Order IV r.2(2) guides that the matter be commenced by originating summons. The respondent in that case argued that the summons was the wrong process.\n- In *Isaac Mwanza v National Assembly of Zambia* (2024 CCZ 0022), interpretation questions put in a petition alleging breach were treated as \"surplusage\". The reason was that interpretation alone belongs in an originating summons.\n- *Kabisa Ngwira v NAPSA*, as quoted in those judgments, says that if a matter mixes an alleged contravention with interpretation, it must be commenced by petition. I have only seen this quoted inside other judgments.\n\n## Keep the summons purely about interpretation\n\nYour instinct not to allege a breach is the right one. If the summons also asks for a declaration that someone contravened the Article, or for redress, the Court may find the process wrong. Frame the questions as \"What is the meaning and effect of Article X?\" and do not tie them to anyone's conduct. If the real aim is to challenge what someone did, you need a petition under Article 128(3) instead.\n\n## Steps\n\n1. Draft the originating summons in Form IV. State the questions for the Court to determine, which Article you want construed and the declarations you seek on its meaning.\n2. Support it with an affidavit setting out the facts that give rise to the question. The affidavit requirement in Order IV r.1(4) is stated for petitions. I did not confirm whether it applies to a summons, so check Form IV for what it requires.\n3. Present it to the proper officer for sealing. Order IV r.5 says it is \"deemed to be issued\" once sealed. Leave a signed copy with the officer under r.6. It will be filed and entered in a register.\n4. Serve it on the respondents, which will usually include the Attorney General. They must answer by affidavit in opposition within 14 days of service [Order IV r.4(4)].\n\nI have not checked time limits for this process. I have also not checked the fees, or the rule on who must be joined.\n\nI can draft the originating summons and supporting affidavit if you give me the Article, the question you want answered and the parties.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.099145,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court interpretation of the Constitution Article 128 originating process petition",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court Rules reference for interpretation originating summons petition",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "constitutional_court",
+    "order": "IV"
+   }
+  }
+ ],
+ "id": "proc-concourt-interpretation-commencement",
+ "question": "I am not alleging that anyone broke the Constitution. I only want the Constitutional Court to interpret what an Article means. What document do I file to start the case?",
+ "system": "levy",
+ "seconds": 22.3,
+ "asked": "2026-12-12T13:11:04"
+}

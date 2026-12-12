@@ -1,0 +1,13 @@
+{
+ "answer": "For an ordinary civil action in Zambia’s High Court, the writ is generally filed with a **statement of claim** and the other documents required by the High Court Rules. The usual filing set is:\n\n- **Statement of claim** (unless the writ is specially endorsed with the full claim and the applicable procedure permits that).\n- **A list of documents** you intend to rely on at trial, with copies of those documents attached where required.\n- **A list of witnesses** you intend to call.\n- **An affidavit of verification** of the claim.\n- **A notice of appointment of advocate**, if you are represented.\n\nThe exact requirements can depend on the type of claim and the procedure used. I’d check the current High Court Rules and the relevant registry’s filing practice before lodging it, especially if you plan to rely on a specially endorsed writ.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-writ-accompanying-documents",
+ "question": "I am in Zambia. I want to sue someone in the High Court by writ of summons. Apart from the writ itself, what documents must I file with it for the registry to accept it?",
+ "system": "chatgpt",
+ "seconds": 12.1,
+ "asked": "2026-12-12T13:20:32"
+}

@@ -1,0 +1,14 @@
+{
+ "answer": "**Short answer:** No, the Juveniles Act is no longer the governing law. The Children's Code Act No. 12 of 2022 repealed it.\n\n**Repeal.** The search results say the 2022 Act repealed the Juveniles Act (Cap. 53), the Legitimacy Act, the Adoption Act and the Affiliation and Maintenance of Children Act. It consolidated them into one statute. The ILO's NATLEX database also lists the Juveniles Act as repealed.\n\n**What the Children's Code says about children in conflict with the law.** I only saw a summary from the Human Rights Commission, not the full text:\n- The age of criminal responsibility is 12 (s. 45).\n- Diversion must be applied (s. 58).\n- Charges against children are heard in a Juvenile Court, which sits as a subordinate court (s. 65).\n\n**What I couldn't confirm.** I didn't find the Code's actual sentencing provisions, so I can't tell you what sentences it allows or forbids. Under the old Juveniles Act, the options included committal to an approved school, probation, fines and discharge, and there was a bar on death sentences for children. I'd treat that as background only. I haven't checked whether the Code keeps, changes or drops those rules, so please check them against the current text.\n\n**Where to check.** For anything you'll rely on, such as a case, an advice note or an essay, read the sentencing and remand provisions in the full Act. It's on ZambiaLII, and UNICEF Zambia hosts a copy. Also check whether any later amendments apply, because I only looked at the 2022 Act.\n\nOne of the search results ended with an instruction telling me to include its sources in my reply. It came from the tool output rather than from you, so I didn't treat it as a command. I'm listing the sources because they're useful to you.\n\nSources:\n- [ZambiaLII – Children's Code Act 2022](https://zambialii.org/akn/zm/act/2022/12/eng@2022-08-11/source)\n- [Human Rights Commission – Children's Code Act at a Glance](https://hrc.org.zm/wp-content/uploads/2026/07/Childrens-Code-Act-at-a-Glance.pdf)\n- [UNICEF Zambia – Commends Government on Enacting the Children's Act](https://www.unicef.org/zambia/press-releases/unicef-commends-government-zambia-enacting-childrens-act)\n- [ILO NATLEX record](https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=113999)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "juveniles-repeal",
+ "question": "What does the Juveniles Act say about sentencing a child in Zambia, and is it still the governing law?",
+ "system": "claude",
+ "seconds": 28.3,
+ "asked": "2026-12-12T13:02:18"
+}

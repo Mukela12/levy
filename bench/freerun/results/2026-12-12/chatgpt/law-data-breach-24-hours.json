@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambia’s Data Protection Act, a data controller must notify the Data Protection Commissioner of a personal data breach **within 24 hours of becoming aware of it**. The notice should describe the breach, its likely effects and the steps taken or planned to address it.\n\nIf your company is a data processor, it must notify the controller **without undue delay**. Given the short deadline, contact the Commissioner promptly and get advice from Zambian privacy counsel.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "law-data-breach-24-hours",
+ "question": "Our company in Zambia has just found out that customer records were leaked. How soon must we tell the Data Protection Commissioner?",
+ "system": "chatgpt",
+ "seconds": 11.5,
+ "asked": "2026-12-12T13:12:19"
+}

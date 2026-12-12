@@ -1,0 +1,13 @@
+{
+ "answer": "**Estoppel** is a legal principle that can prevent someone from going back on a statement, promise, or position when another person reasonably relied on it and would be unfairly harmed if it were withdrawn.\n\nFor example, if a landlord tells a tenant they can pay rent late for a few months, and the tenant relies on that assurance, the landlord may be prevented from suddenly demanding penalties for those months.\n\nThe rules and types of estoppel vary by jurisdiction and context.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "estoppel-control",
+ "question": "What is estoppel?",
+ "system": "chatgpt",
+ "seconds": 11.5,
+ "asked": "2026-12-12T12:58:52"
+}

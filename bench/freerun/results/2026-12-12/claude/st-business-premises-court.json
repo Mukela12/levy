@@ -1,0 +1,14 @@
+{
+ "answer": "**Apply to a subordinate court of the first class, not the High Court.**\n\nThe Act was amended by the Landlord and Tenant (Business Premises) (Amendment) Act, 2020 (Act No. 5 of 2020), which changed the definition of \"court\":\n\n- **High Court:** premises where the rent demanded is more than K100,000 a year.\n- **Subordinate court of the first class:** all other premises.\n\nYour rent is K60,000 a year, which is below K100,000, so the subordinate court has jurisdiction. In Lusaka that would be the Subordinate Court (Magistrate's Court) with jurisdiction over the premises.\n\n- **Rent figure:** The test is the rent demanded per year. If your landlord has proposed or demanded a higher rent, for example in a notice, check which figure counts. One above K100,000 could move the matter to the High Court.\n- **Procedure:** The High Court decisions I found say a new-tenancy claim is started by originating notice of motion. I haven't confirmed the exact form for the subordinate court, so check the Act's rules or ask the court registry.\n- **Time limits:** The Act sets strict deadlines. They run from the landlord's notice to terminate or the notice you gave requesting a new tenancy. Sections 10 and 11 cover the court's power to grant a new tenancy and the landlord's grounds for opposing it. Check the deadlines early, because missing them can cost you the right to apply.\n- **Currency of the law:** I only confirmed the 2020 amendment. I didn't check for later changes, so read the current text of the Act or speak to a lawyer before you file.\n\nSources:\n- [Landlord and Tenant (Business Premises) Act, 1971 (consolidated to 26 Oct 2020), ZambiaLII](https://zambialii.org/akn/zm/act/1971/34/eng@2020-10-26)\n- [Landlord and Tenant (Amendment) Act 2020, ZambiaLII](https://old.zambialii.org/zm/legislation/act/2020/no5-2020/landlord-and-tenant-amendment-bill-signature-2020.pdf)\n- [Chapter 193 Landlord and Tenant (Business Premises) Act, ZambiaLaws](https://zambialaws.com/consolidated-statutes/principal-legislation/169-chapter-193landlord-and-tenant-business-premises-act)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "st-business-premises-court",
+ "question": "I rent a shop in Lusaka for K60,000 a year and want to apply for a new tenancy under the Landlord and Tenant (Business Premises) Act. Do I apply to the High Court or to a subordinate court?",
+ "system": "claude",
+ "seconds": 21.0,
+ "asked": "2026-12-12T13:14:19"
+}

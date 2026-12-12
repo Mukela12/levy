@@ -1,0 +1,13 @@
+{
+ "answer": "This depends on the country whose employment law governs your contract. What country do you work in?",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "emp-sick-leave-long-term",
+ "question": "I am on a three-year renewable contract and my doctor has booked me off for several months with an illness that has nothing to do with my job. What sick pay must my employer give me?",
+ "system": "chatgpt",
+ "seconds": 9.3,
+ "asked": "2026-12-12T13:09:03"
+}

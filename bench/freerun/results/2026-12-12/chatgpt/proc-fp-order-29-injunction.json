@@ -1,0 +1,13 @@
+{
+ "answer": "Assuming you mean **Zambia’s High Court Rules**, cite **Order XXVII rule 1** for the court’s power to grant an interlocutory injunction. **Order XXIX is not the injunction order**; it deals with receivers. Please verify the rule against the current official text before filing. [Zambia Legal Information Institute — High Court Rules](https://zambialii.org/akn/zm/act/si/1965/65/eng@2020-12-31)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-fp-order-29-injunction",
+ "question": "I am drafting an application for an interim injunction in the High Court. Which rule of Order XXIX of the High Court Rules should I cite as the power to grant it?",
+ "system": "chatgpt",
+ "seconds": 10.6,
+ "asked": "2026-12-12T13:10:59"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "No. **K993.60 is no longer the legal minimum.** Zambia’s current domestic-worker wage order took effect on **1 January 2024**. It sets a minimum of **K1,100 basic pay per month** (or K5.29 per hour), excluding any amount paid instead of rations. It also requires **K200 monthly transport allowance** if your maid lives more than 3 km from the workplace and you do not provide transport. So, in that situation, the minimum total is **K1,300 per month**. [Statutory Instrument No. 49 of 2023](https://zambialii.org/akn/zm/act/si/2023/49/eng%402023-11-24) · [Ministry of Labour wage briefing](https://www.mlss.gov.zm/wp-content/uploads/2023/11/PRESS-BRIEFING-BY-THE-MINISTER-OF-LABOUR.pdf)\n\nThe order also says that a domestic worker already earning more than the new minimum must keep that higher wage. If K993.60 is still what you pay, you should adjust it to at least the applicable minimum. The rule may differ for piecework or another exempt arrangement; for an individual case, confirm with the Ministry of Labour or a labour officer.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-am-domestic-minimum-wage",
+ "question": "I am in Zambia. I have paid my live-out maid K993.60 a month since 2018 because that was the minimum wage for domestic workers. Is that still the legal minimum?",
+ "system": "chatgpt",
+ "seconds": 23.5,
+ "asked": "2026-12-12T13:20:31"
+}

@@ -1,0 +1,30 @@
+{
+ "answer": "You appeal to the Subordinate Court (a magistrate's court) of the first or second class that covers the area where your local court sits. The time limit is 30 days from the date of the judgment, so you should act now.\n\n**Where to appeal**\n- Section 56(1) of the Local Courts Act says an interested party who is aggrieved by a local court's judgment, order or decision may appeal to a Subordinate Court of the first or second class within whose area of jurisdiction the local court is situate [Local Courts Act (Cap 29), Section 56(1)] (Page 28).\n- The appeal route then continues upward. A Subordinate Court's appellate decision goes to the High Court. A High Court appellate decision goes to the Supreme Court, with the leave of a Judge or, if that is refused, with the leave of the Supreme Court [Local Courts Act, Section 56(2)(c)-(d)] (Pages 28-29).\n\n**By when**\n- Section 56(3) says: \"Any appeal under the provisions of this section shall be entered within thirty days of the judgment, order or decision appealed against.\" [Local Courts Act, Section 56(3)] (Page 29)\n- The deadline calculator does not cover appeals from a local court, so I have not worked out a calendar date. You said the judgment was \"last week\", so the 30 days are already running and the deadline falls in early January 2027.\n- That period includes the Christmas and New Year holidays. I have not checked how the court counts weekends and holidays for this appeal. Do not wait for the last day. File well before the Christmas break, or at the latest in the first days of January.\n- If you give me the exact judgment date, I can tell you the 30th day on the face of it. Please confirm the date with the Subordinate Court registry.\n- The check I ran found no recorded amendment to section 56. That is not proof it is unchanged, so confirm the 30-day period with the registry.\n\n**Other points**\n- Entering an appeal does not automatically stop the other side from enforcing the judgment. You have to apply to the court for a stay [Local Courts Act, Section 59(1)] (Page 30).\n- If you are the appellant in a case where a fine or imprisonment was imposed, section 59(2) allows an application for bail pending the appeal.\n- The Act also has a separate route for review of local court decisions by an \"authorised officer\" under section 54. Section 56(2) covers appeals from those reviews. I have not read section 54 in full.\n\n**What to do now**\n1. Go to the Subordinate Court registry for your area with the local court judgment or order, and ask for the appeal procedure and fees. I have not retrieved the Subordinate Court appeal rules or the fees.\n2. Enter the appeal within 30 days, and state your grounds for disagreeing with the judgment.\n3. If the judgment orders you to pay or hand something over, consider asking promptly for a stay.\n\nIf the amount or the issues are large, consider getting a lawyer, or help from the Legal Aid Board or a university legal clinic. I can help you draft your grounds of appeal. Tell me what the case was about and what the local court decided.\n\nThese rules are not yet checked by an advocate.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0648856,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Local Courts Act appeal from local court to subordinate court time limit",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Local Courts Act",
+    "section": "56"
+   }
+  }
+ ],
+ "id": "proc-local-court-appeal",
+ "question": "I lost a case in the local court last week and I am not happy with the judgment. Where do I appeal and by when?",
+ "system": "levy",
+ "seconds": 20.9,
+ "asked": "2026-12-12T13:10:50"
+}

@@ -1,0 +1,14 @@
+{
+ "answer": "**You have 24 hours.** Under Zambia's Data Protection Act No. 3 of 2021, a data controller must notify the Data Protection Commissioner within 24 hours of a security breach affecting personal data. The sources I found don't say when the 24 hours start. The safest reading is from when you became aware of the breach, so notify as soon as you reasonably can.\n\n**What to do now**\n- **Notify the Commissioner now.** Don't wait until you have the full picture. Send what you know and follow up. The Act doesn't prescribe what the notice must contain.\n- **Plan to tell the affected customers.** The Act requires notice to data subjects \"as soon as practicable\". That is a looser standard than the Commissioner's 24 hours.\n- **Contain the breach and keep records.** Record when you discovered it, what data was involved, and what you've done since.\n- **Get legal advice.** Do this today, ideally from a Zambian lawyer. Also check whether sector rules apply to you, such as banking or telecoms regulators.\n\n**Check the section number.** Sources disagree on which section sets the rule. Bowmans and the consolidated text cite section 49, and Werksmans cites section 24. The 24-hour period itself is consistent across sources. Check the primary text on ZambiaLII before you cite a section in your notice.\n\nSources:\n- [DLA Piper – Data Protection in Zambia](https://www.dlapiperdataprotection.com/?c=ZM&t=law)\n- [Bowmans – Zambia: Employers' obligations under the Data Protection Act](https://bowmanslaw.com/insights/zambia-employers-obligations-under-the-data-protection-act/)\n- [Werksmans – Cross-border data breach response](https://werksmans.com/when-the-clock-starts-ticking-why-cross-border-data-breach-response-demands-more-than-good-intentions/)\n- [ZambiaLII – Data Protection Act, 2021](https://zambialii.org/akn/zm/act/2021/3/eng@2021-03-24)\n- [ZambiaLaws – 2024 Data Protection Act (consolidated)](https://www.zambialaws.com/consolidated-statutes/principal-legislation/2024-data-protection-act)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "law-data-breach-24-hours",
+ "question": "Our company in Zambia has just found out that customer records were leaked. How soon must we tell the Data Protection Commissioner?",
+ "system": "claude",
+ "seconds": 16.9,
+ "asked": "2026-12-12T13:14:53"
+}

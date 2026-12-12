@@ -1,0 +1,29 @@
+{
+ "answer": "**You have 30 days from the date of the deed to register it.** Your deed was executed in Lusaka and is being registered in Lusaka, so the shortest period applies.\n\n## The deadline\n\n[Lands and Deeds Registry Act, Cap. 185, Section 5(2)] (Page 9) sets the time for documents other than bills of sale and probate:\n\n- **Executed at the place where it is registered:** within 30 days from its date. This is your case.\n- **Executed elsewhere in Zambia:** within 90 days.\n- **Executed outside Zambia:** within one year.\n\nSection 4(1) requires registration of every document that grants, conveys or transfers land or an interest in land. It is quoted in the Court of Appeal judgment in APP No. 145 of 2019 (Page 26). The period runs \"from its date\", meaning the date on the deed. I haven't been told that date, so I haven't calculated your last day. The deadline calculator does not cover this rule.\n\n## What happens if you miss it\n\n1. **The deed is void.** Under Section 6, a document required to be registered and not registered in time \"shall be null and void\". This is quoted in APP No. 145 of 2019 (Page 27). A High Court decision in the DPP v In Re Property matter (2023HPEF24, Page 94) applied this to an unregistered land agreement.\n2. **You can ask the court for more time.** The proviso to Section 6 lets the court extend the time, or authorise registration after the period has expired, \"on such terms as to costs and otherwise as it shall think fit\". It must be satisfied of three things:\n   - the failure to register was unavoidable, or there are special circumstances that justify relief;\n   - no injustice will be caused by allowing registration (the exact wording of this limb is partly elided in the passage I read).\n\n   The Court of Appeal in APP No. 145 of 2019 said that missing the 30 days \"is not fatal\", because the court can extend the time (Page 27). This is not automatic. You have to apply and give reasons.\n\n## Practical points\n\n- Lodge the deed now rather than waiting to see whether the deadline has passed. The longer the delay, the weaker an \"unavoidable\" argument becomes.\n- Check that the other documents the Registry normally needs are ready. For a sale these include the State consent to assign and the Property Transfer Tax clearance. If one of them is holding you up, that is the kind of reason you would put before the court. I have not verified the Registry's current lodging requirements in this answer.\n- Section 6 comes from the 1943 to 1970 version of the Act. The library records amendments to the Act in 2010 and 2021. It lists section 4A as inserted and section 30 as replaced, but none to sections 5 or 6. That is not proof that the wording is unchanged. An advocate should confirm it before you rely on it for a filing.\n\nIf the 30 days have already passed, tell me the date on the deed and I can outline the application for extension of time. I can also search for cases on when the court grants it.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0554155,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Lands and Deeds Registry Act time for registration of documents thirty days after execution",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Lands and Deeds Registry Act"
+   }
+  }
+ ],
+ "id": "law-deeds-registration-time",
+ "question": "I signed a deed of assignment for a house in Lusaka, at Lusaka, and it will be registered at the Lands and Deeds Registry in Lusaka. How long do I have to register it, and what happens if I miss the deadline?",
+ "system": "levy",
+ "seconds": 21.1,
+ "asked": "2026-12-12T13:12:32"
+}

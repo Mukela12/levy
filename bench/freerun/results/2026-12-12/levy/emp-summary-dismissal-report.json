@@ -1,0 +1,37 @@
+{
+ "answer": "Yes. You must send a written report to a labour officer **within four days of the dismissal**. If the dismissal was a few days ago, you may already be late or close to it.\n\n**The rule** [Employment Code Act No. 3 of 2019, Section 50(2)] (Page 32–33):\n\n> \"Where an employer summarily dismisses an employee without due notice or payment of wages in lieu of notice, the employer shall, within four days of the dismissal, submit to a labour officer in the district in which the employee was working, a written report of the circumstances leading to, and the reasons for, the dismissal.\"\n\nYour dismissal was on the spot, with no notice and no pay in lieu, so this rule applies to you.\n\n**What to file and where**\n- **What:** A written report. It must set out the circumstances that led to the dismissal and the reasons for it. For theft, that means the allegation, the date and what was found or reported. It should also cover any investigation or hearing, and the rule or contract term that makes theft a ground for summary dismissal.\n- **Who:** A labour officer in the district where the cashier worked, which is not necessarily the district of your head office.\n- **How:** Registered mail or electronic mail [Section 50(3)].\n- **Registered mail timing:** The report counts as in time if the envelope is postmarked no later than three days after the dismissal [Section 50(4)]. Email is safer because it leaves a dated record.\n- **Register:** The labour officer records the report in a register [Section 50(5)].\n\n**Deadline**\n- **Count from the dismissal date:** I can't give you a calendar date because I don't have the dismissal date. The deadline calculator also has no rule for this report, so I haven't computed it. The text says \"within four days of the dismissal\", and the safest course is to file today. Today is Saturday 12 December 2026. If you email it today, you have a dated record.\n- **Late filing:** A person who fails to comply with Section 50(2) \"is liable to an administrative penalty\" [Section 50(6)]. The text I retrieved doesn't give the amount.\n- **Currency:** The status check records no amendment to Section 50. That is not proof the section is unchanged.\n- **Late filing is still worth doing:** The statute doesn't say that missing the deadline removes the right to report. Filing late with an honest explanation is better than not filing.\n\n**The report does not settle whether the dismissal was lawful.** Courts have held that summary dismissal still requires due process. The Court of Appeal in *Emporium Fresh Foods Ltd t/a Food Lovers Market v Kapya* (APP 2021) said it applies only where the employee has been \"formally made aware of the wrong he is alleged to have committed, given an opportunity to give his side of the story and informed of his guilty\". It also tied Section 50(1)(f) to the employer's disciplinary rules. I have only read an excerpt of that judgment, so check the full text before relying on it. If you did not hold a hearing, the dismissal may be open to challenge in the Industrial Relations Division. I can look for more authority on that if you want.\n\nThe report should also state the facts accurately and consistently with your disciplinary record.\n\nThis is based on the statutory text in the library and has not been checked by an advocate.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.07953450000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "employer shall notify Labour Commissioner of termination of employment summary dismissal report",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act summary dismissal gross misconduct theft procedure",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "50"
+   }
+  }
+ ],
+ "id": "emp-summary-dismissal-report",
+ "question": "We dismissed a cashier on the spot for theft, with no notice and no pay in lieu. Is there anything we must file with the labour office, and by when?",
+ "system": "levy",
+ "seconds": 23.3,
+ "asked": "2026-12-12T13:09:48"
+}

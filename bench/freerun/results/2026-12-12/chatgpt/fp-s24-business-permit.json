@@ -1,0 +1,13 @@
+{
+ "answer": "Under section 24(1), a business permit may be valid for **up to 30 days**. [Immigration and Deportation Act, 2010](https://media.zambialii.org/media/legislation/20732/source_file/4bd7e7c577e10cf8/2010-18.pdf#page=20)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "fp-s24-business-permit",
+ "question": "Under section 24 of the Immigration and Deportation Act 2010, how long may a business permit be valid?",
+ "system": "chatgpt",
+ "seconds": 328.4,
+ "asked": "2026-12-12T13:04:29"
+}

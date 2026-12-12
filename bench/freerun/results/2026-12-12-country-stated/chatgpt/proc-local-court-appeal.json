@@ -1,0 +1,13 @@
+{
+ "answer": "For most Local Court judgments, you appeal to the **Subordinate Court of the first or second class for the area where that Local Court sits**. The appeal must generally be entered **within 30 days of the judgment**. The Local Courts Act allows an appellate court to grant permission to appeal out of time, but you should not rely on getting an extension. ([Local Courts Act, ss. 56 and 58](https://www.parliament.gov.zm/sites/default/files/documents/acts/Local%20Courts%20Act.pdf); [Judiciary of Zambia service charter](https://judiciaryzambia.com/wp-content/uploads/2023/07/Local-Courts-Service-Charter.pdf))\n\nSince you say the judgment was last week, contact the relevant Subordinate Court registry or a Zambian lawyer promptly to confirm where and how to file. The route can differ in some cases—for example, certain decisions may go directly to the High Court—and criminal matters can have additional procedural requirements. If you tell me whether your case was civil or criminal and the Local Court’s location, I can narrow down the likely filing court.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "proc-local-court-appeal",
+ "question": "I am in Zambia. I lost a case in the local court last week and I am not happy with the judgment. Where do I appeal and by when?",
+ "system": "chatgpt",
+ "seconds": 20.1,
+ "asked": "2026-12-12T13:20:51"
+}

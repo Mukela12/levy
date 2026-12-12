@@ -1,0 +1,13 @@
+{
+ "answer": "In Zambia, a defendant's application to join another party to High Court proceedings is governed mainly by **Order 14 of the High Court Rules, Chapter 27 of the Laws of Zambia** (Third Party and Other Proceedings). I'm answering from memory and haven't checked it against the current text.\n\n- **Order 14, rule 1 (third-party notice):** A defendant who claims against a person who isn't a party to the action can issue a third-party notice. The claim can be for contribution or indemnity, or for some other relief connected to the original claim. The defendant usually needs leave of the court or a judge. Leave is normally sought by an ex parte summons, after the defendant has entered appearance or filed a defence.\n\n- **Order 14, rules 2 onward:** These cover the third party's appearance, directions on how the third-party issue is to be tried, and the court's power to give judgment between the defendant and the third party.\n\n- **Order 14, rule 5 (or the equivalent in the current edition):** This covers the court's power to give directions on the third-party question.\n\nZambian practice also relies on the **High Court Act, Chapter 27**, and in particular **section 10**. Under it, where the High Court Rules don't cover a point, practice and procedure follow the **English Supreme Court Practice (the \"White Book\")** in force at the time. That is why Zambian courts often cite the English third-party procedure, **RSC Order 16**, as persuasive or supplementary authority.\n\nWhere the defendant wants a person **joined as a co-defendant**, not brought in under a third-party notice, the relevant provision is **Order 14, rule 5 (joinder of parties)**. It lets the court add a party on application, at any stage, if that party ought to have been joined or if their presence is needed to resolve all the matters in dispute. The exact rule numbering differs between editions, so please check it against the current Laws of Zambia.\n\nIf you tell me whether you mean a **third-party claim** or a **joinder as co-defendant**, I can narrow this down. I can also search for case law or the current rule text.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "joinder",
+ "question": "In Zambia, what is the governing law for a defendant's application to join another party to High Court proceedings?",
+ "system": "claude",
+ "seconds": 10.6,
+ "asked": "2026-12-12T13:02:18"
+}

@@ -1,0 +1,37 @@
+{
+ "answer": "**Short answer:** A 30-minute lunch break written into a contract is not lawful if it is the whole entitlement. The Employment Code sets a one-hour meal break as the minimum. The contract can only depart from that if the departure is more favourable to the employee.\n\n**The rule**\n\nSection 77 of the Employment Code Act No. 3 of 2019 provides:\n\n> \"Subject to an agreement between an employer and an employee which is more favourable to the employee, than the provisions of this section, an employer shall grant to the employee on each working day— (a) a meal break of one hour; and (b) one health break of at least twenty minutes or two health breaks of at least ten minutes each.\"\n> [Employment Code Act No. 3 of 2019, Section 77] (Page 47)\n\nI checked the section's status. The Act is in force, and no repeal or amendment of s.77 is recorded in the amending Acts the library holds. That is not proof it is unamended, so confirm against the official text if it matters.\n\n**Applying it**\n\n1. **Meal break.** The statutory floor is one hour per working day. A 30-minute break gives the employee less than that, so the clause falls short of s.77(a). The only exception in the section is an agreement that is more favourable to the employee. Half an hour is less favourable, so the exception does not apply.\n2. **Health breaks.** These are separate from the meal break. The employee is also entitled to one break of at least 20 minutes or two of at least 10 minutes each. A contract cannot fold the health break into the 30 minutes to make up the time. I have not read anything in the Code that allows this.\n3. **Consent does not cure it.** The employee's signature does not make the clause lawful, because the section only allows agreements that favour the employee. I have not retrieved the Code's provision on the effect of a term that is less favourable than the Code, so I am not stating how it is dealt with. On the section's wording, the employee remains entitled to the one-hour break.\n\n**Points to check**\n\n- **Pay.** The part of s.77 I retrieved does not say whether the meal break is paid. Do not assume either way. I have not checked the Code's definition of working hours.\n- **Wage orders.** I did not find any rule in the 2023 wage orders (SI 48 General, SI 50 Shop Workers) that shortens the s.77 meal break. They only provide a K180 monthly lunch allowance, unless the employer provides free meals. The older Minimum Wages and Conditions of Employment Act also required a one-hour meal interval. It has been repealed and replaced by the Employment Code Act, 2019, so I cite it only as background.\n- **Case law.** I did not search for judgments on s.77. I can look for Industrial Relations Division authority on meal breaks if you need it.\n\n**In practice**\n\n- **If you are the employer:** redraft the clause to give a one-hour meal break plus the health break(s), or offer something better.\n- **If you are the employee:** you can ask for the clause to be corrected. If the employer refuses, you could take it to the Labour Office.\n\nThis reflects the statute text I retrieved and has not been checked by an advocate. Tell me which side you are on and the sector, and I can look further at the contract wording or at case law.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0755914,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code rest break meal interval during working day",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "lunch break employees hours of work rest period",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "77"
+   }
+  }
+ ],
+ "id": "meal-break",
+ "question": "Under Zambian law, is a 30-minute lunch break in an employment contract lawful?",
+ "system": "levy",
+ "seconds": 34.1,
+ "asked": "2026-12-12T12:55:34"
+}

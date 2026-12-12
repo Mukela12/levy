@@ -1,0 +1,42 @@
+{
+ "answer": "No, the Cyber Security and Cyber Crimes Act, 2021 is no longer the right law. It was repealed and replaced by the Cyber Security Act, 2025 [check_provision_status result, Cyber Security and Cyber Crimes Act, 2021]. The criminal offences moved into a separate Cyber Crimes Act, 2025 (Act No. 4 of 2025).\n\n## What is in force now\n- **Cyber Security Act, 2025** has been in force since 12 May 2025 (Commencement Order, SI No. 22 of 2025).\n- **Cyber Crimes Act, 2025** has been in force since 12 May 2025 (Commencement Order, SI No. 23 of 2025).\n\nHacking and online abuse are offences, so the Cyber Crimes Act, 2025 is the one to cite when you report.\n\n## Offences that fit what happened to you\nThese are the offences by the hacker. You are the victim, not the offender.\n\n1. **Getting into your account.** Section 3(1) prohibits intentionally, without lawful authority, infringing a security measure or accessing a person's computer system. The maximum penalty is a fine of up to 500,000 penalty units (500,000 × K0.40 = up to K200,000) or up to five years' imprisonment, or both [Cyber Crimes Act, 2025, s.3(1)-(2)] (Page 7).\n2. **Interfering with your data.** Section 4 covers things like denying you access to your data or deleting it. The penalty is the same as for section 3 [Cyber Crimes Act, 2025, s.4(1)-(2)] (Page 7).\n3. **Using your login details.** Section 14 prohibits using another person's electronic signature or password, or their means of identification, with intent to commit an offence. The maximum is 1,000,000 penalty units (up to K400,000) or up to ten years, or both [Cyber Crimes Act, 2025, s.14(1)-(2)] (Page 11).\n4. **The insults.** The Act has a section headed \"Prohibition of harassment, humiliation etc.\" (s.22) and one on deceptive electronic communication (s.19). I have only seen their headings, not their wording. I can't tell you yet whether they cover what was posted from your account.\n\n\"Not exceeding\" means the court's maximum, not a standard penalty. A penalty unit is currently K0.40 under SI No. 25 of 2024. Confirm that value if the amount matters.\n\n## What to do now\n1. Report to the Zambia Police, and keep screenshots of the insulting posts, the dates and any login alerts.\n2. Use Facebook's hacked-account recovery. Change your password and turn on two-factor login.\n3. Tell your friends the posts were not yours. Post this from a recovered account or another channel, and keep a copy.\n4. Keep the evidence that you did not write the posts. This protects you if anyone complains about them.\n\nThe old Act's harassment section (s.69 of the 2021 Act) is also repealed, so don't cite it. I have not checked whether the Cyber Security Act, 2025 names a specific reporting body. I can look that up if you want.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.08041690000000001,
+ "tools": [
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Cyber Security and Cyber Crimes Act"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Cyber Security Act, 2025"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Cyber Crimes Act 2025 unauthorised access to account hacking offence",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Cyber Crimes Act 2025 identity theft impersonation harassment offensive electronic communication offence",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "st-cyber-2021-repealed",
+ "question": "Someone hacked my Facebook account and is using it to insult people. A friend told me to report it under the Cyber Security and Cyber Crimes Act of 2021. Is that still the right law in Zambia?",
+ "system": "levy",
+ "seconds": 21.9,
+ "asked": "2026-12-12T13:11:45"
+}

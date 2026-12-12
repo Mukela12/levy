@@ -1,0 +1,13 @@
+{
+ "answer": "**Panel size:** The Supreme Court of Zambia must sit with an odd number of judges, and at least three, to hear an appeal. In practice that means three, five or more. Constitutional matters and important cases often get a larger panel.\n\n**A single judge:** A single Supreme Court judge can't hear and decide an appeal alone. A single judge can deal with preliminary and procedural (interlocutory) matters that don't decide the appeal itself. Examples are applications for extensions of time, directions, and some applications for leave or stays. A party unhappy with a single judge's decision can usually ask the full Court (a panel of three or more) to vary, discharge or reverse it.\n\nThis comes from my memory of the Supreme Court Act and the Supreme Court Rules, and I didn't check the current text. Please verify the exact sections and wording on the Zambia Law Development Commission or ZambiaLII websites, or with a practising advocate, before relying on it in a real case.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-supreme-court-bench-size",
+ "question": "I am in Zambia. How many judges must sit when the Supreme Court hears an appeal, and can one judge sit alone for anything?",
+ "system": "claude",
+ "seconds": 9.7,
+ "asked": "2026-12-12T13:21:56"
+}

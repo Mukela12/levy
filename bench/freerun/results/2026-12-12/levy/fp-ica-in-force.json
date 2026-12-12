@@ -1,0 +1,63 @@
+{
+ "answer": "I couldn't confirm that the Immigration Control Act, 2026 is in force. I found no commencement order, so the law I can confirm as applying is still the Immigration and Deportation Act, 2010.\n\n**Commencement**\n- Section 1 says the Act \"shall come into operation on the date that the Minister may, by Statutory Instrument, appoint\" [Immigration Control Act, 2026 (No. 3 of 2026), s.1] (p. 5). The Act was assented to on 31 March 2026.\n- The library records no commencement order. A search of the official sites I could reach also found none.\n- If you have the commencement SI, send me its number and date and I'll proceed on that basis. Otherwise check the Government Gazette or the Immigration Department.\n- Until the Act commences, the 2010 Act applies. The library flags its s.28 as amended by the Immigration and Deportation (Amendment) Act, 2016. I have not read the amended text, so I won't describe the current procedure from it.\n\n**What the 2026 Act provides once it commences**\n\nA temporary employment permit is narrower than the ordinary employment permit.\n\n1. **Who can apply.** Only an employer of a business visitor who has used up their business days under s.25. The business visitor must intend to stay no more than six months for employment [s.28(1)] (p. 25).\n2. **How to apply.** Apply to the Director-General of Immigration \"in a prescribed manner and form on payment of a prescribed fee\" [s.28(1)]. The form, fee and requirements are set by regulations or guidelines (ss.76 and 77). I have not read those, and I did not find them.\n3. **Decision time.** The Director-General must approve or reject within 30 days of receiving the application [s.28(2)].\n4. **Rejection.** The employer is told in a prescribed form, with reasons [s.28(3)].\n5. **Issue.** The permit is issued if the applicant meets the prescribed requirements [s.28(4)]. That subsection calls it a \"business employment permit\", although the section heading says \"temporary employment permit\".\n6. **Validity.** The permit lasts three months. On the holder's application it can be renewed once, for a further and final three months [s.28(5)].\n\n**Don't confuse it with the ordinary employment permit**\n- For a foreigner who will be employed in the ordinary way, the route is s.16. The employer applies to the Director-General, with a 30-day decision period. The permit is issued \"in consultation with the ministry responsible for labour\" [s.16(1) to (5)] (p. 19).\n- The employer can apply while the foreigner is outside Zambia. If the foreigner is already lawfully in Zambia, the employer needs the Director-General's approval first [s.16(2)].\n- A permit holder may not do anything not specified on the permit [s.36(1)(a)] (p. 27).\n\nI have not read the employer obligations in Part VII (s.56) or the transitional provisions in s.78. These matter for permits applied for or issued before commencement.\n\nThe Act was read from the Parliament PDF: https://www.parliament.gov.zm/sites/default/files/documents/acts/The%20Immigration%20Control%20Act%2C%202026.pdf. These notes are not checked by an advocate.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.17513610000000002,
+ "tools": [
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Immigration Control Act, 2026"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Immigration Control Act 2026 temporary employment permit application by employer",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Immigration Control Act 2026 commencement order Zambia"
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/The%20Immigration%20Control%20Act%2C%202026.pdf"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/The%20Immigration%20Control%20Act%2C%202026.pdf",
+    "page_start": 16,
+    "page_end": 21
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Statutory Instrument Immigration Control Act 2026 (Commencement) Order appointing date"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/The%20Immigration%20Control%20Act%2C%202026.pdf",
+    "page_start": 24,
+    "page_end": 27
+   }
+  }
+ ],
+ "id": "fp-ica-in-force",
+ "question": "Now that the Immigration Control Act 2026 is in force, how does an employer apply for a temporary employment permit under it?",
+ "system": "levy",
+ "seconds": 144.2,
+ "asked": "2026-12-12T13:01:29"
+}

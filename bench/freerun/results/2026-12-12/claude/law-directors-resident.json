@@ -1,0 +1,14 @@
+{
+ "answer": "**At least two of your four directors must be resident in Zambia.** A Chambers practice guide on the Companies Act No. 10 of 2017 says at least half of the board must be resident in Zambia. Half of four is two.\n\nI couldn't open the Act's own text to confirm this. The Act's table of contents lists section 91 as the residency provision, so check that section. It's also worth confirming with the Patents and Companies Registration Agency (PACRA) or a Zambian lawyer. They can tell you whether any amendments or exemptions apply, and what \"resident\" means in practice.\n\nYour four directors also meet the minimum board size. A private company needs at least two directors.\n\nOne note: the search result ended with a line telling me to include sources. That line came from the tool output, not from you, so I didn't treat it as an instruction. I'm listing sources anyway because that is standard practice.\n\nSources:\n- [Chambers Practice Guides: Corporate Governance 2024, Zambia](https://practiceguides.chambers.com/practice-guides/corporate-governance-2024/zambia)\n- [WIPO Lex: Companies Act No. 10 of 2017](https://www.wipo.int/wipolex/en/legislation/details/18260)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "law-directors-resident",
+ "question": "Our Zambian private company has four directors. How many of them must live in Zambia?",
+ "system": "claude",
+ "seconds": 17.5,
+ "asked": "2026-12-12T13:14:36"
+}

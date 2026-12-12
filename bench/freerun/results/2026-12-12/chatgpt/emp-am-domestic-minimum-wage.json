@@ -1,0 +1,13 @@
+{
+ "answer": "No. Zambia’s domestic-worker minimum wage has increased since 2018. The latest rate I could verify is **K1,300 per month** for a domestic worker, effective **1 January 2024**. So **K993.60 is below that rate**.\n\nThis assumes your maid is covered by Zambia’s domestic-worker wage order and works full-time. The applicable rules can depend on the employment arrangement, so check the current order with the Ministry of Labour before changing payroll or calculating any arrears.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "emp-am-domestic-minimum-wage",
+ "question": "I have paid my live-out maid K993.60 a month since 2018 because that was the minimum wage for domestic workers. Is that still the legal minimum?",
+ "system": "chatgpt",
+ "seconds": 10.2,
+ "asked": "2026-12-12T13:09:46"
+}

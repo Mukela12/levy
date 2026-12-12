@@ -1,0 +1,14 @@
+{
+ "answer": "I couldn't open the Local Courts Act, so this comes from my own knowledge of Zambian procedure. Check the details before you rely on them.\n\n**Where to appeal**\n- Appeals from a local court generally go to the **Subordinate Court** with jurisdiction over your area. This is the magistrate's court, and the Local Courts Act, Chapter 29, governs it.\n- If you lose there, a further appeal can go to the **High Court**. That depends on the type of case and on the Act's conditions.\n\n**By when**\n- I believe the deadline is about **30 days from the date of judgment**. I couldn't confirm that figure in the current Act or the Local Courts Rules, so don't treat it as certain.\n- Your judgment was last week, so you still have time. Act now rather than waiting.\n- If you miss the deadline, you would need to apply for an extension of time. That is not guaranteed.\n\n**What to do this week**\n1. Go to the **Clerk or Registrar of the local court** that decided your case. Ask for a copy of the judgment and the record of proceedings. Also ask exactly how to lodge an appeal and what the deadline is in your case.\n2. Go to the **Subordinate Court registry** and ask how to file the notice of appeal. You will have to state your grounds, meaning why you think the judgment was wrong. Fees may apply.\n3. Keep proof of the date you filed.\n4. Ask whether you can apply for a stay of execution if the judgment orders you to pay money or give up property. Appealing does not always pause enforcement automatically.\n\n**Free or low-cost legal help**\n- The **Legal Aid Board** has offices in most districts.\n- The **Zambia Law Association** or a local legal clinic may also help.\n- If you tell me the type of case (land, debt, family, criminal or something else) and the date of judgment, I can narrow this down and look further.\n\nThis is general information, not legal advice. A lawyer or the court registry can confirm your exact deadline.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "proc-local-court-appeal",
+ "question": "I am in Zambia. I lost a case in the local court last week and I am not happy with the judgment. Where do I appeal and by when?",
+ "system": "claude",
+ "seconds": 27.8,
+ "asked": "2026-12-12T13:21:30"
+}

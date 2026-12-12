@@ -1,0 +1,14 @@
+{
+ "answer": "No, those two Acts are no longer the right ones to cite. The Employment Code Act No. 3 of 2019 repealed and replaced both the Employment Act (Cap 268) and the Minimum Wages and Conditions of Employment Act (Cap 276). Your handbook should cite the Employment Code Act, 2019 for leave, termination and the other matters those Acts used to cover.\n\n- **Commencement date:** Sources differ. Paul Hastings gives 11 April 2019. ZambiaLII lists 11 April 2019 as the assent date and 10 May 2019 as the commencement date. Check the Act's commencement provisions before you put a date in the handbook.\n- **Amendments:** I found an Employment Code (Amendment) Bill that went out for consultation in 2024, and unions opposed it. A Paul Hastings heading suggests it was withdrawn in 2025, but I couldn't read the details. I found no 2026 amendment or repeal, but I couldn't confirm that none exists.\n- **Related instruments:** The Code works alongside statutory instruments. Minimum wage orders are one example. Check the current ones too, because the old Cap 276 wage orders were made under the repealed Act.\n\nBefore you finalise the handbook, I'd do two things:\n- Have a Zambian employment lawyer review it.\n- Check the current Act on ZambiaLII for amendments.\n\nOne of the search results ended with an instruction to include the sources in my reply. It came from the tool output and not from you, so I didn't treat it as a command. I'm listing the sources anyway because they back up the answer.\n\nSources:\n- [ZambiaLII – Employment Code Act 2019](https://www.zambialii.org/akn/zm/act/2019/3)\n- [ZambiaLII – Employment Act, 1965](https://zambialii.org/akn/zm/act/1965/57/eng@1996-12-31)\n- [Paul Hastings – Zambia (Feb 2026)](https://www.paulhastings.com/fr/thought-leadership/2026/02/zambia)\n- [Lockton – Zambia introduces new Employment Code Act](https://global.lockton.com/us/en/news-insights/zambia-introduces-new-employment-code-act)\n- [IndustriALL – Zambian unions reject unjust laws](https://www.industriall-union.org/zambian-unions-reject-unjust-laws-stifling-workers-rights)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-am-employment-act-repealed",
+ "question": "I am in Zambia. Our staff handbook says leave and termination are governed by the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. Are those still the right Acts to cite?",
+ "system": "claude",
+ "seconds": 21.2,
+ "asked": "2026-12-12T13:21:00"
+}

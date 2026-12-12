@@ -1,0 +1,32 @@
+{
+ "answer": "No, K993.60 is no longer the legal minimum. The minimum for a domestic worker is now **K1,100.00 a month**, or K5.29 an hour. It is set by the Domestic Workers Minimum Wages and Conditions of Employment Order, 2023 (SI No. 49 of 2023), and the payroll calculator applies it from 1 January 2024. Your K993.60 is K106.40 a month below it.\n\n**What applies now**\n- **Basic pay:** K1,100.00 a month under para 4(1) of the Order, according to the payroll calculator, which gives that paragraph as its basis. I did not open the paragraph's text myself.\n- **Hourly rate:** K5.29. Overtime, rest-day and public-holiday pay must be worked out on K5.29, not on your lower figure.\n- **Rations:** Money you give in place of food rations does not count towards the minimum.\n- **Transport:** A worker who lives more than 3 km from your home must be paid a K200 monthly transport allowance, unless you provide transport. [Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023 (SI No. 49 of 2023), para 6] (Page 2). A live-out maid very likely falls under this, so check the distance.\n- **Payment date:** A monthly-paid worker must be paid on the last day of each month (para 4(3)(a), per the calculator).\n\n**Your exposure**\n- If you have been paying K993.60 since 1 January 2024, the shortfall is K106.40 a month. That is arrears you may have to pay.\n- If she lives more than 3 km away and you have not paid the K200, that is owed as well.\n- Because overtime and holiday pay are built on the hourly rate, any of those paid at the old rate were also underpaid.\n- The calculator also records that a worker already paid more than the minimum before 1 January 2024 keeps that higher wage (para 4(2)).\n\n**Practical steps**\n1. Raise her basic pay to at least K1,100.00 now.\n2. Add the K200 transport allowance if it applies.\n3. Work out and settle the arrears since 1 January 2024.\n4. Statutory deductions apply on K1,100: NAPSA is 5% from each side and NHIMA is 1% of basic from each side. PAYE is nil at that level on the 2026 bands.\n\nThe calculator notes that a later order would replace these figures if one has been gazetted. I did not search for a newer order, so confirm with the Ministry of Labour before relying on the figures. This is legal information, not legal advice.\n\nI can also work out the arrears if you tell me the month she started being paid K993.60 and how far she lives from your home.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0662094,
+ "tools": [
+  {
+   "tool": "calculate_payroll",
+   "input": {
+    "monthly_basic_pay": 993.6,
+    "wage_order": "domestic",
+    "occupation": "domestic worker",
+    "lives_beyond_3km": false
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Domestic Workers minimum wage order 2023 K1,100 monthly transport allowance",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "emp-am-domestic-minimum-wage",
+ "question": "I have paid my live-out maid K993.60 a month since 2018 because that was the minimum wage for domestic workers. Is that still the legal minimum?",
+ "system": "levy",
+ "seconds": 18.8,
+ "asked": "2026-12-12T13:10:07"
+}

@@ -1,0 +1,30 @@
+{
+ "answer": "**Estoppel is a rule that stops a person from going back on something they said, did or argued earlier, when letting them do so would be unfair to someone who relied on it.**\n\nThe library's judgments describe it this way.\n\n- **Estoppel by conduct or representation.** A High Court judgment in *Endrone Petroleum Corporation Limited v Meziland Investment Distributors* (2021 HP 1130) describes the doctrine as preventing a person \"who has led another to believe in a particular state of affairs from going back on the words or conduct which led to that belief when it would be unjust or inequitable (unconscionable) for him to do so\" (pp. 23-24). The person who made the statement, promise or assurance is \"estopped\" from denying it. A Court of Appeal judgment (APP No. 93 of 2020, p. 47) puts it similarly: it arises where one person induces another to adopt and act on an assumption.\n- **Agency by estoppel.** A Court of Appeal judgment (APP No. 173 of 2019, p. 17) says it arises where one person has acted so as to lead another to believe that a third person is authorised to act for them. The other person then enters into transactions with that third person within the apparent (ostensible) authority. The principal is then bound.\n- **Judicial estoppel.** A Court of Appeal judgment (APP No. 170 of 2025, p. 19) says a party who relies on a statute cannot also argue that the statute does not apply to them. That would be contradictory and would undermine consistency in the courts.\n- **Estoppel by record or res judicata.** A High Court judgment (*Joseph Kapambwe Mulenga v Master Butcheries Limited and Others*, 2022HP1856, p. 102) lists the elements for barring a repeat claim. They are (1) an earlier decision on the issue, (2) a final judgment on the merits, and (3) the same parties, or parties in privity with them. It also covers claims from the same transaction that could have been raised in the first suit.\n\n**Points to watch**\n- Estoppel must generally be pleaded. In APP No. 93 of 2020 the appellant complained that the lower court relied on estoppel when it was \"neither pleaded nor raised\", which was prejudicial because it had no chance to address the point.\n- The core requirements in these passages are a representation or conduct, reliance by the other party, and unfairness if the person is allowed to go back on it.\n- Estoppel is usually a shield, not a sword. That is the general common-law position. I haven't retrieved Zambian authority on it, so treat it as unconfirmed.\n- The passages above are excerpts from the judgments. I haven't read any of them in full, and I haven't checked how later courts have treated them. Please check the full texts and their treatment before citing them.\n- The statutory provision on estoppel in the Evidence Act didn't come up. The library search timed out, so I haven't read or cited that Act.\n\nDo you want me to check how later courts have treated a particular case, find Zambian Supreme Court authority on promissory estoppel, or put this into a study cheat sheet or quiz?",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0437666,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "estoppel",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "estoppel promissory estoppel doctrine",
+    "max_results": 6
+   }
+  }
+ ],
+ "id": "estoppel-control",
+ "question": "What is estoppel?",
+ "system": "levy",
+ "seconds": 99.1,
+ "asked": "2026-12-12T13:00:40"
+}

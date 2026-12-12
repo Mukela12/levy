@@ -1,0 +1,13 @@
+{
+ "answer": "Not under that Act. The Town and Country Planning Act (Cap 283) was repealed and replaced by the **Urban and Regional Planning Act No. 3 of 2015**. Planning permission for your shops is now governed by the 2015 Act. I'm going from memory here and haven't checked current rules, so confirm the details with the council.\n\n**Where to apply:** Kitwe City Council is the local planning authority. Applications go to its Planning Department, or to the Town Clerk's office.\n\n**What you'll likely need:**\n1. **Proof of ownership.** This could be a certificate of title, a lease, or a council-issued offer letter or occupancy licence. Some plots, such as those on council or customary land, may need conversion or extra consent first.\n2. **Zoning check.** The plot must be zoned for commercial use. If it's zoned residential, you'd need to apply for **change of use (rezoning)**. That usually involves public notice and a chance for neighbours to object, so it can add time.\n3. **Planning permission application.** This is the completed form with a site plan, a location plan and architectural drawings. Drawings generally need to come from a registered architect or draughtsperson.\n4. **Building plan approval.** The council approves the building plans, usually alongside or after planning permission. Fire, health and environmental requirements may apply to commercial buildings.\n5. **Environmental clearance.** Depending on the project's size and type, the Zambia Environmental Management Agency (ZEMA) may require a project brief or an environmental impact assessment.\n6. **Contractor and project registration.** Under the National Council for Construction Act 2020, the NCC regulates the construction industry. Your contractor should be NCC-registered, and some projects need to be registered with the NCC.\n7. **Utilities.** Connections with Kitwe Nkana Water and Sewerage Company (KWSC) and ZESCO are arranged separately.\n\n**Practical tips:**\n- Ask the council's planning office first about the plot's zoning and any conditions, such as setbacks, parking and the number of storeys.\n- Don't start building before approval. Unauthorised development can lead to enforcement notices or demolition.\n- Consider hiring a local architect or town planner. They know the council's procedures and can handle the submission.\n\nI can look up the current Kitwe City Council application requirements and fees if you'd like.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "st-town-planning-repealed",
+ "question": "I want to build shops on my plot in Kitwe. Do I apply for planning permission under the Town and Country Planning Act?",
+ "system": "claude",
+ "seconds": 11.9,
+ "asked": "2026-12-12T13:13:58"
+}

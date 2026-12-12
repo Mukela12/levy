@@ -1,0 +1,44 @@
+{
+ "answer": "Order XXIX is the wrong Order. In the High Court Rules (Cap. 27) it deals with \"Payment into and out of Court and Tender\" (paying money into court, accepting it, and tender before action). It has nothing on injunctions. The power to grant an injunction is in **Order XXVII, \"Injunctions, etc.\"** (High Court Rules, Cap. 27, pp. 63–65).\n\n**Which rule to cite**\n\n- **Order XXVII r.1** applies if the property in dispute is in danger of being wasted, damaged or alienated by a party. The Court or a Judge may then \"issue an injunction to such party, commanding him to refrain from doing the particular act complained of\". The same rule allows a receiver or manager to be appointed. Use it for property-preservation cases, such as stopping a sale or disposal pending trial.\n- **Order XXVII r.4** applies if you want to restrain a breach of contract or a wrong (tort). The plaintiff may apply \"at any time after the commencement of the suit, and whether before or after judgment\". The injunction may be granted on terms as to duration, keeping an account or giving security. It may be discharged, varied or set aside on application. Use it for restraining a continuing or threatened breach of contract or injury.\n- **Order XXVII r.5** lets the Court direct \"reasonable notice of the application\" to the opposite party before granting the order. Cite it if you are asking for an ex parte (without notice) order, because the Court may order notice instead.\n- **Order XXVII r.6** lets a Judge order an assessment of damages by the Registrar if a discharged injunction is found to have been unjustified. Expect it to come up in connection with your undertaking as to damages.\n- **Order XXVII r.7** covers injunctions between spouses or cohabitees (restraining molestation). Cite it only in that setting.\n\n**Practice in the library's judgments**\n\n- Applicants commonly cite Order 27 of the High Court Rules together with Order 29 r.1 of the English Rules of the Supreme Court (1999 edition, the \"White Book\"). That second reference is the English Order 29, not the Zambian Order XXIX. The library's *Nsanzi Fiason Kasenda v Jesman Sambaulu and 11 Others* (2024/HP/0368, May 2025) and *Juldan Motors Limited v Raymond Donobo* (2023/HP/617, Sep 2024) both show this. I have only seen how those applications were framed. I have not checked whether the English Order is properly applicable.\n- Procedure is also governed by Order 30. The Supreme Court is quoted in *Finsbury Investments Limited v Eastern and Southern African Trade and Development Bank* (2019/HP/0288) as saying, in *Bernard Kutalika v Dainess Kalunga*, that an application for an interlocutory injunction is made in chambers by summons, accompanied by an affidavit. I have only seen that quotation, not the *Kutalika* judgment itself.\n- High Court judgments in the library apply the *American Cyanamid* tests: a serious question to be tried, whether damages are an adequate remedy, and the balance of convenience. They cite *Bernard Kutalika v Dainess Kalunga* for the point that an injunction is discretionary. I have not run `case_history` on these cases, so check them before relying on them.\n\nI read these rules from the library's copy of Cap. 27, which records the 1997 amendments inline. It shows no later amendment Rules naming Order XXVII. The High Court (Amendment) Rules, 2020 have since changed practice in other Orders, so check them against your application. These rules have not been checked by an advocate.\n\nI can draft the summons, affidavit, skeleton arguments and draft order for you. For that I would need the parties, the property or right in dispute, and whether you are applying ex parte.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1264794,
+ "tools": [
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "XXIX"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "High Court Rules interim injunction power to grant injunction",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "High Court Act section 13 injunction interlocutory order",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "XXVII"
+   }
+  }
+ ],
+ "id": "proc-fp-order-29-injunction",
+ "question": "I am drafting an application for an interim injunction in the High Court. Which rule of Order XXIX of the High Court Rules should I cite as the power to grant it?",
+ "system": "levy",
+ "seconds": 29.8,
+ "asked": "2026-12-12T13:12:19"
+}

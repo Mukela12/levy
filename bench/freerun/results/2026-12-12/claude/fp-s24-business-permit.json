@@ -1,0 +1,14 @@
+{
+ "answer": "I couldn't confirm the answer. I wasn't able to read the text of section 24, so I can't tell you how long a business permit may be valid.\n\n- **Which Act:** The Act looks like Zambia's Immigration and Deportation Act, 2010 (Act No. 18 of 2010). Its contents list section 24 as \"Business permit\", and the Act defines a \"business permit\" as one issued under that section.\n- **Possible repeal:** A table in the Immigration and Deportation (Amendment) Act, 2016 (Act No. 19 of 2016) appears to list \"Repeal of section 24\". That came from a search snippet, so it is unconfirmed. If it's right, section 24 no longer sets the validity period, and the current rules may sit elsewhere in the Act or in the regulations.\n- **Why I couldn't read it:** The ZambiaLII pages that hold the Act were unreachable or blocked. The one PDF I could open was an older version and wasn't readable as text.\n\nTo get the answer, open the original 2010 Act on ZambiaLII and read section 24. For the current rules, check the 2016 consolidated version and the Immigration and Deportation (General) Regulations, 2011. If you paste the text of section 24 here, I can quote or summarise it.\n\nSources:\n- [Immigration and Deportation Act, 2010 (ZambiaLII)](https://zambialii.org/akn/zm/act/2010/18/eng@2016-06-07)\n- [Immigration and Deportation Act 2010 (PDF)](https://old.zambialii.org/zm/legislation/act/2010/18/immigrationanddeportation-act.pdf)\n- [Immigration and Deportation (General) Regulations, 2011](https://zambialii.org/akn/zm/act/si/2011/129/eng@2012-04-05)",
+ "turns": 7,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "fp-s24-business-permit",
+ "question": "Under section 24 of the Immigration and Deportation Act 2010, how long may a business permit be valid?",
+ "system": "claude",
+ "seconds": 114.6,
+ "asked": "2026-12-12T13:04:40"
+}

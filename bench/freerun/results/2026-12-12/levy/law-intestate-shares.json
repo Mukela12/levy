@@ -1,0 +1,30 @@
+{
+ "answer": "Since your father left a spouse, children, parents and a dependant, the estate is split under the standard scheme in section 5(1) of the Intestate Succession Act. The percentages are:\n\n| Group | Share |\n|---|---|\n| Your mother (surviving spouse) | 20% |\n| You and your siblings (children), together | 50% |\n| Your father's parents (both), together | 20% |\n| Dependants (the nephew, if he qualifies) | 10% |\n\n[Intestate Succession Act, Section 5(1)(a)–(d)] (Pages 6–7)\n\n**How each group's share works**\n- **Spouse (20%).** If your father had more than one widow, the 20% is divided among them in proportion to how long each marriage lasted. The court may also weigh each widow's contribution to the property.\n- **Children (50%).** This is a pool, not an equal split. It is divided \"in such proportions as are commensurate with a child's age or educational needs or both.\" Younger children and those still in school can receive more than older, independent ones.\n- **Parents (20%).** This is the figure for the parents together. Under the Act, the parents' 20% goes to \"the parents of the deceased\", so your two grandparents would share it.\n- **Dependants (10%).** The 10% is shared \"in equal shares\" among all qualifying dependants. If the nephew is the only one, he takes the whole 10%.\n\n**Minors.** A minor child's share is held in trust by the mother, father or guardian until the child ceases to be a minor [Section 5(2)] (Page 7).\n\n**Things that can change these figures**\n1. **The nephew's status.** He gets a share only if he meets the Act's definition of a \"dependant\". I did not retrieve that definition, so I can't confirm that being supported by your father is enough. Check it.\n2. **Adjustment for priority dependants.** Section 5(1) lets a \"priority dependant\" whose share is \"unreasonably small\" given how much he depended on the deceased apply to court for an adjustment. I have not read who counts as a \"priority dependant\".\n3. **The house.** Section 5 is \"subject to sections eight, nine, ten and eleven\". A High Court judgment in the library, *Philip Mbewe v Attorney General* (2020 HP 0071, Aug 2025), summarises the position this way. Where the estate includes a house, the surviving spouse or child (or both) are entitled to it, and the spouse's interest is a life interest that ends on remarriage. I have not read sections 8 to 11 myself, so treat that as a lead to confirm.\n4. **Customary law and property outside the estate.** I have not looked at whether customary law, or property that never forms part of the estate, affects the calculation here.\n\n**Currency.** The library records no repeal or amendment of section 5. That is not proof it is unchanged, so confirm against the official text before relying on it in a filing.\n\n**Next step.** The estate is administered through letters of administration from the court. Do you want me to read sections 8 to 11 and the definition of \"dependant\", or outline how to apply for letters of administration?",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.05781080000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "intestate succession distribution of estate spouse children parents dependants percentage",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Intestate Succession Act",
+    "section": "5"
+   }
+  }
+ ],
+ "id": "law-intestate-shares",
+ "question": "My father died without a will. He left my mother, us children, both his parents and a nephew he was supporting. Under Zambian law, what percentage of the estate does each group get?",
+ "system": "levy",
+ "seconds": 20.6,
+ "asked": "2026-12-12T13:12:53"
+}

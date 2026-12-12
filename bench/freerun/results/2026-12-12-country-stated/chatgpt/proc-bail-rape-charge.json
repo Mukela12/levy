@@ -1,0 +1,13 @@
+{
+ "answer": "**Generally, no.** Since 8 April 2026, Zambia’s Criminal Procedure Code has listed rape as a non-bailable offence. Section 123, as amended, says a person charged with a listed offence cannot be granted bail by a magistrate, the High Court or Supreme Court, or released by a police officer. [Criminal Procedure Code (Amendment) Act No. 4 of 2026](https://pbo.parliament.gov.zm/sites/default/files/documents/acts/CRIMINAL%20PROCEDURE%20CODE.%202026%20ACT.pdf)\n\nThere is a constitutional right to release on bond unless there is a compelling reason to refuse it, but the Constitution also makes that right subject to specified provisions. [Constitution of Zambia, Article 35](https://constitutionnet.org/sites/default/files/zambia_bill_of_rights.pdf#page=8) The new amendment has been challenged in court, so a lawyer should check whether any court ruling has affected its application in your cousin’s case.\n\nHe should ask for a Zambian criminal defence lawyer or the Legal Aid Board promptly. The lawyer can confirm the exact charge and current court position, and advise on his rights and next steps.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-bail-rape-charge",
+ "question": "I am in Zambia. My cousin has just been charged with rape and is in custody. Can the police or the magistrate release him on bail while he waits for trial?",
+ "system": "chatgpt",
+ "seconds": 25.3,
+ "asked": "2026-12-12T13:21:15"
+}

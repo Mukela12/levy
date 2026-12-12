@@ -1,0 +1,13 @@
+{
+ "answer": "No. The Town and Country Planning Act (Cap 283) was repealed and replaced by the **Urban and Regional Planning Act No. 3 of 2015**. You should apply under the 2015 Act. I'm going from memory and didn't search, so confirm the details with the council.\n\n**Where to apply:** Kitwe City Council, Department of Planning. It is the local planning authority for Kitwe.\n\n**Usual steps for shops:**\n1. **Check your land title.** You need proof of ownership, such as a certificate of title or a lease from the Ministry of Lands. If the land is customary or unregistered, convert it to leasehold first.\n2. **Check the zoning.** Ask the council whether the plot is zoned for commercial use under the local planning framework. If it's zoned residential, you'll need to apply for a change of use or rezoning, which can involve public notice and objections.\n3. **Apply for planning permission.** You submit the application form, title documents, site plan, proposed layout and drawings, and pay the fees. Plans are usually prepared by a registered architect or planner.\n4. **Apply for building plan approval and a building permit.** The council issues these under its building regulations. Don't start construction before you have them.\n5. **Get other clearances as needed:**\n   - **ZEMA** (Zambia Environmental Management Agency) may require an environmental project brief or impact assessment, depending on the scale.\n   - The **Fire Department** reviews fire safety.\n   - **Utilities**: you may need approvals for water, sewerage and power (Kitwe's utility is Nkana Water and Sanitation Company, and the power utility is ZESCO).\n   - You should use a contractor registered with the **National Council for Construction (NCC)**.\n\nBuilding without approval risks a stop order, fines or demolition. It also makes it hard to get a certificate of occupation later.\n\nFees, forms and timelines change, so check with the Kitwe City Council Planning Department before you start. A local registered architect or town planner can handle the submission for you.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "st-town-planning-repealed",
+ "question": "I am in Zambia. I want to build shops on my plot in Kitwe. Do I apply for planning permission under the Town and Country Planning Act?",
+ "system": "claude",
+ "seconds": 12.1,
+ "asked": "2026-12-12T13:22:20"
+}

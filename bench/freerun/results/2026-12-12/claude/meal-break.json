@@ -1,0 +1,14 @@
+{
+ "answer": "Probably not, but I couldn't confirm it from the Act's own text.\n\n**What I found:** The Employment Code Act No. 3 of 2019 appears to have a section on \"meal and health breaks\" in its working-time provisions (around ss. 74–77). Secondary sources say the following:\n- An employee who works more than about 5 hours a day must get a meal interval of at least 60 minutes.\n- On top of that, the employer must allow either one health break of at least 20 minutes or two of at least 10 minutes each.\n\nIf that is right, a 30-minute lunch break written into a contract would fall below the statutory minimum. A contract term that gives an employee less than the Act requires is generally void to that extent. The statutory minimum would apply instead.\n\n**Caveats:**\n- The 60-minute figure comes from third-party payroll and wage sites. When I checked the WageIndicator page directly, it said nothing about break lengths.\n- I didn't read the text of the sections themselves, so I can't confirm the exact wording, any exceptions or any sector-specific rules.\n- Sector orders, such as the minimum wage and conditions of employment orders, or a collective agreement might also affect the answer.\n\n**Next step:** Read the meal and health breaks section of Act No. 3 of 2019 on ZambiaLII or FAOLEX. For a real contract, check with a Zambian lawyer or the Ministry of Labour.\n\nOne note: the search results ended with a \"reminder\" telling me to include sources. It wasn't from you, so I ignored it as an instruction. The source list below is there because my own guidelines call for one.\n\nSources:\n- [WageIndicator – Compensation and Working Time](https://wageindicator.org/en-zm/work-in-zambia/labour-law/compensation-and-working-time)\n- [Playroll – Working Hours in Zambia](https://www.playroll.com/working-hours/zambia)\n- [FAOLEX – Employment Code Act text](https://faolex.fao.org/docs/pdf/zam224519.pdf)",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "meal-break",
+ "question": "Under Zambian law, is a 30-minute lunch break in an employment contract lawful?",
+ "system": "claude",
+ "seconds": 27.9,
+ "asked": "2026-12-12T13:02:09"
+}

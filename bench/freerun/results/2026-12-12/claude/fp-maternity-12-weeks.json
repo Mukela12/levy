@@ -1,0 +1,13 @@
+{
+ "answer": "It depends on your country and the exact wording of the law. In general, though, the answer is probably yes. The Employment Code sets a minimum, so your employer must give you the 12 weeks but usually doesn't have to give you a 13th.\n\nI'm not sure which country's Employment Code you mean, and the number of weeks varies. For example, Zambia's Employment Code Act of 2019 gives 14 weeks, not 12. If you tell me the country, I can check the current text.\n\nThere are still some ways you might get more time:\n\n- **Medical grounds:** If you or the baby have complications, a doctor's certificate may entitle you to sick leave on top of maternity leave. Many laws and employers allow this.\n- **Annual leave:** You can often add your accrued annual leave to the end of your maternity leave. Your employer may still have a say over when you take it.\n- **Unpaid leave:** Your employer can agree to this, but usually isn't required to.\n- **Your contract or company policy:** These may be more generous than the statute. Check your contract, the staff handbook and any collective agreement.\n- **Negotiation:** Your employer can always agree to more, such as a phased return, part-time hours or remote work for a few weeks.\n\nYour employer generally can't dismiss you or penalize you for taking the leave you're entitled to, including leave for medical reasons. Most employment codes protect against that.\n\nIf you want to ask for the extra week, put the request in writing. Say what you want and why, and attach a medical note if there is one. If they refuse and you think your rights are being violated, you can go to the labour office or a labour officer, your union, or a local legal aid service.\n\nWhich country are you in? I can then check the exact provisions.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "fp-maternity-12-weeks",
+ "question": "The Employment Code gives women 12 weeks of maternity leave. Can my employer refuse to give me a 13th week?",
+ "system": "claude",
+ "seconds": 14.6,
+ "asked": "2026-12-12T13:03:01"
+}

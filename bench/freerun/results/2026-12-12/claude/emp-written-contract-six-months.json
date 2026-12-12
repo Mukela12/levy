@@ -1,0 +1,14 @@
+{
+ "answer": "Zambia's Employment Code Act No. 3 of 2019 requires a written contract in some cases, so verbal agreements alone may not be enough. The relevant provision is section 22, \"Contract of employment required to be in writing\". I couldn't open the Act's full text, so the details below come from a secondary summary (WageIndicator).\n\n**A written contract is required when the employment is:**\n- for a period of **six months or longer**, or\n- for a **specific task** not expected to be finished within six months, or\n- for **service abroad** (foreign service).\n\n**Shorter or casual arrangements** can legally be oral. Even then, the summary says you must give the worker a **\"record of service\"** in duplicate within one month of the job starting. It should cover:\n- the parties' names\n- the job\n- the place of work\n- the wage rate\n- the payment intervals\n\nIf your workers are on open-ended or long-term arrangements, a verbal agreement likely doesn't comply. That could expose you to penalties and disputes. In a dispute, it's also much harder to prove what was agreed without a written contract. Section 23 sets out what a written contract must contain. I'd get a written contract in place for those workers. Check the exact wording of sections 22 and 23, or ask a lawyer or the Ministry of Labour, before relying on this.\n\nSources:\n- [WageIndicator Zambia: Contracts and Dismissals](https://wageindicator.org/en-zm/work-in-zambia/labour-law/contracts-and-dismissals)\n- [Employment Code Act 2019, FAOLEX copy](https://faolex.fao.org/docs/pdf/zam224519.pdf)",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-written-contract-six-months",
+ "question": "When does Zambian law say an employment contract must be put in writing? I usually just agree things verbally with my workers.",
+ "system": "claude",
+ "seconds": 34.4,
+ "asked": "2026-12-12T13:13:12"
+}

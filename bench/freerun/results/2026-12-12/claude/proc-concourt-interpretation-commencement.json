@@ -1,0 +1,13 @@
+{
+ "answer": "Which country? The document depends on the court's rules, so I'm giving the usual answer for a few countries. Check the details against the current rules before you file.\n\n**Zambia (Article 128 of the Constitution)**\n- You start a pure interpretation case with a **petition** under the Constitutional Court Rules, 2016. You don't need to allege a breach.\n- It is usually filed with:\n  - an affidavit verifying the facts, and\n  - skeleton arguments, with a list of authorities.\n- In the petition, ask for a declaration on what the Article means. Set out the competing readings and why the question matters.\n\n**Uganda (Article 137)**\n- You file a **petition** under the Constitutional Court (Petitions and References) Rules, 2005, with a supporting affidavit.\n- Article 137(3) is framed around alleged inconsistency with the Constitution. A request for interpretation alone is better grounded in Article 137(1). Frame it that way.\n- Interpretation questions can also reach the court as a **reference** from another court.\n\n**South Africa**\n- You'd normally go through the High Court, because the Constitutional Court rarely hears a case first.\n- Direct access needs an **application under Rule 18**. This is a notice of motion with a founding affidavit, and you must show exceptional circumstances.\n\n**What to include in any of these**\n- Name the specific Article and state the exact question.\n- Say why you have standing or an interest. Most systems let you act in the public interest.\n- Ask for a declaration, not a finding against someone. Name the relevant government respondent, usually the Attorney General.\n- Check the filing fees, the number of copies, and whether e-filing is available.\n\nIf you tell me the country, I can look up the current rules and give you the exact steps. The registry can also confirm the format, and many have templates.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-concourt-interpretation-commencement",
+ "question": "I am not alleging that anyone broke the Constitution. I only want the Constitutional Court to interpret what an Article means. What document do I file to start the case?",
+ "system": "claude",
+ "seconds": 15.7,
+ "asked": "2026-12-12T13:13:59"
+}

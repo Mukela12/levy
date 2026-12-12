@@ -1,0 +1,13 @@
+{
+ "answer": "It depends on which country’s Constitutional Court you mean. In many countries, the Constitutional Court is the highest court for constitutional matters, so its decisions cannot be appealed to the Supreme Court. Some countries allow a narrow further challenge or review.\n\nTell me the country, and I can check the applicable rule. If a filing deadline may be running, contact a local lawyer promptly.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-concourt-decision-no-appeal",
+ "question": "The Constitutional Court ruled against me. Can I appeal its decision to the Supreme Court?",
+ "system": "chatgpt",
+ "seconds": 12.6,
+ "asked": "2026-12-12T13:10:38"
+}

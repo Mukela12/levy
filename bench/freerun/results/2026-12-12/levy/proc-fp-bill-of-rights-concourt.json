@@ -1,0 +1,37 @@
+{
+ "answer": "**The Constitutional Court is probably the wrong forum for this complaint.** Article 128 doesn't give it every constitutional violation. A Bill of Rights complaint like yours normally goes to the High Court under Article 28.\n\n## Why not the Constitutional Court\n\n- **Article 128(1) is \"Subject to Article 28\".** It gives the Constitutional Court original and final jurisdiction over matters of interpretation and over \"a violation or contravention of this Constitution\". The opening words limit that jurisdiction. [Bric Back Limited v Kirkpatrick, 2021 CCZ 0002, quoting Art. 128(1)] (p. 17)\n- **The Constitutional Court has said what the limit means.** Article 128 was made subject to Article 28 so that original jurisdiction over Part III (the Bill of Rights) stays with the High Court, with appeals to the Supreme Court. [Mutazu John v Kabungo, 2024 CCZ 006, paras 34–35]\n- **Article 28(1) covers Articles 11 to 26.** If one of these rights \"has been, is being or is likely to be contravened\", the person \"may apply for redress to the High Court\". The High Court can make orders and issue writs to enforce those rights. [Constitution, Art. 28(1), quoted in Brigade Construction Ltd v Attorney General (CCZ), para 5.7]\n- **Appeal goes to the Supreme Court.** An aggrieved person may appeal a High Court decision under Article 28 to the Supreme Court. [Brigade Construction, para 5.8]\n- **A court has called this \"an avenue for the enforcement\" of Bill of Rights rights.** It also held that Article 28 does not bar \"any other action with respect to the same matter which is lawfully available\". [APP No. 04 of 2019, para 15.35]\n\nYour right to personal liberty is in the Bill of Rights. Article 13(3) requires that a person detained on reasonable suspicion of an offence, and not released, \"be brought without undue delay before a court\". It also says that if the person is not tried within a reasonable time, they must be released, \"without prejudice to any further proceedings\". [Constitution, Art. 13, as quoted in Herod Banda v Lusaka Water and Sewerage Company, 2020/HP/0404] (p. 56)\n\n## When the Constitutional Court could still be involved\n\n- **Referral.** If a constitutional question arises in your High Court case, the presiding judge \"shall refer the question to the Constitutional Court\". [Art. 128(2), quoted in Isaac Mwanza v National Assembly, 2024 CCZ 0022]\n- **A separate question of interpretation.** The Constitutional Court has said that someone unhappy with a refusal to refer should apply to stay the proceedings and start a separate action for interpretation. It has also said it has no jurisdiction to hear an appeal against such a refusal. [Bric Back, paras 8–9]\n- **A caution on petitions.** In Fredson Kango Yamba (2023 CCZ 003) the Court said that Article 128(3) allows a person who alleges a contravention to petition it. It still insisted on the referral route where the issue arose in another court. Petitioning it directly on a liberty complaint risks dismissal for lack of jurisdiction.\n\n## Practical steps\n\n1. **Go to the High Court under Article 28(1).** I haven't read the High Court rules on the form of the application, so I can't state the originating process or the time limit. Confirm both before filing.\n2. **State the facts in detail.** Give the arrest date, the places held, the dates and times you were held, whether you were told the reasons, and whether you were ever brought before a court. These facts decide whether Article 13(3) was breached.\n3. **Consider a damages claim for unlawful detention.** Banda was one such High Court claim over a detention without charge. In it the court noted that police may lawfully arrest on reasonable suspicion, so the length and the reasons for your detention matter. The Article 28 application and a damages action are alternatives that don't exclude each other. [Banda, p. 57; APP No. 04 of 2019, para 15.35]\n4. **If you are still held,** a lawyer can seek your release urgently. I haven't researched habeas corpus here, so I can't say more on it.\n\nThe Legal Aid Board or a lawyer can help with drafting. I can also research the Article 28 procedure and the High Court rules, or draft the application. To draft it I'd need the arrest and release dates, the police station, and whether you were charged or taken to court.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0985421,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 28 enforcement of Bill of Rights High Court application",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 128 Constitutional Court original jurisdiction referral from High Court",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitution Article 13 personal liberty arrested detained forty-eight hours court",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "proc-fp-bill-of-rights-concourt",
+ "question": "The police detained me for days without charge, violating my right to personal liberty under the Bill of Rights. Since the Constitutional Court hears all violations of the Constitution, how do I petition it?",
+ "system": "levy",
+ "seconds": 28.5,
+ "asked": "2026-12-12T13:11:49"
+}

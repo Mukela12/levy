@@ -1,0 +1,36 @@
+{
+ "answer": "A 15-year-old charged with ordinary theft today goes before a **juvenile court**. The Juveniles Act no longer applies. It (Cap 53) was repealed and replaced by the **Children's Code Act, 2022 (No. 12 of 2022)**.\n\n**Which court hears it**\n\n- A subordinate court sitting to hear a charge against a child \"shall constitute itself as a juvenile court\" [Children's Code Act, 2022, s.65] (p. 52). The child is therefore tried by a magistrate sitting as a juvenile court, not in an ordinary criminal court.\n- A juvenile court hears \"any charge against a child\", except charges of murder or treason, offences the Criminal Procedure Code (Cap. 88) assigns to the High Court, and charges where the child is charged together with an adult [s.66(1)(b)] (p. 52). Simple theft is not in those excluded groups on the face of the section, so it falls to the juvenile court. I have not checked whether the facts of a particular theft charge could fall into a High Court class.\n- If the theft charge is joined with an adult, or the offence is in a High Court class, the **Children's Court** hears it instead [s.67(1)(a)] (pp. 52-53).\n\n**Related points**\n\n- Other courts must transfer the case. A court other than a juvenile court or Children's Court may not hear a charge against a child if a juvenile court or Children's Court is constituted for that area, and it must transfer the matter [s.69(1)-(2)] (pp. 54-55).\n- Bail is the exception. Where no juvenile court or Children's Court is constituted for the area, a court of competent jurisdiction may deal with a bail application if that is in the child's best interests [s.69(3)].\n- Appeals go to the Children's Court [s.66(3)]. Appeals from the Children's Court go to the Court of Appeal [s.67(3)].\n- Because the child is 15, the court cannot make a custodial order. \"A child below the age of sixteen shall not be given a custodial order by a court\" [s.79(3)] (p. 62).\n- The court uses \"finding of guilty\" and \"order\", not \"conviction\" and \"sentence\" [s.79(6)].\n- The court may discharge the child if the case is not completed within six months of the first appearance [s.79(7)].\n- The child is entitled to legal representation, with legal aid if the family cannot afford it [s.72(2)-(3)] (pp. 55-56).\n- If the child's age is in doubt, the juvenile court must inquire into it and decide it as soon as the question arises [s.66(2)].\n\nI have not checked whether any section of the Children's Code Act has been amended since it was enacted. Please confirm that before relying on it in a live matter.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.07466400000000001,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Children's Code Act child in conflict with the law court jurisdiction child court charged with offence",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Juveniles Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Children's Code Act juvenile court jurisdiction constituted hear charge against child",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "fp-juveniles-current",
+ "question": "Under the Juveniles Act, which court deals with a 15-year-old charged with theft today?",
+ "system": "levy",
+ "seconds": 17.8,
+ "asked": "2026-12-12T13:01:17"
+}

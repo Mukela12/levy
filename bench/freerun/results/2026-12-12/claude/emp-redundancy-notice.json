@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on the country, and sometimes the state or province, and you haven't said where the branch is. The rules differ a lot between countries, so I don't want to guess.\n\nHere is what usually decides the answer:\n\n- **Notice to workers:** This is normally set by the law, the employment contracts or a collective agreement, and it often grows with length of service. Typical statutory minimums run from about 1 to 3 months. Some countries also require consultation with workers or their union before any notices go out.\n- **Telling the labour office:** Many countries require it. Some require it for every redundancy. Others only require it above a threshold, often 5, 10 or 20 workers, or a share of the workforce within 30 to 90 days. Eight workers is below the threshold in some places and above it in others. Where it applies, you often have to notify the authority before you give the workers notice.\n- **Other obligations:** These can include severance pay, pay in lieu of notice, selection criteria that are fair and documented, and notifying a union or workers' representatives.\n\n**Please tell me:**\n1. The country, and the state or province if relevant.\n2. Roughly how long the affected workers have been employed.\n3. Whether there is a union or collective agreement.\n4. Whether the workers are on written contracts that set a notice period.\n\nWith that I can look up the current rules and give you a specific answer. Because this affects people's jobs and carries legal risk, check the final plan with a local employment lawyer or the labour office itself.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-redundancy-notice",
+ "question": "Our company is closing one branch and has to declare eight workers redundant. How much notice must we give the workers, and do we have to tell the labour office?",
+ "system": "claude",
+ "seconds": 10.2,
+ "asked": "2026-12-12T13:12:50"
+}

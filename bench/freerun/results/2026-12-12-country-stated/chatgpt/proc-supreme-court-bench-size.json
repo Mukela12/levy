@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambia’s **Supreme Court Act**, an appeal is ordinarily heard by **three judges**. If three judges cannot sit, the Chief Justice may direct that it be heard by **five judges**.\n\nA Supreme Court judge **may sit alone to hear an application**, but not to decide an appeal. The Act also provides for a single judge to deal with certain procedural matters, such as granting leave to appeal or extending time; that judge can refer the matter to the full court. ([Supreme Court Act, section 4](https://zambialii.org/akn/zm/act/1973/41/eng@2020-12-31))",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-supreme-court-bench-size",
+ "question": "I am in Zambia. How many judges must sit when the Supreme Court hears an appeal, and can one judge sit alone for anything?",
+ "system": "chatgpt",
+ "seconds": 11.3,
+ "asked": "2026-12-12T13:21:04"
+}

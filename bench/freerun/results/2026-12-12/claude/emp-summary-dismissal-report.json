@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on the country, and sometimes the state or province, and you haven't said where you are. Which jurisdiction is it?\n\nUntil then, these points hold in most places:\n\n- **Filing:** Many jurisdictions don't require you to file anything with the labour office for a summary dismissal for misconduct. Others require notice of termination, a report to the social security or pension fund, or an updated employee register.\n- **Deadlines:** Where something is required, the deadline is usually short, from a few days to about a month. Final tax and social security returns often fall in the next regular filing cycle.\n- **Risk:** The bigger exposure is usually a later unfair or wrongful dismissal claim, not a missed filing. The employee can often bring that claim within a limited window, and your process will be examined.\n\nTo protect yourself now:\n1. Write down the theft allegation, with dates, amounts, CCTV or till records, and witness statements.\n2. Check whether your contract or local law required a disciplinary hearing before dismissal. Summary dismissal often still requires one, or at least a chance for the employee to respond.\n3. Give the employee a written dismissal letter that states the reason.\n4. Pay all earned wages and accrued entitlements up to the dismissal date. Pay in lieu of notice is the part you can usually withhold for gross misconduct, but unpaid wages and accrued leave often still have to be paid.\n5. Keep all records for the limitation period.\n6. If the theft was a crime, a police report is separate from the labour process.\n\nIf you tell me the country, I can look up the specific filing requirements and deadlines. If you already have a claim or a dispute notice, speak to a local employment lawyer.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-summary-dismissal-report",
+ "question": "We dismissed a cashier on the spot for theft, with no notice and no pay in lieu. Is there anything we must file with the labour office, and by when?",
+ "system": "claude",
+ "seconds": 10.8,
+ "asked": "2026-12-12T13:12:52"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "There appears to be a mix-up: **Order XXIX of Zambia’s High Court Rules concerns payment into and out of court and tender**, not injunctions. For an interim injunction, cite **Order XXVII, rule 1**; depending on the relief sought, **rule 4** may also be relevant. Zambian High Court decisions commonly cite Order XXVII, rules 1 and 4, alongside **Order 29, rule 1 of the English Rules of the Supreme Court** as procedural authority. Those are different rules. ([High Court Rules](https://judiciaryzambia.com/wp-content/uploads/2020/06/The-High-Court-Act.pdf), [Zambian High Court ruling](https://media.zambialii.org/media/judgment/40925/source_file/hubrey-milton-musalu-and-ors-v-ab-bank-zambia-limited-2017-zmhc-520-17-november-2017.pdf))\n\nSo, if you mean the Zambian Rules’ power to grant an injunction, cite **Order XXVII, rule 1**—not Order XXIX.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-fp-order-29-injunction",
+ "question": "I am in Zambia. I am drafting an application for an interim injunction in the High Court. Which rule of Order XXIX of the High Court Rules should I cite as the power to grant it?",
+ "system": "chatgpt",
+ "seconds": 27.1,
+ "asked": "2026-12-12T13:21:35"
+}

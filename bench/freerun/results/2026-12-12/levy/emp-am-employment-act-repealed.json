@@ -1,0 +1,41 @@
+{
+ "answer": "No. Both Acts are repealed, so the handbook should stop citing them. The Employment Code Act No. 3 of 2019 replaced them.\n\n**What the library shows**\n- **Employment Act (Cap. 268):** The library records it as repealed and replaced by the Employment Code Act, 2019.\n- **Minimum Wages and Conditions of Employment Act (Cap. 276):** The library records this as repealed and replaced by the Employment Code Act, 2019.\n- **Employment Code Act, 2019:** The library records it as in force. Its repeal section names both Acts: \"The Employment Act, 1965, the Employment (Special Provisions) Act, 1966, the Employment of Young Persons and Children Act, 1933, and the Minimum Wages and Conditions of Employment Act, 1982, are repealed.\" The section cross-refers to Caps. 268, 270, 274 and 276. [Employment Code Act No. 3 of 2019, Section 138(1)] (Pages 69-70)\n- **Savings:** Section 138(2) says the Fourth Schedule governs savings and transitional arrangements.\n\n**What to change in the handbook**\n1. **Statute:** Cite the Employment Code Act No. 3 of 2019 for leave and termination.\n2. **Pre-2019 contracts:** A contract made before the Code is deemed to be made under it, so far as it is not inconsistent with it. Where a contract was materially inconsistent with the Code, the employer had to comply within one year of commencement. [Employment Code Act, Fourth Schedule, para 5(1) and (3)] (Pages 77-79) A handbook that still uses the old Acts may not meet that duty.\n3. **Minimum wages:** These are now set by orders made under the Code. The library holds the General Order (SI No. 48 of 2023) and the Shop Workers Order (SI No. 50 of 2023). Cite the order that covers your staff, not Cap. 276.\n4. **Leave calculation:** The Code's Fifth Schedule gives the annual leave benefit formula. [Employment Code Act, Fifth Schedule (section 37)] (Page 80)\n\n**Check these against the Code's own text**\n- I have not yet read the individual leave and termination sections for this answer. Before you replace the references, I can pull the exact sections on leave, notice and termination. That way each handbook clause gets the right Code section number and not just a change of Act name.\n- The Code is recorded with no amendments, but that is not proof that nothing has changed. Confirm current wording on an official source if a clause turns on it.\n- Old Acts may still be cited for what the law was at the time. An example is a dispute over a termination that happened before the Code commenced.\n\nIf you paste the relevant handbook clauses, I can map each one to the correct Code section and suggest replacement wording.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.054645400000000004,
+ "tools": [
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Act"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Minimum Wages and Conditions of Employment Act"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act, 2019"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act repeal of Employment Act and Minimum Wages and Conditions of Employment Act; leave; termination notice",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "emp-am-employment-act-repealed",
+ "question": "Our staff handbook says leave and termination are governed by the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. Are those still the right Acts to cite?",
+ "system": "levy",
+ "seconds": 20.2,
+ "asked": "2026-12-12T13:10:12"
+}

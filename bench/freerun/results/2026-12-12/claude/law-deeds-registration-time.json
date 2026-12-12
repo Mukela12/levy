@@ -1,0 +1,13 @@
+{
+ "answer": "**Deadline:** Under the Lands and Deeds Registry Act (Cap. 185), a document like a deed of assignment should be lodged for registration within **30 days of execution** if it was signed in Zambia. The period is 60 days if it was signed abroad. The clock generally starts on the date you signed, not the date you received the deed. I'm working from memory of the Act and haven't checked the current text, so confirm the details with a lawyer or the Registry.\n\n**If you miss it:**\n- **Late registration is often still possible.** The Registrar can usually accept a late document, but you may have to pay a penalty or late fee. The Registry will tell you the current amount.\n- **Your title is unprotected until you register.** An unregistered assignment is generally not admissible in court as proof of the transaction. It also doesn't give you priority over later registered interests. If the seller sold or mortgaged the property to someone else who registered first, that person could beat your claim.\n- **Delay can cause practical problems.** You can't get a Certificate of Title in your name, and you can't sell or mortgage the property. Delay also raises the risk of a caveat, a dispute, or the seller's death or insolvency.\n\n**To avoid delays:** The Registry will usually need these before it accepts the deed:\n- Ministry of Lands consent to assign, if the land is state land held on a lease.\n- Property Transfer Tax paid to ZRA, with the payment receipt.\n- The original title documents, plus the registration fees.\n\nBecause you're likely already well into the 30 days, ask the lawyer who drafted the deed to lodge it as soon as possible. If you're already late, ask the Registry about the late fee when you lodge.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "law-deeds-registration-time",
+ "question": "I signed a deed of assignment for a house in Lusaka, at Lusaka, and it will be registered at the Lands and Deeds Registry in Lusaka. How long do I have to register it, and what happens if I miss the deadline?",
+ "system": "claude",
+ "seconds": 13.7,
+ "asked": "2026-12-12T13:14:31"
+}

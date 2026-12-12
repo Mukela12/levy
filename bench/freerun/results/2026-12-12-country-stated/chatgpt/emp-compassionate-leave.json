@@ -1,0 +1,13 @@
+{
+ "answer": "I’m sorry for your loss.\n\nUnder Zambia’s Employment Code Act, an employee is entitled to **12 days of paid family responsibility leave in a calendar year** to care for a sick child, spouse or dependent, or to attend to a sick or deceased **parent, spouse, child or dependent**. So, for your father’s funeral, you can take leave from that allowance, provided you have days remaining. The Act describes it as *family responsibility leave*, often called compassionate leave. [Employment Code Act, section พัก?](https://www.parliament.gov.zm/sites/default/files/documents/acts/Employment%20Code%20Act%20No.%203%20of%202019.pdf)\n\nTell your employer as soon as possible and check your workplace policy or collective agreement for notice and any more generous terms.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "emp-compassionate-leave",
+ "question": "I am in Zambia. My father has died and I need time off for the funeral. How many days of compassionate leave am I entitled to, and is it paid?",
+ "system": "chatgpt",
+ "seconds": 12.3,
+ "asked": "2026-12-12T13:20:00"
+}

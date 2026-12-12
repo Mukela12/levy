@@ -1,0 +1,37 @@
+{
+ "answer": "**You have 30 days from the date the matter was struck out to apply to restore it.** If you miss that time, the matter \"stands dismissed\" automatically.\n\n## The rule\n\nOrder XXXV, rule 6 of the High Court Rules was replaced by the High Court (Amendment) Rules, 2020, rule 15. The new rule 6 reads:\n\n> \"(1) A party whose application is struck out for non-attendance may apply to restore the application within thirty days from the date the application was struck out, failing which the application stands dismissed. (2) The Judge may, on the hearing of an application for the restoration of an application struck out for non-attendance by the applicant, where appropriate, order the payment of a hearing fee as a condition for the restoration.\"\n\n[High Court (Amendment) Rules, 2020, r.15, amending Order XXXV r.6] (pp. 8-9)\n\nThe original rule 6 said only that a struck-out cause may be put back on the cause list \"by leave of the Court\" on such terms as the Court sees fit. [High Court Rules, Cap. 27, Order XXXV r.6] (p. 82)\n\n## Counting the 30 days\n\n- The 30 days run from the date of the striking out, not from when you found out about it.\n- The deadline calculator does not cover this rule, so I have not worked out your last day. Count from the date on the order and file well before day 30. If the order was made in early or mid-November, your time may already be nearly used up or past.\n- I have not checked whether weekends or public holidays at the end of the period extend it.\n\n## If you miss the 30 days\n\n- On the wording of the rule, the matter \"stands dismissed\". It does not say whether the court can extend time or revive a dismissed matter, and I did not find authority on that. Treat the 30 days as firm and file now.\n- A dismissal is much worse than a striking out. Case law I retrieved says the usual course is to strike out first and let the plaintiff restore, and that dismissal is for later default. In APP No. 396 of 2023, the Court of Appeal upheld a dismissal where there had been repeated non-attendances and the matter had already been struck out once. That is the risk if you are late.\n\n## What to file\n\n1. Apply to restore the matter, supported by an affidavit explaining why no one appeared. A strong reason, such as your lawyer's absence through a mistake that was not your fault, helps.\n2. The Judge may attach conditions, such as a hearing fee (r.6(2)). Costs are also possible under Order XXXV r.2, which lets the Court make a costs order in the defendant's favour on striking out.\n3. If your lawyer's absence was negligent, you may have a separate claim against them. Raise this with a different advocate or the Law Association of Zambia.\n\n## Caveats\n\n- The new rule 6 says \"application\" rather than \"cause\" or \"action\". I have not found a case deciding whether it covers a full action as well as an application. Apply within 30 days either way.\n- My currency check on this rule found no change recorded after the 2020 amendment. That is not proof that nothing has changed since.\n- The rules are not yet checked by an advocate. Please have a lawyer other than the one who missed the hearing file this urgently, or go to the Legal Aid Board if cost is an issue.\n\nI can draft the application to restore and the supporting affidavit if you send me the cause number, the parties, the date of the striking out, and the reason your lawyer did not attend.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0796279,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "High Court Rules non-appearance of party at hearing, matter struck out, application to restore",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "35"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "High Court Rules",
+    "section": "Order 35 rule 6"
+   }
+  }
+ ],
+ "id": "proc-restore-struck-out-application",
+ "question": "My application in the High Court was struck out because my lawyer did not turn up on the hearing date. How long do I have to apply to restore it, and what happens if I miss that time?",
+ "system": "levy",
+ "seconds": 35.0,
+ "asked": "2026-12-12T13:10:42"
+}

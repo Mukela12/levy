@@ -1,0 +1,13 @@
+{
+ "answer": "Under **section 55 of Zambia’s Employment Code Act, 2019**, a branch closure that reduces the need for work at that location can count as redundancy.\n\n- Give the affected workers—or their representative—**at least 30 days’ notice** of the impending redundancies. If there is more than one worker, the notice should state how many are affected and the expected timing.\n- **Yes, notify the labour authorities:** at least **60 days before the redundancies take effect**, notify an authorised officer—the Labour Commissioner or a labour officer—and provide the reasons, number and categories of workers affected, timing, and nature of the redundancy package. The law also requires an opportunity to consult workers or their representatives about ways to minimise the redundancies and their effects. These procedures apply regardless of the number of workers. ([Employment Code Act, sections 55(2)–(3)](https://media.zambialii.org/media/legislation/38334/source_file/a8c26db329fadf1e/zm-act-2019-3-publication-document.pdf#page=36); [ILO, Zambia country detail](https://eplex.ilo.org/en/country-details/2025/ZMB))\n\nSo plan around the **60-day labour-office notification**, as well as the separate 30-day notice to workers. Redundancy payments and any more favourable contract or collective-agreement terms may also apply; check those before issuing notices.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "emp-redundancy-notice",
+ "question": "I am in Zambia. Our company is closing one branch and has to declare eight workers redundant. How much notice must we give the workers, and do we have to tell the labour office?",
+ "system": "chatgpt",
+ "seconds": 29.9,
+ "asked": "2026-12-12T13:20:12"
+}

@@ -1,0 +1,38 @@
+{
+ "answer": "**Short answer:** Yes, you must tell the labour office. You need to do it at least 60 days before the terminations take effect. The workers themselves are owed at least 30 days' notice of the redundancy.\n\nThe Employment Code Act, 2019 is in force. The status check recorded no amendment to section 55, but that is not proof the section is unchanged.\n\n## 1. Notice to the eight workers\n\nUnder s.55(2)(a) you must give \"notice of not less than thirty days to the employee or a representative of the employee of the impending redundancy\". If you give notice to a representative, you must also tell that representative how many employees will be affected and the period in which the terminations will be carried out. [Employment Code Act No. 3 of 2019, Section 55(2)(a)] (Page 36)\n\n- You must also give the employees, or their representative, a chance to consult on measures to minimise the terminations and their adverse effects. [Section 55(2)(b)] (Page 37)\n- Section 55(1) covers a business closing or shrinking, and \"the place where the employees were engaged\". Closing a branch fits that description.\n- 30 days is the statutory minimum for the redundancy notice. Check each contract and any collective agreement as well. They may require longer notice or better terms.\n\n## 2. Notice to the labour office\n\nUnder s.55(2)(c) you must, \"not less than sixty days prior to effecting the termination\", notify an authorised officer of the impending redundancy. You must submit this information:\n- the reasons for the redundancy;\n- the number and categories of employees likely to be affected;\n- the period within which the redundancy is to be effected; and\n- the nature of the redundancy package. [Section 55(2)(c)] (Page 37)\n\n**Timing:** Today is 12 December 2026. If you want the terminations to take effect after 60 days, the labour office must be notified now. The 30-day worker notice can run inside that 60-day window. The Act does not say who counts as an \"authorised officer\". In practice the notice goes to the Labour Commissioner's office. Confirm the right office with the Ministry of Labour.\n\n## 3. Money and related points\n\n- **Redundancy pay:** Unless better terms are agreed, each worker is entitled to at least two months' pay for every year served, plus other benefits owed as compensation for loss of employment. [Section 55(3)(a)] (Page 37)\n- **Payment date:** Pay must be made by the worker's last day of duty. If you cannot pay by then, you must keep paying full wages until the package is paid. [Section 55(3)(b)]\n- **If you cannot afford to pay:** You may apply to the Labour Commissioner for an exemption, which allows payment by instalments or later. You must attach proof of financial incapacity and a proposed payment plan. The Commissioner must decide within 30 days. [Section 56(1)-(4)] (Pages 37-38) The exemption does not apply to employees on probation, casual or temporary employees, or workers whose long-term contract expires at the same time as the redundancy. [Section 56(9)]\n- **Re-engagement:** If the circumstances change and you fill the vacancy within nine months after the notice takes effect, you must first offer the job to the worker who was made redundant. [Section 57] (Page 39)\n- **Unionised workers:** If any of the eight are union members, expect to negotiate the package with the union. In a case in the library, the Labour Commissioner directed the parties to negotiate before redundancies were effected. (*Chingati Msiska & Another v Yescash Zambia Ltd*, Industrial Relations Division, 2023). I have only seen extracts of that judgment. It is a High Court division decision, so it is persuasive guidance and not binding.\n\n## Caveats\n- Failing to follow the s.55 procedure can expose you to an unfair-dismissal claim and administrative penalties. I have not checked the penalty provisions here.\n- The wording of s.55 is not entirely clear about whether the 30-day notice must be given to each worker individually or only to a representative. The safest course is to give individual written notice and also notify any representative or union.\n\nIf you give me the workers' start dates and basic pay, I can run the redundancy figures with the entitlements calculator. I can also draft the notice to the labour office and the individual redundancy notices.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.09084539999999999,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "redundancy notice to employees and Commissioner of Labour, collective redundancy",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "55"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act section 55 redundancy notice trade union Labour Commissioner one month before",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  }
+ ],
+ "id": "emp-redundancy-notice",
+ "question": "Our company is closing one branch and has to declare eight workers redundant. How much notice must we give the workers, and do we have to tell the labour office?",
+ "system": "levy",
+ "seconds": 24.8,
+ "asked": "2026-12-12T13:09:33"
+}

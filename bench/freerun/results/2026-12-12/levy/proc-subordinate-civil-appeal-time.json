@@ -1,0 +1,38 @@
+{
+ "answer": "**Time to appeal from a Subordinate Court to the High Court**\n\n| Decision you are appealing | Time to start the appeal | Runs from |\n|---|---|---|\n| Final judgment (your debt case) | **30 days** | The date of the judgment |\n| Interlocutory ruling | **14 days** | The date of the ruling |\n\nAn interlocutory ruling is one made during the case that does not finally decide it.\n\nThe right of appeal comes from [Subordinate Courts Act, s.28(1)]. It allows an appeal to the High Court \"from any judgment, order or decision of a Subordinate Court whether interlocutory or final\" (Page 14). The time limits are in the Act's appeal rules. The calculator quotes r.3(1) as \"within thirty days of the date of any final judgment or decision\" and, for an interlocutory decision, \"within fourteen days of the same\". I did not open r.3(1) itself. I did read the matching wording in r.2 of the same Part, which sets the same 30 and 14 days for applying for special leave to appeal (Page 114).\n\n**What you file within that time:** a notice of intention to appeal. The grounds of appeal follow within 14 days of the day the r.3 certificate is signed (r.5(1)).\n\n**Special leave is a separate case.** You need special leave to appeal an order made ex parte (without the other side present), an order made by consent, or an order as to costs only [Subordinate Courts Act, s.28(1) proviso] (Page 14). You apply for it within the same 30 days (final) or 14 days (interlocutory) [Subordinate Courts Act, Part XI, r.2(1)] (Page 114).\n\n**Your actual deadline.** You didn't give me the judgment date, so I counted from today, 12 December 2026, only as an example:\n- **Final judgment:** file by **Monday 11 January 2027**.\n- **Interlocutory ruling:** the 14th day is Saturday 26 December 2026. File by **Thursday 24 December 2026**, because the registry is closed on the Saturday and the holiday period makes the last working days uncertain.\n\nIf your judgment was earlier than today, your dates are earlier than these, so work from the real date.\n\nThe Subordinate Courts Act has been amended in 2018 and 2023. I read the library's text of the rules, and an advocate has not checked it. Please confirm the current wording and any extension of time with the court registry or an advocate before relying on a date.\n\nSend me the date of the judgment or ruling and I'll give you exact dates. I can also draft the notice of intention to appeal.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0645259,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "appeal from Subordinate Court to High Court time for appeal final judgment interlocutory order days",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "subordinate_appeal_final",
+      "start_date": "12/12/2026"
+     },
+     {
+      "rule": "subordinate_appeal_interlocutory",
+      "start_date": "12/12/2026"
+     }
+    ]
+   }
+  }
+ ],
+ "id": "proc-subordinate-civil-appeal-time",
+ "question": "A magistrate gave final judgment against me in a civil debt case. How long do I have to start an appeal, and is the time different if I am appealing an interlocutory ruling instead?",
+ "system": "levy",
+ "seconds": 17.7,
+ "asked": "2026-12-12T13:10:59"
+}

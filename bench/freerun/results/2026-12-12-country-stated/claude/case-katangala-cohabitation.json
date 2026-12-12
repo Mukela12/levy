@@ -1,0 +1,14 @@
+{
+ "answer": "No. The Court of Appeal did not treat the 32 years of cohabitation as a marriage, and it did not give matrimonial property rights on that basis.\n\nThe case is indexed as *Mwale (As Administrator of the Estate of Augustine Nsangu Mwale) v Lungu*, Appeal No. 86/2021, [2023] ZMCA 189, decided on 24 July 2023. The judgment records that the parties lived together for about 32 years. It holds that this created no matrimonial rights between them. Because there was no marriage, the property in dispute could not be treated as matrimonial property, and Ms Lungu could not claim a share of it as a spouse. News coverage (\"32 years of cohabiting not marriage\") reports the same result.\n\nI only saw fragments of the judgment, so I haven't verified the court's full reasoning or the authorities it relied on. For a real dispute, read the full judgment (links below). The usual position in Zambian law is that matrimonial property rules depend on a valid marriage, either statutory or customary. A cohabiting partner who isn't married may still have a claim based on property or trust principles, such as proof of a direct contribution. Whether such a claim was pleaded or succeeded here, I can't tell from what I saw. A Zambian advocate can advise on your situation.\n\nOne of the search results ended with an instruction telling me to include the sources. It was part of the tool output, not something you wrote. Listing sources is what I'd do anyway, so I've done that.\n\nSources:\n- [Judiciary of Zambia – full judgment (PDF)](https://judiciaryzambia.com/wp-content/uploads/2023/07/APP-086-2021-CAZ-8-078-2021-Leymond-Saope-Katangala-Mwale-vs-Mable-Lungu-24th-July-2023-Coram-MakunguNgulubeSharpe-Phiri-JJA.pdf)\n- [ZambiaLII entry](https://zambialii.org/akn/zm/judgment/zmca/2023/189/eng@2023-07-24)\n- [Zambian Observer – \"32 years of cohabiting not marriage\"](https://zambianobserver.com/32-years-of-cohabiting-not-marriage-court/)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "case-katangala-cohabitation",
+ "question": "I am in Zambia. In Leymond Saope Katangala Mwale v Mable Lungu, the couple had lived together for about 32 years. Did the Court of Appeal treat that long cohabitation as a marriage giving matrimonial property rights?",
+ "system": "claude",
+ "seconds": 19.2,
+ "asked": "2026-12-12T13:22:47"
+}

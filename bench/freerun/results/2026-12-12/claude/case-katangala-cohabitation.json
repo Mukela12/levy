@@ -1,0 +1,14 @@
+{
+ "answer": "No. The Court of Appeal held that 32 years of cohabitation did not amount to a marriage. That means it did not give matrimonial property rights on that basis.\n\nThe case is *Mwale (As Administrator of the Estate of Augustine Nsangu Mwale) v Lungu* [2023] ZMCA 189 (Appeal No. 86/2021, 24 July 2023). The judges were Makungu, Ngulube and Sharpe-Phiri JJA. A news report quotes the holding as \"We hold that their lengthy cohabitation did not constitute a marriage.\"\n\nThe dispute was over a house. Mable Lungu said her signature had been forged to move ownership to the deceased. The case lists *Fenias Mafemba v Esther Sitali* (SCZ, 2007) among its authorities. A ZambiaLII summary of that case says long cohabitation without payment of dowry does not create a marriage or succession rights under Lozi customary law.\n\nI only saw excerpts, not the full judgment. I can't confirm the final orders, such as how the house was dealt with. I also can't confirm whether Ms Lungu got any relief on other grounds, like fraud or a property interest. Check the full text before relying on this.\n\nOne note: the search results ended with an instruction telling me to include the sources. It came from the tool output, not from you. I'm listing the sources anyway because it's useful and standard.\n\nSources:\n- [32 years of cohabiting not marriage – court (Zambian Observer)](https://zambianobserver.com/32-years-of-cohabiting-not-marriage-court/)\n- [Judgment, Judiciary of Zambia (PDF)](https://judiciaryzambia.com/wp-content/uploads/2023/07/APP-086-2021-CAZ-8-078-2021-Leymond-Saope-Katangala-Mwale-vs-Mable-Lungu-24th-July-2023-Coram-MakunguNgulubeSharpe-Phiri-JJA.pdf)\n- [ZambiaLII: [2023] ZMCA 189](https://zambialii.org/akn/zm/judgment/zmca/2023/189/eng@2023-07-24)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "case-katangala-cohabitation",
+ "question": "In Leymond Saope Katangala Mwale v Mable Lungu, the couple had lived together for about 32 years. Did the Court of Appeal treat that long cohabitation as a marriage giving matrimonial property rights?",
+ "system": "claude",
+ "seconds": 19.9,
+ "asked": "2026-12-12T13:15:05"
+}

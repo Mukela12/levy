@@ -1,0 +1,13 @@
+{
+ "answer": "No. Zambia’s **Employment Act, Chapter 268** and **Minimum Wages and Conditions of Employment Act, Chapter 276** were repealed when the **Employment Code Act, No. 3 of 2019** took effect on 10 May 2019. The new Act covers employment entitlements, leave and termination. [National Assembly of Zambia: Employment Code Act](https://www.parliament.gov.zm/node/7948) [Commencement Order](https://zambialii.org/akn/zm/act/si/2019/29/eng%402019-05-10)\n\nUpdate the handbook’s main citation to **Employment Code Act, No. 3 of 2019**. For minimum wages and conditions, also cite any applicable current statutory instruments under that Act, such as the **Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023**, which came into operation on 1 January 2024. [Government Gazette: General Order, 2023](https://media.zambialii.org/media/legislation/40831/source_file/ee2c9167022835dd/zm-act-si-2023-48-publication-document.pdf)\n\nThe former Acts may still be mentioned as repealed legislation where relevant to historical or transitional matters, but they are not the right current Acts to cite for the handbook’s leave and termination provisions.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-am-employment-act-repealed",
+ "question": "Our staff handbook says leave and termination are governed by the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. Are those still the right Acts to cite?",
+ "system": "chatgpt",
+ "seconds": 20.8,
+ "asked": "2026-12-12T13:10:00"
+}

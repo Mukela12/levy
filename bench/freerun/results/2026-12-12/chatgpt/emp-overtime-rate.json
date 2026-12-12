@@ -1,0 +1,13 @@
+{
+ "answer": "In Zambia, the general rule is that overtime is paid at **1.5 times your normal hourly rate**. So if your normal hourly rate is **K**, the overtime rate is **K × 1.5** for each overtime hour. [Zambia Employment Code Act, section 44](https://www.parliament.gov.zm/sites/default/files/documents/acts/Employment%20Code%20Act%20No.%203%20of%202019.pdf)\n\nWhether all hours above 40 count as overtime depends on your work schedule and the rules for your type of employment. **If your normal week is 48 hours**, then 54 hours would mean **6 overtime hours**. If you tell me your normal weekly hours and hourly or monthly pay, I can calculate the amount.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "emp-overtime-rate",
+ "question": "I am a machine operator at a factory in Ndola and last week I worked 54 hours. What rate must my employer pay me for the extra hours?",
+ "system": "chatgpt",
+ "seconds": 11.9,
+ "asked": "2026-12-12T13:08:54"
+}

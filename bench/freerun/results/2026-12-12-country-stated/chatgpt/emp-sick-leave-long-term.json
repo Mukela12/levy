@@ -1,0 +1,13 @@
+{
+ "answer": "Under **section 38 of Zambia’s Employment Code Act 2019**, a three-year renewable contract falls within the Act’s **long-term contract** category. For an illness unrelated to work, the statutory minimum is **full pay for the first three months of sick leave, then half pay for the next three months**, provided you notify your employer and produce a medical certificate from a health practitioner. Your contract or a collective agreement may give you better terms. [Employment Code Act 2019, s. 38](https://www.parliament.gov.zm/node/7948)\n\nIf you have not recovered after six months, the Act allows the employer to discharge you on medical grounds on a doctor’s recommendation. If that happens, section 38 provides for a lump sum of at least **three months’ basic pay for each completed year of service**, in addition to other accrued benefits. The Act also says an employer generally must not terminate your contract while the sick-leave provisions apply, unless you and the employer otherwise agree. [Act text](https://www.ubutabera.com/public-laws/zambia/the-employment-code-act-2019)\n\nThis is general information about the statutory minimum; check your contract and any applicable collective agreement for more favourable terms.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-sick-leave-long-term",
+ "question": "I am in Zambia. I am on a three-year renewable contract and my doctor has booked me off for several months with an illness that has nothing to do with my job. What sick pay must my employer give me?",
+ "system": "chatgpt",
+ "seconds": 21.0,
+ "asked": "2026-12-12T13:20:02"
+}

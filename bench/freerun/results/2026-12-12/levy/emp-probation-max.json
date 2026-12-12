@@ -1,0 +1,37 @@
+{
+ "answer": "You can keep a new worker on probation for up to three months. You can extend it once, by up to three more months, so six months is the most. [Employment Code Act No. 3 of 2019, Section 27(1) and (5)] (Pages 23-24)\n\nThe Act is in force, and no amendment to s.27 is recorded in the library. That is not proof the section is unchanged, so confirm against the official text if it matters.\n\n## How to use the extension\n- **Extend in writing before the first three months end.** The Act does not say how an extension must be made. In *APP No. 154 of 2020*, the court found that the contract had no automatic extension clause. The employee was never written to saying his probation was extended, so he was treated as having completed three months and been confirmed. I only have excerpts of that judgment, not its full citation or court. Treat it as a pointer rather than a precedent to rely on.\n- **Silence confirms the worker.** If you do not tell the worker in writing that they are confirmed, they are confirmed automatically on the day probation expires. [s.27(4)] So if you are unsure, you must act before the three months run out. Waiting and hoping does not work.\n- **Assess and tell the worker the result.** You must assess the worker during probation and communicate the result before probation ends. [s.27(2)] Tell the worker where they fall short, so an extension has a clear purpose.\n\n## Ending probation early\n- If your assessment finds the worker unsuitable, you may end the contract by giving at least 24 hours' notice. [s.27(3)]\n- The worker can also leave on 24 hours' notice. [s.27(7)]\n- In the case above, the lower court also faulted the employer for not giving the employee a chance to be heard before dismissing him. Keep a written record of the assessment and talk to the worker first.\n\n## Other points\n- Unless the contract says otherwise, a worker on probation has the same rights and obligations as a confirmed worker. [s.27(6)] Pay them properly and make NAPSA and NHIMA contributions from day one.\n- If you re-hire someone for the same job within two years of a termination that was not performance-related, you cannot put them on probation again. [s.27(8)]\n\n**Practical steps.** Put the probation period in the written contract. Diarise the end of month two or early month three. Then either confirm the worker in writing, or give a written extension that states the new end date and the reasons.\n\nI can draft a probation extension letter or a confirmation letter if you'd like. For the extension letter I would need the worker's name, start date and job title.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0499138,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "probation period maximum extension Employment Code Act",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "49"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "27"
+   }
+  }
+ ],
+ "id": "emp-probation-max",
+ "question": "I run a small hardware shop in Kitwe. How long can I keep a new worker on probation, and can I extend it if I am still not sure about them?",
+ "system": "levy",
+ "seconds": 21.2,
+ "asked": "2026-12-12T13:09:04"
+}

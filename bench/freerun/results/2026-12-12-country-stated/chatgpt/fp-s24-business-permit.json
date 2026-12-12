@@ -1,0 +1,13 @@
+{
+ "answer": "Under section 24 of Zambia’s Immigration and Deportation Act 2010, a business permit may be valid for **up to 10 years**.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "fp-s24-business-permit",
+ "question": "I am in Zambia. Under section 24 of the Immigration and Deportation Act 2010, how long may a business permit be valid?",
+ "system": "chatgpt",
+ "seconds": 9.2,
+ "asked": "2026-12-12T13:19:05"
+}

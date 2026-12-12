@@ -1,0 +1,13 @@
+{
+ "answer": "For a defendant seeking to join someone to High Court proceedings, the starting point is **Order XIV rule 4 of the High Court Rules, Cap. 27 of the Laws of Zambia**. It allows a defendant who claims contribution, indemnity, or other relief against another person to apply to have that person made a party to the suit. [High Court Act, Order XIV rule 4](https://www.judiciaryzambia.com/wp-content/uploads/2020/06/The-High-Court-Act.pdf#page=53)\n\n**Order XIV rule 5(1)** also gives the Court power to add a person who has an interest in the subject matter or may be affected by the outcome. A recent High Court ruling identifies that rule as governing joinder applications. [*Module Metrix Zambia Ltd v Zambia Legacy Missions International* (2025)](https://sheriahub.com/cases/zm/caselaw/module-metrix-zambia-limited-v-zambia-legacy-missions-international-and-3-ors-2018-hpc-0194-2025-zmhc-63-6-august-2025-206992cf61bdd261.pdf#page=6)\n\nWhere the defendant is bringing a **third-party claim**, Order 16 of the Rules of the Supreme Court (White Book) 1999 may provide further procedure. [ICLG, Zambia litigation guide](https://iclg.com/practice-areas/litigation-and-dispute-resolution-laws-and-regulations/zambia/)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "joinder",
+ "question": "In Zambia, what is the governing law for a defendant's application to join another party to High Court proceedings?",
+ "system": "chatgpt",
+ "seconds": 107.5,
+ "asked": "2026-12-12T12:57:16"
+}

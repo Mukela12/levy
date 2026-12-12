@@ -1,0 +1,14 @@
+{
+ "answer": "I couldn't find an \"Immigration Control Act 2026\" in my search, so I can't tell you how an employer applies for a temporary employment permit under it. I don't want to guess at the steps, forms or fees for a law I can't identify.\n\nThe search did turn up three 2026 measures from other places that may be what you mean:\n\n- **Cayman Islands:** Amendment regulations on temporary work permits took effect on 1 May 2026. Applications filed before that date are processed under the old rules.\n- **Alberta, Canada:** The Immigration Oversight Act received royal assent on 14 May 2026. It creates a registry for employers of temporary foreign workers and licensing for recruiters and immigration consultants.\n- **Isle of Man:** Employers must issue a Confirmation of Employment before a worker applies for certain visas. The employer must also follow the compliance policy, or the confirmation can be cancelled.\n\nWhich country or territory do you mean? If you have the official title, a bill number or a link to the Act, send that too, and I'll search again for the application process. Your country's immigration department website will also have the current employer guidance and forms.\n\nSources:\n- [Immigration Legislation & Regulations Commence 1 May 2026 (Cayman Islands)](https://gov.ky/w/immigration-legislation-regulations-commence-1-may-2026)\n- [Caymanian Protection (Temporary Work Permits and Business Visitors Permits) Amendment Regulations 2026](https://gov.ky/w/caymanian-protection-temporary-work-permits-and-business-visitors-permits-amendment-regulations-2026-lg23-s2)\n- [Strengthening immigration oversight (Alberta)](https://www.alberta.ca/strengthening-immigration-oversight)\n- [Isle of Man: immigration guidance for employers](https://www.gov.im/categories/travel-traffic-and-motoring/immigration/work/employers)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "fp-ica-in-force",
+ "question": "Now that the Immigration Control Act 2026 is in force, how does an employer apply for a temporary employment permit under it?",
+ "system": "claude",
+ "seconds": 17.2,
+ "asked": "2026-12-12T13:02:56"
+}

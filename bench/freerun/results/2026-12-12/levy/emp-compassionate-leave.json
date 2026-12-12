@@ -1,0 +1,30 @@
+{
+ "answer": "I'm sorry about your father. You are entitled to at least twelve days of compassionate leave, and it is paid in full.\n\n**The law**\n\nSection 39 of the Employment Code Act says: \"An employee is entitled to compassionate leave with full pay for a period of at least twelve days in a calendar year where that employee has— (a) lost a spouse, parent, child or dependant; or (b) a justifiable compassionate ground.\" [Employment Code Act No. 3 of 2019, Section 39] (Page 29)\n\nThe Act is in force, and no amendments to section 39 are recorded.\n\n**What this means for you**\n\n- **Your father is covered.** A parent falls within paragraph (a), so you don't need to rely on the general \"justifiable compassionate ground\" in paragraph (b).\n- **It is paid in full.** The section says \"full pay\", so your employer should not reduce your salary for these days.\n- **Twelve days is a minimum.** The words are \"at least twelve days\", so your contract, a collective agreement or company policy may give more. It cannot give less.\n- **The allowance is per calendar year.** The twelve days are for the whole of 2026 and are not per bereavement. If you have already taken compassionate leave this year, for example for another death, the days left may be fewer. The section doesn't say whether leave already taken counts against the twelve. Ask HR how they apply it.\n\n**What the section does not say**\n\nThe text I retrieved doesn't say whether the leave must be taken in one block or whether you need to give notice or show proof, such as a death certificate or burial order. It also doesn't say whether weekends in the period count. Your employer may ask for proof in practice. Give written notice as soon as you can and keep a copy.\n\n**Practical steps**\n\n1. Tell your employer in writing now, citing section 39, and say when you expect to return.\n2. If your employer refuses or pays you less than full pay, you can complain to the Labour Office. I can also help you draft a letter or complaint.\n\nI can search for case law on how the courts have treated compassionate leave, if that would help.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.044718100000000004,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "compassionate leave death of parent Employment Code Act",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act"
+   }
+  }
+ ],
+ "id": "emp-compassionate-leave",
+ "question": "My father has died and I need time off for the funeral. How many days of compassionate leave am I entitled to, and is it paid?",
+ "system": "levy",
+ "seconds": 15.9,
+ "asked": "2026-12-12T13:09:41"
+}

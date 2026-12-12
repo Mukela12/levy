@@ -1,0 +1,13 @@
+{
+ "answer": "You apply to the **High Court**, not a subordinate court. The Act gives the High Court jurisdiction over applications for a new tenancy under its Part III procedure. Your rent of K60,000 a year does not change that forum.\n\nThis is general legal information, not advice on your specific case.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "st-business-premises-court",
+ "question": "I am in Zambia. I rent a shop in Lusaka for K60,000 a year and want to apply for a new tenancy under the Landlord and Tenant (Business Premises) Act. Do I apply to the High Court or to a subordinate court?",
+ "system": "chatgpt",
+ "seconds": 11.2,
+ "asked": "2026-12-12T13:21:44"
+}

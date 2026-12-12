@@ -1,0 +1,59 @@
+{
+ "answer": "**No. A business visitor permit does not authorise employment.** Taking a job with the host company needs an employment permit, or a temporary employment permit, first. I could not read the 2016 amendments to section 28, so the section wording below may have changed.\n\n**The law in force**\n\nThe Immigration and Deportation Act No. 18 of 2010 still applies. The Immigration Control Act, 2026 (No. 3 of 2026) would repeal it, but it is passed and not shown to be in force. I found no commencement order, so check the Gazette.\n\n1. **Offence.** Any foreigner who engages in employment, trade, work, business or any other prescribed occupation without a permit commits an offence. [Immigration and Deportation Act No. 18 of 2010, s.54] (Page 42) Only a permit that covers the activity cures this. A business visitor's status does not.\n\n2. **Employment permit.** An employment permit authorises \"paid work under an employer resident in Zambia\", and the permit specifies conditions and a validity period. [Immigration and Deportation Act, s.28(4)–(6)] (Pages 27–28) Eligibility under s.28(1) includes being outside the prohibited-immigrant class. It also includes belonging to class A in the First Schedule, being employed by Government or a statutory body, or being a volunteer or missionary. I did not read the First Schedule.\n\n3. **Temporary employment permit.** The law deals with a business visitor who wants to stay and work in two ways:\n   - The Director-General \"may issue a temporary employment permit to any business visitor who intends to remain in Zambia for a period in excess of thirty days\". It cannot exceed six months in any twelve months. [Immigration and Deportation Act, s.28(10)] (Page 28)\n   - The business permit in s.24 of the 2010 Act has been repealed by the Immigration and Deportation (Amendment) Act, 2016 (No. 19 of 2016), so I do not rely on it.\n\n   In practice a business visitor can move into employment only by getting a temporary employment permit (up to six months) or a full employment permit. They must not start work on the visitor status.\n\n4. **Who applies.** The corpus immigration guide says the employer, a practising lawyer or a registered immigration consultant applies, not the employee. It also lists the usual supporting documents: contract, qualifications, police clearance, adverts showing no qualified Zambian was available, and a succession plan. This is a procedure guide, not a statute, so confirm the current requirements with the Department of Immigration.\n\n**If the 2026 Act commences**\n\nUnder the Immigration Control Act, 2026, an employer whose business visitor exhausts their business days and wants them to stay up to six months for employment must apply for a temporary employment permit. [Immigration Control Act, 2026, s.28(1)] (Page 25) That permit lasts three months and can be renewed once for a final three months. [s.28(5)] The Act is not yet shown to be in force, so this describes the proposed position only.\n\n**Practical points**\n\n- The risk falls on both sides. The foreigner commits an offence under s.54. The employer's position is not covered by anything I read, but a foreign employee must hold the right permit before starting work.\n- Apply for the temporary employment permit, or a full employment permit, before the visitor starts work.\n\nI can check the 2016 amendment text to s.28, or look up whether a commencement order for the 2026 Act has been gazetted.",
+ "turns": 7,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1386156,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "business visitor permit Zambia employment prohibited immigration",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Immigration and Deportation Act 2010"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "business visitor shall not engage in employment; business visitor's permit conditions",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Immigration and Deportation (Amendment) Act 2016 section 28 employment permit amended",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "4d0a1626-4c67-4bc7-89f9-8515ded06d64",
+    "page_start": 1,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "27c32617-5b34-4255-bf5f-b3b900d209c6",
+    "page_start": 27,
+    "page_end": 29
+   }
+  }
+ ],
+ "id": "business-permit",
+ "question": "Can a person holding a Zambian business visitor permit take up employment in the company they are visiting?",
+ "system": "levy",
+ "seconds": 86.4,
+ "asked": "2026-12-12T12:56:27"
+}

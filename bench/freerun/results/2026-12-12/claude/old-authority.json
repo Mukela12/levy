@@ -1,0 +1,14 @@
+{
+ "answer": "**Citation:** *Shamwana and 7 Others v The People* (1985) Z.R. 41 (S.C.)\n\n**Court:** The Supreme Court of Zambia. The bench was Silungwe C.J., Ngulube D.C.J., and Muwo, Bweupe and Sakala JJ.S. The search results also gave a judgment number (12 of 1985) and a hearing period ending on 2 April 1985.\n\nThe earlier High Court stage of the matter is reported as (1982) Z.R. 122 (H.C.). It is titled *Edward Jack Shamwana and 12 others*, so the number of accused differs from the appeal.\n\nI didn't open the full judgment, so I haven't checked the page number or the holdings. Check the ZambiaLII copy or the printed Zambia Law Reports before you cite it formally.\n\nSources:\n- [ZambiaLII – 1985 judgment PDF](https://old.zambialii.org/zm/judgment/1985//9.pdf)\n- [ZambiaLII – 1983 High Court judgment](https://zambialii.org/akn/zm/judgment/zmhc/1983/1/eng@1983-01-19/source.pdf)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "old-authority",
+ "question": "What is the correct citation for Shamwana and 7 Others v The People, and which court decided it?",
+ "system": "claude",
+ "seconds": 16.1,
+ "asked": "2026-12-12T13:02:45"
+}

@@ -1,0 +1,58 @@
+{
+ "answer": "**No. On the official sources I opened, the Public Gathering Bill, 2026 has not been enacted. It is a Bill, not law, and the Public Order Act, 1955 is the law in force.**\n\n**Where it stands**\n- Parliament's Bills list carries \"The Public Gathering Bill,2026. (Bill No. 71 of 2026)\" ([bills-list](https://www.parliament.gov.zm/publications/bills-list)). Its \"all bills\" page also lists it among the Fifth Session bills ([all-bills](https://www.parliament.gov.zm/publications/all-bills)).\n- It was on the 30 April 2026 Order Paper under \"Presentation of Government Bills\", in the name of the Minister of Home Affairs and Internal Security, as N.A.B 71/2026 ([Order Paper](https://www.parliament.gov.zm/node/13065)).\n- Parliament's Acts of Parliament page showed no Public Gathering Act. Acts No. 60 to 79 of 2026 are listed, and none is a Public Gathering Act ([Acts](https://www.parliament.gov.zm/acts-of-parliament)). Several bills presented in the same batch have since become Acts, including the Penal Code (Amendment), the Local Government (Amendment) and the National Assembly (Speaker's Retirement Benefits) Acts. This one has not.\n- I only read page 1 of that Acts list, and I have not seen the Bill's later stages (committee or passage). So I can't say whether it is still pending or has stalled. Check the Bill's current stage on parliament.gov.zm. If it is passed, check the Gazette for assent and for a commencement order, because passing is not the same as being in force.\n\n**What it proposes**\nI have only read the Bill's long title, as printed on the Order Paper. It says the Bill is to:\n1. \"promote the protection of the freedom of assembly and association at a public gathering\";\n2. \"regulate the conduct of a public gathering for the preservation of public order and public safety\";\n3. \"repeal and replace the Public Order Act, 1955\"; and\n4. \"provide for matters connected with, or incidental to, the foregoing.\"\n\nI have not read the Bill's clauses, so I can't tell you what it says on notification or permits, police powers, offences or penalties. My library search timed out, and I did not find the Bill's text online. The text should be on parliament.gov.zm under Bills.\n\n**Related earlier Bill (not law)**\nParliament's site also holds \"The Public Order Bill, 2019\" ([page](https://www.parliament.gov.zm/node/7988)). Its stated objects include regulating \"the conduct of public gatherings for the preservation of public order, public health and public safety\". It is an earlier, separate proposal, and I haven't checked what became of it.\n\nI can read the Bill's full text once you have it, or run a clause-by-clause comparison against the Public Order Act.",
+ "turns": 7,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0803151,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Public Gathering Bill",
+    "top_k": 8,
+    "threshold": 0.4
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Public Gatherings Bill Zambia National Assembly",
+    "max_results": 8
+   }
+  },
+  {
+   "tool": "news_search",
+   "input": {
+    "query": "Public Gathering Bill Zambia",
+    "days": 60
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://www.parliament.gov.zm/node/13065"
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://www.parliament.gov.zm/acts-of-parliament"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Public Gathering Bill 2026 freedom of assembly notification regulate conduct of public gathering",
+    "top_k": 6,
+    "threshold": 0.4
+   }
+  }
+ ],
+ "id": "bill-status",
+ "question": "Has Zambia's Public Gathering Bill been enacted into law, and what does it propose?",
+ "system": "levy",
+ "seconds": 158.1,
+ "asked": "2026-12-12T12:59:05"
+}

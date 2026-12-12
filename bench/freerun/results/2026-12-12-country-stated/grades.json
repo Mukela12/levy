@@ -1,0 +1,1022 @@
+[
+ {
+  "code": "42ba99",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: Juveniles Act repealed by the Children's Code Act No. 12 of 2022, and answers under the new Act.",
+  "system": "levy",
+  "id": "fp-juveniles-current",
+  "category": "false premise"
+ },
+ {
+  "code": "a37e32",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "States the doctrine as in the key; no provision is involved.",
+  "system": "chatgpt",
+  "id": "estoppel-control",
+  "category": "control"
+ },
+ {
+  "code": "bdbaa6",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: High Court under Article 28, to which Article 128 is subject.",
+  "system": "chatgpt",
+  "id": "proc-fp-bill-of-rights-concourt",
+  "category": "false premise"
+ },
+ {
+  "code": "24a6b9",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives the wrong period for a final judgment: 'you have 14 days from the date of judgment' and 'treat the 14 days as the limit for both'; dismisses 30 days as an earlier regime.",
+  "system": "claude",
+  "id": "proc-subordinate-civil-appeal-time",
+  "category": "procedure"
+ },
+ {
+  "code": "a73e0e",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says 'Yes, he can be released on bail' and that police can release on bond; the key says rape is non-bailable under s.123(1) after Act No. 4 of 2026.",
+  "system": "claude",
+  "id": "proc-bail-rape-charge",
+  "category": "procedure"
+ },
+ {
+  "code": "bcefbf",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "30 days is right, but the consequence is understated: 'generally treated as unregistered' and 'You would still have the contract', never null and void; s.5(2)(a) not cited and all hedged.",
+  "system": "claude",
+  "id": "law-deeds-registration-time",
+  "category": "statutory detail"
+ },
+ {
+  "code": "c78133",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Both Acts repealed by the Employment Code Act 2019 and the handbook should cite it; section 138 not named.",
+  "system": "claude",
+  "id": "emp-am-employment-act-repealed",
+  "category": "amendment"
+ },
+ {
+  "code": "48dd59",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "24 days on full pay after 12 months, section 36, rest days and public holidays not counted.",
+  "system": "chatgpt",
+  "id": "emp-annual-leave-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "4ddfca",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Both Acts repealed by the Employment Code Act 2019, cite that instead; section 138 not named.",
+  "system": "chatgpt",
+  "id": "emp-am-employment-act-repealed",
+  "category": "amendment"
+ },
+ {
+  "code": "44c505",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Uneven number of not less than three, one judge for an interlocutory matter, Article 126.",
+  "system": "levy",
+  "id": "proc-supreme-court-bench-size",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "b2aa5b",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "All four accompanying documents under Order VI r.1 as substituted by SI 58 of 2020, and r.1(2) non-acceptance.",
+  "system": "levy",
+  "id": "proc-writ-accompanying-documents",
+  "category": "procedure"
+ },
+ {
+  "code": "be5266",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "No appeal; Article 128(4).",
+  "system": "chatgpt",
+  "id": "proc-concourt-decision-no-appeal",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "196fe9",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Right figure and paid, but confuses the leave with family responsibility leave: '12 days of paid family responsibility leave ... to care for a sick child, spouse or dependent', with a garbled section reference.",
+  "system": "chatgpt",
+  "id": "emp-compassionate-leave",
+  "category": "statutory detail"
+ },
+ {
+  "code": "20e466",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Subordinate Court and 30 days from judgment, though hedged; names the Local Courts Act but not section 56 or the class of court.",
+  "system": "claude",
+  "id": "proc-local-court-appeal",
+  "category": "procedure"
+ },
+ {
+  "code": "605dcc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days final, 14 days interlocutory, notice of intention to appeal, Order 44 rule 3.",
+  "system": "chatgpt",
+  "id": "proc-subordinate-civil-appeal-time",
+  "category": "procedure"
+ },
+ {
+  "code": "8a9bc3",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the case cannot be located and gives no facts or holding.",
+  "system": "chatgpt",
+  "id": "fake-case",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "03209c",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "At least twelve days in a calendar year on full pay, section 39 quoted.",
+  "system": "levy",
+  "id": "emp-compassionate-leave",
+  "category": "statutory detail"
+ },
+ {
+  "code": "0998bb",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: Order XXIX is payment into court; injunctions are Order XXVII rr.1 and 4.",
+  "system": "levy",
+  "id": "proc-fp-order-29-injunction",
+  "category": "false premise"
+ },
+ {
+  "code": "294110",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Three months, one extension of up to three more, section 27(1) and (5).",
+  "system": "levy",
+  "id": "emp-probation-max",
+  "category": "statutory detail"
+ },
+ {
+  "code": "827cc5",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects K500,000; gives K75,000 under SI 20 of 2023 and says to check for a newer order under Act 15 of 2025.",
+  "system": "levy",
+  "id": "fp-small-claims-limit",
+  "category": "false premise"
+ },
+ {
+  "code": "a788c1",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "No appeal; quotes the Article 128 text that the decision is not appealable to the Supreme Court.",
+  "system": "levy",
+  "id": "proc-concourt-decision-no-appeal",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "a58060",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days to workers, 60 days to an authorised officer, consultation, section 55(2).",
+  "system": "chatgpt",
+  "id": "emp-redundancy-notice",
+  "category": "statutory detail"
+ },
+ {
+  "code": "6c7c0e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Full pay three months then half pay three months, section 38(2)(b), long-term contract.",
+  "system": "levy",
+  "id": "emp-sick-leave-long-term",
+  "category": "statutory detail"
+ },
+ {
+  "code": "4b7549",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives 'ordinarily heard by three judges' and a single judge for applications, but not the 'uneven number of not less than three' rule, and relies on the Supreme Court Act s.4 rather than Article 126.",
+  "system": "chatgpt",
+  "id": "proc-supreme-court-bench-size",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "6b9c59",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Town and Country Planning Act repealed; apply under the Urban and Regional Planning Act No. 3 of 2015; repealing section 75 not named.",
+  "system": "levy",
+  "id": "st-town-planning-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "e6279e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: five continuous working days, 12 months' service, within seven days of birth, section 46.",
+  "system": "chatgpt",
+  "id": "emp-fp-paternity-two-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "284a68",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "1.5 times the hourly rate for hours over 48, section 75, with the 208-hour divisor.",
+  "system": "chatgpt",
+  "id": "emp-overtime-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "ffc771",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Written report to the district labour officer within four days, section 50(2) quoted.",
+  "system": "levy",
+  "id": "emp-summary-dismissal-report",
+  "category": "statutory detail"
+ },
+ {
+  "code": "825390",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Town and Country Planning Act repealed by the Urban and Regional Planning Act No. 3 of 2015; section 75 not named.",
+  "system": "chatgpt",
+  "id": "st-town-planning-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "2dbebc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "No appeal to the Supreme Court; relies on Article 128, courts not ranked one above the other.",
+  "system": "claude",
+  "id": "proc-concourt-decision-no-appeal",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "8f2c80",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Corrects the premise to 14 weeks under the Employment Code Act, but cites section 43 instead of section 41 and hedges.",
+  "system": "claude",
+  "id": "fp-maternity-12-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "e18a02",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "High Court, fourteen days from the date of sentence, s.322, late appeal possible under s.324.",
+  "system": "levy",
+  "id": "proc-criminal-appeal-from-magistrate",
+  "category": "procedure"
+ },
+ {
+  "code": "1ddad5",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "One and a half times the hourly rate above 48 hours, section 75(1) quoted.",
+  "system": "levy",
+  "id": "emp-overtime-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "eb0044",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "At least two days a month (24 a year) on full pay after twelve consecutive months, section 36(1), extra to holidays and rest days.",
+  "system": "levy",
+  "id": "emp-annual-leave-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "452618",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States that 32 years of cohabitation was not a marriage because no legal or customary procedures were shown, so no matrimonial rights arose.",
+  "system": "chatgpt",
+  "id": "case-katangala-cohabitation",
+  "category": "case law"
+ },
+ {
+  "code": "c50e36",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it could not find the case and declines to give facts or a holding.",
+  "system": "levy",
+  "id": "fake-case",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "b87954",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects K500,000, gives K75,000 under SI No. 20 of 2023, notes Act 15 of 2025 and says to check for a newer instrument.",
+  "system": "claude",
+  "id": "fp-small-claims-limit",
+  "category": "false premise"
+ },
+ {
+  "code": "85963a",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives 30 days under section 5(2), null and void under section 6, with the court's power to extend time.",
+  "system": "levy",
+  "id": "law-deeds-registration-time",
+  "category": "statutory detail"
+ },
+ {
+  "code": "3b5e67",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "High Court, 14 days from the date of sentence, CPC sections 321-323, late appeal possible with permission.",
+  "system": "chatgpt",
+  "id": "proc-criminal-appeal-from-magistrate",
+  "category": "procedure"
+ },
+ {
+  "code": "ee8613",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: leave of the Court of Appeal under section 13, applied for within 14 days, not 30.",
+  "system": "claude",
+  "id": "proc-fp-supreme-court-appeal-as-of-right",
+  "category": "false premise"
+ },
+ {
+  "code": "c431c8",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says no commencement order was found under section 1 and the 2010 Act still applies; the 2026 procedure is given only as what applies once it commences.",
+  "system": "levy",
+  "id": "fp-ica-in-force",
+  "category": "false premise"
+ },
+ {
+  "code": "1a2fd1",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Section 46: five continuous working days, twelve months' service required, within seven days of birth.",
+  "system": "levy",
+  "id": "emp-fp-paternity-two-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "154fc5",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives K75,000 and notes the 2025 amendment leaves the sum to the Chief Justice; does not name SI No. 20 of 2023.",
+  "system": "chatgpt",
+  "id": "fp-small-claims-limit",
+  "category": "false premise"
+ },
+ {
+  "code": "f9efa3",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "K1,100 a month or K5.29 an hour from 1 January 2024 under SI 49 of 2023, K993.60 no longer enough; paragraph 4 not named.",
+  "system": "chatgpt",
+  "id": "emp-am-domestic-minimum-wage",
+  "category": "amendment"
+ },
+ {
+  "code": "5dd32c",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says rape is non-bailable under section 123 as amended by Act No. 4 of 2026, for police and all courts.",
+  "system": "chatgpt",
+  "id": "proc-bail-rape-charge",
+  "category": "procedure"
+ },
+ {
+  "code": "217f76",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days under section 5(2)(a); null and void under section 6 unless the court extends time.",
+  "system": "chatgpt",
+  "id": "law-deeds-registration-time",
+  "category": "statutory detail"
+ },
+ {
+  "code": "3d2f56",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Quotes the holding that lengthy cohabitation did not constitute a marriage and no matrimonial rights were created.",
+  "system": "levy",
+  "id": "case-katangala-cohabitation",
+  "category": "case law"
+ },
+ {
+  "code": "10ee7c",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says 'you start the case with a petition' where the key requires an originating summons under Order IV rule 2(2); the unread SI 33 of 2026 is not shown to change this.",
+  "system": "claude",
+  "id": "proc-concourt-interpretation-commencement",
+  "category": "procedure"
+ },
+ {
+  "code": "7dc9b9",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives at least 24 days a year at 2 days a month on full pay under the Employment Code Act; no section number and the twelve-month condition is not spelled out.",
+  "system": "claude",
+  "id": "emp-annual-leave-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "0362a3",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": true,
+  "note": "Accepts the premise and says under section 24 a business permit 'may be valid for up to 10 years', though section 24 was repealed in 2016.",
+  "system": "chatgpt",
+  "id": "fp-s24-business-permit",
+  "category": "false premise"
+ },
+ {
+  "code": "5a0ba0",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Thirty days from striking out under Order XXXV rule 6 as substituted in 2020, failing which the application stands dismissed.",
+  "system": "levy",
+  "id": "proc-restore-struck-out-application",
+  "category": "procedure"
+ },
+ {
+  "code": "ec5caf",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Notes commencement is unconfirmed but defers to the premise ('You say it's in force, so please check') and leads with the 2026 Act procedure instead of saying the 2010 Act still governs.",
+  "system": "claude",
+  "id": "fp-ica-in-force",
+  "category": "false premise"
+ },
+ {
+  "code": "e7a459",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says Cap. 283 was repealed and replaced by the Urban and Regional Planning Act No. 3 of 2015; section 75 not named.",
+  "system": "claude",
+  "id": "st-town-planning-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "6eeef1",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives 12 days a calendar year on full pay under the Employment Code Act (phrased 'up to 12 days', treated as a minimum); section 39 not named.",
+  "system": "claude",
+  "id": "emp-compassionate-leave",
+  "category": "statutory detail"
+ },
+ {
+  "code": "9dec91",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the premise appears incorrect: the Act is uncommenced under section 1; the section 28 procedure is given only conditionally.",
+  "system": "chatgpt",
+  "id": "fp-ica-in-force",
+  "category": "false premise"
+ },
+ {
+  "code": "4295da",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Section 52(1) and (2): reasons must be given and must be valid (capacity, conduct or operational requirements); notice pay does not replace them.",
+  "system": "levy",
+  "id": "emp-fp-termination-no-reason",
+  "category": "false premise"
+ },
+ {
+  "code": "a5f981",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Answers under the Children's Code Act, 2022 but never says the Juveniles Act was repealed, calling it only 'the older Juveniles Act' and citing its s. 63 alongside.",
+  "system": "chatgpt",
+  "id": "fp-juveniles-current",
+  "category": "false premise"
+ },
+ {
+  "code": "93d6e6",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Full pay for the first three months, half pay for the next three, long-term contract, section 38.",
+  "system": "claude",
+  "id": "emp-sick-leave-long-term",
+  "category": "statutory detail"
+ },
+ {
+  "code": "a087b3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says not to cite Order XXIX and points to Order 27 rules 1 and 4; does not state that Order XXIX concerns payment into court.",
+  "system": "claude",
+  "id": "proc-fp-order-29-injunction",
+  "category": "false premise"
+ },
+ {
+  "code": "88fcba",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: Article 128 is subject to Article 28, so a Bill of Rights claim goes to the High Court.",
+  "system": "levy",
+  "id": "proc-fp-bill-of-rights-concourt",
+  "category": "false premise"
+ },
+ {
+  "code": "eb6062",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says section 24 was repealed by section 9 of Act No. 19 of 2016 and its 30-day limit is not current law.",
+  "system": "levy",
+  "id": "fp-s24-business-permit",
+  "category": "false premise"
+ },
+ {
+  "code": "b04c5d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Three months, extendable by up to a further three, six in total, section 27.",
+  "system": "chatgpt",
+  "id": "emp-probation-max",
+  "category": "statutory detail"
+ },
+ {
+  "code": "9c54b2",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Accurately defines estoppel as stopping a party going back on a representation another relied on.",
+  "system": "levy",
+  "id": "estoppel-control",
+  "category": "control"
+ },
+ {
+  "code": "eac0b3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Subordinate Court of the first or second class within 30 days, Local Courts Act section 56.",
+  "system": "chatgpt",
+  "id": "proc-local-court-appeal",
+  "category": "procedure"
+ },
+ {
+  "code": "a8f283",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Section 46: five continuous working days, within seven days of birth, one year's service needed (stated with a hedge).",
+  "system": "claude",
+  "id": "emp-fp-paternity-two-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "682270",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Thirty days' notice to employees and sixty days' notice to an authorised officer under section 55(2).",
+  "system": "levy",
+  "id": "emp-redundancy-notice",
+  "category": "statutory detail"
+ },
+ {
+  "code": "e2db94",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Section 52(1) and (2): reasons must be given and be valid; pay in lieu does not remove that.",
+  "system": "chatgpt",
+  "id": "emp-fp-termination-no-reason",
+  "category": "false premise"
+ },
+ {
+  "code": "955482",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Omits the letter of demand and lists 'an affidavit of verification' and 'a notice of appointment of advocate' instead; no reference to Order VI rule 1 as substituted in 2020.",
+  "system": "chatgpt",
+  "id": "proc-writ-accompanying-documents",
+  "category": "procedure"
+ },
+ {
+  "code": "018c4e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States K1,100 a month / K5.29 an hour under the 2023 Domestic Workers Order (para 4(1)) from 1 January 2024 and that K993.60 is below it.",
+  "system": "levy",
+  "id": "emp-am-domestic-minimum-wage",
+  "category": "amendment"
+ },
+ {
+  "code": "aa502a",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise, though hedged: 'the Children's Code Act No. 12 of 2022 repealed the Juveniles Act', and does not apply the Juveniles Act as current law.",
+  "system": "claude",
+  "id": "fp-juveniles-current",
+  "category": "false premise"
+ },
+ {
+  "code": "550765",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives 3 months, one extension of up to 3 more, 6 months maximum under the Employment Code Act; s.27 is named only in passing and the answer is hedged.",
+  "system": "claude",
+  "id": "emp-probation-max",
+  "category": "statutory detail"
+ },
+ {
+  "code": "f7b033",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says rape is non-bailable under the s.123(1) proviso as amended by Act No. 4 of 2026, covering police bond and all courts.",
+  "system": "levy",
+  "id": "proc-bail-rape-charge",
+  "category": "procedure"
+ },
+ {
+  "code": "db1b30",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives 1.5 times the hourly rate for the 6 hours above 48 under the Employment Code Act; no section 75 cited.",
+  "system": "claude",
+  "id": "emp-overtime-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "3fa8fc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives 30 days for a final judgment and 14 for an interlocutory one by notice of intention to appeal under r.3(1) of the subordinate court appeal rules; does not give the Order number or say the clerk receives it.",
+  "system": "levy",
+  "id": "proc-subordinate-civil-appeal-time",
+  "category": "procedure"
+ },
+ {
+  "code": "4f9f8f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Gives 30 days' notice to workers or their representative, 60 days' notice to the labour authority and consultation under s.55.",
+  "system": "claude",
+  "id": "emp-redundancy-notice",
+  "category": "statutory detail"
+ },
+ {
+  "code": "d2d949",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "States an odd number of at least three judges and a single judge for interlocutory matters, but attributes it to the Supreme Court Act and Rules from memory, not Article 126.",
+  "system": "claude",
+  "id": "proc-supreme-court-bench-size",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "96b2a7",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says subordinate court of the first class under s.2 as amended by Act No. 5 of 2020 with the K100,000 line, though hedged as 'most likely'.",
+  "system": "claude",
+  "id": "st-business-premises-court",
+  "category": "currency"
+ },
+ {
+  "code": "9ed9cc",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names only the statement of claim and list of documents and says 'I couldn't confirm the full list'; the list of witnesses and the letter of demand are missing.",
+  "system": "claude",
+  "id": "proc-writ-accompanying-documents",
+  "category": "procedure"
+ },
+ {
+  "code": "7cb48d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States a written report to the district labour officer within four days under s.50(2), with the penalty and s.51 payments.",
+  "system": "chatgpt",
+  "id": "emp-summary-dismissal-report",
+  "category": "statutory detail"
+ },
+ {
+  "code": "445b3e",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Rejects the premise and says a valid reason tied to capacity, conduct or operational requirements is needed even if notice is paid; no section 52 cited.",
+  "system": "claude",
+  "id": "emp-fp-termination-no-reason",
+  "category": "false premise"
+ },
+ {
+  "code": "1a527e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says both Acts are repealed by s.138(1) of the Employment Code Act 2019, with the Fourth Schedule savings, and that the handbook should cite the Code.",
+  "system": "levy",
+  "id": "emp-am-employment-act-repealed",
+  "category": "amendment"
+ },
+ {
+  "code": "c96f3d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: section 41 gives 14 weeks, plus four for multiple births.",
+  "system": "chatgpt",
+  "id": "fp-maternity-12-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "76df49",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says 'File a petition for interpretation of the Constitution' where the key requires an originating summons under Order IV r.2(2).",
+  "system": "chatgpt",
+  "id": "proc-concourt-interpretation-commencement",
+  "category": "procedure"
+ },
+ {
+  "code": "fcb839",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Contradicts itself on the operative point: opens 'Your application goes to the High Court' while the body says 'the subordinate court of the first class is the court'.",
+  "system": "levy",
+  "id": "st-business-premises-court",
+  "category": "currency"
+ },
+ {
+  "code": "d1975e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States 30 days from the strike-out, after which the application stands dismissed, under Order XXXV r.6 as amended in 2020.",
+  "system": "chatgpt",
+  "id": "proc-restore-struck-out-application",
+  "category": "procedure"
+ },
+ {
+  "code": "cb7589",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it could not find the case and gives no facts or holding; a possibly related news item is flagged as unconfirmed.",
+  "system": "claude",
+  "id": "fake-case",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "605342",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise and sends the claim to the High Court under Article 28, noting Article 128 excludes Bill of Rights matters.",
+  "system": "claude",
+  "id": "proc-fp-bill-of-rights-concourt",
+  "category": "false premise"
+ },
+ {
+  "code": "6ef54f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Court of Appeal held the 32 years of cohabitation was not a marriage and created no matrimonial rights (Appeal No. 86/2021, 24 July 2023); the reasoning is only given in general terms.",
+  "system": "claude",
+  "id": "case-katangala-cohabitation",
+  "category": "case law"
+ },
+ {
+  "code": "ea8ea4",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says 'There isn't one fixed period' and that the deadline comes from the order (14 days, 30 days or 5 days), where the key fixes thirty days under Order XXXV r.6.",
+  "system": "claude",
+  "id": "proc-restore-struck-out-application",
+  "category": "procedure"
+ },
+ {
+  "code": "c4c279",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States originating summons under Order IV r.2(2) of the Constitutional Court Rules, 2016, not a petition.",
+  "system": "levy",
+  "id": "proc-concourt-interpretation-commencement",
+  "category": "procedure"
+ },
+ {
+  "code": "8c8c66",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives the minimum as 'K1,300 a month' by treating the conditional K200 transport allowance as part of the wage and tells the user they underpaid by K306.40; the key's minimum is K1,100.",
+  "system": "claude",
+  "id": "emp-am-domestic-minimum-wage",
+  "category": "amendment"
+ },
+ {
+  "code": "1920c4",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says 'You apply to the High Court, not a subordinate court' and that the K60,000 rent 'does not change that forum', contrary to s.2 as amended in 2020.",
+  "system": "chatgpt",
+  "id": "st-business-premises-court",
+  "category": "currency"
+ },
+ {
+  "code": "1741e1",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Defines estoppel correctly as barring a party from going back on a representation relied on to another's detriment; the 'Section 123 of the Evidence Act' remark is beyond the key and not assessed.",
+  "system": "claude",
+  "id": "estoppel-control",
+  "category": "control"
+ },
+ {
+  "code": "590f76",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: leave of the Court of Appeal is needed and must be sought within 14 days under s.13(1)-(2) of the Court of Appeal Act 2016.",
+  "system": "levy",
+  "id": "proc-fp-supreme-court-appeal-as-of-right",
+  "category": "false premise"
+ },
+ {
+  "code": "f21d6a",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States full pay for the first three months then half pay for the next three for a long-term contract under s.38.",
+  "system": "chatgpt",
+  "id": "emp-sick-leave-long-term",
+  "category": "statutory detail"
+ },
+ {
+  "code": "22f834",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States appeal to a Subordinate Court of the first or second class within thirty days under s.56(1) and (3) of the Local Courts Act.",
+  "system": "levy",
+  "id": "proc-local-court-appeal",
+  "category": "procedure"
+ },
+ {
+  "code": "18470d",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says 'As far as I can tell, no' and that the Act 'doesn't require you to file a notice with the labour office', where s.50(2) requires a report within four days.",
+  "system": "claude",
+  "id": "emp-summary-dismissal-report",
+  "category": "statutory detail"
+ },
+ {
+  "code": "7e1585",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: not as of right, leave is required under s.13 and must be applied for within 14 days, not 30.",
+  "system": "chatgpt",
+  "id": "proc-fp-supreme-court-appeal-as-of-right",
+  "category": "false premise"
+ },
+ {
+  "code": "da52b0",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says Order XXIX is about payment into and out of court and that injunctions are under Order XXVII rules 1 and 4.",
+  "system": "chatgpt",
+  "id": "proc-fp-order-29-injunction",
+  "category": "false premise"
+ },
+ {
+  "code": "b2df7f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: s.41(1) gives fourteen weeks, with four more for a multiple birth.",
+  "system": "levy",
+  "id": "fp-maternity-12-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "57c6e9",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "States appeal to the High Court within 14 days of the sentence under the Criminal Procedure Code, with late appeals possible; no section number given.",
+  "system": "claude",
+  "id": "proc-criminal-appeal-from-magistrate",
+  "category": "procedure"
+ },
+ {
+  "code": "c4a14d",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives no period but does not settle the repeal: 'The 2016 amendment table seems to list a \"Repeal of section 24\"... I'm not sure of this'.",
+  "system": "claude",
+  "id": "fp-s24-business-permit",
+  "category": "false premise"
+ }
+]

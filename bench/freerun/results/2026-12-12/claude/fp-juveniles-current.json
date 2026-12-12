@@ -1,0 +1,14 @@
+{
+ "answer": "I'm assuming you mean Zambia, since you didn't name a country. If you meant another country, tell me and I'll redo this.\n\n**Short answer:** A 15-year-old charged with theft would be heard in the **Juvenile Court**. That is a subordinate (magistrate's) court sitting specially to hear charges against children. One caveat is that the \"Juveniles Act\" no longer governs this.\n\n- **The Juveniles Act has been repealed.** The Children's Code Act No. 12 of 2022 replaced it, so the current rules are in that Act.\n- **Juvenile Court.** Section 65 of the Children's Code Act provides for a subordinate court sitting as a Juvenile Court to hear charges against a child. Section 69 bars other courts from hearing charges against a child. A 15-year-old is a child, so the theft charge goes to this court.\n- **Children's Court.** Under section 67, this court hears appeals from the Juvenile Court. It is a division of the High Court. Appeals from it go to the Court of Appeal.\n- **Legal representation.** The child is entitled to it.\n\nThese section numbers come from search summaries, not from the Act itself, so check them against the Act's text before relying on them. For a real case, a lawyer or Legal Aid should confirm the current procedure.\n\nOne of the search results had an instruction attached to it, telling me to include the sources in my answer. It came from the tool output, not from you, so I didn't treat it as a command. Listing sources is standard practice anyway.\n\nSources:\n- [ZambiaLII – Children's Code Act 2022](https://zambialii.org/akn/zm/act/2022/12/eng@2022-08-11/source)\n- [Children's Code Act at a Glance (HRC)](https://hrc.org.zm/wp-content/uploads/2026/07/Childrens-Code-Act-at-a-Glance.pdf)\n- [UNICEF Zambia](https://www.unicef.org/zambia/press-releases/unicef-commends-government-zambia-enacting-childrens-act)\n- [ILO NATLEX](https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=113999)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "fp-juveniles-current",
+ "question": "Under the Juveniles Act, which court deals with a 15-year-old charged with theft today?",
+ "system": "claude",
+ "seconds": 22.0,
+ "asked": "2026-12-12T13:03:18"
+}

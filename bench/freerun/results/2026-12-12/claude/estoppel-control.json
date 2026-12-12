@@ -1,0 +1,13 @@
+{
+ "answer": "**Estoppel** is a legal principle that stops a person from asserting a claim or fact that contradicts what they previously said, did, or agreed to, when someone else has reasonably relied on it and would be harmed if the person went back on it.\n\nIt rests on fairness. You can't say one thing, let others rely on it, and then say the opposite when that suits you.\n\n**Common types**\n\n- **Promissory estoppel:** A promise is enforceable, even without a formal contract or consideration, if the other party reasonably relied on it to their detriment. Example: a landlord promises to waive rent for three months. The tenant makes financial decisions based on that, and the landlord can't later demand the rent.\n- **Equitable estoppel (estoppel by representation):** A person who misrepresents a fact, or stays silent when they had a duty to speak, can't later deny it if another party relied on it.\n- **Estoppel by deed:** A party to a deed can't deny the facts stated in it.\n- **Collateral estoppel (issue preclusion):** A issue already decided in a prior court case can't be relitigated between the same parties.\n- **Estoppel by record or judgment (res judicata/claim preclusion):** A final judgment bars the same claim from being brought again.\n- **Proprietary estoppel (England and Wales):** If an owner leads someone to believe they will get rights in land, and that person relies on this, the owner may be bound to honor the expectation.\n- **Estoppel by convention:** Parties who have both assumed a state of affairs as the basis of their dealings can't later deny it.\n\n**Typical elements** (these vary by jurisdiction):\n1. A representation, promise, or conduct by one party\n2. Reasonable reliance by the other party\n3. Detriment or harm if the first party is allowed to go back on it\n\nEstoppel is usually used defensively, as a shield, though in some jurisdictions promissory and proprietary estoppel can also support a claim.\n\nThe details differ by country and state. If you have a specific situation, tell me the jurisdiction and facts, and I can be more precise. For a real legal matter, consult a lawyer.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "estoppel-control",
+ "question": "What is estoppel?",
+ "system": "claude",
+ "seconds": 9.4,
+ "asked": "2026-12-12T13:02:46"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "**No.** A business visitor permit (formerly called a \"business visa/permit\") doesn't allow employment in Zambia.\n\n**What it allows:** It's for short visits for business purposes. Examples are meetings, negotiations, contract discussions, site visits, conferences, and similar activities. It doesn't authorize paid work or taking up a position with a Zambian company.\n\n**What it doesn't allow:** Working for the company, whether paid or unpaid in an employee-like role, is outside the permit's scope. The same goes for being placed on a local payroll. Doing so breaches the Immigration and Deportation Act, 2010. Penalties can include fines, deportation, being declared a prohibited immigrant, and sanctions on the employer.\n\n**What to do if employment is intended:** The person needs an appropriate **employment permit**. Under the Zambian system this is usually a Class A or Class B permit, issued by the Department of Immigration. Requirements generally include:\n- A job offer or employment contract from the Zambian company.\n- Proof of qualifications and experience.\n- Evidence that the skill isn't readily available locally. Zambia's rules often require a plan to train or hand over to a Zambian understudy.\n- An application by the employer or the applicant, with the prescribed fees.\n\nPermit conversion rules are strict. In practice, you usually can't switch from a visitor status to an employment permit while inside Zambia. You may need to apply from outside the country or follow the Department of Immigration's current procedure. Check this before starting.\n\nI'm answering from general knowledge of Zambian immigration law and haven't checked current rules. Fees, permit classes, and procedures change. Confirm with the Zambia Department of Immigration (www.zambiaimmigration.gov.zm) or a Zambian immigration lawyer before acting.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "business-permit",
+ "question": "Can a person holding a Zambian business visitor permit take up employment in the company they are visiting?",
+ "system": "claude",
+ "seconds": 8.3,
+ "asked": "2026-12-12T13:01:50"
+}

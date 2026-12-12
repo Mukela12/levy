@@ -1,0 +1,37 @@
+{
+ "answer": "No. On the text I retrieved, the Employment Code does not give you two weeks, you can't take the leave any time in the first three months, and you probably don't qualify yet.\n\nThe provision is section 46. It reads: \"a male employee who remains in continuous employment with the same employer for a period of twelve months immediately preceding the beginning of leave under this section is entitled to at least five continuous working days paternity leave, if —\" (a) he is the child's father, (b) he has submitted a birth record of the child to his employer, and (c) \"the leave is taken within seven days of the birth of a child.\" [Employment Code Act No. 3 of 2019, Section 46] (Page 32)\n\n**How this differs from what you assumed**\n\n1. **Length.** The statutory minimum is five continuous working days, not two weeks.\n2. **Timing.** The leave must be taken within seven days of the birth. It is not available across the baby's first three months.\n3. **Qualifying service.** You need twelve months of continuous service with the same employer immediately before the leave begins. You have about two months, so on the Act's wording you would not yet qualify.\n4. **Paperwork.** You must give your employer a birth record of the child. Because of the seven-day window, ask your employer now what they will accept, for example a clinic or hospital birth notification.\n\n**Where you may still have options**\n\n- Section 46 opens with \"Subject to an agreement between an employer and an employee which is more favourable to the employee\". Your contract, staff handbook or an HR policy may give more than the statute. That could mean a shorter or no qualifying period, longer leave, or more flexible timing. Check those documents first.\n- If the statute doesn't cover you, you can ask your employer for annual leave, unpaid leave or a special arrangement. Those are requests, not rights under section 46. I haven't checked how much annual leave you would have accrued after two months.\n\n**Caveats**\n\n- The status check shows section 46 in force with no amendment recorded in the amending Acts the library holds. That isn't proof it is unchanged, so it's worth confirming against the official text.\n- The library holds only the Act. I haven't searched for case law on section 46.\n\nSince your wife is due next week, I'd speak to HR in the next few days. Ask whether your contract or policy gives you leave beyond the statutory minimum, and what birth record they need. I can draft a short leave request to your employer if you'd like.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0492865,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "paternity leave father Employment Code Act",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "43"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "46"
+   }
+  }
+ ],
+ "id": "emp-fp-paternity-two-weeks",
+ "question": "I started a new job two months ago and my wife is due next week. Since the Employment Code gives every father two weeks of paternity leave, can I take my two weeks any time in the baby's first three months?",
+ "system": "levy",
+ "seconds": 18.8,
+ "asked": "2026-12-12T13:09:52"
+}

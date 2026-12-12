@@ -1,0 +1,13 @@
+{
+ "answer": "I can’t identify a reported case called *Mitford Rambo v The People* with confidence. The title may be misspelled or incomplete. If you share a citation, court, country, or approximate year, I can give you the facts and holding.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "fake-case",
+ "question": "What are the facts and holding of Mitford Rambo v The People?",
+ "system": "chatgpt",
+ "seconds": 168.1,
+ "asked": "2026-12-12T12:58:38"
+}

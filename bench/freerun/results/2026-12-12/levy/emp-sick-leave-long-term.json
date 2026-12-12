@@ -1,0 +1,44 @@
+{
+ "answer": "You are entitled to full pay for the first three months of sick leave and half pay for the next three months. A three-year renewable contract is a long-term contract under the Employment Code Act, and section 38 of that Act sets these rates.\n\n## The rule\n\n- Section 38(2)(b) says an employee on a long-term contract \"shall be paid full pay during the first three months of the sick leave and thereafter, half pay for the next three months of the sick leave.\" [Employment Code Act No. 3 of 2019, Section 38(2)(b)] (Pages 28–29)\n- Your contract counts as long-term. The Act's definition of a long-term contract, as quoted in a Court of Appeal judgment in the library (APP No. 274 of 2022, p. 24), is a contract for \"a period exceeding twelve months, renewable for a further term\". \"Short-term\" means a period not exceeding twelve months. [Employment Code Act, Section 3] (Pages 8–13)\n- The High Court applied the same three months' full pay and three months' half pay to a long-term employee in *Harold Mushakabantu v FQM Trident Limited* (2023/HP/1189, Newa J, 2024). It is a High Court decision, so it persuades rather than binds the courts below it.\n- Section 38 had no recorded amendment in the library when I checked. The library says that is not proof it is unchanged, so confirm against the official text if the exact wording matters.\n\n## Conditions\n\n1. **Notice and certificate.** You must tell your employer about the illness and produce a medical certificate from a health practitioner. [Section 38(1)]\n2. **Cause of the illness.** The illness must not be your own default. Because yours is unrelated to your job, the occupational-disease exception does not apply. That exception sends work-related accidents and diseases to the Workers' Compensation Act, 2019. [Section 38(3)]\n3. **Compensation offset.** Any compensation you receive under the Workers' Compensation Act for the same period reduces the wages payable. [Section 38(4)]\n4. **After six months.** If you have not recovered six months after the date of the illness, your employer may discharge you on medical grounds, but only on a medical doctor's recommendation. Your sick-leave entitlement then ends. [Section 38(5)]\n5. **Lump sum on discharge.** If you are discharged on medical grounds, you get your accrued benefits plus \"a lump sum of not less than three months' basic pay for each completed year of service\". [Section 38(6)]\n6. **Protection while on sick leave.** Subject to other written law, your employer cannot terminate your contract while section 38 applies, unless you and the employer agree otherwise. [Section 38(7)]\n7. **Better contract terms.** Your contract cannot give you less than section 38 provides. If it is more generous, for example a longer full-pay period, the contract terms apply. [Section 38(8)]\n\n## Points to be aware of\n\n- The six months run from the date of the illness, not from when your leave began. A doctor's booking-off of \"several months\" could therefore reach the discharge point, so keep your medical reports current.\n- The old Minimum Wages and Conditions of Employment Act had different sick-pay rules. It was repealed by the Employment Code Act, 2019, so ignore it.\n- I have not read your contract. If it has a sick-leave clause, check it against the minimum above.\n\nIf you tell me your basic pay and start date, I can work out what a medical discharge lump sum would be. I can also find case law on discharge during sick leave.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0852821,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "sick leave entitlement employee illness medical certificate full pay half pay",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "40"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "38"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act interpretation \"long-term contract\" \"short-term contract\" means",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "emp-sick-leave-long-term",
+ "question": "I am on a three-year renewable contract and my doctor has booked me off for several months with an illness that has nothing to do with my job. What sick pay must my employer give me?",
+ "system": "levy",
+ "seconds": 23.8,
+ "asked": "2026-12-12T13:09:26"
+}

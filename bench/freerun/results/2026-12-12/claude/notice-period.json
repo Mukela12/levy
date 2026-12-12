@@ -1,0 +1,14 @@
+{
+ "answer": "Zambian law doesn't set a separate notice period for contracts longer than six months. The Employment Code Act No. 3 of 2019 (section 53) deals with notice of termination. It requires two things:\n\n- **Written notice:** Notice to end a contract of more than six months must be in writing.\n- **Notice period:** The period is whatever the contract specifies. If the contract is silent, the fallback is generally 30 days.\n\nThe employer can pay in lieu of notice instead of serving it. Notice is not required for dismissal for gross misconduct.\n\nI couldn't open the Act's text. The 30-day fallback comes from a secondary summary (WageIndicator), which cites the Employment Code. Check section 53 itself before relying on it. A contract or collective agreement can also set a longer period, so read the employee's contract.\n\nSources:\n- [WageIndicator Zambia: Notice and Severance](https://wageindicator.org/en-zm/work-in-zambia/labour-law/contracts-and-dismissals/notice-and-severance)\n- [Employment Code Act, FAOLEX](https://faolex.fao.org/docs/pdf/zam224519.pdf)",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "notice-period",
+ "question": "What notice period does Zambian law require to terminate a contract of employment of more than six months?",
+ "system": "claude",
+ "seconds": 26.2,
+ "asked": "2026-12-12T13:02:07"
+}

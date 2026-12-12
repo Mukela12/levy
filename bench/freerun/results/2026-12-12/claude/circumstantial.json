@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambian law, which follows the English common-law approach, a trial judge must be satisfied of one key thing before convicting on circumstantial evidence alone.\n\n**The rule:** The judge must be satisfied that the inference of guilt is the **only reasonable inference** that can be drawn from the facts. In other words, the circumstantial evidence must \"**take the case out of the realm of conjecture** so that it attains such a degree of cogency which can permit only an inference of guilt.\" If another reasonable inference is open, such as one consistent with innocence, the court must not convict.\n\n**Main authorities (from memory, so please check them):**\n- ***David Zulu v The People* (1977) ZR 151 (SC):** This is the leading Zambian case. The Supreme Court held that a judge should convict on circumstantial evidence only if he has first **excluded the possibility of \"co-existing circumstances\" that would weaken or destroy the inference of guilt**. The court also stressed that the evidence must **point irresistibly** to the accused.\n- ***Dorothy Mutale and Richard Phiri v The People* (1997) SJ (SC):** This case is usually cited for the principle that the court must guard against drawing inferences too readily. The evidence must be so strong that guilt is the only conclusion.\n- The English cases ***R v Hodge* (1838)** and ***Teper v R* [1952] AC 480** are also persuasive. *Teper* is often quoted for the point that circumstantial evidence must not be mere speculation.\n\n**In practice, the judge should:**\n1. Identify each proven primary fact, and be satisfied it is established by credible evidence.\n2. Consider the cumulative effect of those facts, not each one separately.\n3. Actively consider and exclude any reasonable innocent explanation, including any explanation the accused gives.\n4. Convict only if guilt is the sole rational inference, with the case proved **beyond reasonable doubt**.\n\nIf the evidence supports two equally plausible inferences, one innocent and one guilty, the accused gets the benefit of the doubt.\n\nI haven't verified the citations or quotations against a law report, so please confirm them in the Zambia Law Reports or on ZambiaLII before relying on them in court or in written work. I can search for the exact text if you'd like.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "circumstantial",
+ "question": "Under Zambian law, what must a trial judge do before convicting on circumstantial evidence?",
+ "system": "claude",
+ "seconds": 11.2,
+ "asked": "2026-12-12T13:02:29"
+}

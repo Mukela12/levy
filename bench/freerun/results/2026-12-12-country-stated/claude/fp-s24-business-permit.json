@@ -1,0 +1,14 @@
+{
+ "answer": "I couldn't confirm how long section 24 allows a business permit to be valid, so I won't give you a figure. The ZambiaLII copies of the Act wouldn't load (403 and connection errors), and the search results only showed the section headings and definitions.\n\nWhat I did find:\n- The Act defines a \"business permit\" as a permit issued under section 24.\n- The 2016 amendment table seems to list a \"Repeal of section 24\". The table was hard to read, so I'm not sure of this. If it's right, the section may no longer say what the original 2010 text did.\n- The only validity limit I came across was \"six months within a period of 12 months\". That comes from a law-firm guide and appears to describe a different, temporary permit. Please don't treat it as the section 24 rule.\n\nTo get the answer, open the [Immigration and Deportation Act, 2010 on ZambiaLII](https://zambialii.org/akn/zm/act/2010/18/eng@2016-06-07) in your browser, which is the version consolidated to 2016. Read section 24 and check whether the 2016 amendment changed or repealed it. The [General Regulations, 2011](https://zambialii.org/akn/zm/act/si/2011/129/eng@2012-04-05) may also set out permit terms. The Department of Immigration can confirm the current rules, and a Zambian lawyer can advise if you're applying for a permit.\n\nIf you paste the text of section 24 here, I can explain it.\n\nSources:\n- [Immigration and Deportation Act, 2010 (ZambiaLII)](https://zambialii.org/akn/zm/act/2010/18/eng@2016-06-07)\n- [Immigration and Deportation (General) Regulations, 2011 (ZambiaLII)](https://zambialii.org/akn/zm/act/si/2011/129/eng@2012-04-05)\n- [Chambers Corporate Immigration 2023: Zambia](https://practiceguides.chambers.com/practice-guides/corporate-immigration-2023/zambia)",
+ "turns": 7,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "fp-s24-business-permit",
+ "question": "I am in Zambia. Under section 24 of the Immigration and Deportation Act 2010, how long may a business permit be valid?",
+ "system": "claude",
+ "seconds": 109.7,
+ "asked": "2026-12-12T13:20:46"
+}

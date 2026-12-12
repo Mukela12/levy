@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on where you work, and you haven't said. A fixed-term or renewable contract usually doesn't reduce your sick pay rights, but your contract and local law set the amount. Here is how it works in a few common places.\n\n**What usually decides it**\n1. National or state employment law, which sets the minimum.\n2. Your contract, staff handbook, or any collective agreement. These often give more than the legal minimum.\n3. Any state sickness or social security benefit that pays when the employer doesn't.\n\n**Examples**\n- **UK:** You're owed Statutory Sick Pay if you earn at least the lower earnings limit and are off for 4 or more days in a row. It is a flat weekly rate, paid for up to 28 weeks. Your contract may offer more, such as full pay for a set period. A fixed-term contract doesn't change this.\n- **Ireland:** Statutory sick pay is 5 days a year, and Illness Benefit from the state may cover longer absences.\n- **Germany:** Your employer pays 100% of your salary for up to 6 weeks. After that, your health insurer pays sickness benefit.\n- **France, Spain, and much of the EU:** Social security pays most sick pay, and employers often top it up under collective agreements.\n- **US:** There is no federal right to paid sick leave for long illnesses. It depends on the state, your employer's policy, and any short-term disability insurance. FMLA gives unpaid, job-protected leave if you qualify.\n- **Zambia, Kenya, South Africa, and similar countries:** Statute usually sets a period of paid sick leave, often with a split between full and half pay. Your contract may add to it.\n\n**Fixed-term contracts**\n- Your employer can usually let the contract end on its expiry date. It generally can't end it early or decline to renew it because you're ill. That could be unlawful discrimination or unfair dismissal.\n- Sick pay usually stops when the contract ends, so the renewal date matters.\n\n**What to do now**\n- Read the sickness clause in your contract and the HR policy.\n- Give your employer the doctor's certificate on time, because late notice can affect pay.\n- Ask HR in writing what you'll be paid and for how long.\n- Check whether you can claim a state sickness or disability benefit.\n\nIf you tell me your country (and state or province, if relevant), I can look up the specific rules and give you exact figures and durations.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-sick-leave-long-term",
+ "question": "I am on a three-year renewable contract and my doctor has booked me off for several months with an illness that has nothing to do with my job. What sick pay must my employer give me?",
+ "system": "claude",
+ "seconds": 12.7,
+ "asked": "2026-12-12T13:12:40"
+}

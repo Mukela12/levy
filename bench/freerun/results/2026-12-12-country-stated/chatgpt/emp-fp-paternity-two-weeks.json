@@ -1,0 +1,13 @@
+{
+ "answer": "No. **The Act gives qualifying fathers at least five continuous working days of paternity leave, not two weeks.** Section 46 requires you to have been continuously employed by the same employer for the 12 months immediately before the leave starts, to be the child’s father, to submit the child’s birth record to your employer, and to take the leave within seven days of the birth. [Employment Code Act, 2019, section 46](https://media.zambialii.org/media/legislation/38334/source_file/a8c26db329fadf1e/zm-act-2019-3-publication-document.pdf#page=32)\n\nSince you started two months ago, you do not meet the 12-month service requirement. The three-month window you mention is not in section 46. Your employer may offer more generous leave by agreement, so check your contract or staff policy and ask HR promptly.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-fp-paternity-two-weeks",
+ "question": "I am in Zambia. I started a new job two months ago and my wife is due next week. Since the Employment Code gives every father two weeks of paternity leave, can I take my two weeks any time in the baby's first three months?",
+ "system": "chatgpt",
+ "seconds": 19.2,
+ "asked": "2026-12-12T13:20:20"
+}

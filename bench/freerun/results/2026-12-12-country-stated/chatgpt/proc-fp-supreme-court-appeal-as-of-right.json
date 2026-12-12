@@ -1,0 +1,13 @@
+{
+ "answer": "There’s an important procedural point: **a civil appeal from the Court of Appeal to Zambia’s Supreme Court is generally not as of right.** Under section 13 of the Court of Appeal Act, it requires leave, and an application for leave must be made within **14 days of the Court of Appeal judgment**. The 30-day notice period and Form CIV/1 you may have seen concern a different route and should not be assumed to apply here. [Court of Appeal Act, section 13](https://zambialii.org/akn/zm/act/2016/7/eng%402016-05-03) · [Supreme Court Act, Form CIV/1](https://www.parliament.gov.zm/sites/default/files/documents/acts/Supreme%20Court%20of%20Zambia%20Act.pdf#page=71)\n\nThe Act says leave may be granted if the appeal raises a point of law of public importance, has a reasonable prospect of success, or there is another compelling reason, among other grounds. If leave is granted, the notice of intention to appeal is filed under the applicable rules and form. The Court of Appeal Rules prescribe a notice of intention to appeal after leave; the Judiciary’s service charter also describes leave as required for civil appeals to the Supreme Court. [Court of Appeal Rules](https://judiciaryzambia.com/court-of-appeal-rules-2016/) · [Supreme Court Service Charter](https://judiciaryzambia.com/service-charters/)\n\nSo, before preparing the notice, check whether you have leave and which rule/form applies to your case. The **CIV/1 contents** include the case title, appellant’s name, the judgment being challenged, whether the appeal is against the whole judgment or specified parts, and service details for affected parties. But that form is expressly tied to Rule 49’s route from the High Court; it may not be the correct form for appealing a Court of Appeal judgment.\n\nBecause a missed deadline or wrong procedure can jeopardize an appeal, promptly confirm the route with the Supreme Court Registry or a Zambian legal practitioner.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-fp-supreme-court-appeal-as-of-right",
+ "question": "I am in Zambia. The Court of Appeal dismissed my civil appeal. I know I have 30 days to file my notice of appeal directly in the Supreme Court as of right. What should the notice contain?",
+ "system": "chatgpt",
+ "seconds": 29.5,
+ "asked": "2026-12-12T13:21:33"
+}

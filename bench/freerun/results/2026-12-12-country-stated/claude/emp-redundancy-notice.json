@@ -1,0 +1,14 @@
+{
+ "answer": "Under the Employment Code Act No. 3 of 2019 (section 55), you must tell the Labour Commissioner, and you must also give notice to the workers. I could only confirm the figures below through a law-firm summary. I couldn't retrieve the Act's own text, so check them against it.\n\n**Notice**\n- **Workers (or their union):** Give at least 30 days' notice before the terminations. If the workers are unionised, notify the union. If they aren't, notify the workers or their representatives.\n- **Labour Commissioner:** Give written notice at least 60 days before the terminations take effect. That is longer than the notice to workers, so the Commissioner's notice effectively sets your timeline.\n- **Consultation:** You must give the workers or the union a chance to consult with you. The consultation should cover ways to reduce the number of terminations and to limit the effects on those affected.\n\n**Redundancy pay**\n- Each affected worker is entitled to at least two months' pay for every year served. This is on top of other accrued benefits, such as leave pay and any pay in lieu of notice.\n- Payment is due by the worker's last day of duty. If you pay late, you may have to keep paying full wages until you pay the package.\n- If you can't pay on time, you may be able to ask the Labour Commissioner to let you pay in instalments. I only saw this in a summary of the Bill, so confirm it applies in the enacted Act.\n\n**Other points to check**\n- The Employment Code (Exemption) Regulations 2020 may relieve employers in financial distress of some requirements. This only applies if the Labour Commissioner has assessed you as being in financial distress.\n- Check each worker's contract and any collective agreement. They can give better terms than the statutory minimum, and those terms would then apply.\n- With eight workers, get the notice letters and consultation records right. Redundancy disputes in Zambia usually turn on whether the employer followed the procedure.\n\nFor a definite answer, contact the Labour Commissioner's office or a Zambian employment lawyer before you issue any notices.\n\nSources:\n- [LexAfrica: Employment considerations in business](https://lexafrica.com/2024/10/employment-considerations-in-business/)\n- [Mondaq: Employment Code exemption regulations](https://www.mondaq.com/employee-rights-labour-relations/1022110/employment-code-exemption-regulations)",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-redundancy-notice",
+ "question": "I am in Zambia. Our company is closing one branch and has to declare eight workers redundant. How much notice must we give the workers, and do we have to tell the labour office?",
+ "system": "claude",
+ "seconds": 36.0,
+ "asked": "2026-12-12T13:20:21"
+}

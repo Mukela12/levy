@@ -1,0 +1,30 @@
+{
+ "answer": "**Thirty days' notice, and the notice must be in writing.**\n\nUnder the Employment Code Act, 2019, an employee whose contract is to be terminated is entitled to notice or compensation in lieu of notice. Where the contract itself sets no notice period, the employer must give \"thirty days for a contract of employment of more than three months, except that notice to terminate a contract of employment of more than six months shall be in writing.\" [Employment Code Act No. 3 of 2019, Section 53(1)–(2)(c)] (Page 35)\n\nSo a contract of more than six months needs 30 days' notice, and that notice must be written. For shorter contracts the default periods are:\n- 24 hours for a contract not exceeding one month.\n- 14 days for a contract of more than one month but not more than three months.\n\n**Qualifications**\n- **The 30 days is a default.** Section 53(2) applies \"where the contract of employment does not provide for a period of notice.\" If the contract sets its own period, that period governs. The text I read does not say whether a contractual period may be shorter than the default, so I can't confirm that point.\n- **Misconduct exception.** There is no right to notice if the employee is \"guilty of misconduct of a nature that it would be unreasonable to require the employer to continue the employment relationship.\" [Section 53(1)]\n- **Leave.** An employer may not give notice during leave taken under the Act, or have notice run concurrently with leave. [Section 53(3)]\n- **Pay in lieu.** An employer who gives no notice must pay the wages the employee would have received over the notice period. [Section 53(4)]\n- **Refusal to work notice.** If the employee refuses to work the notice period, the employer may deduct the amount that would have been due for that period from money owed on termination. [Section 53(5)]\n- **Long-term contracts.** If the employer ends a long-term contract under this section, it must pay gratuity prorated to the period of employment. [Section 53(6)]\n- **Redundancy.** Redundancy has its own, longer procedure, including at least 30 days' notice to the employee or their representative and 60 days' prior notice to an authorised officer. [Section 55(2)]\n\nThe old Employment Act, which had different notice rules, was repealed by the Employment Code Act, 2019. The library records no amendment to section 53, but that is not proof it is unchanged, so confirm against the official text if it matters.\n\nIf you give me the contract type, dates and pay, I can work out what is owed on termination.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0507264,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act termination of contract notice period",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "53"
+   }
+  }
+ ],
+ "id": "notice-period",
+ "question": "What notice period does Zambian law require to terminate a contract of employment of more than six months?",
+ "system": "levy",
+ "seconds": 26.4,
+ "asked": "2026-12-12T12:55:27"
+}

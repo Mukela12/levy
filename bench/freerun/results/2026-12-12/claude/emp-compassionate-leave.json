@@ -1,0 +1,13 @@
+{
+ "answer": "I'm sorry about your father. The answer depends on where you work, and I don't know your country or your employer yet. Here is how it usually works in a few places.\n\n**Typical statutory minimums**\n- **UK:** There is no set right to bereavement leave for a parent. You can take \"reasonable\" unpaid time off to deal with a dependant's death. Parental bereavement leave applies only when a *child* dies. Many employers offer more, usually 3 to 5 days paid, in their policy.\n- **US:** No federal law requires bereavement leave. Some states and employers provide it. Typical employer policies give 3 to 5 days, often paid.\n- **Canada:** This varies by province. Most give 2 to 5 days, and often the first 2 or 3 are paid. Federal employees get up to 5 days.\n- **Australia:** The National Employment Standards give 2 days of paid compassionate leave per occasion for permanent employees. Casuals get 2 unpaid days.\n- **Ireland:** There is no statutory bereavement leave. Employers usually set their own policy.\n- **South Africa:** Family responsibility leave gives 3 paid days a year. It covers the death of a parent, among other things.\n- **Zambia, Kenya and others:** Rules vary. Check your national labour law and your contract.\n\n**What to check**\n1. Your employment contract or staff handbook. Look for \"compassionate\", \"bereavement\" or \"special leave\".\n2. Your HR department or your manager. Many employers are flexible, especially if you need to travel or organise the funeral. You can ask for extra days, and you can use annual leave or unpaid leave to extend your time off.\n3. A collective agreement or union, if you have one.\n\nIf you tell me your country (and state or province, if relevant), I can look up the exact entitlement for you.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-compassionate-leave",
+ "question": "My father has died and I need time off for the funeral. How many days of compassionate leave am I entitled to, and is it paid?",
+ "system": "claude",
+ "seconds": 9.0,
+ "asked": "2026-12-12T13:12:59"
+}

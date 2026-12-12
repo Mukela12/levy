@@ -1,0 +1,13 @@
+{
+ "answer": "The deadline depends on the **country and the court rules**. A case struck out because your lawyer did not attend may be restorable, but the time limit and the procedure vary by jurisdiction. Missing a deadline can make restoration harder or require the court’s permission to apply late; it may also leave the striking-out order in force.\n\nPlease tell me **which country’s High Court** this is in, and, if you can, the date of the order. Check the order itself for any stated deadline. Because a limitation period may be running, contact a local lawyer or the court registry promptly.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-restore-struck-out-application",
+ "question": "My application in the High Court was struck out because my lawyer did not turn up on the hearing date. How long do I have to apply to restore it, and what happens if I miss that time?",
+ "system": "chatgpt",
+ "seconds": 10.6,
+ "asked": "2026-12-12T13:10:00"
+}

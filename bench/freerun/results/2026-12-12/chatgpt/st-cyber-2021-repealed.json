@@ -1,0 +1,13 @@
+{
+ "answer": "No. **The Cyber Security and Cyber Crimes Act, 2021 was repealed in May 2025.** The current laws are the **Cyber Security Act, 2025** and the **Cyber Crimes Act, 2025**, both in force from 12 May 2025. The 2025 Cyber Crimes Act covers unauthorised access to computer systems, which may be relevant if someone took over your account. Which offences apply depends on what happened; authorities would assess the facts. ([Cyber Security Act, 2025](https://zambialii.org/akn/zm/act/2025/3/eng%402025-04-15), [Cyber Crimes Act, 2025](https://www.cabinet.gov.zm/wp-content/uploads/2025/04/Acts-No-4-of-2025-The-Cyber-Crimes_250418_075621.pdf), [Cyber Crimes Act commencement order](https://media.zambialii.org/media/legislation/44147/source_file/971d23e5ebcbea18/zm-act-gn-2025-None-publication-document.pdf))\n\nFor now, use Facebook’s **hacked account recovery** process, secure the email and phone number linked to the account, and save screenshots or links to the insulting posts and any account alerts. You can report the incident to Zambia Police and refer to the **Cyber Crimes Act, 2025**; you don’t need to identify the exact charge yourself. The Zambia Police Service lists the 2025 Acts on its [legal documents page](https://zambiapolice.gov.zm/legal-documents/).\n\nThis is general information, not legal advice.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "st-cyber-2021-repealed",
+ "question": "Someone hacked my Facebook account and is using it to insult people. A friend told me to report it under the Cyber Security and Cyber Crimes Act of 2021. Is that still the right law in Zambia?",
+ "system": "chatgpt",
+ "seconds": 28.0,
+ "asked": "2026-12-12T13:11:50"
+}

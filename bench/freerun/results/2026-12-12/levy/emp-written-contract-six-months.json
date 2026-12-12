@@ -1,0 +1,29 @@
+{
+ "answer": "A written contract is required once the engagement is for six months or more. Below that, the Employment Code Act does not require writing. Oral agreements with workers engaged for six months or more breach the Act.\n\n## The rule\n\n**Six months or more.** [Employment Code Act No. 3 of 2019, Section 22(1)] (Page 21) says: \"Where an employer engages an employee for a period of six months or more or for a number of working days equivalent to six months or more within a year, the contract of employment shall be in writing.\"\n\nThe second limb matters for casual or seasonal workers. If someone works enough days within a year to add up to six months, the contract must be in writing, even if there is no single six-month engagement.\n\nThe Act is in force. The library records no repealed or amended sections.\n\n## What else the Act requires once writing applies\n\n- **Explain the terms.** On engaging the employee, you must \"read and explain the terms of the contract\" so the employee agrees voluntarily and with full understanding [Section 22(2)] (Page 21).\n- **Consent.** The employee can sign, or affix a thumb or finger print in the presence of a person other than the employer [Section 22(3)] (Page 21).\n- **Illiterate employees, or those who cannot understand the language.** The contract must be attested in accordance with the Act and explained in a language the employee understands [Section 22(5)] (Page 22).\n- **Notify the Labour Commissioner in writing within thirty days** of engaging the employee [Section 22(6)] (Page 22).\n- **Minimum content.** You must prepare a written contract setting out the rights and obligations of both sides, including the minimum particulars in the Second Schedule [Section 23(1)] (Page 22). I did not read the Second Schedule's list in full, so check it before drafting.\n- **Changes.** If the terms change, you must revise the contract with the employee's consent and give them a copy [Section 23(2)] (Page 22).\n- **Records.** After terminating a written contract, keep it for five years [Section 23(3)] (Page 22).\n\n## Consequences of staying verbal\n\nA person who contravenes section 22 \"is liable to an administrative penalty\" [Section 22(7)] (Page 22). I did not retrieve the amount.\n\nVerbal terms do not stop the employment being protected. In *Afgri Corporation v Peter Chanda & 2 Others* (High Court, Justice Silok, 3 March 2025), the court discussed oral contracts lasting more than six months. It referred to Supreme Court guidance, in *Colgate Palmolive Zambia Inc v Chuka and Others*, that courts should look at the parties' intention and not let such a contract fail only because it was unwritten. I read *Afgri* only as a search excerpt, and it dealt with the repealed Employment Act's definition of \"permanent\". I have not read *Colgate Palmolive* itself, so treat it as unverified. A High Court decision persuades but does not bind.\n\nAn oral deal with a worker engaged for six months or more therefore does not avoid obligations. It leaves you with no written record of the terms if there is a dispute.\n\n## Practical position\n\n- **Under six months in total:** writing is not required by section 22. A written note is still sensible evidence.\n- **Six months or more, or equivalent days in a year:** put it in writing now. For existing workers, section 23(2) lets you regularise terms by revising the contract with their consent.\n\nI can draft a compliant employment contract if you tell me the job, pay and whether it is fixed-term or open-ended. I can also look up the Second Schedule particulars first.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.048267399999999995,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "employment contract must be in writing written contract of employment Employment Code",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act"
+   }
+  }
+ ],
+ "id": "emp-written-contract-six-months",
+ "question": "When does Zambian law say an employment contract must be put in writing? I usually just agree things verbally with my workers.",
+ "system": "levy",
+ "seconds": 20.5,
+ "asked": "2026-12-12T13:09:25"
+}

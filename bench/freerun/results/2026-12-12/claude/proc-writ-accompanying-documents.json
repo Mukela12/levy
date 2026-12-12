@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on which country's High Court you're in, and you haven't said. The rules differ, so please tell me the jurisdiction. If you tell me, I can check the exact rule.\n\nUntil then, these are the documents that commonly have to go in with a writ in Commonwealth High Courts such as Zambia, Kenya, Uganda, Malawi and Nigeria:\n\n- **Statement of claim.** This is either endorsed on the writ or filed with it. Some courts won't accept a writ without it.\n- **List of documents.** It names the documents you'll rely on.\n- **Copies of those documents.** This is often called a bundle or paginated bundle.\n- **Witness statements.** These are for each witness you intend to call. Nigeria and Zambia, for example, require them at filing.\n- **List of witnesses.** Some courts ask for this as a separate document.\n- **Verifying affidavit.** Kenya requires one for plaints and, in some cases, other pleadings. Kenya also requires a certificate of urgency if the matter is urgent.\n- **Copies for service.** You need one set for each defendant, plus the court's copy.\n- **Filing fee receipt.** Some registries also want a summons or a notice of address for service.\n- **Certificate or declaration, depending on the type of claim.** Examples are a certificate of non-referral to another forum, a pre-action notice or demand letter when suing government or a public body, or proof of compliance with mediation requirements.\n\nPlease tell me the country, the claim type (for example debt, land or personal injury) and who you're suing (a private person, a company or the government). I'll then give you the specific checklist and rule references.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-writ-accompanying-documents",
+ "question": "I want to sue someone in the High Court by writ of summons. Apart from the writ itself, what documents must I file with it for the registry to accept it?",
+ "system": "claude",
+ "seconds": 10.5,
+ "asked": "2026-12-12T13:13:29"
+}

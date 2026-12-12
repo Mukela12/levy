@@ -1,0 +1,30 @@
+{
+ "answer": "**Your employer must pay one and a half times your hourly rate for the extra hours.** You worked 54 hours, so the extra hours are the 6 above 48.\n\n[Employment Code Act No. 3 of 2019, Section 75(1)] (Page 46) says an employer \"shall pay an employee who works in excess of forty-eight hours in a week, one and half times the employee's hourly rate of pay.\" I checked the section and no amendment is recorded. The Act is in force. It replaced the old Minimum Wages and Conditions of Employment Act.\n\n**How your hourly rate is worked out.** Under [Section 75(4)(a)] (Page 46), your employer takes the basic wages you actually received for the month and divides them by 208 hours. This applies to a full-time employee who is not a guard. Allowances are not part of basic wages.\n\n**How the overtime is counted.**\n- Overtime is counted week by week. The 6 hours over 48 in that week qualify. You can't offset them against a short week elsewhere in the month.\n- If any of the hours fell on a public holiday or a weekly rest day outside your normal working week, those hours are paid at double the hourly rate under [Section 75(3)].\n- Your contract or a collective agreement may set a lower weekly threshold than 48. If it does, overtime starts earlier. [Section 74(2)] refers to this.\n- The 48-hour rule applies to you as a machine operator. Guards and watchpersons have a 60-hour threshold.\n\n**An example, with a made-up wage.** I don't know your pay, so this uses K4,160 basic a month.\n- Hourly rate: K4,160 ÷ 208 = K20.00.\n- Overtime rate: K20.00 × 1.5 = K30.00 an hour.\n- For 6 hours, that is K180.00 extra for the week.\n\nSend me your monthly basic pay, your job title and the hours worked in each week of the month. I'll then run the payroll calculator for exact figures, including a check against your payslip and the minimum wage for your occupation.\n\nThese rules have not yet been checked by an advocate.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.037938599999999996,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code section 75 overtime rate hours in excess of forty-eight hours",
+    "top_k": 4
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "75"
+   }
+  }
+ ],
+ "id": "emp-overtime-rate",
+ "question": "I am a machine operator at a factory in Ndola and last week I worked 54 hours. What rate must my employer pay me for the extra hours?",
+ "system": "levy",
+ "seconds": 18.5,
+ "asked": "2026-12-12T13:09:02"
+}

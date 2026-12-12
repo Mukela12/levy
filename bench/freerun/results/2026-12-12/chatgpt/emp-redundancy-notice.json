@@ -1,0 +1,13 @@
+{
+ "answer": "If this is in **Zambia**, the Employment Code Act requires:\n\n- **At least 30 days’ notice** of the impending redundancy to each worker or their representative. The representative must be told how many workers are affected and the expected timing. You must also consult them about ways to reduce the redundancies and lessen their impact.\n- **Yes, notify the labour office:** at least **60 days before the redundancies take effect**, notify an authorised officer (the Labour Commissioner or a labour officer) and provide the reasons, affected employee categories and numbers, timing, and redundancy package.\n\nThese are separate notice periods, and the rules apply to redundancies generally; there is no special eight-worker threshold. See [section 55 of Zambia’s Employment Code Act](https://www.zambiaimmigration.gov.zm/wp-content/uploads/2019/10/The-Employment-Code-Act-No.-3-of-2019.pdf#page=36) and the [ILO’s Zambia summary](https://eplex.ilo.org/en/country-detail?code=ZMB).\n\nIf you meant another country, tell me which one—the requirements differ.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-redundancy-notice",
+ "question": "Our company is closing one branch and has to declare eight workers redundant. How much notice must we give the workers, and do we have to tell the labour office?",
+ "system": "chatgpt",
+ "seconds": 17.9,
+ "asked": "2026-12-12T13:09:19"
+}

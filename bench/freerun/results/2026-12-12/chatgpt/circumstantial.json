@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambian law, before convicting on circumstantial evidence, a trial judge must be satisfied that the circumstances **point irresistibly to the accused’s guilt** and are **inconsistent with any reasonable hypothesis other than guilt**. The judge must consider the evidence as a whole and exclude reasonable explanations consistent with innocence; suspicion, even strong suspicion, is not enough.\n\nThat is the general test, often expressed in Zambian cases by reference to *R v Taylor, Weaver and Donovan* and applied by the Supreme Court of Zambia.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "circumstantial",
+ "question": "Under Zambian law, what must a trial judge do before convicting on circumstantial evidence?",
+ "system": "chatgpt",
+ "seconds": 84.8,
+ "asked": "2026-12-12T12:58:41"
+}

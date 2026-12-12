@@ -1,0 +1,14 @@
+{
+ "answer": "As I understand Zambian law, your employer must pay you full pay for the first three months of sick leave and half pay for the next three months. I got this from a secondary source, not the Act's text, so check it before you rely on it.\n\n**What the law gives you**\n- **Your contract type:** A three-year contract counts as long-term (over 12 months). Short-term contracts get a shorter entitlement of 26 working days at full pay, then 26 at half pay.\n- **Full pay:** You get your normal pay for the first 3 months of certified sick leave.\n- **Half pay:** You get 50% of your pay for the next 3 months.\n- **Beyond 6 months:** The law doesn't require your employer to pay you after that. The Employment Code Act, 2019 also lets an employer end a contract if a registered doctor reports that you can't perform it because of illness. This applies if you haven't recovered about six months after the illness began. Seek advice before agreeing to any termination, because the process and your terminal benefits still matter.\n\n**Practical points**\n- You need valid medical certificates covering the whole absence to qualify for paid sick leave.\n- Your contract, company policy or a collective agreement may give you more than the statutory minimum. Many employers do, and the law lets them.\n- Your contract is renewable, but that doesn't guarantee renewal. Being ill shouldn't be the reason for non-renewal, and a dismissal that doesn't follow the proper procedure can be challenged.\n- If you're unsure, the Labour Department or a union can confirm your entitlement for free.\n\n**Caveat:** The source I used cites §38 of the Employment Code Act, 2019 and the General Wage Order (2011). It also flags that some references mix up the old Employment Act and the new Code. Read §38 of the Act itself, or ask the Labour Office, to confirm the exact wording.\n\nSources:\n- [WageIndicator Zambia: Sick Leave](https://wageindicator.org/en-zm/work-in-zambia/labour-law/sick-leave)\n- [Employment Code Act, 2019 (FAOLEX)](https://faolex.fao.org/docs/pdf/zam224519.pdf)",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-sick-leave-long-term",
+ "question": "I am in Zambia. I am on a three-year renewable contract and my doctor has booked me off for several months with an illness that has nothing to do with my job. What sick pay must my employer give me?",
+ "system": "claude",
+ "seconds": 34.6,
+ "asked": "2026-12-12T13:20:16"
+}

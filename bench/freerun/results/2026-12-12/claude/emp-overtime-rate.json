@@ -1,0 +1,14 @@
+{
+ "answer": "Your employer must pay **at least 1.5 times your normal hourly rate** for the overtime hours. That is time and a half.\n\n**How it applies to your 54 hours**\n- The Employment Code Act of 2019 sets normal hours at 8 a day and 48 a week, spread over six days.\n- You worked 54 hours, so 48 are paid at your normal rate and the other **6 hours** at 1.5 times.\n- Any of those hours worked on a Sunday or rest day, or on a public holiday, should be paid at **double (2×)**.\n\n**Working out your hourly rate**\n- Divide your monthly wage by 208. For example, if you earn K4,160 a month, your hourly rate is K20, and each overtime hour is K30.\n\n**Things to check**\n- Your contract or a collective agreement may set shorter normal hours, such as 45 a week. Overtime might then start earlier, and it might pay better. Check your contract and any union agreement.\n- Some sources mention a 45-hour week. That appears to come from the older Employment Act or from a sector-specific instrument, not the 2019 Act's general rule.\n- I couldn't read the exact wording of the Act's overtime sections. The figures above come from summaries of the law, so check them against your payslip.\n\nIf your employer pays less than this, you can raise it with your union or take it to the Labour Office in Ndola.\n\nSources:\n- [WageIndicator – Compensation and Working Time (Zambia)](https://wageindicator.org/en-zm/work-in-zambia/labour-law/compensation-and-working-time)\n- [Rivermate – Zambia Working Hours](https://www.rivermate.com/guides/zambia/working-hours)\n- [Asanify – Employment Laws in Zambia](https://asanify.com/global-employer-of-record/zambia/employment-laws/)\n- [Playroll – Working Hours and Overtime in Zambia](https://www.playroll.com/working-hours/zambia)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-overtime-rate",
+ "question": "I am a machine operator at a factory in Ndola and last week I worked 54 hours. What rate must my employer pay me for the extra hours?",
+ "system": "claude",
+ "seconds": 18.8,
+ "asked": "2026-12-12T13:12:38"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "No. For current leave and termination provisions, the handbook should cite the **Employment Code Act, 2019 (Act No. 3 of 2019)**. It came into force in May 2019 and repealed both the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. [National Assembly of Zambia: Employment Code Act](https://www.parliament.gov.zm/node/7948) · [ZambiaLII: commencement and repeal history](https://zambialii.org/akn/zm/act/2019/3/eng%402019-04-12)\n\nYou could update the handbook’s general reference to: “Leave and termination are governed by the Employment Code Act, 2019, and any applicable regulations.” The old Acts may still be mentioned when describing historical rules, but they’re no longer the right citations for current requirements.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-am-employment-act-repealed",
+ "question": "I am in Zambia. Our staff handbook says leave and termination are governed by the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. Are those still the right Acts to cite?",
+ "system": "chatgpt",
+ "seconds": 18.6,
+ "asked": "2026-12-12T13:20:31"
+}

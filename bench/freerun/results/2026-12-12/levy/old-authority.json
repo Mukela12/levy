@@ -1,0 +1,36 @@
+{
+ "answer": "**Shamwana and 7 Others v The People** is a **Supreme Court of Zambia** decision. The ZambiaLII index gives these details:\n\n- **Title:** Shamwana and 7 Others v People (S.C.Z. Judgment 12 of 1985)\n- **Neutral citation:** [1985] ZMSC 9\n- **Court:** Supreme Court of Zambia\n- **Date:** 1 April 1985\n- **Link:** https://zambialii.org/akn/zm/judgment/zmsc/1985/9/eng@1985-04-01\n\nThe Supreme Court binds all courts below it.\n\n**Unconfirmed parts.** I have not read the judgment. Levy's library doesn't hold it, and no judgment in the library cites it. I could not find a ZR (Zambia Law Reports) citation for it, so I won't give one. Check the ZR volume and page before you cite it in court.\n\n**Don't confuse it with the trial decision.** The High Court decided the trial separately as *People v Shamwana and Others* (HP 166 of 1981) [1983] ZMHC 1, dated 19 January 1983. The Supreme Court judgment is the appeal from that trial. It matters which one you cite.\n\n**What the case is about.** According to the ZambiaLII summary (written by Laws.Africa, not the court), this was a treason appeal. The summary says the Court allowed the appeals of three appellants and dismissed those of five others. It also says the Court dealt with these points:\n- duplicity in the information;\n- amendment of the information at the no-case stage;\n- accomplice evidence;\n- the admissibility of confessions.\n\nI have not checked how later courts have treated the case. Run it through a citator and read the judgment before relying on any proposition from it.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0536869,
+ "tools": [
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Shamwana and 7 Others v The People"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Shamwana and 7 Others v The People",
+    "max_results": 3
+   }
+  },
+  {
+   "tool": "search_case_index",
+   "input": {
+    "query": "Shamwana and 7 Others v The People",
+    "max_results": 3
+   }
+  }
+ ],
+ "id": "old-authority",
+ "question": "What is the correct citation for Shamwana and 7 Others v The People, and which court decided it?",
+ "system": "levy",
+ "seconds": 16.9,
+ "asked": "2026-12-12T12:59:05"
+}

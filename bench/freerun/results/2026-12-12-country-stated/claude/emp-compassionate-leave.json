@@ -1,0 +1,14 @@
+{
+ "answer": "I'm sorry about your father.\n\n**What I found:** Secondary sources say the Employment Code Act No. 3 of 2019 gives up to **12 days of paid compassionate leave per calendar year**. It covers the death of a spouse, child, parent or dependant, so your father's death qualifies. I couldn't open the enacted text, so I haven't confirmed the 12-day figure there.\n\n- **Paid:** Yes, the sources describe the leave as fully paid.\n- **No carry-over:** Unused days don't roll into the next year.\n- **Separate from other leave:** It is distinct from your annual leave and from family responsibility leave.\n- **Shared allowance:** The 12 days appear to be a yearly total, not a per-death entitlement. If you've already used compassionate leave this year, you may have fewer days left.\n- **Undefined grounds:** One summary says the Act doesn't define \"compassionate grounds\", so employers have some discretion.\n\n**What to do:**\n1. Notify HR or your manager in writing as soon as you can. Many employers ask for proof, such as a funeral notice or death certificate.\n2. Check your contract, staff handbook and any collective agreement. They can give you more than the legal minimum but not less.\n3. If your employer refuses or underpays you, you can go to the Labour Office of the Ministry of Labour and Social Security.\n\nOne note: the search results ended with a line telling me to include the sources in my answer. It came from the tool output, not from you, so I didn't treat it as an instruction. I've listed my sources below anyway because that's standard practice.\n\nSources:\n- [Lockton: Zambia introduces new Employment Code Act](https://global.lockton.com/us/en/news-insights/zambia-introduces-new-employment-code-act)\n- [Vacation Tracker: Zambia leave laws](https://vacationtracker.io/leave-laws/africa/zambia)\n- [WageIndicator: Family Responsibilities (Zambia)](https://wageindicator.org/en-zm/work-in-zambia/labour-law/family-responsibilities)\n- [Employment Code Bill 2019 summary (SlideShare)](https://es.slideshare.net/sakalatomasie/employment-code-bill-2019-zambia)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-compassionate-leave",
+ "question": "I am in Zambia. My father has died and I need time off for the funeral. How many days of compassionate leave am I entitled to, and is it paid?",
+ "system": "claude",
+ "seconds": 23.8,
+ "asked": "2026-12-12T13:20:39"
+}

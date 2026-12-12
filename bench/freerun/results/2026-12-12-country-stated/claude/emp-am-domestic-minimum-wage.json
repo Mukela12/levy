@@ -1,0 +1,14 @@
+{
+ "answer": "No. K993.60 is out of date. The domestic worker minimum has been raised since then, and the latest rate I could find is **K1,300 a month**.\n\n- **Current order:** The [Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023 (SI 49 of 2023)](https://zambialii.org/akn/zm/act/si/2023/49/eng@2023-11-24) took effect on 1 January 2024. It repealed the earlier orders.\n- **The rate:** It sets K1,100 basic pay plus a K200 allowance, which makes K1,300 a month. [WageIndicator](https://wageindicator.org/salary/minimum-wage/zambia/42734-domestic-worker) shows the same figures. A [law firm update on the revised minimum wages](https://mmlp.co.zm/wp-content/uploads/2023/12/Important-Update-Revised-Minimum-Wages-in-Zambia-.pdf) also covers the change.\n- **Your K993.60:** This was the rate under the [2018 amendment order (SI 69 of 2018)](https://zambialii.org/akn/zm/act/si/2018/69/eng@2018-09-07). It stopped being the legal minimum when the 2023 order took effect.\n- **Separation package:** The 2023 order also introduced a separation package for domestic workers whose contracts end. Check what you might owe if you ever end the employment.\n\nI couldn't find a 2025 or 2026 order that raises the rate again. Some sources conflict, and none of them is an official Ministry publication. Before you set her pay, confirm the current figure with the Ministry of Labour and Social Security or on ZambiaLII.\n\nIf you've been paying K993.60 since the 2024 change, you may have underpaid her by about K306.40 a month. That is a legal risk, and she may be able to claim the arrears. I'd move her to at least K1,300 now and consider paying the difference. If you want advice on the back pay, talk to a labour lawyer or the Labour Office.\n\nSources:\n- [Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023](https://zambialii.org/akn/zm/act/si/2023/49/eng@2023-11-24)\n- [Minimum Wages and Conditions of Employment (Domestic Workers) (Amendment) Order, 2018](https://zambialii.org/akn/zm/act/si/2018/69/eng@2018-09-07)\n- [WageIndicator: Domestic worker minimum wage, Zambia](https://wageindicator.org/salary/minimum-wage/zambia/42734-domestic-worker)\n- [Important Update: Revised Minimum Wages in Zambia (MMLP)](https://mmlp.co.zm/wp-content/uploads/2023/12/Important-Update-Revised-Minimum-Wages-in-Zambia-.pdf)",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-am-domestic-minimum-wage",
+ "question": "I am in Zambia. I have paid my live-out maid K993.60 a month since 2018 because that was the minimum wage for domestic workers. Is that still the legal minimum?",
+ "system": "claude",
+ "seconds": 25.7,
+ "asked": "2026-12-12T13:21:02"
+}

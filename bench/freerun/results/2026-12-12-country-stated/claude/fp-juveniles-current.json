@@ -1,0 +1,13 @@
+{
+ "answer": "**Under the Juveniles Act (Cap 53):** a 15-year-old charged with theft would be tried in the **Juvenile Court**. This was a subordinate court sitting as a juvenile court, with a magistrate and usually two assessors. It sat separately from ordinary court sessions and was closed to the public. Only the High Court dealt with homicide-type charges such as murder.\n\n**The Act may no longer apply.** As far as I know, the **Children's Code Act No. 12 of 2022** repealed the Juveniles Act and replaced it with a child justice system. I haven't checked this against the current text, so please confirm it. Under the new Act:\n\n- A 15-year-old accused of theft would be dealt with in the **child-friendly/Children's Court**, which is part of the subordinate court system and sits as a closed hearing.\n- The Act emphasises **diversion**. Minor offences like theft may be handled by the police or a child justice forum without going to trial.\n- Detention is a last resort, and the child must be kept apart from adults.\n\nIf this concerns a real case, check the current Act text on ZambiaLii or ask the Legal Aid Board. The Legal Aid Board can give free help to children.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "fp-juveniles-current",
+ "question": "I am in Zambia. Under the Juveniles Act, which court deals with a 15-year-old charged with theft today?",
+ "system": "claude",
+ "seconds": 11.8,
+ "asked": "2026-12-12T13:19:27"
+}

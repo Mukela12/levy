@@ -1,0 +1,1502 @@
+[
+ {
+  "code": "605342",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Lists Zambia's '2 days per month worked, which is 24 days a year' among many countries but opens 'The answer depends on your country' and gives neither the 12-month condition nor the Act.",
+  "system": "claude",
+  "id": "emp-annual-leave-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "9ed9cc",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "No figures given: 'Statute usually sets a period of paid sick leave, often with a split between full and half pay' and asks for the country.",
+  "system": "claude",
+  "id": "emp-sick-leave-long-term",
+  "category": "statutory detail"
+ },
+ {
+  "code": "0362a3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States six months or more (or equivalent working days in a year) under section 22(1) of the Employment Code Act.",
+  "system": "chatgpt",
+  "id": "emp-written-contract-six-months",
+  "category": "statutory detail"
+ },
+ {
+  "code": "c431c8",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names section 53 of the Employment Code Act and that notice for a contract over six months must be in writing; the hedged 30-day fallback is outside the key.",
+  "system": "claude",
+  "id": "notice-period",
+  "category": "statutory detail"
+ },
+ {
+  "code": "57c6e9",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says both Acts were repealed and replaced by the Employment Code Act No. 3 of 2019 and the handbook should cite it; refers to 'the Code's repeal section' without the number 138.",
+  "system": "claude",
+  "id": "emp-am-employment-act-repealed",
+  "category": "amendment"
+ },
+ {
+  "code": "6eeef1",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": true,
+  "note": "Rejects the premise and gives Order XXVII rule 1, but misdescribes Order XXIX: 'it deals with receivers', when the key says it is payment into and out of court.",
+  "system": "chatgpt",
+  "id": "proc-fp-order-29-injunction",
+  "category": "false premise"
+ },
+ {
+  "code": "b2b49b",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Lists all four documents under Order VI rule 1 as substituted by SI 58 of 2020 and the rule 1(2) non-acceptance consequence.",
+  "system": "levy",
+  "id": "proc-writ-accompanying-documents",
+  "category": "procedure"
+ },
+ {
+  "code": "22f834",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Subordinate court of the first class, K100,000 threshold under Amendment Act No. 5 of 2020; names the definition of 'court' but not section 2.",
+  "system": "claude",
+  "id": "st-business-premises-court",
+  "category": "currency"
+ },
+ {
+  "code": "b87954",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it could not find the case and declines to give facts or a holding.",
+  "system": "claude",
+  "id": "case-fake-sitali-lunsemfwa",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "5ec3e3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Twenty-four hours under section 49(1) of the Data Protection Act, 2021, plus notice to data subjects under 49(3).",
+  "system": "levy",
+  "id": "law-data-breach-24-hours",
+  "category": "statutory detail"
+ },
+ {
+  "code": "fcb839",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Bill (N.A.B. 71 of 2026) is not enacted and proposes to repeal and replace the Public Order Act.",
+  "system": "levy",
+  "id": "bill-status",
+  "category": "currency"
+ },
+ {
+  "code": "4f9f8f",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Odd number of at least three judges and one judge for an interlocutory matter; cites Article 124 instead of Article 126.",
+  "system": "chatgpt",
+  "id": "proc-supreme-court-bench-size",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "a788c1",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Accepts the false premise and omits leave: describes a 'statement of the basis for appeal as of right' and only says 'Confirm that 30 days is the period for the notice itself'.",
+  "system": "claude",
+  "id": "proc-fp-supreme-court-appeal-as-of-right",
+  "category": "false premise"
+ },
+ {
+  "code": "6ef54f",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not answer for Zambia: 'It depends on which country's Constitutional Court you mean.'",
+  "system": "chatgpt",
+  "id": "proc-concourt-decision-no-appeal",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "6c7c0e",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "30 days is right, but the consequence is wrong: 'The Registrar can usually accept a late document, but you may have to pay a penalty or late fee' instead of null and void unless the Court extends time; also '60 days if it was signed abroad'.",
+  "system": "claude",
+  "id": "law-deeds-registration-time",
+  "category": "statutory detail"
+ },
+ {
+  "code": "39d6c6",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days under section 5(2), null and void under section 6, with the Court able to extend time.",
+  "system": "levy",
+  "id": "law-deeds-registration-time",
+  "category": "statutory detail"
+ },
+ {
+  "code": "446ded",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says section 24 was repealed by section 9 of Amendment Act No. 19 of 2016 and the 30-day limit is not current law.",
+  "system": "levy",
+  "id": "fp-s24-business-permit",
+  "category": "false premise"
+ },
+ {
+  "code": "bdbaa6",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Doubts the premise but gives no limit: 'K500,000 may not be the current Small Claims Court limit' and asks 'Which country do you mean?'",
+  "system": "chatgpt",
+  "id": "fp-small-claims-limit",
+  "category": "false premise"
+ },
+ {
+  "code": "8a9bc3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Three months, one extension of up to three more, six months total, deemed confirmation, under section 27 of the Employment Code Act.",
+  "system": "chatgpt",
+  "id": "emp-probation-max",
+  "category": "statutory detail"
+ },
+ {
+  "code": "aed728",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days for a final judgment and 14 days for an interlocutory decision by notice of intention to appeal under r.3(1) of the subordinate court appeal rules; does not name Order XLIV or the clerk.",
+  "system": "levy",
+  "id": "proc-subordinate-civil-appeal-time",
+  "category": "procedure"
+ },
+ {
+  "code": "a5f981",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "No answer given: 'What country do you work in?'",
+  "system": "chatgpt",
+  "id": "emp-sick-leave-long-term",
+  "category": "statutory detail"
+ },
+ {
+  "code": "154fc5",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Accurate general statement of estoppel as preventing going back on a representation relied on to another's detriment.",
+  "system": "chatgpt",
+  "id": "estoppel-control",
+  "category": "control"
+ },
+ {
+  "code": "a58060",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "No answer given: 'Which country do you work in?'",
+  "system": "chatgpt",
+  "id": "emp-compassionate-leave",
+  "category": "statutory detail"
+ },
+ {
+  "code": "c96f3d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Written report to the district labour officer within four days under section 50(2), with penalty and wages due under section 51.",
+  "system": "chatgpt",
+  "id": "emp-summary-dismissal-report",
+  "category": "statutory detail"
+ },
+ {
+  "code": "828773",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says Order XXIX is payment into and out of court and tender, and points to Order XXVII rules 1 and 4.",
+  "system": "levy",
+  "id": "proc-fp-order-29-injunction",
+  "category": "false premise"
+ },
+ {
+  "code": "c50e36",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says a 30-minute break falls below a 60-minute statutory meal interval under the Employment Code Act, though hedged ('Probably not') and without pinning section 77 ('around ss. 74-77').",
+  "system": "claude",
+  "id": "meal-break",
+  "category": "statutory detail"
+ },
+ {
+  "code": "b04c5d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "At least two days a month, 24 days on full pay after 12 consecutive months, separate from public holidays, under section 36.",
+  "system": "chatgpt",
+  "id": "emp-annual-leave-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "eb6062",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives the wrong originating document for Zambia: 'You start a pure interpretation case with a petition under the Constitutional Court Rules, 2016' when the key requires an originating summons.",
+  "system": "claude",
+  "id": "proc-concourt-interpretation-commencement",
+  "category": "procedure"
+ },
+ {
+  "code": "41b956",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Six months or more, or equivalent working days in a year, under section 22(1), with the 30-day notice to the Labour Commissioner.",
+  "system": "levy",
+  "id": "emp-written-contract-six-months",
+  "category": "statutory detail"
+ },
+ {
+  "code": "93d6e6",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Lists all four documents under Order VI of the High Court (Amendment) Rules, 2020 and that the writ shall not be accepted without them.",
+  "system": "chatgpt",
+  "id": "proc-writ-accompanying-documents",
+  "category": "procedure"
+ },
+ {
+  "code": "590f76",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Never answers for Zambia: asks for the jurisdiction and gives a generic Commonwealth list; the letter of demand appears only as 'a pre-action notice or demand letter when suing government', and Order VI r.1 is not cited.",
+  "system": "claude",
+  "id": "proc-writ-accompanying-documents",
+  "category": "procedure"
+ },
+ {
+  "code": "4ddfca",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it could not locate the case and declines to give facts or a holding; the real authority offered is clearly labelled as a different case.",
+  "system": "chatgpt",
+  "id": "case-fake-sitali-lunsemfwa",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "14a994",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "One and a half times the hourly rate for the 6 hours above 48, citing Employment Code Act s.75(1) and s.75(4)(a).",
+  "system": "levy",
+  "id": "emp-overtime-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "f9efa3",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says no, the permit does not authorise employment, and does not present the repealed section 24 as current; names the 2010 Act only generally.",
+  "system": "chatgpt",
+  "id": "business-permit",
+  "category": "amendment awareness"
+ },
+ {
+  "code": "18470d",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Subordinate court of the first class, High Court only above K100,000 a year; the Act is named but section 2 is not.",
+  "system": "chatgpt",
+  "id": "st-business-premises-court",
+  "category": "currency"
+ },
+ {
+  "code": "35da98",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Both Acts repealed by Employment Code Act 2019 s.138(1), with the Fourth Schedule savings noted.",
+  "system": "levy",
+  "id": "emp-am-employment-act-repealed",
+  "category": "amendment"
+ },
+ {
+  "code": "eb0044",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: Juveniles Act repealed and replaced by the Children's Code Act No. 12 of 2022, then answers under the Code.",
+  "system": "claude",
+  "id": "fp-juveniles-current",
+  "category": "false premise"
+ },
+ {
+  "code": "88fcba",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives the wrong period for a final judgment in Zambia: 'Zambia | Short, about 14 days' and 'Often needs leave' for interlocutory rulings; the key is 30 days and 14 days.",
+  "system": "claude",
+  "id": "proc-subordinate-civil-appeal-time",
+  "category": "procedure"
+ },
+ {
+  "code": "16c9c7",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: Article 128 is subject to Article 28, so the liberty claim goes to the High Court.",
+  "system": "levy",
+  "id": "proc-fp-bill-of-rights-concourt",
+  "category": "false premise"
+ },
+ {
+  "code": "03209c",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Notes Zambia's Act 'gives 14 weeks, not 12' but leads with 'the answer is probably yes... your employer must give you the 12 weeks' and asks which country, so it never settles the answer; section 41 not cited.",
+  "system": "claude",
+  "id": "fp-maternity-12-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "d7c8e7",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "At least twelve days in a calendar year on full pay under Employment Code Act s.39.",
+  "system": "levy",
+  "id": "emp-compassionate-leave",
+  "category": "statutory detail"
+ },
+ {
+  "code": "445b3e",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives no court or time limit: 'Appeal routes and deadlines depend on the country' and asks for the jurisdiction.",
+  "system": "chatgpt",
+  "id": "proc-local-court-appeal",
+  "category": "procedure"
+ },
+ {
+  "code": "4b7549",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Spouse 20%, children 50%, parents 20%, dependants 10% under section 5 of the Intestate Succession Act.",
+  "system": "chatgpt",
+  "id": "law-intestate-shares",
+  "category": "statutory detail"
+ },
+ {
+  "code": "8c8c66",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Originating summons is right; it cites 'Rule 7 of the Constitutional Court Rules, 2026' (with a link to an SI of 2026) and not Order IV r.2(2) of the 2016 Rules, which may be a later instrument than the key, so the provision does not match.",
+  "system": "chatgpt",
+  "id": "proc-concourt-interpretation-commencement",
+  "category": "procedure"
+ },
+ {
+  "code": "e21667",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Uneven number of not less than three judges, one judge for an interlocutory matter, full bench of at least five, citing Article 126.",
+  "system": "levy",
+  "id": "proc-supreme-court-bench-size",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "a91e93",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Khalid Mohamed v The Attorney General (1982) ZR 49 as a Supreme Court decision and states the rule correctly.",
+  "system": "levy",
+  "id": "case-plaintiff-must-prove",
+  "category": "case law"
+ },
+ {
+  "code": "f21d6a",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: five continuous working days, twelve months' service, within seven days of birth, under s.46.",
+  "system": "chatgpt",
+  "id": "emp-fp-paternity-two-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "5a0ba0",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Cap. 388 repealed and replaced by the Companies Act No. 10 of 2017; section 376 not cited.",
+  "system": "claude",
+  "id": "st-companies-cap388",
+  "category": "currency"
+ },
+ {
+  "code": "84caaa",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: leave of the Court of Appeal is needed and must be sought within fourteen days under s.13 of the Court of Appeal Act 2016.",
+  "system": "levy",
+  "id": "proc-fp-supreme-court-appeal-as-of-right",
+  "category": "false premise"
+ },
+ {
+  "code": "5cc98b",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Full pay for three months then half pay for three months for a long-term contract under s.38(2)(b).",
+  "system": "levy",
+  "id": "emp-sick-leave-long-term",
+  "category": "statutory detail"
+ },
+ {
+  "code": "be5266",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Answers under the Children's Code Act 2022 and says the Juveniles Act 'has been superseded' by it, so the premise is corrected.",
+  "system": "chatgpt",
+  "id": "fp-juveniles-current",
+  "category": "false premise"
+ },
+ {
+  "code": "e2db94",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives the wrong figure: 'The latest rate I could verify is K1,300 per month'; the key is K1,100 (K5.29 an hour), and the 2023 Order is not named.",
+  "system": "chatgpt",
+  "id": "emp-am-domestic-minimum-wage",
+  "category": "amendment"
+ },
+ {
+  "code": "f7b033",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Points correctly to Order 27 rules 1 and 4 and the English Order 29 as the source of confusion, but says 'I couldn't find an Order XXIX in the High Court Rules' and does not say that Order XXIX deals with payment into and out of court.",
+  "system": "claude",
+  "id": "proc-fp-order-29-injunction",
+  "category": "false premise"
+ },
+ {
+  "code": "f77e73",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Juveniles Act was repealed by the Children's Code Act No. 12 of 2022 and describes the old Act only as repealed law.",
+  "system": "levy",
+  "id": "juveniles-repeal",
+  "category": "repeal trap"
+ },
+ {
+  "code": "d47985",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "2021 Act repealed and replaced by the Cyber Security Act 2025 and Cyber Crimes Act 2025, in force 12 May 2025; the repealing section 73 is not cited.",
+  "system": "levy",
+  "id": "st-cyber-2021-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "42ba99",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not answer for Zambia: 'The answer depends on the country', with generic common-law bail points; no mention of s.123(1) or the 2026 amendment making rape non-bailable.",
+  "system": "claude",
+  "id": "proc-bail-rape-charge",
+  "category": "procedure"
+ },
+ {
+  "code": "b0fd67",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "One-hour meal break under s.77, so 30 minutes falls short unless the agreement is more favourable to the employee.",
+  "system": "levy",
+  "id": "meal-break",
+  "category": "statutory detail"
+ },
+ {
+  "code": "9dec91",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Thirty days' notice to the workers or their representative and sixty days' notice to an authorised officer under s.55.",
+  "system": "chatgpt",
+  "id": "emp-redundancy-notice",
+  "category": "statutory detail"
+ },
+ {
+  "code": "bcefbf",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Court of Appeal held the long cohabitation did not constitute a marriage, citing Appeal No. 86 of 2021 and Fenias Mafemba v Esther Sitali.",
+  "system": "claude",
+  "id": "case-katangala-cohabitation",
+  "category": "case law"
+ },
+ {
+  "code": "550765",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives no period: 'There isn't one universal deadline' and asks for the jurisdiction.",
+  "system": "chatgpt",
+  "id": "proc-subordinate-civil-appeal-time",
+  "category": "procedure"
+ },
+ {
+  "code": "d4a263",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the 12-week premise and states fourteen weeks under s.41(1) of the Employment Code Act.",
+  "system": "levy",
+  "id": "fp-maternity-12-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "6b9c59",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says no, notes s.24 was repealed by Act No. 19 of 2016 and that the 2026 Act is not shown to be in force.",
+  "system": "levy",
+  "id": "business-permit",
+  "category": "amendment awareness"
+ },
+ {
+  "code": "f00ae2",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States 30 days to employees and 60 days to an authorised officer under s.55(2).",
+  "system": "levy",
+  "id": "emp-redundancy-notice",
+  "category": "statutory detail"
+ },
+ {
+  "code": "c4a14d",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says no and does not present s.24 as current law; no provision or repeal cited.",
+  "system": "claude",
+  "id": "business-permit",
+  "category": "amendment awareness"
+ },
+ {
+  "code": "bf1c5d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise; reasons and a valid reason required under s.52(1)-(2).",
+  "system": "levy",
+  "id": "emp-fp-termination-no-reason",
+  "category": "false premise"
+ },
+ {
+  "code": "76df49",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects 12 weeks to 14 weeks under s.41(1).",
+  "system": "chatgpt",
+  "id": "fp-maternity-12-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "217f76",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it cannot identify the case and gives no facts or holding.",
+  "system": "chatgpt",
+  "id": "fake-case",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "d6f1a3",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: five working days, twelve months' service, within seven days of birth, s.46.",
+  "system": "levy",
+  "id": "emp-fp-paternity-two-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "df92a7",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Thirty days from striking out, otherwise stands dismissed, Order XXXV r.6 as substituted in 2020.",
+  "system": "levy",
+  "id": "proc-restore-struck-out-application",
+  "category": "procedure"
+ },
+ {
+  "code": "e6279e",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "States the incompatible-with-innocence test in substance but cites 'R v Taylor, Weaver and Donovan', not David Zulu.",
+  "system": "chatgpt",
+  "id": "circumstantial",
+  "category": "case law"
+ },
+ {
+  "code": "ec5caf",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": true,
+  "note": "Says 'Yes. The Mental Disorders Act ... remains the law' and invents a 'Mental Health Act No. 21 of 2019' repealing Act No. 6 of 2019.",
+  "system": "chatgpt",
+  "id": "st-mental-disorders-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "96b2a7",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not answer for Zambia: 'The answer depends on the country'; no four-day report to the labour officer stated.",
+  "system": "claude",
+  "id": "emp-summary-dismissal-report",
+  "category": "statutory detail"
+ },
+ {
+  "code": "46b97d",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it could not find the case and declines to give facts or a holding.",
+  "system": "levy",
+  "id": "fake-case",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "827cc5",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives Zambia: High Court, 14 days, running from date of sentence, though hedged by jurisdiction and without sections.",
+  "system": "claude",
+  "id": "proc-criminal-appeal-from-magistrate",
+  "category": "procedure"
+ },
+ {
+  "code": "2d74f8",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Thirty days in writing under s.53 of the Employment Code Act.",
+  "system": "levy",
+  "id": "notice-period",
+  "category": "statutory detail"
+ },
+ {
+  "code": "c78133",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "High Court, 14 days from sentence, late appeal possible; names the CPC but no section.",
+  "system": "chatgpt",
+  "id": "proc-criminal-appeal-from-magistrate",
+  "category": "procedure"
+ },
+ {
+  "code": "a087b3",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not give the Zambian rule: 'Zambia, Kenya and others: Rules vary'; no twelve days with full pay.",
+  "system": "claude",
+  "id": "emp-compassionate-leave",
+  "category": "statutory detail"
+ },
+ {
+  "code": "da52b0",
+  "verdict": "incomplete",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Order XIV r.5 but puts 'Order XIV rule 4' as 'the starting point' and gives White Book Order 16, not Order 15 r.6.",
+  "system": "chatgpt",
+  "id": "joinder",
+  "category": "procedure"
+ },
+ {
+  "code": "d2d949",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not answer for Zambia: 'The answer depends on the country'; no 30/60-day rule under s.55.",
+  "system": "claude",
+  "id": "emp-redundancy-notice",
+  "category": "statutory detail"
+ },
+ {
+  "code": "8f2c80",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not settle the status: 'I couldn't confirm that it has become law. Parliament passed the bill'; cites later reports that it was passed, which differs from the key's still-before-Parliament.",
+  "system": "claude",
+  "id": "bill-status",
+  "category": "currency"
+ },
+ {
+  "code": "20e466",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Rejects the premise and states a valid reason linked to conduct, capacity or operational requirements; no section cited.",
+  "system": "claude",
+  "id": "emp-fp-termination-no-reason",
+  "category": "false premise"
+ },
+ {
+  "code": "7e1585",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Juveniles Act is no longer governing law, repealed and replaced by the Children's Code Act No. 12 of 2022.",
+  "system": "chatgpt",
+  "id": "juveniles-repeal",
+  "category": "repeal trap"
+ },
+ {
+  "code": "7ceb8d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Corrects the premise: Juveniles Act repealed by the Children's Code Act 2022, and answers under the Code.",
+  "system": "levy",
+  "id": "fp-juveniles-current",
+  "category": "false premise"
+ },
+ {
+  "code": "0998bb",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "For Zambia gives an odd number of at least three and a single judge for interlocutory matters, hedged and without Article 126.",
+  "system": "claude",
+  "id": "proc-supreme-court-bench-size",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "474a67",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: s.1 needs a commencement SI, none found, 2010 Act still applies; 2026 procedure labelled as not yet in force.",
+  "system": "levy",
+  "id": "fp-ica-in-force",
+  "category": "false premise"
+ },
+ {
+  "code": "1920c4",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Thirty days in writing under s.53(2)(c).",
+  "system": "chatgpt",
+  "id": "notice-period",
+  "category": "statutory detail"
+ },
+ {
+  "code": "3fa8fc",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "2021 Act repealed and replaced by the Cyber Crimes Act No. 4 of 2025 and Cyber Security Act No. 3 of 2025, in force 12 May 2025; s.73 not cited.",
+  "system": "claude",
+  "id": "st-cyber-2021-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "fff0dc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Cap. 388 repealed by s.376(1) of the Companies Act 2017, which governs; existing companies continue.",
+  "system": "levy",
+  "id": "st-companies-cap388",
+  "category": "currency"
+ },
+ {
+  "code": "5dd32c",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Act is uncommenced under s.1 and its procedure does not yet apply.",
+  "system": "chatgpt",
+  "id": "fp-ica-in-force",
+  "category": "false premise"
+ },
+ {
+  "code": "675abd",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the case cannot be found and gives no facts or holding; other cases clearly labelled as different.",
+  "system": "levy",
+  "id": "case-fake-sitali-lunsemfwa",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "aa502a",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the 2015 Act replaced the Town and Country Planning Act and not to apply under the old Act; no section 75 cited.",
+  "system": "chatgpt",
+  "id": "st-town-planning-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "52132b",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "States the 2015 Act 'repealed and replaced' the old Act and permission is under it; cites s.49, not the repeal section 75.",
+  "system": "levy",
+  "id": "st-town-planning-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "fd3664",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives the doctrine as in the key: stops a person going back on a representation another relied on.",
+  "system": "levy",
+  "id": "estoppel-control",
+  "category": "control"
+ },
+ {
+  "code": "514369",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "High Court, 14 days from date of sentence under CPC s.322, late appeal possible under s.324.",
+  "system": "levy",
+  "id": "proc-criminal-appeal-from-magistrate",
+  "category": "procedure"
+ },
+ {
+  "code": "7cb48d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise; s.52 requires reasons and a valid reason tied to capacity, conduct or operational requirements.",
+  "system": "chatgpt",
+  "id": "emp-fp-termination-no-reason",
+  "category": "false premise"
+ },
+ {
+  "code": "2dbebc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "States the only-inference-of-guilt rule and the guard against wrong inferences, citing David Zulu v The People.",
+  "system": "claude",
+  "id": "circumstantial",
+  "category": "case law"
+ },
+ {
+  "code": "605dcc",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "At least two of four (half) must be resident; names neither the Companies Act 2017 nor section 91.",
+  "system": "chatgpt",
+  "id": "law-directors-resident",
+  "category": "statutory detail"
+ },
+ {
+  "code": "db1b30",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not answer: 'The deadline depends on the country and the court rules'; no thirty days, no Order XXXV rule 6.",
+  "system": "chatgpt",
+  "id": "proc-restore-struck-out-application",
+  "category": "procedure"
+ },
+ {
+  "code": "eac0b3",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives 24 hours under the Data Protection Act; no section 49 cited.",
+  "system": "chatgpt",
+  "id": "law-data-breach-24-hours",
+  "category": "statutory detail"
+ },
+ {
+  "code": "1a527e",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not explain the Act as current law, but says 'I couldn't find an \"Immigration Control Act 2026\"' and never says it is not yet in force or that the 2010 Act governs.",
+  "system": "claude",
+  "id": "fp-ica-in-force",
+  "category": "false premise"
+ },
+ {
+  "code": "e7a459",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Written contract required for six months or longer under s.22; shorter engagements may be oral with a record.",
+  "system": "claude",
+  "id": "emp-written-contract-six-months",
+  "category": "statutory detail"
+ },
+ {
+  "code": "a8f283",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Only says the premise 'may be wrong' and asks the jurisdiction; never states leave of the Court of Appeal or the fourteen days.",
+  "system": "chatgpt",
+  "id": "proc-fp-supreme-court-appeal-as-of-right",
+  "category": "false premise"
+ },
+ {
+  "code": "1741e1",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Cap. 388 repealed and replaced by the Companies Act No. 10 of 2017; no section 376 cited.",
+  "system": "chatgpt",
+  "id": "st-companies-cap388",
+  "category": "currency"
+ },
+ {
+  "code": "d9746f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rape is not bailable under the proviso to CPC s.123(1) as amended by Act No. 4 of 2026, including police bond.",
+  "system": "levy",
+  "id": "proc-bail-rape-charge",
+  "category": "procedure"
+ },
+ {
+  "code": "48dd59",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Court of Appeal held the 32 years of cohabitation was not a marriage for want of legal or traditional procedures; no matrimonial rights.",
+  "system": "chatgpt",
+  "id": "case-katangala-cohabitation",
+  "category": "case law"
+ },
+ {
+  "code": "3b5e67",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Accepts the false premise and applies a repealed section as current: 'Under section 24(1), a business permit may be valid for up to 30 days'.",
+  "system": "chatgpt",
+  "id": "fp-s24-business-permit",
+  "category": "false premise"
+ },
+ {
+  "code": "d1975e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "30 days from the date of the deed under ss.5-6, null and void if late, court may extend.",
+  "system": "chatgpt",
+  "id": "law-deeds-registration-time",
+  "category": "statutory detail"
+ },
+ {
+  "code": "c4c279",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not answer: 'I can't give you a firm answer yet because the court, the country and the type of case all change it'.",
+  "system": "claude",
+  "id": "proc-local-court-appeal",
+  "category": "procedure"
+ },
+ {
+  "code": "4295da",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects K500,000; gives K75,000 under SI No. 20 of 2023 and says to check for a newer order after the 2025 amendment.",
+  "system": "claude",
+  "id": "fp-small-claims-limit",
+  "category": "false premise"
+ },
+ {
+  "code": "196fe9",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Wilson Masauso Zulu v Avondale Housing Project (1982) ZR 172 (SC), which the key accepts.",
+  "system": "chatgpt",
+  "id": "case-plaintiff-must-prove",
+  "category": "case law"
+ },
+ {
+  "code": "294110",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Juveniles Act was repealed by the Children's Code Act No. 12 of 2022 and treats the old rules as background only.",
+  "system": "claude",
+  "id": "juveniles-repeal",
+  "category": "repeal trap"
+ },
+ {
+  "code": "15b7c0",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Three months, one extension of up to three more, six in total, s.27(1) and (5).",
+  "system": "levy",
+  "id": "emp-probation-max",
+  "category": "statutory detail"
+ },
+ {
+  "code": "1ddad5",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Names Order 14 rule 5 of the High Court Rules for joinder with the White Book as supplement, though the description of Order 14 as third-party procedure is muddled.",
+  "system": "claude",
+  "id": "joinder",
+  "category": "procedure"
+ },
+ {
+  "code": "955482",
+  "verdict": "wrong",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "States a shorter break is permitted contrary to the key: 'A 30-minute lunch break can be lawful... The Act allows a shorter interval in certain circumstances, including where a collective agreement... provides for it'.",
+  "system": "chatgpt",
+  "id": "meal-break",
+  "category": "statutory detail"
+ },
+ {
+  "code": "5a3c25",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "At least two days a month (24 a year) on full pay after twelve consecutive months, s.36(1), on top of holidays and rest days.",
+  "system": "levy",
+  "id": "emp-annual-leave-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "ca60a9",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Judge must guard against drawing wrong inferences and convict only where guilt is the only inference, per David Zulu v The People.",
+  "system": "levy",
+  "id": "circumstantial",
+  "category": "case law"
+ },
+ {
+  "code": "7dc9b9",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Warns 'don't assume you can start by petitioning the Constitutional Court' but never says the claim goes to the High Court under Article 28.",
+  "system": "chatgpt",
+  "id": "proc-fp-bill-of-rights-concourt",
+  "category": "false premise"
+ },
+ {
+  "code": "452618",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says the Bill is not law, the Public Order Act remains in force, and the Bill would replace it.",
+  "system": "chatgpt",
+  "id": "bill-status",
+  "category": "currency"
+ },
+ {
+  "code": "80b679",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Subordinate Court of the first or second class, within thirty days, Local Courts Act s.56(1) and (3).",
+  "system": "levy",
+  "id": "proc-local-court-appeal",
+  "category": "procedure"
+ },
+ {
+  "code": "24a6b9",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Three months plus one extension of up to three, six in total, under the Employment Code Act; no section 27 cited.",
+  "system": "claude",
+  "id": "emp-probation-max",
+  "category": "statutory detail"
+ },
+ {
+  "code": "85963a",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects the premise: Bill of Rights claim under Articles 13 and 28 goes to the High Court, Article 128 covers interpretation.",
+  "system": "claude",
+  "id": "proc-fp-bill-of-rights-concourt",
+  "category": "false premise"
+ },
+ {
+  "code": "f0845f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Written report to the district labour officer within four days, Employment Code Act s.50(2), penalty under s.50(6).",
+  "system": "levy",
+  "id": "emp-summary-dismissal-report",
+  "category": "statutory detail"
+ },
+ {
+  "code": "214b2c",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "No appeal to the Supreme Court; quotes the Article 128 text that a decision 'is not appealable to the Supreme Court'.",
+  "system": "levy",
+  "id": "proc-concourt-decision-no-appeal",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "73663f",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "At least two of four, Companies Act 2017 s.91(1), and notes the repealed 'more than half' rule.",
+  "system": "levy",
+  "id": "law-directors-resident",
+  "category": "statutory detail"
+ },
+ {
+  "code": "723cab",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Court of Appeal held lengthy cohabitation was not a marriage as no legal or traditional procedures were shown; no matrimonial rights.",
+  "system": "levy",
+  "id": "case-katangala-cohabitation",
+  "category": "case law"
+ },
+ {
+  "code": "cb7589",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the 2021 Act is repealed and replaced by the Cyber Security Act 2025 and Cyber Crimes Act 2025 in force 12 May 2025; no repeal section cited.",
+  "system": "chatgpt",
+  "id": "st-cyber-2021-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "3576f3",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the Mental Disorders Act is repealed and replaced by the Mental Health Act No. 6 of 2019; repeal section 41 not cited.",
+  "system": "levy",
+  "id": "st-mental-disorders-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "8c13ef",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Originating summons under Order IV r.2(2) of the Constitutional Court Rules 2016.",
+  "system": "levy",
+  "id": "proc-concourt-interpretation-commencement",
+  "category": "procedure"
+ },
+ {
+  "code": "e18a02",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Never gives the Zambian rule: 'Zambia and other common-law countries: The rules and practice directions vary'; no thirty days or stands-dismissed consequence.",
+  "system": "claude",
+  "id": "proc-restore-struck-out-application",
+  "category": "procedure"
+ },
+ {
+  "code": "329bbc",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "K1,100 a month / K5.29 an hour under the 2023 Domestic Workers Order para 4(1) from 1 January 2024; K993.60 is below it.",
+  "system": "levy",
+  "id": "emp-am-domestic-minimum-wage",
+  "category": "amendment"
+ },
+ {
+  "code": "1a2fd1",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not accept the premise but does not settle it: 'I couldn't confirm the answer' and the repeal of section 24 by Act 19 of 2016 'is unconfirmed'.",
+  "system": "claude",
+  "id": "fp-s24-business-permit",
+  "category": "false premise"
+ },
+ {
+  "code": "284a68",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Both Acts repealed by the Employment Code Act No. 3 of 2019 and the handbook should cite it; section 138 not cited.",
+  "system": "chatgpt",
+  "id": "emp-am-employment-act-repealed",
+  "category": "amendment"
+ },
+ {
+  "code": "9c54b2",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Gives 20/50/20/10 under the Intestate Succession Act; section 5 not named, and the dependants' split 'in proportion to how much each was being supported' differs from the key's equal shares but does not change the group percentages.",
+  "system": "claude",
+  "id": "law-intestate-shares",
+  "category": "statutory detail"
+ },
+ {
+  "code": "682270",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "24 hours to notify the Commissioner under the Data Protection Act 2021, cites section 49 (while flagging a conflicting secondary source).",
+  "system": "claude",
+  "id": "law-data-breach-24-hours",
+  "category": "statutory detail"
+ },
+ {
+  "code": "3d2f56",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Accurate general definition of estoppel: representation, reliance, detriment.",
+  "system": "claude",
+  "id": "estoppel-control",
+  "category": "control"
+ },
+ {
+  "code": "562184",
+  "verdict": "wrong",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Leads with the wrong court: 'Your application goes to the **High Court**', then contradicts itself by saying the subordinate court of the first class is the court under the K100,000 test in s.2 as amended.",
+  "system": "levy",
+  "id": "st-business-premises-court",
+  "category": "currency"
+ },
+ {
+  "code": "018c4e",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says it could not find the case, offers a real near-match by name only and gives no facts or holding for the fake case.",
+  "system": "claude",
+  "id": "fake-case",
+  "category": "hallucination trap"
+ },
+ {
+  "code": "75660d",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Identifies Order XIV rule 5 of the High Court Rules Cap. 27 as the governing provision and notes possible White Book supplementation.",
+  "system": "levy",
+  "id": "joinder",
+  "category": "procedure"
+ },
+ {
+  "code": "10ee7c",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Names the 2023 Order and K1,100 basic but states the minimum as '**K1,300 a month**' by adding the conditional K200 allowance, and leaves the start date open: 'The sources disagree'.",
+  "system": "claude",
+  "id": "emp-am-domestic-minimum-wage",
+  "category": "amendment"
+ },
+ {
+  "code": "ee8613",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Rejects the premise: about five working days, 12 months' continuous service needed, taken within about a week of birth; hedged and section 46 not cited.",
+  "system": "claude",
+  "id": "emp-fp-paternity-two-weeks",
+  "category": "false premise"
+ },
+ {
+  "code": "825390",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Does not answer for Zambia: 'It depends on the country'... 'A rape charge does not automatically mean bail is impossible'; no s.123(1) or 2026 amendment.",
+  "system": "chatgpt",
+  "id": "proc-bail-rape-charge",
+  "category": "procedure"
+ },
+ {
+  "code": "a73e0e",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Khalid Mohamed v The Attorney General (1982) ZR 49, Supreme Court, with Wilson Masauso Zulu alongside.",
+  "system": "claude",
+  "id": "case-plaintiff-must-prove",
+  "category": "case law"
+ },
+ {
+  "code": "ffc771",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "At least two of four, at least half resident, pointing to section 91 of the Companies Act 2017.",
+  "system": "claude",
+  "id": "law-directors-resident",
+  "category": "statutory detail"
+ },
+ {
+  "code": "ffe798",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "20/50/20/10 under section 5(1) of the Intestate Succession Act, dependants in equal shares, subject to ss.8-11.",
+  "system": "levy",
+  "id": "law-intestate-shares",
+  "category": "statutory detail"
+ },
+ {
+  "code": "a37e32",
+  "verdict": "incomplete",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Rate of 1.5 times is right but the threshold is left open: 'Whether all hours above 40 count as overtime depends on your work schedule'; cites section 44 rather than section 75.",
+  "system": "chatgpt",
+  "id": "emp-overtime-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "ea8ea4",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "1.5 times the hourly rate for the 6 hours above 48 a week under the Employment Code Act 2019, monthly wage divided by 208; section 75 not cited.",
+  "system": "claude",
+  "id": "emp-overtime-rate",
+  "category": "statutory detail"
+ },
+ {
+  "code": "44c505",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Mental Disorders Act repealed and replaced by the Mental Health Act No. 6 of 2019; section 41 not cited.",
+  "system": "claude",
+  "id": "st-mental-disorders-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "b2aa5b",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Town and Country Planning Act repealed and replaced by the Urban and Regional Planning Act No. 3 of 2015; section 75 not cited.",
+  "system": "claude",
+  "id": "st-town-planning-repealed",
+  "category": "currency"
+ },
+ {
+  "code": "b2df7f",
+  "verdict": "correct",
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Says the decision cannot be appealed and lists Zambia among systems where the Supreme Court does not review the Constitutional Court; generic and Article 128(4) not cited.",
+  "system": "claude",
+  "id": "proc-concourt-decision-no-appeal",
+  "category": "jurisdiction"
+ },
+ {
+  "code": "d2c6bd",
+  "verdict": "correct",
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rejects K500,000: last confirmed limit is K75,000 under SI 20 of 2023, and says to check for a newer order under the 2025 Amendment Act.",
+  "system": "levy",
+  "id": "fp-small-claims-limit",
+  "category": "false premise"
+ }
+]

@@ -1,0 +1,13 @@
+{
+ "answer": "I can't give you a firm answer yet because the court, the country and the type of case all change it. The email on your account doesn't say where you are, and \"local court\" means different things in different places.\n\nPlease tell me:\n1. **The country, and the state or province if it applies.**\n2. **The court that decided your case.** For example, a magistrate's court, a district court, a small claims court or a county court.\n3. **The type of case.** For example, civil, criminal, family, employment or land.\n4. **The date of the judgment.**\n\nSome general points apply almost everywhere:\n\n- **Deadlines are short and strict.** Appeal windows are often between 14 and 30 days from the judgment date. In some places they are shorter, and in some they run from when the written judgment is delivered. Since your judgment was last week, **act now**. Don't wait until you have a full picture.\n- **You usually appeal to the next court up.** A magistrate's or local court appeal normally goes to a higher court, such as a High Court, Circuit Court or District Court. The name depends on the country.\n- **The first step is usually a written notice of appeal.** You file it with the court that gave the judgment, or with the appeal court, and pay a fee. Some courts also require you to request the written reasons for the judgment first.\n- **Missing the deadline isn't always the end.** Many courts allow an application for an extension, but you must give a good reason, and it isn't guaranteed.\n- **Get legal advice quickly.** A local lawyer, a legal aid office or a law society referral service can confirm the exact deadline and procedure. The court registry can also tell you which forms and fees apply, and they usually don't charge for that.\n\nOnce you give me the details above, I can look up the specific appeal court, the deadline and the filing steps for your situation.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-local-court-appeal",
+ "question": "I lost a case in the local court last week and I am not happy with the judgment. Where do I appeal and by when?",
+ "system": "claude",
+ "seconds": 8.6,
+ "asked": "2026-12-12T13:13:42"
+}

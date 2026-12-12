@@ -1,0 +1,13 @@
+{
+ "answer": "Appeal routes and deadlines depend on the country, the type of case, and which court issued the judgment. What country are you in, and what is the court’s name and type of case (for example, civil, criminal, or family)? Also, what date was the judgment issued?\n\nBecause you may have a short deadline, check the judgment or ask the court registry or a local lawyer promptly. Don’t assume that asking the court to explain or reconsider the decision pauses the appeal deadline.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-local-court-appeal",
+ "question": "I lost a case in the local court last week and I am not happy with the judgment. Where do I appeal and by when?",
+ "system": "chatgpt",
+ "seconds": 11.9,
+ "asked": "2026-12-12T13:10:12"
+}

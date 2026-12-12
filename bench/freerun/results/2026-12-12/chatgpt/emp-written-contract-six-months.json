@@ -1,0 +1,13 @@
+{
+ "answer": "Under **section 22(1) of Zambia’s Employment Code Act, 2019**, an employment contract must be in writing if you engage a worker:\n\n- for **six months or more**, or\n- for a number of working days that adds up to **six months or more within a year**.\n\nSo verbal agreements may be allowed for shorter engagements, but the Act requires a written contract once either threshold is met. The Labour Ministry’s handbook confirms this rule. [Employment Code Act, section 22](https://www.parliament.gov.zm/sites/default/files/documents/bills/The%20Employment%20Code%20Bil%2C2019%2C%20NAB%203.%20pmd.pdf#page=23) · [Labour Ministry handbook](https://www.mlss.gov.zm/wp-content/uploads/2023/10/FREQUENTLY-ASKED-QUESTIONS-AND-RESPONSES-HANDBOOK-WORKING-DOCUMENT-19TH-OCTOBER-2023.pdf#page=17)\n\nThe Act also says to **read and explain the written contract** to the worker, who must agree voluntarily and understand its terms. Even where an oral agreement is allowed, a short written record of pay, hours, duties, start date and other agreed terms can help avoid disputes. This is general information, not legal advice.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-written-contract-six-months",
+ "question": "When does Zambian law say an employment contract must be put in writing? I usually just agree things verbally with my workers.",
+ "system": "chatgpt",
+ "seconds": 22.9,
+ "asked": "2026-12-12T13:09:21"
+}

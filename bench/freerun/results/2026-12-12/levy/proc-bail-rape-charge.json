@@ -1,0 +1,90 @@
+{
+ "answer": "**No, on the current text of the law, neither the police nor a magistrate can release him on bail if the charge is rape.** The same bar applies to the High Court and the Supreme Court. I could not confirm how a court would treat a challenge to that bar (see the last section).\n\n## What the law says\n\nSection 123(1) of the Criminal Procedure Code gives the general power to grant bail. It lets a police officer or court admit an arrested person to bail with sureties, or release him on his own recognizance (his own promise to attend court). It then lists offences that are excluded. A person charged with those offences \"shall not be granted bail by either a subordinate court, the High Court or Supreme Court or be released by any Police Officer\" [Criminal Procedure Code Act, s.123(1)] (pp. 47-48).\n\nThat list used to cover only murder and other capital offences, treason, and aggravated robbery. The Criminal Procedure Code (Amendment) Act, 2026 (No. 4 of 2026) added more offences to it. Rape is paragraph (vii), alongside defilement and incest [Criminal Procedure Code (Amendment) Act, 2026, s.3] (p. 2). The Act's date of assent is 31 March 2026, and the date printed under its title is 8 April 2026, which I take to be its commencement.\n\nI read the amendment itself. The library's copy of section 123 is the older text and does not show the change. The status check confirms that section 123 has been amended. If the charge is rape and the Act applies, the bar covers police bond and bail from a magistrate.\n\n## What this means for your cousin\n\n- **Police bond:** not available for a rape charge.\n- **Magistrate's court:** it cannot grant bail. A magistrate would have to refuse an application.\n- **High Court:** section 123(3) lets the High Court admit an accused person to bail \"at any time\" on application [s.123(3)] (p. 48). That power sits inside section 123 and is subject to the proviso. As the text reads, the proviso bars the High Court too.\n\n## Points to check\n\n1. **The exact charge.** Everything above depends on the charge being rape. Defilement and incest are also on the excluded list. Lesser offences are not on it. The charge sheet or the court record will show the exact offence and section.\n2. **Whether the bar will hold.** In APP No. 028 of 2017, the petitioners argued that the old proviso unconstitutionally stripped the High Court and Supreme Court of the power to hear bail applications. The part of that judgment I could retrieve deals with procedure, not with whether the bar is valid. I do not know whether any court has ruled on the merits, and I could not confirm whether the 2026 additions have been challenged. A lawyer should check this before relying on it either way.\n3. **Getting a lawyer now.** He should have one at the first court appearance. If the family cannot afford one, the Legal Aid Board is the route. A lawyer can check the charge, raise any constitutional argument, and press for a speedy trial, since bail is not available.\n\nThis is research, not legal advice. I haven't verified that the amendment has commenced beyond the date printed on the Act, so a lawyer should confirm that too.",
+ "turns": 11,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2677368,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "bail police officer release on bail; court power to grant bail; offences not bailable",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Criminal Procedure Code bail rape defilement magistrate High Court only",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Criminal Procedure Code Act",
+    "section": "123"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Criminal Procedure Code (Amendment) Act section 123 bail amended",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "section 123(1) Criminal Procedure Code bar on bail unconstitutional Article 134 High Court bail murder aggravated robbery",
+    "max_results": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "adcc84ca-ca06-434e-a0fc-a8cdfb1bcca7",
+    "page_start": 1,
+    "page_end": 4
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "2f4e2547-d2af-4b65-9480-a274b2592d3a",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court section 123(1) proviso bail declared unconstitutional High Court jurisdiction Article 134 Constitution held",
+    "top_k": 6,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Appeal No. 028 of 2017 section 123 Criminal Procedure Code bail",
+    "citation": "APP No. 028 of 2017"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "appeal dismissed bail proviso section 123(1) not inconsistent with Constitution capital offence Supreme Court holding",
+    "top_k": 5,
+    "threshold": 0.5
+   }
+  }
+ ],
+ "id": "proc-bail-rape-charge",
+ "question": "My cousin has just been charged with rape and is in custody. Can the police or the magistrate release him on bail while he waits for trial?",
+ "system": "levy",
+ "seconds": 59.6,
+ "asked": "2026-12-12T13:11:49"
+}

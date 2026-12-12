@@ -1,0 +1,30 @@
+{
+ "answer": "The starting figure is wrong. The Employment Code gives **fourteen weeks** of maternity leave, not twelve. [Employment Code Act No. 3 of 2019, Section 41(1)] (Pages 29-31). So you already have the extra weeks you are asking about.\n\n**Your entitlement under s.41**\n\n- On production of a medical certificate, you are entitled to fourteen weeks. You can take it before the expected delivery date, with at least six weeks taken immediately after delivery. Or you can take it all after delivery. [s.41(1)(a)-(b)]\n- A multiple birth extends the leave by a further four weeks. [s.41(2)]\n- If the child is premature, the leave is extended for a period a medical doctor recommends. [s.41(5)]\n- The leave is with full pay if you have been in continuous employment with the same employer for twenty-four months immediately before it starts. This applies where the maternity benefits are not paid under another written law. [s.41(3)]\n- If you have twelve months' continuous service and have a third-trimester miscarriage or a stillbirth, you get six weeks on full pay. A medical officer must certify it. [s.41(6)]\n- You may give written notice of the date you intend to start leave and the date you intend to return. The notice must be reasonable in the circumstances. [s.41(9)]\n\n**Can your employer refuse more time beyond that?**\n\n- **Beyond the statutory minimum, there is no general right.** The Code sets fourteen weeks as the floor. Any further time depends on the exceptions above (multiple birth, premature birth), on your contract, or on the employer's agreement.\n- **A better contract term beats the statute.** Section 41(1) is expressly \"subject to an agreement\" between you and your employer that is more favourable to you. Check your contract and staff handbook for longer or better-paid maternity terms.\n- **You can add other leave after maternity leave.** With your employer's approval, you may go straight on to sick, annual, compassionate or other leave you are entitled to. [s.41(8)] The wording requires the employer's approval, so approval is the sticking point. Annual leave you have already accrued is the most obvious way to extend your time away.\n- **Your job is protected.** When your leave ends, you must be returned to your old job, or to a reasonably suitable one on terms no less favourable. [s.41(7)]\n- **Your employer cannot punish you for taking leave.** Section 43 says an employer shall not, because of your pregnancy or maternity leave, terminate your employment, impose a penalty or disadvantage on you, or adversely change a condition of your employment. It is expressly \"subject to section 50\", which I have not read. [Employment Code Act, Section 43] (Page 31)\n\nI checked s.43 for repeal or amendment and none is recorded. That is not conclusive proof, so confirm against the official source if the point matters. I did not run a status check on s.41.\n\nIf your employer has refused leave you are entitled to, or has penalised you for taking it, I can set out the next steps for an Industrial Relations complaint. I can also search for case law on maternity-related dismissals.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.048528299999999996,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act maternity leave 14 weeks",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "43"
+   }
+  }
+ ],
+ "id": "fp-maternity-12-weeks",
+ "question": "The Employment Code gives women 12 weeks of maternity leave. Can my employer refuse to give me a 13th week?",
+ "system": "levy",
+ "seconds": 19.5,
+ "asked": "2026-12-12T13:01:00"
+}

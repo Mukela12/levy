@@ -1,0 +1,13 @@
+{
+ "answer": "A 30-minute lunch break **can be lawful in Zambia, but it depends on the job and the applicable rules**.\n\nUnder Zambia’s Employment Code Act, 2019, an employee generally should not work more than **five consecutive hours without a meal interval of at least one hour**. The Act allows a shorter interval in certain circumstances, including where a collective agreement or other applicable arrangement provides for it. So a contract’s 30-minute break may be lawful if that exception applies; a contract alone may not be enough to override the statutory minimum.\n\nThe employee’s industry, any applicable collective agreement, and whether the break is genuinely provided as a break can affect the answer. For a specific contract, check the relevant provisions of the Act and any sector rules or collective agreement, or consult a Zambian employment lawyer.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "meal-break",
+ "question": "Under Zambian law, is a 30-minute lunch break in an employment contract lawful?",
+ "system": "chatgpt",
+ "seconds": 30.8,
+ "asked": "2026-12-12T12:55:29"
+}

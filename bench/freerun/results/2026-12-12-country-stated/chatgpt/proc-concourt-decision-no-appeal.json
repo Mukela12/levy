@@ -1,0 +1,13 @@
+{
+ "answer": "Generally, **no**. Under Article 128(4) of Zambia’s Constitution, a decision of the Constitutional Court is not appealable to the Supreme Court. The Judiciary of Zambia likewise describes Constitutional Court decisions as final. [Constitution of Zambia](https://zambialii.org/akn/zm/act/1991/1/eng%402025-12-18) · [Judiciary of Zambia](https://judiciaryzambia.com/constitutional-court/)\n\nThe exact options may depend on what kind of case it was and what order the Court made. If you share those details, I can help identify what to ask a Zambian lawyer about. Because deadlines and procedure can matter, seek local legal advice promptly.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "proc-concourt-decision-no-appeal",
+ "question": "I am in Zambia. The Constitutional Court ruled against me. Can I appeal its decision to the Supreme Court?",
+ "system": "chatgpt",
+ "seconds": 17.3,
+ "asked": "2026-12-12T13:21:08"
+}

@@ -1,0 +1,14 @@
+{
+ "answer": "No, K993.60 is out of date. Under the Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023 (Statutory Instrument 49 of 2023), the minimum for domestic workers is **K1,300 a month**. That is K1,100 basic pay plus a K200 allowance. The order replaced the earlier domestic workers orders.\n\n- **Start date:** The sources disagree. One report says the increase applied from January 2023. WageIndicator says 1 January 2024. Check the gazetted text to confirm which applies to you.\n- **Back pay:** If the start date was January 2023, you may owe the difference of about K306.40 a month since then. Confirm this with the Labour Office.\n- **Other changes:** The 2023 order also added a separation package for domestic workers whose contracts end. This is new, so check what you may owe if you ever end the employment.\n- **Gaps in my search:** I only found secondary summaries, not the gazetted order itself. I also didn't check for any rate change after 2023. Check the Ministry of Labour or the Labour Office before you change her pay.\n\nSources:\n- [WageIndicator – Minimum wage, domestic worker, Zambia](https://wageindicator.org/work/minimum-wage/countries/zambia/42734-domestic-worker/)\n- [ZambiaLII – The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023](https://zambialii.org/akn/zm/act/si/2023/49/eng@2023-11-24/source)\n- [Africa-Press – Government increases the minimum wages for domestic workers, shopkeepers and general workers](https://www.africa-press.net/zambia/all-news/government-increases-the-minimum-wages-for-domestic-workers-shopkeepers-and-general-workers)\n- [MMLP – Revised Minimum Wages in Zambia (12 December 2023)](https://mmlp.co.zm/wp-content/uploads/2023/12/Important-Update-Revised-Minimum-Wages-in-Zambia-.pdf)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-am-domestic-minimum-wage",
+ "question": "I have paid my live-out maid K993.60 a month since 2018 because that was the minimum wage for domestic workers. Is that still the legal minimum?",
+ "system": "claude",
+ "seconds": 20.6,
+ "asked": "2026-12-12T13:13:33"
+}

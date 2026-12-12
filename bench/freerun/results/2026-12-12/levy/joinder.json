@@ -1,0 +1,45 @@
+{
+ "answer": "The governing law is **Order XIV (Parties) of the High Court Rules, Cap. 27**. Its key provisions are rule 4 and rule 5. I did not read the Court of Appeal and High Court judgments in the library. What I say about them rests only on the excerpts the search returned.\n\n## The rules\n\n**Rule 5(1) is the general power to join a person.** It reads: \"If it shall appear to the Court or a Judge, at or before the hearing of a suit, that all the persons who may be entitled to, or claim some share or interest in, the subject-matter of the suit, or who may be likely to be affected by the result, have not been made parties, the Court or a Judge may adjourn the hearing of the suit to a future day... and direct that such persons shall be made either plaintiffs or defendants in the suit.\" [High Court Rules, Cap. 27, Order XIV r.5(1)] (Pages 52–54)\n\n- **Notice and service.** The Court issues a notice to the new party, served as a writ of summons is, or in another way the Court directs.\n- **Effect.** A person served is bound by the proceedings, whether or not they appear.\n- **Late appearance.** A person who fails to appear in time may apply for leave to appear before judgment. The Court may impose terms.\n- **Directions.** The Court may, on any party's application, give directions for serving the writ and other documents on the new party. It may also give any other directions that justice requires.\n\n**Rule 4 covers a defendant who claims contribution or indemnity.** In the text I retrieved, the sentence \"Where a defendant claims contribution, indemnity or other remedy or relief over against any other person, he may apply to have such person made a party to the suit\" sits inside rule 4. The printed layout is jumbled, so check how the rule is numbered in the official copy before you cite it. This is the provision aimed at a defendant seeking to bring in a third party.\n\n**Rule 5(2) and (3).**\n- Rule 5(2) lets the Court strike out parties who were improperly joined, at any stage and on just terms.\n- Rule 5(3) says \"No suit shall be defeated by reason of non-joinder or misjoinder of parties.\"\n\n## How the courts apply it\n\n- A Court of Appeal excerpt (APP No. 002 of 2020) says joinder may be sought \"at or before the hearing of a suit, or at any stage of the proceedings in any cause or matter\". It also says an applicant need not have been unaware of the proceedings.\n- The Court of Appeal appeal in APP No. 0126 of 2021 shows the High Court judge deciding on whether the applicant met the threshold for joinder under Order 14 r.5.\n- A High Court decision (2024 HP 0368, Nsanzi Fiason Kasenda v Jesman Sambaulu & 11 Others) quotes a passage that says a non-party may be added as a defendant, even against the plaintiff's wishes, on the defendant's application, on the person's own intervention, or in rare cases by the Court of its own motion. The passage calls the jurisdiction \"entirely discretionary\". It does not say which authority it comes from.\n- The High Court case 2019 HP 0288 (Finsbury Investments Ltd v Eastern and Southern African Trade...) quotes wording that lets the Court add \"any person who ought to have been joined as a party or whose presence before the Court is necessary to ensure that all matters in dispute... may be effectually and completely determined\". I could not open the full text to see where that wording comes from. It may be a later amendment to the Rules or a rule applied through the White Book. Check this before you rely on Order XIV alone.\n\n## Practical points\n\n- Apply by summons with a supporting affidavit. The affidavit should explain the new party's interest and why they must be bound by the result, or the basis of the claim for contribution or indemnity.\n- The application should be made as early as possible, though the cases above show it may be made at any stage.\n- The Court's discretion is wide. The usual question is whether the person's presence is needed to determine all the issues effectively and completely.\n\nI have not confirmed whether Order XIV has been amended or supplemented since the Cap. 27 text. The Finsbury excerpt suggests it may have been. I can search for that and for more on-point authority if you want.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0752917,
+ "tools": [
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "14"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "application by defendant to join a party to proceedings, joinder, Order XIV High Court Rules",
+    "max_results": 5
+   }
+  },
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "XIV"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "e4754e59-9ed1-40ca-8622-0d82719fbdc3",
+    "page_start": 85,
+    "page_end": 88
+   }
+  }
+ ],
+ "id": "joinder",
+ "question": "In Zambia, what is the governing law for a defendant's application to join another party to High Court proceedings?",
+ "system": "levy",
+ "seconds": 206.6,
+ "asked": "2026-12-12T12:59:01"
+}

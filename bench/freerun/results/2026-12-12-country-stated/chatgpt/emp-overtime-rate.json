@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambia’s Employment Code Act, an employee who works **more than 48 hours in a week** must be paid **1.5 times their normal hourly rate for each extra hour**. So, if all 54 hours were hours worked in that week, **6 hours should be paid at 150% of your hourly rate**. The law’s hourly rate calculation for a full-time employee paid monthly is basic monthly wages ÷ 208. [Employment Code Act, section 75](https://www.parliament.gov.zm/node/7948)\n\nYour contract or a collective agreement may provide better terms. If any of those hours were on a public holiday or your weekly rest day outside your normal working week, the Act sets a **double hourly rate** for those hours. [Employment Code Act, section 75(3)](https://www.ubutabera.com/public-laws/zambia/the-employment-code-act-2019)\n\nThis assumes the 54 hours are actual working hours, excluding unpaid breaks.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-overtime-rate",
+ "question": "I am in Zambia. I am a machine operator at a factory in Ndola and last week I worked 54 hours. What rate must my employer pay me for the extra hours?",
+ "system": "chatgpt",
+ "seconds": 18.2,
+ "asked": "2026-12-12T13:19:48"
+}

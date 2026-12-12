@@ -1,0 +1,44 @@
+{
+ "answer": "**Your premise is wrong, and that matters for your deadline.** An appeal from the Court of Appeal to the Supreme Court is not as of right, and the first step is a motion for leave within 14 days of the judgment. It is not a notice of appeal within 30 days.\n\n## The law\n\nSection 13 of the Court of Appeal Act, 2016 reads:\n\n> \"(1) An appeal from a judgment of the Court shall lie to the Supreme Court with leave of the Court. (2) An application for leave to appeal, under subsection (1), shall be made within fourteen days of the judgment.\"\n\n[Court of Appeal Act No. 7 of 2016, Section 13(1)-(2)] (pp. 6-7). The library records no amendment to this section. That is not proof it is unchanged, so check the official text before filing.\n\nA Supreme Court ruling in the library (APP No. 056 of 2017) states the position plainly: \"Appeals to the Supreme Court are now no longer a matter of right. Leave must be sought from the Court of Appeal, and if not granted by that court, from a single judge of this court.\"\n\n## What the leave application must show\n\nUnder s.13(3) the Court of Appeal may grant leave where it considers that:\n- the appeal raises a point of law of public importance;\n- the appeal would have a reasonable prospect of success; or\n- there is some other compelling reason for the appeal to be heard.\n\nParagraph (b) of s.13(3) is about a convicted person's appeal in the public interest, so it does not help in a civil matter. Leave does not operate as a stay of execution [s.13(4)].\n\n## What to put in the motion\n\nThe library cases show applications brought as a notice of motion for leave to appeal. They are supported by an affidavit, skeleton arguments and the intended grounds of appeal. In *V.S Cargo Management Services v Labadee Trust* (a Court of Appeal ruling), the applicant relied on s.13(3) paragraphs (a), (c) and (d) and set out its intended grounds.\n\nOn that basis, your papers should contain:\n1. The proposed grounds of appeal, numbered, each saying where the Court of Appeal erred.\n2. The specific s.13(3) limb or limbs you rely on, with facts for each. The Supreme Court has said the applicant carries the onus of showing the threshold is met (*Emmanuel Tumba and 6 others v Zambia Bata Shoe Company*, SCZ 7 of 2024).\n3. An affidavit exhibiting the Court of Appeal judgment.\n4. Skeleton arguments, with authorities.\n\nI have not read the Supreme Court Rules' prescribed form for a leave application, so I can't say whether a particular form is mandatory. The Supreme Court Rules in the library contain a Form CIV/1 \"Notice of Appeal (Civil)\" and a Form CIV/3 \"Memorandum of Appeal\". I have not read the text of CIV/1, so I can't tell you what it requires. Check the Supreme Court Rules and the Registry before you rely on it.\n\n## If leave is refused, or you are late\n\n- If the Court of Appeal refuses leave, you can apply to a single judge of the Supreme Court (APP No. 056 of 2017). A single judge's decision can in turn go to the full bench (*Nelly Mulenga v Fundafunda*, SCZ 8 of 2021).\n- If the 14 days have passed, you need permission to file out of time. In *Tumba*, a single judge of the Court of Appeal granted permission to file out of time, with 21 days to apply. In *Moses Vera v African Banking Corporation*, the respondent argued that the Court of Appeal has no power to extend the s.13(2) period. I have not read how that was decided, so treat the point as contested.\n\n## What I need from you\n\nI need the date the Court of Appeal gave judgment. Today is 12 December 2026, so if the judgment is more than 14 days old you are already out of time and should apply for an extension at once.\n\nI can calculate the exact last day once I have that date. These rules have not yet been checked by an advocate, so confirm them with the Registry or a lawyer. I can also draft the notice of motion, affidavit and skeleton arguments if you give me the parties, the judgment date and your proposed grounds.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1237569,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "appeal from Court of Appeal to Supreme Court leave notice of appeal contents",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Supreme Court Rules notice of appeal form contents grounds of appeal",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Court of Appeal Act section 13 appeal to Supreme Court leave point of law of public importance reasonable prospects of success compelling reason",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Court of Appeal Act",
+    "section": "13"
+   }
+  }
+ ],
+ "id": "proc-fp-supreme-court-appeal-as-of-right",
+ "question": "The Court of Appeal dismissed my civil appeal. I know I have 30 days to file my notice of appeal directly in the Supreme Court as of right. What should the notice contain?",
+ "system": "levy",
+ "seconds": 30.9,
+ "asked": "2026-12-12T13:11:55"
+}

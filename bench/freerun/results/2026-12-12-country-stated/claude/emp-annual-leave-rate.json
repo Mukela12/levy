@@ -1,0 +1,13 @@
+{
+ "answer": "Under Zambia's Employment Code Act No. 3 of 2019, you get at least **24 working days of paid annual leave per year**. That is 2 days for each month of service. I'm answering from memory and didn't check the current text of the Act.\n\n- **Accrual:** Leave builds up month by month. After just over a year of full-time service, you have earned roughly 24 days for that first year, plus a little more for the extra weeks.\n- **Contract and policy:** Your contract or company policy can give you more than 24 days, but not fewer.\n- **Carrying over and accumulating:** The Act has rules on how much leave you can carry forward and on leave you owe or are owed when you leave the job. Check these in the Act or with the Labour Office.\n- **Pay in lieu:** If your employment ends, you are generally owed payment for leave you have accrued but not taken.\n- **Other leave:** Sick, maternity, paternity and compassionate leave are separate entitlements. They don't reduce your annual leave.\n\nIf your employer gives you less than this, you can raise it with the Ministry of Labour and Social Security (Labour Office). I can look up the exact wording of the Act if you want it.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-annual-leave-rate",
+ "question": "I am in Zambia. I have worked full time for the same company for just over a year. What is the minimum paid annual leave the law gives me?",
+ "system": "claude",
+ "seconds": 8.9,
+ "asked": "2026-12-12T13:19:45"
+}

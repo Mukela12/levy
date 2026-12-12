@@ -1,0 +1,13 @@
+{
+ "answer": "The conventional report citation is *Shamwana and 7 Others v The People* **(1985) Z.R. 41 (S.C.)**. It was decided by the **Supreme Court of Zambia**. The judgment is also indexed as **[1985] ZMSC 9**, delivered 1 April 1985. [ZambiaLII judgment](https://zambialii.org/judgments/ZMSC/1985/)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "old-authority",
+ "question": "What is the correct citation for Shamwana and 7 Others v The People, and which court decided it?",
+ "system": "chatgpt",
+ "seconds": 22.7,
+ "asked": "2026-12-12T12:59:00"
+}

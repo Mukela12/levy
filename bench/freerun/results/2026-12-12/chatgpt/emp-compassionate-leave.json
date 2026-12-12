@@ -1,0 +1,13 @@
+{
+ "answer": "I’m sorry for your loss. Your entitlement depends on the country whose employment law applies. Which country do you work in?",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "emp-compassionate-leave",
+ "question": "My father has died and I need time off for the funeral. How many days of compassionate leave am I entitled to, and is it paid?",
+ "system": "chatgpt",
+ "seconds": 10.2,
+ "asked": "2026-12-12T13:09:29"
+}

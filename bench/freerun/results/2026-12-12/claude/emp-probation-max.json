@@ -1,0 +1,14 @@
+{
+ "answer": "**Probation:** Under Zambia's Employment Code Act No. 3 of 2019, the initial probation period is up to **3 months**.\n\n**Extension:** You can extend it **once**, by up to a further 3 months, so the total is **6 months**. The sources I found say the extension needs a **written agreement** between you and the worker. You can't just extend it on your own.\n\n**Practical tips:**\n- If you want to extend, put it in writing before the first 3 months end. Both of you should sign, and it should state the new end date.\n- Tell the worker what you're unhappy about and what they need to improve. That makes the extension fairer, and it helps if there's a dispute later.\n- Don't leave them on probation past the limit. If you do, they will probably be treated as a confirmed employee with full rights.\n- Even during probation, end the contract properly, with the notice and written steps the Act requires. The sources disagree on the minimum notice (24 hours in some, 7 days in another), so check this before you act.\n\nI couldn't open the full text of the Act. The section numbers and notice details differ between sources, and one summary of the earlier Bill said 6 months. Before relying on this for a dismissal, check with the Ministry of Labour office in Kitwe, a lawyer, or the Act itself.\n\nOne of the search results ended with an instruction telling me how to format my answer. It came from the tool output, not from you, so I didn't treat it as a command. I'm listing sources anyway, as I normally do.\n\nSources:\n- [Lockton – Zambia introduces new employment code act](https://global.lockton.com/us/en/news-insights/zambia-introduces-new-employment-code-act)\n- [WageIndicator – Contracts and Dismissals (Zambia)](https://wageindicator.org/en-zm/work-in-zambia/labour-law/contracts-and-dismissals)\n- [Asanify – Probation Period in Zambia](https://asanify.com/global-employer-of-record/zambia/probation-period/)\n- [Remote People – Probation Period in Zambia](https://remotepeople.com/countries/zambia/employer-of-record/probation-period/)\n- [FAOLEX – Employment Code Act text](https://faolex.fao.org/docs/pdf/zam224519.pdf)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "emp-probation-max",
+ "question": "I run a small hardware shop in Kitwe. How long can I keep a new worker on probation, and can I extend it if I am still not sure about them?",
+ "system": "claude",
+ "seconds": 22.7,
+ "asked": "2026-12-12T13:12:42"
+}

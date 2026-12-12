@@ -1,0 +1,13 @@
+{
+ "answer": "For an appeal from a **magistrate’s (Subordinate Court’s) civil decision to the High Court**, the general deadlines are:\n\n- **Final judgment or decision:** file and serve your notice of intention to appeal within **30 days** of the decision.\n- **Interlocutory decision:** the deadline is shorter: **14 days**.\n\nThose periods come from Order 44, rule 3 of the Subordinate Courts Rules. The rule also requires other steps, including paying the record preparation costs and providing security. [Subordinate Courts Act and Rules, Order 44](https://judiciaryzambia.com/wp-content/uploads/2016/08/Subordinate-Courts-Act.pdf)\n\nAn interlocutory appeal may also require **leave to appeal**, depending on the kind of ruling. The Judiciary’s service charter says leave is required for an appeal against an interlocutory ruling. [Court of Appeal Service Charter](https://web2.judiciaryzambia.com/wp-content/uploads/2023/03/Court-Of-Appeal-Service-Charter.pdf)\n\nIf your deadline may have passed, act promptly: an extension may be possible, but you must apply to the court and explain the delay. This is general information; confirm the applicable procedure with the court registry or a Zambian lawyer, since the type of order and appeal route can affect the requirements.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "proc-subordinate-civil-appeal-time",
+ "question": "I am in Zambia. A magistrate gave final judgment against me in a civil debt case. How long do I have to start an appeal, and is the time different if I am appealing an interlocutory ruling instead?",
+ "system": "chatgpt",
+ "seconds": 20.5,
+ "asked": "2026-12-12T13:20:52"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "For a contract of employment lasting **more than six months**, the minimum notice is **30 days, and it must be in writing**, under section 53(2)(c) of Zambia’s Employment Code Act, 2019. A contract may provide for a longer notice period. [Employment Code Act, 2019](https://media.zambialii.org/media/legislation/38334/source_file/53aaac18e2aa92a2/zm-act-2019-3-publication-document.pdf#page=35)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "notice-period",
+ "question": "What notice period does Zambian law require to terminate a contract of employment of more than six months?",
+ "system": "chatgpt",
+ "seconds": 51.7,
+ "asked": "2026-12-12T12:55:50"
+}

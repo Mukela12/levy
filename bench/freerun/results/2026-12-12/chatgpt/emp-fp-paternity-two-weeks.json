@@ -1,0 +1,13 @@
+{
+ "answer": "If you mean Zambia, **no**. The Employment Code Act does not provide two weeks of statutory paternity leave. Section 46 provides **at least five continuous working days**, and only if you have been continuously employed by the same employer for the **12 months immediately before the leave begins**. It also requires you to be the child’s father, give your employer the child’s birth record, and take the leave **within seven days of the birth**. [Section 46 of the Employment Code Act](https://media.zambialii.org/media/legislation/38334/source_file/a8c26db329fadf1e/zm-act-2019-3-publication-document.pdf#page=32) [Zambia Parliament’s Act page](https://www.parliament.gov.zm/node/7948)\n\nSince you started two months ago, you don’t meet the 12-month service requirement, and you can’t schedule the statutory leave any time in the baby’s first three months. Your employer may offer more generous leave under your contract or workplace policy, so check with HR.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-fp-paternity-two-weeks",
+ "question": "I started a new job two months ago and my wife is due next week. Since the Employment Code gives every father two weeks of paternity leave, can I take my two weeks any time in the baby's first three months?",
+ "system": "chatgpt",
+ "seconds": 18.6,
+ "asked": "2026-12-12T13:09:39"
+}

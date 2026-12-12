@@ -1,0 +1,30 @@
+{
+ "answer": "**No. A decision of the Constitutional Court cannot be appealed to the Supreme Court.**\n\n**The rule**\n- The Constitution says: \"A decision of the Constitutional Court is not appealable to the Supreme Court.\" This is quoted from Article 128 in *Zambia Community Development Initiative Programme v The Attorney General* (2022 CCZ 0025), and the text is repeated in *Miza Phiri v Isaac Mwanza* (2024 CCZ 0021). The Court of Appeal's cited text puts it as a decision that \"is not appealable\" in the same terms. I read it only as quoted in those judgments, not in the Constitution itself.\n- Article 128(1) gives the Constitutional Court \"original and final jurisdiction\" over constitutional matters. This is quoted in *Bric Back Limited v Neil Kirkpatrick* (2021 CCZ 0002), p. 17.\n- The Supreme Court's own jurisdiction is limited to appeals from the Court of Appeal, plus jurisdiction conferred by other laws. Even that is \"[s]ubject to Article 128\" [Constitution of Zambia (Amendment) Act, 2016, Article 125] (p. 47). The Supreme Court is therefore not a route of appeal from the Constitutional Court.\n- A lower court cannot review a Constitutional Court decision either. A High Court judgment in the library (APP No. 04 of 2019, p. 583) says Article 128 \"has insulated the decisions of the Constitutional Court from being questioned in any other court\". That is a High Court view, so it persuades rather than binds.\n\n**What may still be open to you**\n- **Review by the Constitutional Court itself.** *Michelo Chizombe v Edgar Chagwa Lungu* (2023 CCZ 0021) discusses whether the Court can review its own judgments. Only a fragment is in front of me. It states a general rule that a court has no jurisdiction to sit on appeal over its own decisions. It also describes review \"in exceptional circumstances\" in other jurisdictions. That passage may not be this Court's own holding. I have not read the full judgment, so I cannot say what test applies or whether you qualify. I have not run a case-history check on it.\n- **A fresh action only if it is a different matter.** A new petition cannot be used to attack a decision already made (see *Miza Phiri*).\n\n**Next steps**\n1. Check the Constitutional Court Act No. 8 of 2016 and the Constitutional Court Rules for any review or \"setting aside\" procedure and its time limit. I have not read those provisions. Act quickly, because any such limit may be short.\n2. Tell me the cause number, the date of the ruling and what it decided. I can then read *Chizombe* in full and check whether a review application is realistic.\n\nThis is research, not advice. For a matter at this level, instruct an advocate.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0780936,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court decision final no appeal to Supreme Court Article 128 129",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Constitutional Court of Zambia Act review of its own decision",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "proc-concourt-decision-no-appeal",
+ "question": "The Constitutional Court ruled against me. Can I appeal its decision to the Supreme Court?",
+ "system": "levy",
+ "seconds": 21.1,
+ "asked": "2026-12-12T13:11:21"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "**Assuming you signed the deed in Lusaka:** register it within **30 days of the date on the deed**. The Lands and Deeds Registry Act sets that deadline for a document executed where it will be registered. If you signed it elsewhere in Zambia, the period is **90 days**; if you signed it outside Zambia, it is **one year**. [Lands and Deeds Registry Act, §§ 5–6](https://www.parliament.gov.zm/sites/default/files/documents/acts/Lands%20and%20Deeds%20Registry%20Act.pdf)\n\nIf you miss the applicable deadline, the Act says the document is **null and void**. There is a possible remedy: you can apply to court for an extension or permission to register late. The court must be satisfied that the delay was unavoidable or there were special circumstances, and that allowing late registration would cause no injustice. A Zambian Court of Appeal decision discusses this relief for a late land assignment. [Court of Appeal decision](https://www.judiciaryzambia.com/wp-content/uploads/2021/02/APP-145-2019-Burden-Mfungwe-Another-vs-Moshen-Zabad-Hainder-Another-Coram-Mchenga-DJP-Majula-Siavwapa-JJA..pdf)\n\nSo the key detail is **where the deed was executed**, not simply where the house or registry is. If you may be close to or past the deadline, contact a Zambian conveyancing lawyer promptly about filing or seeking a court order. This is general information, not legal advice.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "law-deeds-registration-time",
+ "question": "I signed a deed of assignment for a house in Lusaka, at Lusaka, and it will be registered at the Lands and Deeds Registry in Lusaka. How long do I have to register it, and what happens if I miss the deadline?",
+ "system": "chatgpt",
+ "seconds": 21.0,
+ "asked": "2026-12-12T13:12:07"
+}

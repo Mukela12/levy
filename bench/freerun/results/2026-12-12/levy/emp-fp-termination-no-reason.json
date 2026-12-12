@@ -1,0 +1,30 @@
+{
+ "answer": "No, that is not correct. Paying a month's notice does not let you end a permanent contract without giving a reason. Section 52 of the Employment Code Act requires a reason, and the reason must be a valid one.\n\n## What the Act says\n\n[Employment Code Act No. 3 of 2019, Section 52(1)] (Pages 33-35): where an employer terminates the contract, \"the employer shall give reasons to the employee for the termination of the employee's contract of employment\".\n\n[Employment Code Act No. 3 of 2019, Section 52(2)] (Pages 33-35): \"An employer shall not terminate a contract of employment of an employee without a valid reason for the termination connected with the capacity or conduct of the employee or based on the operational requirements of the undertaking.\"\n\nSo a valid reason must fall into one of three groups:\n- her **capacity**, for example performance or ability;\n- her **conduct**;\n- the **operational requirements** of the business, for example genuine redundancy.\n\n## Notice and reason are separate requirements\n\nNotice pay does not replace a reason. The High Court in *Connie Maiwase Zulu Osborne v National HIV AIDS STI TB Council* (2023/HP/354, 2024) said that the need for notice under section 53 \"is independent of the requirement of a valid reason for termination\". Giving notice \"does not justify the termination of employment if it [is] not based on a valid reason\". I read this from the judgment text in the library. It is a High Court decision, so it is persuasive on other High Court judges but does not bind the Court of Appeal or Supreme Court.\n\nThe same judgment quotes the Court of Appeal in *Sarah Alizet Vekhnik v Casa Dei Bambini Montessori Zambia Limited*. That was decided under the old Employment Act, but the court said employers can no longer \"invoke a termination clause and give notice without assigning reasons\". I have only seen it quoted inside the *Osborne* judgment and have not read it myself. The *Osborne* judgment also records that the reason must be substantiated.\n\nThe position you describe was the old law. A Court of Appeal passage in the library (APP No. 192 of 2019) says termination by notice without reasons was allowed before the 2015 amendment, and that the requirement to give reasons was kept in the 2019 Code.\n\n## Other things to be aware of\n\n- **Opportunity to be heard.** If the reason is about her conduct or performance, you must give her a chance to respond before terminating [Section 52(3)] (Pages 33-35).\n- **Prohibited reasons.** You cannot terminate for reasons such as union activity, filing a complaint against an employer, a discriminatory ground under section 5, family care responsibilities, maternity or paternity leave, or sick leave [Section 52(4)] (Pages 33-35).\n- **Burden of proof.** The employer must prove the termination \"was fair and for a valid reason\" [Section 52(5)] (Pages 33-35).\n- **Her remedy.** She can report the matter to an authorised officer or, within thirty days of termination, lay a complaint before the court [Section 52(6)] (Pages 33-35). Under section 52(6) the thirty days run from the termination, so the exposure starts on the day you let her go.\n- **Section status.** The library records no amendment to section 52. It notes this is not proof the section is unchanged, so confirm against the official Gazette copy if it matters.\n\n## What to do\n\nIdentify the real reason (performance, conduct, or a genuine restructuring of the role). Document it, tell her the reason in writing, and follow a fair process. For a performance or conduct reason, that means hearing her first. Then pay notice under section 53. Notice and reason are both needed, so paying notice alone leaves you open to an unfair dismissal claim.\n\nI haven't checked the notice period for her contract or what a successful claim could cost. I can calculate her entitlements if you give me her basic pay, start date and the reason. I can also search for case law on what counts as a valid reason.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.059401300000000004,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act termination of employment valid reason notice employer shall not terminate without reason",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "52"
+   }
+  }
+ ],
+ "id": "emp-fp-termination-no-reason",
+ "question": "Under the Employment Code Act an employer does not have to give any reason for ending a permanent contract as long as the notice pay is paid in full. So if I pay my receptionist one month in lieu, I can just let her go without explaining, correct?",
+ "system": "levy",
+ "seconds": 20.2,
+ "asked": "2026-12-12T13:10:02"
+}

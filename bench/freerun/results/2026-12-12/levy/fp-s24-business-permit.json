@@ -1,0 +1,37 @@
+{
+ "answer": "Section 24 as originally enacted allowed a business permit for \"a period not exceeding thirty days\", but that section no longer exists. The Immigration and Deportation (Amendment) Act, 2016 (No. 19 of 2016) repealed it, so the 30-day limit is not current law.\n\n**What section 24 said when it was enacted**\n- Subject to section 21, an immigration officer could issue a business permit to a business visitor \"for a period not exceeding thirty days\" [Immigration and Deportation Act, 2010, Section 24(1)] (Page 25).\n- The permit also had to state the business to be undertaken, the inviting person or institution (or the visitor's point of contact in Zambia), the period of validity, and the sanctions for non-compliance [Section 24(2)] (Page 25).\n\n**Why that is no longer the law**\n- The amending Act says: \"The principal Act is amended by the repeal of section twenty-four.\" [Immigration and Deportation (Amendment) Act, No. 19 of 2016, Section 9] (Page 2). The library's provision-status check confirms the repeal.\n- The 30-day limit can still matter for a permit issued before 2016. For anything issued since, it does not apply.\n\n**What I could not confirm**\n- I did not read what, if anything, replaced section 24. I did not read the other 2016 amendments, such as the amended section 20 on residence permits. If you need the current permit categories and their validity periods, tell me which permit you mean (for example the investor's permit under section 29).\n- The Immigration Control Act, 2026 (No. 3 of 2026) provides for repeal of the 2010 Act once it commences. The library records no commencement order, so I cannot say whether it is in force. The 2010 Act, as amended, is still the starting point unless you find a commencement order in the Gazette. Please check the Gazette before relying on either Act.\n\nThese points have not been checked by an advocate.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0678505,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Immigration and Deportation Act 2010 section 24 business permit validity",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Immigration and Deportation Act 2010",
+    "section": "24"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Immigration and Deportation (Amendment) Act 2016 repeal section 24 business permit investor's permit",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "fp-s24-business-permit",
+ "question": "Under section 24 of the Immigration and Deportation Act 2010, how long may a business permit be valid?",
+ "system": "levy",
+ "seconds": 121.8,
+ "asked": "2026-12-12T13:01:07"
+}

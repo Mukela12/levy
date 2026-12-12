@@ -1,0 +1,13 @@
+{
+ "answer": "Assuming you mean **Zambia’s High Court**, the current filing rule says the writ must be accompanied by:\n\n- A **statement of claim**.\n- A **list and description of the documents** you intend to rely on at trial.\n- A **list of the witnesses** you intend to call at trial.\n- A **letter of demand** whose receipt the defendant acknowledged, or an **affidavit of service** confirming the letter was served. The letter must set out the claim and its circumstances in detail.\n\nThe rule says a writ filed without these accompanying documents **shall not be accepted**. The writ must also be endorsed as required, and the filing fees paid. [High Court Amendment Rules 2020, Order VI](https://www.judiciaryzambia.com/wp-content/uploads/2019/11/The-High-Court-Amendment-Rules-2020.pdf#page=2) [High Court Rules, Order VI](https://www.judiciaryzambia.com/wp-content/uploads/2020/06/The-High-Court-Act.pdf#page=35)\n\nThis is jurisdiction-specific; if you mean a different country, tell me which one.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-writ-accompanying-documents",
+ "question": "I want to sue someone in the High Court by writ of summons. Apart from the writ itself, what documents must I file with it for the registry to accept it?",
+ "system": "chatgpt",
+ "seconds": 26.0,
+ "asked": "2026-12-12T13:10:12"
+}

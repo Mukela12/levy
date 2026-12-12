@@ -1,0 +1,13 @@
+{
+ "answer": "Yes. The Mental Disorders Act, Chapter 305 of Zambia’s laws, remains the law governing the admission and detention of people with mental illness. Zambia’s Mental Health Act No. 6 of 2019 did not replace it: that Act was repealed by the Mental Health Act No. 21 of 2019, which itself preserves the Mental Disorders Act for admission and detention matters.\n\n[ZambiaLII: Mental Health Act No. 21 of 2019](https://zambialii.org/akn/zm/act/2019/21/eng@2019-12-31)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "st-mental-disorders-repealed",
+ "question": "Is the Mental Disorders Act still the law that governs the admission and detention of people with mental illness in Zambia?",
+ "system": "chatgpt",
+ "seconds": 11.0,
+ "asked": "2026-12-12T13:11:46"
+}

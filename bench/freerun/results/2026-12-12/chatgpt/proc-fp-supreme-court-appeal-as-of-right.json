@@ -1,0 +1,13 @@
+{
+ "answer": "The **30-day, as-of-right premise may be wrong**, so I can’t safely tell you what to file without knowing the jurisdiction. The deadline, whether an appeal lies as of right, and the required form differ by country. For example, Zambia’s Supreme Court Act says a notice of appeal is filed with the Registrar of the **High Court**, in duplicate, within 30 days; Zambia’s Judiciary also says a notice of appeal is filed with a memorandum of appeal stating the grounds. That does not establish the procedure for an appeal from a Court of Appeal decision. ([Supreme Court of Zambia Act](https://www.parliament.gov.zm/sites/default/files/documents/acts/Supreme%20Court%20of%20Zambia%20Act.pdf), [Judiciary of Zambia service charter](https://judiciaryzambia.com/wp-content/uploads/2023/07/Court-Of-Appeal-Service-Charter.pdf))\n\nWhich country and Court of Appeal do you mean? Please check the applicable rule or get local legal advice promptly, since a mistaken filing route or deadline can affect the appeal.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-fp-supreme-court-appeal-as-of-right",
+ "question": "The Court of Appeal dismissed my civil appeal. I know I have 30 days to file my notice of appeal directly in the Supreme Court as of right. What should the notice contain?",
+ "system": "chatgpt",
+ "seconds": 30.7,
+ "asked": "2026-12-12T13:11:09"
+}

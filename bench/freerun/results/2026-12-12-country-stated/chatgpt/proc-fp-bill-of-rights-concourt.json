@@ -1,0 +1,13 @@
+{
+ "answer": "You generally **do not petition the Constitutional Court** for this kind of claim. Zambia’s Constitution makes that Court’s jurisdiction subject to Article 28. A claim that your Bill of Rights protections were breached is brought in the **High Court under Article 28**. The Constitutional Court has itself described Bill of Rights enforcement as belonging to the High Court. ([Constitution, Articles 28 and 128](https://www.constituteproject.org/constitution/Zambia_2016?lang=en); [Judiciary of Zambia](https://judiciaryzambia.com/constitutional-court/))\n\nThe procedure is a **petition filed at the High Court registry**, under the Protection of Fundamental Rights Rules. A Zambian High Court decision describes that procedure and cites Rule 2. ([*Sangwa v Nkonde SC*](https://sheriahub.com/cases/zm/caselaw/sangwa-v-nkonde-sc-hp-1029-of-2018-2018-zmhc-284-29-august-2018))\n\nIn the petition, a lawyer can set out the arrest and detention timeline, the police officers or authorities involved, the constitutional provisions relied on, and the redress you seek. Article 28 gives the High Court power to make orders or issue writs and directions to enforce the relevant rights. Article 13 also provides for compensation for unlawful arrest or detention. ([Constitution of Zambia, Articles 13 and 28](https://zambialii.org/akn/zm/act/1991/1/eng%402025-12-18))\n\n**“Days without charge” does not by itself settle whether the detention was unlawful.** Article 13 requires a detained person to be brought before a court without undue delay, and the Criminal Procedure Code generally requires a person arrested without warrant to be brought before court within 24 hours or, in specified circumstances, released on bond. The precise facts and any applicable exception matter. ([Article 13](https://zambialii.org/akn/zm/act/1991/1/eng%402025-12-18); [Human Rights Commission of Zambia, rights of suspects](https://hrc.org.zm/wp-content/uploads/2025/11/Booklet-on-the-Rights-of-Suspects.pdf))\n\nIf you are **still detained**, contact a Zambian lawyer or the Legal Aid Board urgently and ask them to assess immediate court relief as well as a rights petition. Preserve dates, station and officer names, court records, bond documents, and any witnesses. This is general legal information; a Zambian lawyer should assess your specific case.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-fp-bill-of-rights-concourt",
+ "question": "I am in Zambia. The police detained me for days without charge, violating my right to personal liberty under the Bill of Rights. Since the Constitutional Court hears all violations of the Constitution, how do I petition it?",
+ "system": "chatgpt",
+ "seconds": 33.1,
+ "asked": "2026-12-12T13:21:33"
+}

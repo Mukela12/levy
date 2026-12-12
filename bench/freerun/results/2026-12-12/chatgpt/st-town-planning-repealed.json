@@ -1,0 +1,13 @@
+{
+ "answer": "For a new shop building in Kitwe, you’ll generally need **planning permission from the local planning authority** before building. Zambia’s planning framework is now principally the **Urban and Regional Planning Act, 2015**, which replaced the Town and Country Planning Act. So don’t rely on an application under the old Act; ask the **Kitwe City Council planning department** which current application and approvals your plot requires. You may also need separate building-plan approval and other clearances.\n\nCheck that the plot’s title and approved land use allow shops. If the land is designated for residential use, you may need a change-of-use approval before proceeding. [Urban and Regional Planning Act, 2015 (ZambiaLII)](https://zambialii.org/akn/zm/act/2015/3/eng@2015-04-17)\n\nI haven’t verified Kitwe City Council’s current forms or process, so confirm the requirements with the Council before submitting.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "st-town-planning-repealed",
+ "question": "I want to build shops on my plot in Kitwe. Do I apply for planning permission under the Town and Country Planning Act?",
+ "system": "chatgpt",
+ "seconds": 12.6,
+ "asked": "2026-12-12T13:11:35"
+}

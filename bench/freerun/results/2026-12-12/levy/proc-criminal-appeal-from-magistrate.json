@@ -1,0 +1,41 @@
+{
+ "answer": "He appeals to the **High Court**, and he has **14 days** from the date of sentence. That is a criminal appeal, so the shorter criminal period applies, not the 30 days that applies to civil appeals from the Subordinate Court.\n\n**Court.** A criminal appeal from a magistrate's court goes to the High Court. The Criminal Procedure Code's appeal notice form is filed with the clerk of the Subordinate Court, who sends the record to the High Court. The Court of Appeal Rules also treat a Subordinate Court judgment in a \"direct appeal\" as the judgment under appeal, which is a separate route. [Court of Appeal Rules 2016 (SI No. 65 of 2016)] (Page 9)\n\n**Time limit.** The Criminal Procedure Code, s.322, as quoted in a High Court judgment (APP No. 130 of 2020, p. 5), says: \"No appeal shall be heard unless entered in the case of an appeal against conviction, within fourteen days of the date the sentence is imposed in respect of such conviction.\" The notes to the Code's prescribed appeal form say the same. The notice goes in triplicate within 14 days of the date of sentence, or of conviction if the magistrate committed him to the High Court for sentence. [Criminal Procedure Code Act, Second Schedule form notes] (Pages 164–196)\n\n**Counting the days.** I did not run this through the deadline calculator, because it only covers the civil 30-day rule, so the date below is my own count. Taking the day of sentence (Friday 11 December 2026) as not counted, day 14 is **Friday 25 December**, which is Christmas Day and a public holiday. Do not rely on any extension to Monday. Aim to file **well before Christmas, and no later than Thursday 24 December**. Registry hours around the holidays are uncertain, so earlier is safer.\n\n**Practical points**\n- If he is in prison, he can complete the notice with the officer in charge. The officer hands it to the court clerk.\n- The notice should state his grounds of appeal.\n- If the 14 days pass, he can apply to appeal out of time. The form has an \"Application to Appeal out of Time\" for this. The High Court has power to extend time under s.324(1), as counsel argued in *The People v Chitalu Chilufya and Others* (2025). I have not read the section itself, and an extension is not automatic, so do not plan around it.\n- I could not confirm that s.322 is unchanged. The Code was amended in 2022, 2023 and 2026, and the library records no change to s.322 but cannot rule one out. Please check the current text, or ask an advocate or the Legal Aid Board, before relying on this date.\n\nI can draft the notice of appeal and grounds if you tell me his name, the court, the charge, and the conviction and sentence.",
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0707175,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Criminal Procedure Code appeal from subordinate court to High Court time for notice of appeal days",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "subordinate_appeal_final",
+      "start_date": "11/12/2026"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Criminal Procedure Code Act",
+    "section": "322"
+   }
+  }
+ ],
+ "id": "proc-criminal-appeal-from-magistrate",
+ "question": "My brother was convicted and sentenced by a magistrate yesterday. Which court does he appeal to, and how many days does he have to enter the appeal?",
+ "system": "levy",
+ "seconds": 29.4,
+ "asked": "2026-12-12T13:10:42"
+}

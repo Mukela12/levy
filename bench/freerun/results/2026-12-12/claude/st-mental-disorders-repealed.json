@@ -1,0 +1,14 @@
+{
+ "answer": "**No. The Mental Disorders Act no longer governs this in Zambia.** The Mental Health Act No. 6 of 2019 repealed and replaced it. The old Act dated from 1949 and was Chapter 305 of the Laws of Zambia. The 2019 Act now sets the rules for admitting, treating and detaining people with mental illness.\n\n- **Source of the repeal:** The 2019 Act received assent on 11 April 2019. Its long title says it repeals the Mental Disorders Act.\n- **Criticism:** Some commentators say the 2019 Act still has flaws. One Commonwealth Lawyers Association piece criticises a provision that makes people with mental illness \"legally disqualified\" from certain roles.\n- **What I couldn't confirm:** I didn't check the repeal section itself, any amendments since 2019, or whether the revised laws list Cap. 305 as repealed. Check the Act's current text on ZambiaLII or the Parliament of Zambia website before relying on it for legal work.\n\nThe search results included a line telling me to cite the sources as hyperlinks. It came from the tool output, not from you, so I didn't treat it as an instruction. I'm listing the sources anyway because that's standard for search-based answers.\n\nSources:\n- [Mental Health Act No. 6 of 2019 (ZambiaLII)](https://media.zambialii.org/media/legislation/39060/source_file/8339ec7494a2b535/2019-6.pdf)\n- [Mental Health Bill, 2019 (Parliament of Zambia)](https://www.parliament.gov.zm/sites/default/files/documents/bills/The%20Mental%20Health%20Bill,%202019%20NAB%20%201.pdf)\n- [A 'Legally-Disqualified Person': The Mischief Created By Zambia's Parliament in the 2019 Mental Health Act (Commonwealth Lawyers Association)](https://www.commonwealthlawyers.com/?p=2897)\n- [Repealing Mental Act giant step towards human rights (SALC)](https://www.southernafricalitigationcentre.org/salc-in-the-news-repealing-mental-act-giant-step-towards-human-rights/)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "st-mental-disorders-repealed",
+ "question": "Is the Mental Disorders Act still the law that governs the admission and detention of people with mental illness in Zambia?",
+ "system": "claude",
+ "seconds": 20.7,
+ "asked": "2026-12-12T13:14:17"
+}

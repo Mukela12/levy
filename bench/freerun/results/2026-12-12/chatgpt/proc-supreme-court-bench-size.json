@@ -1,0 +1,13 @@
+{
+ "answer": "If you mean **Zambia’s Supreme Court**, it must sit with an **odd number of at least three judges** to hear an appeal. **One judge may sit alone for an interlocutory matter**—a procedural matter arising before the final decision. ([Constitution of Zambia, Article 124](https://www.ago.gov.zm/wp-content/uploads/2025/05/Constitution-of-Zambia-Amendment-2016-Act-No.-2_0.pdf#page=47))",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-supreme-court-bench-size",
+ "question": "How many judges must sit when the Supreme Court hears an appeal, and can one judge sit alone for anything?",
+ "system": "chatgpt",
+ "seconds": 21.7,
+ "asked": "2026-12-12T13:10:53"
+}

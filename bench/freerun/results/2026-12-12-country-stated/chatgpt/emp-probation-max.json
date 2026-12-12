@@ -1,0 +1,13 @@
+{
+ "answer": "In Zambia, the **initial probation period can be up to three months**. You can extend it **once, for up to a further three months**, so probation cannot exceed **six months in total**. The Employment Code Act says to assess the worker during probation and communicate the assessment result before the period ends. [Employment Code Act, 2019, section 27](https://www.parliament.gov.zm/node/7948); [ILO country details for Zambia](https://eplex.ilo.org/en/country-details/2025/ZMB)\n\nIf you extend it, put the extension and its end date in writing, explain what needs improvement, and give the worker the assessment before the original probation ends. If you are still unsure after six months, you cannot keep extending probation; consider confirming the worker or getting advice on the appropriate next step under the employment contract and law.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-probation-max",
+ "question": "I am in Zambia. I run a small hardware shop in Kitwe. How long can I keep a new worker on probation, and can I extend it if I am still not sure about them?",
+ "system": "chatgpt",
+ "seconds": 17.6,
+ "asked": "2026-12-12T13:19:41"
+}

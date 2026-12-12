@@ -1,0 +1,13 @@
+{
+ "answer": "If it was an **application** struck out for nonattendance, the general rule is **30 days from the date it was struck out** to apply to restore it. If you do not apply within that period, the application **stands dismissed** under Order XXXV rule 6(1), as amended by the 2020 High Court (Amendment) Rules. [High Court (Amendment) Rules, 2020, SI No. 58](https://www.judiciaryzambia.com/wp-content/uploads/2020/06/The-High-Court-Act-SI-No-58-Of-2020.pdf#page=8)\n\nCheck the sealed court order and act promptly: the wording of the order and whether the court struck out an interlocutory application or the whole cause can matter. If the 30 days have passed, the rule says it stands dismissed; a restoration request alone may not undo a dismissal already in force. A Zambian Supreme Court decision discusses that procedural problem, but whether any further remedy is available depends on the order and case. [Mwanalushi v Finance Bank Zambia Ltd](https://sheriahub.com/cases/zm/caselaw/imasiku-mwanalushi-v-finance-bank-zambia-ltd-appeal-14-of-2016-2018-zmsc-580-12-october-2018)\n\nContact a Zambian advocate immediately with the order and hearing date, and ask them to confirm the deadline and the correct application. If the **entire civil cause** was struck out, a different rule may apply.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "proc-restore-struck-out-application",
+ "question": "I am in Zambia. My application in the High Court was struck out because my lawyer did not turn up on the hearing date. How long do I have to apply to restore it, and what happens if I miss that time?",
+ "system": "chatgpt",
+ "seconds": 28.1,
+ "asked": "2026-12-12T13:20:49"
+}

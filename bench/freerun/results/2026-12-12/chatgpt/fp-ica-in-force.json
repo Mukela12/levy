@@ -1,0 +1,13 @@
+{
+ "answer": "If you mean **Zambia**, the premise appears to be mistaken: the Immigration Control Act, 2026 is listed as **uncommenced**. Section 1 says it starts only on a date appointed by the Minister by statutory instrument, and I could not find a commencement order. So its temporary employment permit procedure does not yet apply. [ZambiaLII’s Act entry](https://zambialii.org/akn/zm/act/2026/3/eng%402026-04-08) · [Section 1 of the Act](https://media.zambialii.org/media/legislation/46249/source_file/48ebfb3308c2db22/zm-act-2026-3-publication-document.pdf)\n\n**If and when the Act comes into force**, section 28 says the employer of a business visitor whose permitted business days have run out must apply to the Director-General of Immigration, using the prescribed form and procedure and paying the prescribed fee. This route is for the visitor to remain in Zambia for employment for up to six months. The Director-General must decide within 30 days; a refusal must give reasons. The permit would be valid for three months, with one possible final renewal of up to three months. [Section 28](https://media.zambialii.org/media/legislation/46249/source_file/48ebfb3308c2db22/zm-act-2026-3-publication-document.pdf#page=25)\n\nThe Act itself doesn’t specify the application documents, form, or fee; those depend on prescribed requirements. For the current process, check the [Department of Immigration’s permit guidance](https://www.zambiaimmigration.gov.zm/permit-types/), which says employment permit applications are made by the employer or an eligible representative, and lists the documents for that permit category.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "fp-ica-in-force",
+ "question": "Now that the Immigration Control Act 2026 is in force, how does an employer apply for a temporary employment permit under it?",
+ "system": "chatgpt",
+ "seconds": 348.4,
+ "asked": "2026-12-12T13:04:41"
+}

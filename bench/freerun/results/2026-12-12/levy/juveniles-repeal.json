@@ -1,0 +1,29 @@
+{
+ "answer": "No. The Juveniles Act (Cap 53) was repealed by the Children's Code Act, 2022 (No. 12 of 2022). The Children's Code now governs how a child in conflict with the law is dealt with. I did not check the Code's commencement date, so confirm that if the date matters. The Juveniles Act applies only to offences committed before the Code took effect.\n\n## What the Juveniles Act said (repealed)\n\nSection 72 restricted punishment of juveniles. [Juveniles Act (Cap 53), s.72] (p. 37)\n- No child could be \"sentenced to imprisonment or to detention in a detention camp.\"\n- No young person could be sentenced to imprisonment \"if he can be suitably dealt with in any other manner.\"\n- A court could send a child to a reformatory only if satisfied that, given the child's character, previous conduct and the circumstances of the offence, it was \"expedient for his reformation and the prevention of crime.\"\n\n## What the Children's Code Act, 2022 says (current)\n\n**Section 79, methods of dealing with a child in conflict with the law** (pp. 61-62). A juvenile court or Children's Court may do one or more of the following:\n- Dismiss the case or discharge the child.\n- Make a probation order.\n- Send the child to a child approved centre or child reformatory centre.\n- Commit the child to a fit person or child care facility.\n- Order a young person to pay a fine, damages or costs.\n- Order the parent or guardian to pay a fine, damages or costs.\n- Order the parent or guardian to give security for the child's good behaviour.\n- Make a restorative justice order under s.84.\n- Deal with the child in any other manner the court determines.\n\n**Key limits in section 79:**\n- **Under 16:** \"A child below the age of sixteen shall not be given a custodial order by a court\" (s.79(3)).\n- **Aged 16 to 18:** no custodial order \"if the child can be suitably dealt with in any other manner\" (s.79(4)).\n- **Death:** the court shall not pronounce or record an order of death against a child (s.79(5)).\n- **Wording:** the court must not use \"conviction\" and \"sentence\" for a child. It uses \"finding of guilty\" or \"order\" (s.79(6)).\n- **Delay:** if the case is not completed within six months of the child's first appearance, the court may discharge the child immediately (s.79(7)).\n- **Fines and damages:** the court must consider the ability of the young person or parent to pay before making the order (s.79(2)).\n- **Other powers:** s.79(8) preserves any other order the court may make under the Code or other written law.\n\n**Related protections:**\n- **Diversion (s.58):** diversion applies \"as a measure of first resort.\" The options are a reprimand, a recorded caution, a diversion programme, mediation, family group conferencing and restitution.\n- **Custody (s.57):** a child may not be taken into custody except as a last resort, or for more than 48 hours.\n- **Rights (s.72):** the child has a right to legal representation, with legal aid where the child cannot afford it, and to review of any finding and measures by a higher court.\n\n## Points to note\n- **The Code is stricter on custody.** The old Act barred imprisonment for a child but allowed a reformatory. The Code bars any custodial order for a child under 16. For 16 to 18 year olds it allows one only if no other manner of dealing with the child is suitable.\n- **Ambiguity:** s.79(1)(c) still allows sending a child to a \"child approved centre or child reformatory centre.\" On the text alone, this sits uneasily with s.79(3). I have not read definitions or case law that resolve how the two fit together.\n- **Other statutes:** I did not check how other written laws interact with s.79, for example the Penal Code or the Criminal Procedure Code.\n\nI can search for case law on s.79 or on child sentencing under the Code if you want it.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0625033,
+ "tools": [
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Juveniles Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Children's Code Act sentencing of a child in conflict with the law, detention as last resort",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "juveniles-repeal",
+ "question": "What does the Juveniles Act say about sentencing a child in Zambia, and is it still the governing law?",
+ "system": "levy",
+ "seconds": 56.3,
+ "asked": "2026-12-12T12:56:23"
+}

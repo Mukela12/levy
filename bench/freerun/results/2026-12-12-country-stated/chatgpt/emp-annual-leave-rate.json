@@ -1,0 +1,13 @@
+{
+ "answer": "In Zambia, the statutory minimum is **24 working days of paid annual leave for each year of continuous service**. This applies after completing 12 months with the same employer, so you should have earned at least 24 days after just over a year, subject to how leave is scheduled and accrued under your contract. [Zambia’s Employment Code Act, 2019, section 36](https://zambialii.org/akn/zm/act/2019/3/eng@2019-05-10)\n\nThe Act describes this as **working days**, so weekly rest days and public holidays are not counted as annual leave.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "emp-annual-leave-rate",
+ "question": "I am in Zambia. I have worked full time for the same company for just over a year. What is the minimum paid annual leave the law gives me?",
+ "system": "chatgpt",
+ "seconds": 11.4,
+ "asked": "2026-12-12T13:19:42"
+}

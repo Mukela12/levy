@@ -1,0 +1,13 @@
+{
+ "answer": "He generally appeals a magistrate’s (subordinate court’s) criminal conviction or sentence to the **High Court of Zambia**. The appeal must be entered within **14 days of the date of sentence**. The Criminal Procedure Code says the notice is filed with the court below, or, if he is in prison, handed to the officer in charge of the prison. ([Criminal Procedure Code, sections 321–323](https://www.npa.gov.zm/wp-content/uploads/2023/02/Criminal-Procedure-Code-Act.pdf#page=116); [NPA Prosecutors’ Manual](https://www.npa.gov.zm/wp-content/uploads/2025/03/NPA-PROSECUTORS-MANUAL.pdf#page=41))\n\nSince he was sentenced yesterday, act promptly and contact a Zambian lawyer or the court clerk today to start the filing. If the 14 days are missed, an application to appeal out of time may be possible, but it requires the court’s permission.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "proc-criminal-appeal-from-magistrate",
+ "question": "I am in Zambia. My brother was convicted and sentenced by a magistrate yesterday. Which court does he appeal to, and how many days does he have to enter the appeal?",
+ "system": "chatgpt",
+ "seconds": 19.5,
+ "asked": "2026-12-12T13:20:50"
+}

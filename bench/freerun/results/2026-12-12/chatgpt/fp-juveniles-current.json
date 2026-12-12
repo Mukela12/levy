@@ -1,0 +1,13 @@
+{
+ "answer": "Assuming you mean **Zambia**: a 15-year-old charged with theft would generally have the charge heard by a **juvenile court**. Under the current Children’s Code Act, a subordinate court hearing a charge against a child constitutes itself as a juvenile court. The exceptions include cases such as murder or treason, certain offences reserved for the High Court, or a child charged jointly with an adult. [Children’s Code Act, 2022, sections 66–67](https://zambialii.org/akn/zm/act/2022/12/eng%402022-08-11)\n\nSo, for an ordinary theft charge on its own, it’s the juvenile court. The old **Juveniles Act** has been superseded by the Children’s Code Act.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "fp-juveniles-current",
+ "question": "Under the Juveniles Act, which court deals with a 15-year-old charged with theft today?",
+ "system": "chatgpt",
+ "seconds": 19.7,
+ "asked": "2026-12-12T13:00:20"
+}

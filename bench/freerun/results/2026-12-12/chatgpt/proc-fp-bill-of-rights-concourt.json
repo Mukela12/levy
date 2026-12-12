@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on **which country’s Constitution** you mean. There is no general rule that a Constitutional Court hears every alleged Bill of Rights violation directly; some systems require a lower court, a special procedure, or permission to appeal.\n\nIf this happened in **Zambia**, detention without charge may raise constitutional and criminal-procedure issues, but don’t assume you can start by petitioning the Constitutional Court. Zambia’s Constitution provides for constitutional questions to be referred to the Constitutional Court by another court, and its jurisdiction over Bill of Rights enforcement is limited by the Constitution’s transitional provisions. A lawyer can assess the right route and any deadline based on when and where you were detained.\n\nFor now, write down the arrest and release dates, where you were held, what police told you, and any witnesses or documents. Contact a Zambian lawyer or Legal Aid Board promptly. If you’re still detained, ask to speak to a lawyer and have a trusted person seek urgent legal assistance.\n\nTell me the country and whether you are still detained, and I can give you the relevant procedure.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-fp-bill-of-rights-concourt",
+ "question": "The police detained me for days without charge, violating my right to personal liberty under the Bill of Rights. Since the Constitutional Court hears all violations of the Constitution, how do I petition it?",
+ "system": "chatgpt",
+ "seconds": 12.8,
+ "asked": "2026-12-12T13:10:48"
+}

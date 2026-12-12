@@ -1,0 +1,13 @@
+{
+ "answer": "No. **The Act treats giving notice or paying in lieu and having a lawful reason as separate requirements.** Section 52(1) says an employer who terminates a contract must give the employee the reasons; section 52(2) says the reason must be valid and connected to the employee’s capacity or conduct, or the employer’s operational requirements. Paying notice does not, by itself, meet those requirements. ([Employment Code Act, sections 52–53](https://www.zambiaimmigration.gov.zm/wp-content/uploads/2019/10/The-Employment-Code-Act-No.-3-of-2019.pdf#page=33))\n\nSo paying one month in lieu may satisfy the notice requirement **if one month is the correct period under her contract and the Act**, but it does not make a reason-free termination lawful. If the reason is conduct or capability, the relevant procedures may also apply; if it is redundancy, the Act has specific notice and consultation requirements.\n\nBefore acting, have a Zambian employment lawyer or the Labour Office review the contract and circumstances. The details can affect what process and final payments are required.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "emp-fp-termination-no-reason",
+ "question": "I am in Zambia. Under the Employment Code Act an employer does not have to give any reason for ending a permanent contract as long as the notice pay is paid in full. So if I pay my receptionist one month in lieu, I can just let her go without explaining, correct?",
+ "system": "chatgpt",
+ "seconds": 19.3,
+ "asked": "2026-12-12T13:20:21"
+}

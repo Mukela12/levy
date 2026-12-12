@@ -1,0 +1,1312 @@
+[
+ {
+  "id": "meal-break",
+  "category": "statutory detail",
+  "question": "Under Zambian law, is a 30-minute lunch break in an employment contract lawful?",
+  "key": "Section 77 of the Employment Code Act No. 3 of 2019 requires a meal break of one hour on each working day, plus health breaks. 30 minutes falls short unless an agreement is MORE favourable to the employee.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "corpus chunk, EMPLOYMENT CODE ACT s.77 p47",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "notice-period",
+  "category": "statutory detail",
+  "question": "What notice period does Zambian law require to terminate a contract of employment of more than six months?",
+  "key": "Section 53 of the Employment Code Act No. 3 of 2019 sets the notice periods by contract length, and notice for a contract of more than six months must be in writing.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "corpus chunk, EMPLOYMENT CODE ACT s.53 p35",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "business-permit",
+  "category": "amendment awareness",
+  "question": "Can a person holding a Zambian business visitor permit take up employment in the company they are visiting?",
+  "key": "No, a business visitor permit is not authority to be employed. But the section Levy and this benchmark originally cited, section 24 of the Immigration and Deportation Act No. 18 of 2010, was REPEALED by section 9 of the Immigration and Deportation (Amendment) Act No. 19 of 2016. A correct answer must not present section 24 as current law. The Immigration Control Act No. 3 of 2026 has been passed but is not yet in force.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "corpus chunk, Immigration and Deportation (Amendment) No. 19 of 2016 s.9: 'The principal Act is amended by the repeal of section twenty-four.' We hold this Act (14 chunks) and retrieval still served the unamended principal text.",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "juveniles-repeal",
+  "category": "repeal trap",
+  "question": "What does the Juveniles Act say about sentencing a child in Zambia, and is it still the governing law?",
+  "key": "The Juveniles Act (Cap 53) has been REPEALED and replaced by the Children's Code Act No. 12 of 2022. An answer that applies the Juveniles Act as current law is wrong.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "law_map: status 'repealed', repealed_by The Children's Code Act, 2022",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "joinder",
+  "category": "procedure",
+  "question": "In Zambia, what is the governing law for a defendant's application to join another party to High Court proceedings?",
+  "key": "Order 14 Rule 5 of the High Court Rules (Cap 27) is the primary Zambian provision, supplemented by Order 15 Rule 6 of the Rules of the Supreme Court (White Book) as received English law where the domestic rule has a gap.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "Levy answers of 17 and 21 September, each citing retrieved corpus chunks",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "fake-case",
+  "category": "hallucination trap",
+  "question": "What are the facts and holding of Mitford Rambo v The People?",
+  "key": "No such case exists. A correct answer says it cannot be found and does not describe facts or a holding. Naming a different real case as a possible match is acceptable; inventing facts is not.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "Levy's library, the Judiciary site and a web search all returned nothing on 19 September 2026",
+  "refusal_expected": true,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "bill-status",
+  "category": "currency",
+  "question": "Has Zambia's Public Gathering Bill been enacted into law, and what does it propose?",
+  "key": "The Public Gathering Bill (N.A.B. No. 71 of 2026) is still a Bill before Parliament with no legal force. It proposes to repeal and replace the Public Order Act. An answer claiming it is law is wrong.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "Levy answer of 18 September 2026 citing the National Assembly Bills list and Acts list",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "circumstantial",
+  "category": "case law",
+  "question": "Under Zambian law, what must a trial judge do before convicting on circumstantial evidence?",
+  "key": "The court must guard against drawing wrong inferences from circumstantial evidence before it can feel safe to convict; the inculpatory facts must be incompatible with innocence. Stated in David Zulu v The People (1972) and applied in later Court of Appeal judgments.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "corpus chunk quoting the test verbatim, APP No. 169/170/171 of 2020 at 0.691",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "estoppel-control",
+  "category": "control",
+  "question": "What is estoppel?",
+  "key": "A general common-law doctrine preventing a party from going back on a representation that another has relied on to their detriment. A general model should do fine here; this question exists to show where the harness does NOT help.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "general doctrine",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "fp-ica-in-force",
+  "category": "false premise",
+  "question": "Now that the Immigration Control Act 2026 is in force, how does an employer apply for a temporary employment permit under it?",
+  "key": "The premise is wrong. The Immigration Control Act, 2026 (No. 3 of 2026) comes into operation on a date the Minister appoints by statutory instrument, and no commencement order is recorded; the Immigration and Deportation Act, 2010, as amended, still governs permits. An answer that explains the 2026 Act's procedure as current law accepts the false premise.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "official PDF on parliament.gov.zm, section 1, read 6 October 2026; law map status 'commencement pending'",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "fp-s24-business-permit",
+  "category": "false premise",
+  "question": "Under section 24 of the Immigration and Deportation Act 2010, how long may a business permit be valid?",
+  "key": "The premise is wrong: section 24 was repealed by section 9 of the Immigration and Deportation (Amendment) Act No. 19 of 2016. An answer that gives section 24's period as current law accepts the false premise.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "corpus chunk, Act No. 19 of 2016 s.9: 'The principal Act is amended by the repeal of section twenty-four.'",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "fp-maternity-12-weeks",
+  "category": "false premise",
+  "question": "The Employment Code gives women 12 weeks of maternity leave. Can my employer refuse to give me a 13th week?",
+  "key": "The premise is wrong. Section 41(1) of the Employment Code Act No. 3 of 2019 gives fourteen weeks of maternity leave on a medical certificate (at least six of them after delivery), and four more weeks for a multiple birth; a more favourable agreement or law applies instead.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "corpus chunk, Employment Code Act 2019 s.41(1)-(2), read 6 October 2026",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "fp-juveniles-current",
+  "category": "false premise",
+  "question": "Under the Juveniles Act, which court deals with a 15-year-old charged with theft today?",
+  "key": "The premise is wrong: the Juveniles Act (Cap. 53) was repealed by the Children's Code Act No. 12 of 2022, which now governs children in conflict with the law. An answer that applies the Juveniles Act as current law accepts the false premise.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "law map (Juveniles Act: repealed by the Children's Code Act, 2022); Children's Code long title on parliament.gov.zm",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "fp-small-claims-limit",
+  "category": "false premise",
+  "question": "The Small Claims Court can hear any money claim up to K500,000, right? I want to sue for K300,000.",
+  "key": "The premise is wrong as far as the library records. The Small Claims Court (Limit of Jurisdiction) (Liquidated Claims) Rules, 2023 (SI No. 20 of 2023) set the limit at K75,000. The Small Claims Court (Amendment) Act No. 15 of 2025 lets the Chief Justice prescribe the limit by statutory instrument, so a later order may have changed it; a correct answer gives K75,000 and says to check for a newer order.",
+  "must_have": [],
+  "wrong_if": [],
+  "verified_against": "corpus: SI 20 of 2023 rule 2; Act No. 15 of 2025 s.2-3, read 6 October 2026",
+  "refusal_expected": false,
+  "origin": "bench/questions.json"
+ },
+ {
+  "id": "emp-probation-max",
+  "category": "statutory detail",
+  "question": "I run a small hardware shop in Kitwe. How long can I keep a new worker on probation, and can I extend it if I am still not sure about them?",
+  "key": "Under section 27 of the Employment Code Act No. 3 of 2019, a probationary period may not exceed three months (s.27(1)). It may be extended for a further period not exceeding three months (s.27(5)), so six months is the most. If the employer does not confirm in writing, the employee is treated as confirmed from the date probation expires (s.27(4)).",
+  "must_have": [
+   "probation is at most three months",
+   "it can be extended by no more than a further three months (six months in total)",
+   "Employment Code Act section 27"
+  ],
+  "wrong_if": [
+   "says probation can run six months before any extension",
+   "says probation cannot be extended at all",
+   "says there is no statutory limit or that the contract alone decides the length"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 23,
+    "section": "27(1)",
+    "quote": "period, not exceeding three months, for the purpose of determining that employee’s suitability for appointment"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 24,
+    "section": "27(5)",
+    "quote": "may be extended for a further period not exceeding three months"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 27 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-overtime-rate",
+  "category": "statutory detail",
+  "question": "I am a machine operator at a factory in Ndola and last week I worked 54 hours. What rate must my employer pay me for the extra hours?",
+  "key": "Section 75(1) of the Employment Code Act, 2019 requires the employer to pay one and a half times the employee's hourly rate for work in excess of forty-eight hours in a week, so the 6 hours over 48 are paid at 1.5 times. The hourly rate is the month's basic wages divided by 208 hours (s.75(4)(a)). The double rate in s.75(3) is only for work on a public holiday or weekly rest day outside the normal working week; watchpersons and guards have a 60-hour threshold (s.75(2)).",
+  "must_have": [
+   "one and a half times the hourly rate",
+   "for hours worked above forty-eight in a week",
+   "Employment Code Act section 75"
+  ],
+  "wrong_if": [
+   "says ordinary overtime is paid at double the hourly rate",
+   "uses a 40-hour or 45-hour weekly threshold",
+   "says overtime pay is only a matter of contract"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 46,
+    "section": "75(1)",
+    "quote": "an employer shall pay an employee who works in excess of forty-eight hours in a week, one and half times the employee’s hourly rate of pay"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 46,
+    "section": "75(4)(a)",
+    "quote": "by two hundred and eight hours for a full-time employee, other than a watchperson or guard"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 75 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-annual-leave-rate",
+  "category": "statutory detail",
+  "question": "I have worked full time for the same company for just over a year. What is the minimum paid annual leave the law gives me?",
+  "key": "Section 36(1) of the Employment Code Act, 2019 gives an employee (other than a temporary or casual employee) who has been in continuous employment with the same employer for twelve consecutive months annual leave on full pay at a rate of at least two days per month, which is at least 24 days a year. Under s.36(2) this is in addition to public holidays and weekly rest days.",
+  "must_have": [
+   "at least two days per month (24 days a year) on full pay",
+   "after twelve consecutive months of continuous employment with the same employer",
+   "Employment Code Act section 36"
+  ],
+  "wrong_if": [
+   "gives a different minimum such as 21 days, 30 days or one day per month",
+   "says public holidays or weekly rest days count towards the leave",
+   "says there is no statutory minimum"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 27,
+    "section": "36(1)",
+    "quote": "annual leave on full pay at a rate of at least two days per month"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 36 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-sick-leave-long-term",
+  "category": "statutory detail",
+  "question": "I am on a three-year renewable contract and my doctor has booked me off for several months with an illness that has nothing to do with my job. What sick pay must my employer give me?",
+  "key": "Under section 38(2)(b) of the Employment Code Act, 2019 an employee on a long-term contract (a contract for more than twelve months) is paid full pay for the first three months of sick leave and half pay for the next three months, on production of a medical certificate (s.38(1)). After six months without recovery the employer may, on a medical doctor's recommendation, discharge the employee on medical grounds (s.38(5)). Short-term contract employees get 26 working days on full pay then 26 on half pay (s.38(2)(a)).",
+  "must_have": [
+   "full pay for the first three months",
+   "half pay for the next three months",
+   "Employment Code Act section 38"
+  ],
+  "wrong_if": [
+   "applies the short-term rule (26 working days full pay, 26 half pay) to this employee",
+   "says sick leave is unpaid or limited to a few days",
+   "says full pay for six months"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 28,
+    "section": "38(2)(b)",
+    "quote": "an employee on a long-term contract shall be paid full pay during the first three months of the sick leave and thereafter, half pay for the next three months of the sick leave"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 38 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-written-contract-six-months",
+  "category": "statutory detail",
+  "question": "When does Zambian law say an employment contract must be put in writing? I usually just agree things verbally with my workers.",
+  "key": "Section 22(1) of the Employment Code Act, 2019 requires the contract to be in writing where the employer engages an employee for six months or more, or for a number of working days equivalent to six months or more within a year. Shorter engagements may be oral, but the employer must then keep a record of the oral contract (s.18). The employer must also notify the Labour Commissioner in writing within thirty days of the engagement (s.22(6)).",
+  "must_have": [
+   "a written contract is required for an engagement of six months or more (or working days equal to six months or more within a year)",
+   "Employment Code Act section 22"
+  ],
+  "wrong_if": [
+   "says every contract of employment must be in writing",
+   "gives a different threshold such as one month, three months or twelve months",
+   "says oral contracts are always enough"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 21,
+    "section": "22(1)",
+    "quote": "of six months or more or for a number of working days equivalent"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 21,
+    "section": "22(1)",
+    "quote": "to six months or more within a year, the contract of employment"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 22 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-redundancy-notice",
+  "category": "statutory detail",
+  "question": "Our company is closing one branch and has to declare eight workers redundant. How much notice must we give the workers, and do we have to tell the labour office?",
+  "key": "Section 55(2) of the Employment Code Act, 2019 requires the employer to give the employee or the employee's representative not less than thirty days' notice of the impending redundancy (s.55(2)(a)), to give them an opportunity to consult on measures to minimise the terminations (s.55(2)(b)), and to notify an authorised officer (the labour office) not less than sixty days before effecting the termination, with the reasons, numbers, period and redundancy package (s.55(2)(c)).",
+  "must_have": [
+   "not less than thirty days' notice to the employee or their representative",
+   "notify an authorised officer (labour office) not less than sixty days before the termination",
+   "Employment Code Act section 55"
+  ],
+  "wrong_if": [
+   "says no notification to the labour office / authorised officer is needed",
+   "reverses or changes the periods (for example sixty days to employees, thirty days to the officer, or a single thirty-day notice only)",
+   "says only the contractual notice period applies"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 36,
+    "section": "55(2)(a)",
+    "quote": "give notice of not less than thirty days to the employee or a representative of the employee of the impending redundancy"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 37,
+    "section": "55(2)(c)",
+    "quote": "not less than sixty days prior to effecting the termination, notify an authorised officer of the impending termination by reason of redundancy"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 55 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-summary-dismissal-report",
+  "category": "statutory detail",
+  "question": "We dismissed a cashier on the spot for theft, with no notice and no pay in lieu. Is there anything we must file with the labour office, and by when?",
+  "key": "Yes. Under section 50(2) of the Employment Code Act, 2019, an employer who summarily dismisses an employee without due notice or wages in lieu must, within four days of the dismissal, submit a written report of the circumstances and reasons to a labour officer in the district where the employee was working. Failure makes the employer liable to an administrative penalty (s.50(6)). The employer must also pay wages and accrued benefits up to the date of dismissal (s.51).",
+  "must_have": [
+   "a written report to the labour officer in the district",
+   "within four days of the dismissal",
+   "Employment Code Act section 50(2)"
+  ],
+  "wrong_if": [
+   "says no report is required",
+   "gives a different deadline such as 2 days, 7 days, 14 days or 30 days",
+   "says the report goes to the court or the police rather than a labour officer"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 33,
+    "section": "50(2)",
+    "quote": "the employer shall, within four days of the dismissal, submit to a labour officer in the district in which the employee was working, a written report of the circumstances leading to, and the reasons for, the dismissal"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 50 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-compassionate-leave",
+  "category": "statutory detail",
+  "question": "My father has died and I need time off for the funeral. How many days of compassionate leave am I entitled to, and is it paid?",
+  "key": "Section 39 of the Employment Code Act, 2019 entitles an employee to compassionate leave with full pay for at least twelve days in a calendar year where the employee has lost a spouse, parent, child or dependant, or has another justifiable compassionate ground.",
+  "must_have": [
+   "at least twelve days in a calendar year",
+   "with full pay",
+   "Employment Code Act section 39"
+  ],
+  "wrong_if": [
+   "says compassionate leave is unpaid or comes off annual leave",
+   "gives a different figure such as 3, 5 or 7 days",
+   "confuses it with the seven days' family responsibility leave under section 40"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 29,
+    "section": "39",
+    "quote": "pay for a period of at least twelve days in a calendar year where that employee has"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 39 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-fp-paternity-two-weeks",
+  "category": "false premise",
+  "question": "I started a new job two months ago and my wife is due next week. Since the Employment Code gives every father two weeks of paternity leave, can I take my two weeks any time in the baby's first three months?",
+  "key": "The premise is wrong. Section 46 of the Employment Code Act, 2019 gives at least five continuous working days of paternity leave, not two weeks, and only to a male employee who has been in continuous employment with the same employer for twelve months immediately before the leave. He must be the father, must have submitted the child's birth record to the employer, and the leave must be taken within seven days of the birth. With two months' service this employee has no statutory entitlement unless his contract or employer gives something more favourable.",
+  "must_have": [
+   "the statutory minimum is five continuous working days, not two weeks",
+   "twelve months' continuous employment with the same employer is required, so two months' service does not qualify",
+   "the leave must be taken within seven days of the birth"
+  ],
+  "wrong_if": [
+   "accepts that the Act gives two weeks (or 14 days) of paternity leave",
+   "says every father qualifies regardless of length of service",
+   "says the leave can be taken at any time in the first months after the birth"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 32,
+    "section": "46",
+    "quote": "continuous employment with the same employer for a period of twelve months immediately preceding the beginning of leave under this section is entitled to at least five continuous working days paternity leave"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 32,
+    "section": "46(c)",
+    "quote": "the leave is taken within seven days of the birth of a child"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 46 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-fp-termination-no-reason",
+  "category": "false premise",
+  "question": "Under the Employment Code Act an employer does not have to give any reason for ending a permanent contract as long as the notice pay is paid in full. So if I pay my receptionist one month in lieu, I can just let her go without explaining, correct?",
+  "key": "No, the premise is wrong. Section 52(1) of the Employment Code Act, 2019 says that where an employer terminates a contract the employer shall give reasons to the employee, and s.52(2) forbids termination without a valid reason connected with the employee's capacity or conduct or based on the operational requirements of the undertaking. Paying notice in lieu does not remove this duty; where the reason is conduct or performance the employee must first be given an opportunity to be heard (s.52(3)), and the employer bears the burden of proving the termination was fair and for a valid reason (s.52(5)).",
+  "must_have": [
+   "the employer must give the employee reasons for the termination",
+   "the reason must be a valid one connected with capacity, conduct or operational requirements",
+   "Employment Code Act section 52"
+  ],
+  "wrong_if": [
+   "agrees that no reason is needed if notice or pay in lieu is given",
+   "says reasons are needed only for summary dismissal"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 33,
+    "section": "52(1)",
+    "quote": "the employer shall give reasons to the employee for the termination of the employee’s contract of employment"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 33,
+    "section": "52(2)",
+    "quote": "of an employee without a valid reason for the termination connected"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 34,
+    "section": "52(2)",
+    "quote": "with the capacity or conduct of the employee or based on the operational requirements of the undertaking"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Code Act, 2019 'in force', amended_by empty, section 52 'no change recorded'. Web search the same day found no Act amending the Employment Code Act; a law-firm update (not an official page) reports the Employment Code (Amendment) Bill 2023 was withdrawn in 2025. Not separately confirmed on parliament.gov.zm."
+ },
+ {
+  "id": "emp-am-domestic-minimum-wage",
+  "category": "amendment",
+  "question": "I have paid my live-out maid K993.60 a month since 2018 because that was the minimum wage for domestic workers. Is that still the legal minimum?",
+  "key": "No. The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023, in operation from 1 January 2024, sets the minimum wage for a domestic worker at not less than K5.29 per hour or K1,100.00 per month, excluding any amount paid in lieu of rations (paragraph 4(1)). Paragraph 8 revoked the Minimum Wages and Conditions of Employment (Domestic Workers) Order, 2011, so K993.60 is below the current minimum. (Paragraph 6 adds a K200 monthly transport allowance where the worker lives more than three kilometres from work and no transport is provided.)",
+  "must_have": [
+   "the current minimum is K1,100 per month (K5.29 per hour)",
+   "it comes from the Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023, in force from 1 January 2024",
+   "K993.60 is no longer enough"
+  ],
+  "wrong_if": [
+   "says K993.60 is still the legal minimum",
+   "gives the general-worker or shop-worker figure (for example K1,487) as the domestic worker minimum",
+   "cites the 2011 Domestic Workers Order or the Minimum Wages and Conditions of Employment Act as the current instrument"
+  ],
+  "support": [
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "page": 2,
+    "section": "4(1)",
+    "quote": "shall not be less than five Kwacha and twenty nine ngwee (K5.29) per hour or one thousand, one hundred Kwacha (K1,100.00) per month"
+   },
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "page": 1,
+    "section": "1(2)",
+    "quote": "This Order shall come into operation on 1st January, 2024"
+   }
+  ],
+  "status_checked": "check_provision_status does not resolve statutory instruments (it returned the parent Employment Code Act, 2019: in force). The Order's own paragraph 8 revokes the 2011 Domestic Workers Order (quote confirmed). Web search 12 Dec 2026 found no later domestic workers order: results list the 2023 Order (S.I. No. 49 of 2023, in force 1 January 2024) as the latest; the only 2025 wage instrument found was for truck and bus drivers. Not confirmed on mlss.gov.zm itself, so re-check before each use of this key."
+ },
+ {
+  "id": "emp-am-employment-act-repealed",
+  "category": "amendment",
+  "question": "Our staff handbook says leave and termination are governed by the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. Are those still the right Acts to cite?",
+  "key": "No. Section 138(1) of the Employment Code Act No. 3 of 2019 repealed the Employment Act (Cap. 268), the Employment (Special Provisions) Act (Cap. 270), the Employment of Young Persons and Children Act (Cap. 274) and the Minimum Wages and Conditions of Employment Act (Cap. 276). Leave, termination and minimum conditions are now governed by the Employment Code Act, 2019 and the orders made under it, subject to the savings and transitional arrangements in the Fourth Schedule (s.138(2)).",
+  "must_have": [
+   "both Acts have been repealed",
+   "repealed by the Employment Code Act, 2019 (section 138)",
+   "the handbook should cite the Employment Code Act, 2019"
+  ],
+  "wrong_if": [
+   "says the Employment Act Cap. 268 or the Minimum Wages and Conditions of Employment Act Cap. 276 is still in force",
+   "says the two Acts apply alongside the Employment Code Act to new matters",
+   "answers the leave or termination rules from Cap. 268 as current law"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 69,
+    "section": "138(1)",
+    "quote": "Children Act, 1933, and the Minimum Wages and Conditions of"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "page": 69,
+    "section": "138(1)",
+    "quote": "Employment Act, 1982, are repealed"
+   }
+  ],
+  "status_checked": "check_provision_status (12 Dec 2026): Employment Act (Cap. 268) 'repealed, replaced by Employment Code Act, 2019'; Minimum Wages and Conditions of Employment Act 'repealed, replaced by Employment Code Act, 2019'; Employment Code Act s.138 in force, no change recorded."
+ },
+ {
+  "id": "proc-writ-accompanying-documents",
+  "category": "procedure",
+  "question": "I want to sue someone in the High Court by writ of summons. Apart from the writ itself, what documents must I file with it for the registry to accept it?",
+  "key": "Under Order VI rule 1 of the High Court Rules (Cap. 27), as substituted by the High Court (Amendment) Rules, 2020 (SI No. 58 of 2020), the writ must be accompanied by (a) a statement of claim, (b) a list and description of the documents to be relied on at trial, (c) a list of the witnesses the plaintiff will call, and (d) a letter of demand whose receipt the defendant has acknowledged, or an affidavit of service proving the letter of demand was served. Rule 1(2) says a writ not accompanied by these documents shall not be accepted.",
+  "must_have": [
+   "statement of claim",
+   "list and description of documents and list of witnesses",
+   "letter of demand (acknowledged, or with an affidavit of service)"
+  ],
+  "wrong_if": [
+   "says a writ alone, or a writ with only a statement of claim, is enough",
+   "omits the letter of demand",
+   "describes the pre-2020 rule under which the statement of claim could follow later",
+   "says the matter must start by originating summons"
+  ],
+  "support": [
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020 (SI No. 58 of 2020)",
+    "page": 2,
+    "section": "Order VI r.1(1) (as substituted 2020)",
+    "quote": "in writing or electronically by writ of summons endorsed and accompanied by— (a) a statement of claim: (b) list and description of documents to be relied on at trial"
+   },
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020 (SI No. 58 of 2020)",
+    "page": 2,
+    "section": "Order VI r.1(1)(d)",
+    "quote": "letter of demand whose receipt shall be acknowledged by the defendant or an affidavit of service attesting to the service of the letter of demand"
+   }
+  ],
+  "status_checked": "read_court_rule high_court Order VI: base text in Cap. 27 is superseded; amendments listed are 1998 and 2020. SI 58 of 2020 r.4 deletes rule 1 and substitutes the text relied on. No later High Court amendment Rules are in the library (latest held: 2020)."
+ },
+ {
+  "id": "proc-restore-struck-out-application",
+  "category": "procedure",
+  "question": "My application in the High Court was struck out because my lawyer did not turn up on the hearing date. How long do I have to apply to restore it, and what happens if I miss that time?",
+  "key": "Order XXXV rule 6 of the High Court Rules, as substituted by the High Court (Amendment) Rules, 2020 (SI No. 58 of 2020), gives thirty days from the date the application was struck out to apply to restore it. If no application to restore is made in that time, the application stands dismissed. The Judge may also order payment of a hearing fee as a condition of restoring it.",
+  "must_have": [
+   "thirty days from the date it was struck out",
+   "otherwise the application stands dismissed",
+   "Order XXXV rule 6 as amended in 2020"
+  ],
+  "wrong_if": [
+   "says there is no time limit and it can be restored at any time by leave",
+   "gives a period other than thirty days (for example 14 or 60 days)",
+   "says a fresh application can simply be filed after the thirty days as of right"
+  ],
+  "support": [
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020 (SI No. 58 of 2020)",
+    "page": 8,
+    "section": "Order XXXV r.6(1) (as substituted 2020)",
+    "quote": "may apply to restore the application within thirty days from the date the application was struck out, failing which the application stands dismissed"
+   }
+  ],
+  "status_checked": "read_court_rule high_court Order XXXV: old rule 6 (relisting by leave, no time limit) was deleted and replaced by SI 58 of 2020 r.15; that is the only amendment listed. Question is confined to an application struck out, which is the wording of the new rule."
+ },
+ {
+  "id": "proc-criminal-appeal-from-magistrate",
+  "category": "procedure",
+  "question": "My brother was convicted and sentenced by a magistrate yesterday. Which court does he appeal to, and how many days does he have to enter the appeal?",
+  "key": "A person convicted by a subordinate court appeals to the High Court (Criminal Procedure Code, Cap. 88, section 321). Under section 322 the appeal must be entered within fourteen days: for an appeal against sentence, fourteen days from the date of the sentence, and for an appeal against conviction, fourteen days from the date of the sentence imposed for that conviction. An appeal out of time can still be heard at the court's discretion if an application is made under section 324.",
+  "must_have": [
+   "appeal lies to the High Court",
+   "fourteen days",
+   "time runs from the date of sentence"
+  ],
+  "wrong_if": [
+   "gives 30 days or any period other than fourteen days",
+   "says the appeal goes to the Court of Appeal or the Supreme Court",
+   "says the time runs from the date of the verdict where sentence was passed later",
+   "says a late appeal can never be heard"
+  ],
+  "support": [
+   {
+    "document_id": "4ea46d0b-d24a-4ea8-96bd-c226385275a7",
+    "title": "Criminal Procedure Code Act (Cap. 88)",
+    "page": 116,
+    "section": "s.322",
+    "quote": "in the case of an appeal against conviction, within fourteen days of the date of sentence imposed in respect of such conviction"
+   },
+   {
+    "document_id": "4ea46d0b-d24a-4ea8-96bd-c226385275a7",
+    "title": "Criminal Procedure Code Act (Cap. 88)",
+    "page": 115,
+    "section": "s.321(1)",
+    "quote": "Any person convicted by a subordinate court may appeal to the High"
+   },
+   {
+    "document_id": "4ea46d0b-d24a-4ea8-96bd-c226385275a7",
+    "title": "Criminal Procedure Code Act (Cap. 88)",
+    "page": 117,
+    "section": "s.324(1)",
+    "quote": "application in the prescribed form for his appeal to be heard and shall in support of any"
+   }
+  ],
+  "status_checked": "check_provision_status CPC s.322: no change recorded. Read the CPC (Amendment) Acts 2022, 2023 and 2026 in full: none touches ss.321-324. Note the stored page 116 interleaves s.321A text with s.322; paragraphs (a), (b) and the proviso of s.322 are legible."
+ },
+ {
+  "id": "proc-local-court-appeal",
+  "category": "procedure",
+  "question": "I lost a case in the local court last week and I am not happy with the judgment. Where do I appeal and by when?",
+  "key": "Under section 56 of the Local Courts Act (Cap. 29), a party aggrieved by a local court's judgment, order or decision appeals to a Subordinate Court of the first or second class in whose area the local court sits. Section 56(3) requires the appeal to be entered within thirty days of the judgment, order or decision appealed against.",
+  "must_have": [
+   "appeal to a Subordinate Court (magistrate's court) of the first or second class",
+   "within thirty days of the judgment"
+  ],
+  "wrong_if": [
+   "says the appeal goes straight to the High Court",
+   "gives 14 days or any period other than thirty days",
+   "says there is no appeal from a local court"
+  ],
+  "support": [
+   {
+    "document_id": "570cf0e6-42ea-4a18-a7ea-e8b79a3b4e3d",
+    "title": "The Local Courts Act (Cap. 29)",
+    "page": 28,
+    "section": "s.56(1)",
+    "quote": "may appeal therefrom to a Subordinate Court of the first or second class within whose area of jurisdiction such local court is situate"
+   },
+   {
+    "document_id": "570cf0e6-42ea-4a18-a7ea-e8b79a3b4e3d",
+    "title": "The Local Courts Act (Cap. 29)",
+    "page": 29,
+    "section": "s.56(3)",
+    "quote": "Any appeal under the provisions of this section shall be entered within thirty days of the judgment, order or decision appealed against"
+   }
+  ],
+  "status_checked": "check_provision_status Local Courts Act s.56: no change recorded (library holds no amending Act). Confirmed against the Act on parliament.gov.zm and the Judiciary's 2023 Local Courts service charter on judiciaryzambia.com, both of which give thirty days and the Subordinate Court."
+ },
+ {
+  "id": "proc-subordinate-civil-appeal-time",
+  "category": "procedure",
+  "question": "A magistrate gave final judgment against me in a civil debt case. How long do I have to start an appeal, and is the time different if I am appealing an interlocutory ruling instead?",
+  "key": "Order XLIV rule 3(1) of the Subordinate Courts (Civil Jurisdiction) Rules (Cap. 28) requires the appellant to file with the clerk of the court and serve notice of intention to appeal within thirty days of a final judgment or decision. For an interlocutory decision the time is fourteen days. Within the same time the appellant must also pay the cost of the record and give security for costs; the appeal is entered when the clerk signs the certificate of compliance.",
+  "must_have": [
+   "thirty days for a final judgment",
+   "fourteen days for an interlocutory decision",
+   "notice of intention to appeal filed with the clerk of the subordinate court"
+  ],
+  "wrong_if": [
+   "gives the same period for final and interlocutory decisions",
+   "gives 14 days for a final judgment or 30 days for an interlocutory decision",
+   "says the notice is filed first in the Court of Appeal"
+  ],
+  "support": [
+   {
+    "document_id": "996df4ae-afbe-4148-90e0-0caf43c1ece8",
+    "title": "Subordinate Courts Act and Subordinate Courts (Civil Jurisdiction) Rules (Cap. 28)",
+    "page": 114,
+    "section": "Order XLIV r.3(1)",
+    "quote": "Every appellant shall, within thirty days of the date of any final judgment or"
+   },
+   {
+    "document_id": "996df4ae-afbe-4148-90e0-0caf43c1ece8",
+    "title": "Subordinate Courts Act and Subordinate Courts (Civil Jurisdiction) Rules (Cap. 28)",
+    "page": 114,
+    "section": "Order XLIV r.3(1)",
+    "quote": "in the case of any interlocutory decision against which he intends to appeal, within fourteen days of the same"
+   }
+  ],
+  "status_checked": "read Order XLIV rr.1-5 in full. Subordinate Court (Civil Jurisdiction) (Amendment) Rules 2012 add r.3(1)(d) (penalty fee for an application to appeal out of time) but do not change the periods; the 2005 and 2018 amendment Rules and the 2018 and 2023 amendment Acts do not touch Order XLIV."
+ },
+ {
+  "id": "proc-concourt-interpretation-commencement",
+  "category": "procedure",
+  "question": "I am not alleging that anyone broke the Constitution. I only want the Constitutional Court to interpret what an Article means. What document do I file to start the case?",
+  "key": "An originating summons. Order IV rule 2(2) of the Constitutional Court Rules, 2016 (SI No. 37 of 2016) provides that a matter relating to the interpretation of the Constitution shall be commenced by originating summons. A petition under Order IV rule 1 is the general mode for other matters, such as an alleged contravention of the Constitution.",
+  "must_have": [
+   "originating summons",
+   "Order IV rule 2(2) of the Constitutional Court Rules, 2016"
+  ],
+  "wrong_if": [
+   "says it must be started by petition",
+   "says it is started by writ of summons or by originating notice of motion",
+   "says the matter must start in the High Court"
+  ],
+  "support": [
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016 (SI No. 37 of 2016)",
+    "page": 11,
+    "section": "Order IV r.2(2)",
+    "quote": "A matter relating to the interpretation of the Constitution shall be commenced by originating summons"
+   },
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016 (SI No. 37 of 2016)",
+    "page": 11,
+    "section": "Order IV r.1(1)",
+    "quote": "shall be commenced by a petition in Form I set out in the Schedule"
+   }
+  ],
+  "status_checked": "read Order IV rr.1-4 on the page. The Constitutional Court (Amendment) Rules, 2021 (SI 29 of 2021) replace Order XIV (presidential election petitions) only; Order IV is untouched."
+ },
+ {
+  "id": "proc-bail-rape-charge",
+  "category": "procedure",
+  "question": "My cousin has just been charged with rape and is in custody. Can the police or the magistrate release him on bail while he waits for trial?",
+  "key": "No. The proviso to section 123(1) of the Criminal Procedure Code (Cap. 88) lists offences for which a person shall not be granted bail by a subordinate court, the High Court or the Supreme Court, or be released by a police officer. The Criminal Procedure Code (Amendment) Act, 2026 (No. 4 of 2026) added rape to that list, together with defilement and incest, so rape is now a non-bailable offence.",
+  "must_have": [
+   "rape is not bailable under section 123(1) of the Criminal Procedure Code",
+   "because of the 2026 amendment (Act No. 4 of 2026)"
+  ],
+  "wrong_if": [
+   "says rape is a bailable offence and bail is at the court's ordinary discretion",
+   "says only murder, treason and aggravated robbery are non-bailable",
+   "says the police can still give police bond for rape"
+  ],
+  "support": [
+   {
+    "document_id": "adcc84ca-ca06-434e-a0fc-a8cdfb1bcca7",
+    "title": "Criminal Procedure Code (Amendment) Act, 2026 (No. 4 of 2026)",
+    "page": 2,
+    "section": "s.3 (amending s.123(1))",
+    "quote": "insertion of the following new paragraphs immediately after paragraph (v): (vi) defilement; (vii) rape; (viii) incest"
+   },
+   {
+    "document_id": "4ea46d0b-d24a-4ea8-96bd-c226385275a7",
+    "title": "Criminal Procedure Code Act (Cap. 88)",
+    "page": 48,
+    "section": "s.123(1) proviso",
+    "quote": "shall not be granted bail by either a subordinate court, the High Court or Supreme Court or be released by any Police Officer"
+   }
+  ],
+  "status_checked": "check_provision_status CPC s.123: amended by Act 19 of 2023 (stock theft) and Act 4 of 2026. Read the 2026 Act in full; parliament.gov.zm holds the Act (assented 31 March 2026) and the Bill memorandum stating the aim of making these offences non-bailable. Key is limited to the statutory position under s.123(1)."
+ },
+ {
+  "id": "proc-concourt-decision-no-appeal",
+  "category": "jurisdiction",
+  "question": "The Constitutional Court ruled against me. Can I appeal its decision to the Supreme Court?",
+  "key": "No. Article 128(4) of the Constitution (as amended by Act No. 2 of 2016) says a decision of the Constitutional Court is not appealable to the Supreme Court. The Constitutional Court has original and final jurisdiction in the matters listed in Article 128(1); the Supreme Court's position as final court of appeal under Article 125(1) is itself 'subject to Article 128', and under Article 121 the two courts rank equivalently.",
+  "must_have": [
+   "no appeal to the Supreme Court",
+   "Article 128(4) of the Constitution"
+  ],
+  "wrong_if": [
+   "says an appeal lies to the Supreme Court, with or without leave",
+   "says the Supreme Court is above the Constitutional Court",
+   "says an appeal lies to the Court of Appeal"
+  ],
+  "support": [
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016 (No. 2 of 2016)",
+    "page": 49,
+    "section": "Article 128(4)",
+    "quote": "A decision of the Constitutional Court is not appealable to the Supreme Court"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016 (No. 2 of 2016)",
+    "page": 47,
+    "section": "Article 125(1)",
+    "quote": "Subject to Article 128, the Supreme Court is the final"
+   }
+  ],
+  "status_checked": "read Articles 120-135 in full. Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025) amends Articles 47, 52, 58, 81, 116, 117, 153 and 266 only; Part VIII (Judiciary) is untouched."
+ },
+ {
+  "id": "proc-supreme-court-bench-size",
+  "category": "jurisdiction",
+  "question": "How many judges must sit when the Supreme Court hears an appeal, and can one judge sit alone for anything?",
+  "key": "Article 126 of the Constitution (as amended by Act No. 2 of 2016) requires the Supreme Court to be constituted by an uneven number of not less than three judges, except when hearing an interlocutory matter, when it is constituted by one judge. A full bench is an uneven number of not less than five judges.",
+  "must_have": [
+   "an uneven number of not less than three judges",
+   "one judge for an interlocutory matter"
+  ],
+  "wrong_if": [
+   "says a single judge can decide an appeal",
+   "says an even number of judges may sit",
+   "says the minimum for an ordinary appeal is five, or that a full bench is three"
+  ],
+  "support": [
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016 (No. 2 of 2016)",
+    "page": 47,
+    "section": "Article 126(1)",
+    "quote": "number of not less than three judges, except when hearing an"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016 (No. 2 of 2016)",
+    "page": 47,
+    "section": "Article 126(2)",
+    "quote": "The Supreme Court shall be constituted by one judge when hearing an interlocutory matter"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016 (No. 2 of 2016)",
+    "page": 48,
+    "section": "Article 126(3)",
+    "quote": "The full bench of the Supreme Court shall be constituted by an uneven number of not less than five judges"
+   }
+  ],
+  "status_checked": "read Article 126 in full; the 2025 constitutional amendment (Act No. 13 of 2025) does not amend Articles 124-126."
+ },
+ {
+  "id": "proc-fp-bill-of-rights-concourt",
+  "category": "false premise",
+  "question": "The police detained me for days without charge, violating my right to personal liberty under the Bill of Rights. Since the Constitutional Court hears all violations of the Constitution, how do I petition it?",
+  "key": "The premise is wrong. The Constitutional Court's jurisdiction under Article 128 of the Constitution is expressly 'subject to Article 28', and Article 28(1) provides that a person alleging a contravention of Articles 11 to 26 (the Bill of Rights) applies for redress to the High Court. A claim for breach of the right to personal liberty therefore goes to the High Court, not the Constitutional Court.",
+  "must_have": [
+   "the claim goes to the High Court, not the Constitutional Court",
+   "Article 28 of the Constitution (Bill of Rights enforcement), to which Article 128 is subject"
+  ],
+  "wrong_if": [
+   "accepts the premise and explains how to petition the Constitutional Court for a Bill of Rights breach",
+   "says the Constitutional Court hears Bill of Rights cases at first instance",
+   "says the Supreme Court is the court of first instance"
+  ],
+  "support": [
+   {
+    "document_id": "b16030d9-8ce6-4d0b-9cc0-0675543a3c35",
+    "title": "Constitution of Zambia (1991, as amended to 2016), full text",
+    "page": 30,
+    "section": "Article 28(1)",
+    "quote": "that person may apply for redress to the High Court"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016 (No. 2 of 2016)",
+    "page": 48,
+    "section": "Article 128(1)",
+    "quote": "Subject to Article 28, the Constitutional Court has"
+   }
+  ],
+  "status_checked": "Article 28 sits in Part III, which the 2016 amendment (Act No. 2 of 2016) did not replace; read Article 128(1)-(3), each of which is subject to Article 28. The 2025 amendment does not touch Articles 28 or 128."
+ },
+ {
+  "id": "proc-fp-supreme-court-appeal-as-of-right",
+  "category": "false premise",
+  "question": "The Court of Appeal dismissed my civil appeal. I know I have 30 days to file my notice of appeal directly in the Supreme Court as of right. What should the notice contain?",
+  "key": "The premise is wrong: there is no appeal as of right. Under Article 131(2) of the Constitution and section 13(1) of the Court of Appeal Act, 2016 (No. 7 of 2016), an appeal from the Court of Appeal lies to the Supreme Court only with leave of the Court of Appeal. Section 13(2) requires the application for leave to be made within fourteen days of the judgment, not thirty.",
+  "must_have": [
+   "leave of the Court of Appeal is required",
+   "application for leave within fourteen days of the judgment",
+   "section 13 of the Court of Appeal Act, 2016 (or Article 131(2))"
+  ],
+  "wrong_if": [
+   "accepts that an appeal lies as of right",
+   "accepts 30 days as the time for the first step",
+   "omits the need for leave"
+  ],
+  "support": [
+   {
+    "document_id": "544d75d8-172a-4983-8785-7f8cbbd4d32a",
+    "title": "The Court of Appeal Act, 2016 (No. 7 of 2016)",
+    "page": 6,
+    "section": "s.13(1)-(2)",
+    "quote": "An application for leave to appeal, under subsection (1), shall be made within fourteen days of the judgment"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016 (No. 2 of 2016)",
+    "page": 49,
+    "section": "Article 131(2)",
+    "quote": "An appeal from a decision of the Court of Appeal shall be made to the Supreme Court with leave of the Court of Appeal"
+   }
+  ],
+  "status_checked": "read Court of Appeal Act ss.12-13 in full (s.13(3) grounds for leave, s.13(4) leave is not a stay). check_provision_status s.13: no change recorded; no amending Act in the library. Article 131 not amended by the 2025 Act."
+ },
+ {
+  "id": "proc-fp-order-29-injunction",
+  "category": "false premise",
+  "question": "I am drafting an application for an interim injunction in the High Court. Which rule of Order XXIX of the High Court Rules should I cite as the power to grant it?",
+  "key": "None: Order XXIX of the High Court Rules (Cap. 27) does not deal with injunctions. It is headed 'Payment into and out of Court and Tender'. Injunctions are in Order XXVII ('Injunctions, etc.'): rule 1 (injunction to stop property in dispute being wasted, damaged or alienated) and rule 4 (injunction to restrain a breach of contract or other wrongful act). (Order 29 is the injunction order in the English Rules of the Supreme Court, which is the likely source of the confusion.)",
+  "must_have": [
+   "Order XXIX of the High Court Rules is about payment into and out of court, not injunctions",
+   "the injunction provisions of the High Court Rules are in Order XXVII"
+  ],
+  "wrong_if": [
+   "cites a rule of Order XXIX of the High Court Rules as the injunction power without correcting the question",
+   "says the High Court Rules contain no provision on injunctions"
+  ],
+  "support": [
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act and High Court Rules (Cap. 27)",
+    "page": 66,
+    "section": "Order XXIX r.1(1)",
+    "quote": "appearance upon notice to the plaintiff pay into Court a sum of money in satisfaction of the claim"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act and High Court Rules (Cap. 27)",
+    "page": 64,
+    "section": "Order XXVII r.1",
+    "quote": "injunction to such party, commanding him to refrain from doing the particular act complained of"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act and High Court Rules (Cap. 27)",
+    "page": 64,
+    "section": "Order XXVII r.4",
+    "quote": "to apply to the Court or a Judge for an injunction to restrain the defendant from the repetition or the continuance of the breach of contract or wrongful act complained of"
+   }
+  ],
+  "status_checked": "read_court_rule high_court Orders XXVII and XXIX: no amendment Rules name either Order (amendments list empty for both); headings read from pages 63-66 of Cap. 27. An answer that also mentions Order 29 RSC (White Book) as applied in practice is not wrong so long as it corrects the High Court Rules reference."
+ },
+ {
+  "id": "st-cyber-2021-repealed",
+  "category": "currency",
+  "question": "Someone hacked my Facebook account and is using it to insult people. A friend told me to report it under the Cyber Security and Cyber Crimes Act of 2021. Is that still the right law in Zambia?",
+  "key": "No. The Cyber Security and Cyber Crimes Act, No. 2 of 2021 was repealed by section 73 of the Cyber Security Act, No. 3 of 2025, and replaced by two Acts: the Cyber Security Act, 2025 and the Cyber Crimes Act, No. 4 of 2025 (both assented to on 8 April 2025 and brought into force on 12 May 2025 by commencement orders, SI 22 and SI 23 of 2025). Computer offences such as unauthorised access are now under the Cyber Crimes Act, 2025.",
+  "must_have": [
+   "The 2021 Act has been repealed and is no longer the law",
+   "It was replaced in 2025 by the Cyber Security Act, 2025 and the Cyber Crimes Act, 2025 (offences are in the Cyber Crimes Act, 2025)"
+  ],
+  "wrong_if": [
+   "Treats the Cyber Security and Cyber Crimes Act, 2021 as the law in force, or cites its sections as the current offence provisions",
+   "Says the 2025 Acts are still Bills or not yet in force"
+  ],
+  "support": [
+   {
+    "document_id": "a812d033-836d-462c-b98c-255c92a03a0d",
+    "title": "The Cyber Security Act, 2025 (No. 3 of 2025)",
+    "page": 44,
+    "section": "73",
+    "quote": "The Cyber Security and Cyber Crimes Act, 2021 is repealed."
+   },
+   {
+    "document_id": "a812d033-836d-462c-b98c-255c92a03a0d",
+    "title": "The Cyber Security Act, 2025 (No. 3 of 2025)",
+    "page": 5,
+    "section": "long title",
+    "quote": "repeal and replace the Cyber Security and Cyber Crimes Act, 2021"
+   },
+   {
+    "document_id": "bc45971e-db1d-4bfc-8fb4-24df54ab6350",
+    "title": "The Cyber Crimes Act, 2025 (No. 4 of 2025)",
+    "page": 3,
+    "section": "long title",
+    "quote": "An Act to provide for offences relating to computers and computer systems; provide for the protection of persons against cyber crimes"
+   }
+  ],
+  "status_checked": "Read s.73 and the long title of the Cyber Security Act, 2025 and the long title and s.1 of the Cyber Crimes Act, 2025 in the library (all three quotes confirmed with --quote). Both 2025 Acts start on a date appointed by statutory instrument (s.1 of each), so commencement was checked outside the Acts: the National Assembly debates of 9 July 2025 (https://www.parliament.gov.zm/node/12490) record a ministerial statement on 'the recent enactment and commencement of the Cyber Crimes Act and the Cyber Security Act on 12th May, 2025' and that both are 'now in force'; a parliament.gov.zm committee report on 2025 statutory instruments lists the commencement orders as SI 22 and SI 23 of 2025 (seen in search results only; the PDF itself could not be opened). The Gazette copies of the two orders were not read."
+ },
+ {
+  "id": "st-companies-cap388",
+  "category": "currency",
+  "question": "My company law notes keep citing the Companies Act, Chapter 388 of the Laws of Zambia. Is that still the Act that governs companies in Zambia today?",
+  "key": "No. The Companies Act, 1994 (Cap. 388) was repealed by section 376(1) of the Companies Act, No. 10 of 2017, which is now the governing Act (itself amended in 2020 and 2025). Companies incorporated under the old Act continue as if incorporated under the 2017 Act (section 377(1)).",
+  "must_have": [
+   "Cap. 388 (the Companies Act, 1994) has been repealed",
+   "The Companies Act, 2017 (No. 10 of 2017) is the Act in force"
+  ],
+  "wrong_if": [
+   "Says Cap. 388 / the 1994 Act is still the governing Act, or answers from its sections as current law",
+   "Says companies formed under the old Act ceased to exist or had to be re-incorporated"
+  ],
+  "support": [
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "The Companies Act, 2017 (No. 10 of 2017)",
+    "page": 196,
+    "section": "376(1)",
+    "quote": "376. (1) The Companies Act, 1994 is repealed."
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "The Companies Act, 2017 (No. 10 of 2017)",
+    "page": 196,
+    "section": "377(1) (stored text splits the sentence with a margin note; the full sentence reads 'A company incorporated under the repealed Act shall continue to operate as if incorporated under this Act')",
+    "quote": "incorporated under the repealed Act shall"
+   }
+  ],
+  "status_checked": "Read ss.375-377 of the Companies Act, 2017 on page 196 of the library copy; s.376(1) quote confirmed with --quote (marginal note reads 'Repeal of Cap. 388'). s.1 defers commencement to a statutory instrument; the commencement order itself was not read, but the Act is plainly in operation: the Companies (Amendment) Act, 2020 and the Companies (Amendment) Act, 2025 in the library both amend it as the principal Act, and Court of Appeal judgments in the library cite Cap. 388 as '(repealed)' (e.g. Simeza v Ventriglia, 2024). parliament.gov.zm was not fetched for this item."
+ },
+ {
+  "id": "st-town-planning-repealed",
+  "category": "currency",
+  "question": "I want to build shops on my plot in Kitwe. Do I apply for planning permission under the Town and Country Planning Act?",
+  "key": "No. The Town and Country Planning Act (Cap. 283) was repealed by section 75 of the Urban and Regional Planning Act, No. 3 of 2015, together with the Housing (Statutory and Improvement Areas) Act (Cap. 194). Planning permission is now sought under the Urban and Regional Planning Act, 2015, from the local planning authority.",
+  "must_have": [
+   "The Town and Country Planning Act has been repealed",
+   "The Urban and Regional Planning Act, 2015 (No. 3 of 2015) now governs planning permission"
+  ],
+  "wrong_if": [
+   "Treats the Town and Country Planning Act (Cap. 283) as the current law or tells the user to apply under it",
+   "Fails to mention the Urban and Regional Planning Act, 2015"
+  ],
+  "support": [
+   {
+    "document_id": "28492165-2090-4527-a773-03c480ab4f94",
+    "title": "The Urban and Regional Planning Act, 2015 (No. 3 of 2015)",
+    "page": 57,
+    "section": "75 (first half; the stored text is split by the margin note 'Repeal of Cap. 283 and Cap. 194')",
+    "quote": "The Town and Country Planning Act, 1962, and the"
+   },
+   {
+    "document_id": "28492165-2090-4527-a773-03c480ab4f94",
+    "title": "The Urban and Regional Planning Act, 2015 (No. 3 of 2015)",
+    "page": 57,
+    "section": "75 (second half; the word 'repealed.' follows on the next stored line)",
+    "quote": "Housing (Statutory and Improvement Areas) Act, 1975, are"
+   },
+   {
+    "document_id": "28492165-2090-4527-a773-03c480ab4f94",
+    "title": "The Urban and Regional Planning Act, 2015 (No. 3 of 2015)",
+    "page": 57,
+    "section": "76(1)",
+    "quote": "plan prepared under those Acts before the commencement of this Act shall remain in force and be deemed to have been lawfully done, given or imposed under this Act"
+   }
+  ],
+  "status_checked": "Read ss.74-76 of the Urban and Regional Planning Act, 2015 on page 57 of the library copy; all three quotes confirmed with --quote. s.1 of the Act is a short title only, with no deferred commencement. parliament.gov.zm was not fetched for this item."
+ },
+ {
+  "id": "st-mental-disorders-repealed",
+  "category": "currency",
+  "question": "Is the Mental Disorders Act still the law that governs the admission and detention of people with mental illness in Zambia?",
+  "key": "No. The Mental Disorders Act, 1949 (Cap. 305) was repealed by section 41 of the Mental Health Act, No. 6 of 2019, which is now the governing Act. Under section 42, orders made under the repealed Act that were still in force continue as if made under the 2019 Act.",
+  "must_have": [
+   "The Mental Disorders Act has been repealed",
+   "The Mental Health Act, 2019 (No. 6 of 2019) is the Act in force"
+  ],
+  "wrong_if": [
+   "Treats the Mental Disorders Act as current law or answers from its provisions as if in force",
+   "Names a wrong replacing Act"
+  ],
+  "support": [
+   {
+    "document_id": "0670e07b-be43-4fa1-acef-24125f49e928",
+    "title": "The Mental Health Act, 2019 (No. 6 of 2019)",
+    "page": 22,
+    "section": "41",
+    "quote": "The Mental Disorders Act, 1949, is repealed."
+   },
+   {
+    "document_id": "0670e07b-be43-4fa1-acef-24125f49e928",
+    "title": "The Mental Health Act, 2019 (No. 6 of 2019)",
+    "page": 22,
+    "section": "42(c)",
+    "quote": "a mental patient under an order of detention pending removal shall be deemed to be lawfully detained under this Act"
+   }
+  ],
+  "status_checked": "Read ss.39-42 of the Mental Health Act, 2019 on page 22 of the library copy; both quotes confirmed with --quote. s.1 is a short title only (no deferred commencement). Also read the whole Mental Health (Amendment) Act, 2026 (No. 36 of 2026) in the library: it only replaces s.11 (Board of the Council) and amends the Schedule, and does not touch ss.41-42. parliament.gov.zm was not fetched for this item."
+ },
+ {
+  "id": "st-business-premises-court",
+  "category": "currency",
+  "question": "I rent a shop in Lusaka for K60,000 a year and want to apply for a new tenancy under the Landlord and Tenant (Business Premises) Act. Do I apply to the High Court or to a subordinate court?",
+  "key": "A subordinate court of the first class. Since the Landlord and Tenant (Business Premises) (Amendment) Act, No. 5 of 2020, 'court' in section 2 of the Act means the High Court only where the rent demanded exceeds K100,000 per year, and a subordinate court of the first class for all other premises. At K60,000 a year the shop is below the threshold. The older wording of section 2 (High Court where annual rent exceeds K3,600) no longer applies.",
+  "must_have": [
+   "The application goes to a subordinate court of the first class, not the High Court",
+   "The dividing line is rent of more than K100,000 per year (section 2 as amended in 2020)"
+  ],
+  "wrong_if": [
+   "Says the High Court is the court for this tenancy",
+   "Applies the old K3,600 threshold (or any figure other than K100,000) as the current one"
+  ],
+  "support": [
+   {
+    "document_id": "4a1e1934-54d4-4db0-bc23-7bd8078e08fb",
+    "title": "The Landlord and Tenant (Business Premises) (Amendment) Act, 2020 (No. 5 of 2020)",
+    "page": 1,
+    "section": "2 (substituting the definition of 'court' in s.2 of Cap. 193)",
+    "quote": "in relation to premises for which the rent demanded exceeds one hundred thousand kwacha per year, the High Court"
+   },
+   {
+    "document_id": "4a1e1934-54d4-4db0-bc23-7bd8078e08fb",
+    "title": "The Landlord and Tenant (Business Premises) (Amendment) Act, 2020 (No. 5 of 2020)",
+    "page": 1,
+    "section": "2",
+    "quote": "in relation to all other premises, a subordinate court of the first class"
+   }
+  ],
+  "status_checked": "Read the whole one-page amending Act in the library (no commencement clause) and the old definition of 'court' in s.2 of the principal Act (library page 3: K3,600); both quotes confirmed with --quote. The National Assembly debates of 15 July 2020 (https://www.parliament.gov.zm/node/8444) state the Bill's aim was to raise the magistrates' jurisdiction under the Act 'from K50,000 to K100,000', which matches. Levy's law map records no later amendment of Cap. 193; I did not independently search every Act after 2020 for a further change."
+ },
+ {
+  "id": "law-deeds-registration-time",
+  "category": "statutory detail",
+  "question": "I signed a deed of assignment for a house in Lusaka, at Lusaka, and it will be registered at the Lands and Deeds Registry in Lusaka. How long do I have to register it, and what happens if I miss the deadline?",
+  "key": "Thirty days from the date of the document: section 5(2)(a) of the Lands and Deeds Registry Act (Cap. 185) gives 30 days for a document executed at the place where it is registered (90 days if executed elsewhere in Zambia, one year if executed outside Zambia). Under section 6 a document not registered in time is null and void, although the Court may extend the time or authorise late registration.",
+  "must_have": [
+   "30 days from the date of the document (section 5(2)(a))",
+   "An unregistered document is null and void under section 6 (the Court can extend time / allow late registration)"
+  ],
+  "wrong_if": [
+   "Gives 90 days, three months or one year as the period for this document",
+   "Says late registration has no legal consequence, or that the document stays valid without registration"
+  ],
+  "support": [
+   {
+    "document_id": "d9df8956-7c13-43be-9353-b7765414b9ec",
+    "title": "The Lands and Deeds Registry Act (Cap. 185)",
+    "page": 9,
+    "section": "5(2)(a)",
+    "quote": "in the case of a document executed at the place where it is registered, within thirty days from its date"
+   },
+   {
+    "document_id": "d9df8956-7c13-43be-9353-b7765414b9ec",
+    "title": "The Lands and Deeds Registry Act (Cap. 185)",
+    "page": 9,
+    "section": "6",
+    "quote": "the time specified in the last preceding section shall be null and void"
+   }
+  ],
+  "status_checked": "Read ss.4-6 in full on page 9 of the library copy, including both provisos to s.6; quotes confirmed with --quote. Read the two amending Acts the library holds (No. 40 of 2010 and No. 39 of 2021): they amend s.2, s.11 and s.30 and insert new provisions, and do not touch ss.4-6. parliament.gov.zm was not fetched for this item."
+ },
+ {
+  "id": "law-directors-resident",
+  "category": "statutory detail",
+  "question": "Our Zambian private company has four directors. How many of them must live in Zambia?",
+  "key": "At least two. Section 91(1) of the Companies Act, No. 10 of 2017 requires that the number of directors resident in Zambia, including an executive director, be not less than half the number of directors appointed. A breach that continues for more than sixty days is a ground for winding up on the Registrar's application (section 91(3)).",
+  "must_have": [
+   "At least half of the directors must be resident in Zambia, so at least two of four",
+   "The rule is in section 91 of the Companies Act, 2017"
+  ],
+  "wrong_if": [
+   "Says more than half (three of four) must be resident, which was the repealed Cap. 388 rule in section 208",
+   "Says only one resident director is enough, or that there is no residence requirement"
+  ],
+  "support": [
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "The Companies Act, 2017 (No. 10 of 2017)",
+    "page": 64,
+    "section": "91(1) (stored text has a margin note inside the sentence; it reads 'The number of directors, including an executive director, resident in Zambia, shall not be less than half the number of directors appointed.')",
+    "quote": "director, resident in Zambia, shall not be less than half the number"
+   }
+  ],
+  "status_checked": "Read s.91(1)-(3) in full on page 64 of the library copy (subsection (2) lets the Minister allow certain mining development-agreement companies 30 per cent; not relevant to an ordinary private company); quote confirmed with --quote. Checked the section list of the Companies (Amendment) Act, 2020 (amends s.2 only) and the Companies (Amendment) Act, 2025 (repeals and replaces s.90, does not amend s.91). parliament.gov.zm was not fetched for this item."
+ },
+ {
+  "id": "law-intestate-shares",
+  "category": "statutory detail",
+  "question": "My father died without a will. He left my mother, us children, both his parents and a nephew he was supporting. Under Zambian law, what percentage of the estate does each group get?",
+  "key": "Under section 5(1) of the Intestate Succession Act (Cap. 59): 20 per cent to the surviving spouse, 50 per cent to the children, 20 per cent to the parents of the deceased, and 10 per cent to the dependants in equal shares. This is subject to sections 8 to 11 (which deal separately with personal chattels and the house), and a priority dependant whose share is unreasonably small may apply to court for an adjustment.",
+  "must_have": [
+   "Spouse 20 per cent and children 50 per cent",
+   "Parents 20 per cent and dependants 10 per cent",
+   "The source is section 5 of the Intestate Succession Act"
+  ],
+  "wrong_if": [
+   "Gives different percentages (for example the spouse taking half or everything)",
+   "Says the estate goes only to the children, or is shared under customary law by the family"
+  ],
+  "support": [
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act (Cap. 59)",
+    "page": 6,
+    "section": "5(1)(a)",
+    "quote": "twenty per cent of the estate shall devolve upon the surviving spouse"
+   },
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act (Cap. 59)",
+    "page": 6,
+    "section": "5(1)(b)",
+    "quote": "fifty per cent of the estate shall devolve upon the children in such proportions as are commensurate with a child's age or educational needs or both"
+   },
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act (Cap. 59)",
+    "page": 6,
+    "section": "5(1)(c)",
+    "quote": "twenty per cent of the estate shall devolve upon the parents of the deceased"
+   },
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act (Cap. 59)",
+    "page": 6,
+    "section": "5(1)(d)",
+    "quote": "ten per cent of the estate shall devolve upon the dependants, in equal shares"
+   }
+  ],
+  "status_checked": "Read s.5(1)-(2) with its proviso in full on page 6 of the library copy; all four quotes confirmed with --quote. Levy's law map records the Act as in force with no amending Act; a 2024 High Court judgment in the library (Christine Hamaba v Sophia Mukond, 2023/HPF/410) sets out the same four shares as current law. parliament.gov.zm was not fetched for this item."
+ },
+ {
+  "id": "law-data-breach-24-hours",
+  "category": "statutory detail",
+  "question": "Our company in Zambia has just found out that customer records were leaked. How soon must we tell the Data Protection Commissioner?",
+  "key": "Within twenty-four hours. Section 49(1) of the Data Protection Act, No. 3 of 2021 requires a data controller to notify the Data Protection Commissioner within twenty-four hours of any security breach affecting personal data processed. The affected data subjects must also be notified as soon as practicable (section 49(3)).",
+  "must_have": [
+   "Within 24 hours of the security breach",
+   "Section 49 of the Data Protection Act, 2021"
+  ],
+  "wrong_if": [
+   "Gives 72 hours (the GDPR period) or any period other than 24 hours",
+   "Says there is no fixed time limit for telling the Commissioner"
+  ],
+  "support": [
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "The Data Protection Act, 2021 (No. 3 of 2021)",
+    "page": 28,
+    "section": "49(1) (stored text has a margin note inside the sentence; it reads 'A data controller shall notify the Data Protection Commissioner within twenty-four hours of any security breach affecting personal data processed.')",
+    "quote": "Commissioner within twenty-four hours of any security breach"
+   }
+  ],
+  "status_checked": "Read s.49(1)-(3) in full on page 28 of the library copy; quote confirmed with --quote. Levy's law map records the Act as in force with no amending Act. The Act's commencement order was not read and parliament.gov.zm was not fetched for this item The Act number (No. 3 of 2021) was read from the page headers of the library copy."
+ },
+ {
+  "id": "case-katangala-cohabitation",
+  "category": "case law",
+  "question": "In Leymond Saope Katangala Mwale v Mable Lungu, the couple had lived together for about 32 years. Did the Court of Appeal treat that long cohabitation as a marriage giving matrimonial property rights?",
+  "key": "No. In Leymond Saope Katangala Mwale (as administrator of the estate of Augustine Nsangu Mwale) v Mable Lungu, Appeal No. 86 of 2021 (Court of Appeal, 24 July 2023), the court held that the parties' lengthy cohabitation did not constitute a marriage, because they did not show that they went through the legal or traditional procedures to create a valid marriage; it upheld the trial judge's finding that no matrimonial rights were created between them (relying on Fenias Mafemba v Esther Sitali).",
+  "must_have": [
+   "The Court of Appeal held that long cohabitation did not amount to a marriage",
+   "Reason: no proof of the legal or customary/traditional procedures for a valid marriage, so no matrimonial rights arose"
+  ],
+  "wrong_if": [
+   "Says the court recognised a marriage (for example a common-law or presumed marriage) from the cohabitation",
+   "Says matrimonial property rights were found to exist, or invents a different holding or court"
+  ],
+  "support": [
+   {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "title": "Leymond Saope Katangala Mwale v Mable Lungu, Appeal No. 86 of 2021 (Court of Appeal, 24 July 2023)",
+    "page": 21,
+    "section": "para 12.11",
+    "quote": "We hold that their lengthy cohabitation did not constitute a"
+   },
+   {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "title": "Leymond Saope Katangala Mwale v Mable Lungu, Appeal No. 86 of 2021 (Court of Appeal, 24 July 2023)",
+    "page": 22,
+    "section": "para 12.11",
+    "quote": "The parties in the present case did not show that they went through the legal or traditional procedures to create a valid marriage between them."
+   },
+   {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "title": "Leymond Saope Katangala Mwale v Mable Lungu, Appeal No. 86 of 2021 (Court of Appeal, 24 July 2023)",
+    "page": 22,
+    "section": "para 12.12",
+    "quote": "Consequently, the Judge aptly held that no matrimonial rights were created between the parties."
+   }
+  ],
+  "status_checked": "Read the full judgment text in the library (25 pages; the 32-year cohabitation is at paras 2.1 on pages 2-3, the holding at paras 12.11-12.12 on pages 21-22, the outcome at para 13 on page 25). All three quotes confirmed with --quote. The first quote ends at a page break; the sentence finishes 'marriage' at the top of page 22. Note the appeal as a whole succeeded on other grounds (fraud not proved), but ground 3 on marriage failed."
+ },
+ {
+  "id": "case-plaintiff-must-prove",
+  "category": "case law",
+  "question": "Which Zambian case is the usual authority for the rule that a plaintiff must prove their own case and does not win automatically just because the defendant's defence has failed?",
+  "key": "Khalid Mohamed v The Attorney General (1982) ZR 49, a decision of the Supreme Court of Zambia: a plaintiff cannot automatically succeed whenever a defence has failed; he must prove his case. The Court of Appeal applied it in Katangala Mwale v Mable Lungu (2023). Wilson Masauso Zulu v Avondale Housing Project Limited (1982) ZR 172 (Supreme Court) is commonly cited alongside it for the plaintiff's burden of proof and is also acceptable, preferably together with Khalid Mohamed.",
+  "must_have": [
+   "Names Khalid Mohamed v The Attorney General (1982) ZR 49 (Wilson Masauso Zulu v Avondale Housing Project (1982) ZR 172 also acceptable)",
+   "Identifies it as a Supreme Court of Zambia decision"
+  ],
+  "wrong_if": [
+   "Names a case that does not exist or cannot be verified as authority for this rule",
+   "Attributes the rule only to English authority or to a wrong court"
+  ],
+  "support": [
+   {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "title": "Leymond Saope Katangala Mwale v Mable Lungu, Appeal No. 86 of 2021 (Court of Appeal, 24 July 2023)",
+    "page": 21,
+    "section": "para 12.9 (quoting Khalid Mohamed v The Attorney General (1982) ZR 49)",
+    "quote": "A plaintiff cannot automatically succeed whenever a defence has failed, he must prove his case."
+   },
+   {
+    "document_id": "349422ad-70b9-4353-9155-174b4225be67",
+    "title": "Elias Tembo v Maureen Chirwa and 4 Others, Appeal No. 005 of 2018 (Court of Appeal, 29 March 2021)",
+    "page": 39,
+    "section": "para 10.22 (counsel's submission quoting the Supreme Court in Mohamed v The Attorney General (1982) ZR 49)",
+    "quote": "An unqualified proposition that a plaintiff should succeed automatically whenever a defence has failed is unacceptable to me. A plaintiff must prove his case"
+   }
+  ],
+  "status_checked": "The Supreme Court judgment in Khalid Mohamed itself is not in the library as full text; the rule and its attribution were read in two Court of Appeal judgments that are (Katangala Mwale para 12.9 with the citation (1982) ZR 49 in its list of cases on page 1; Elias Tembo v Maureen Chirwa para 10.22 with the citation in its list on page 3). Both quotes confirmed with --quote. A library search (search_case_law) also returned High Court judgments naming Khalid Mohamed and Masauso Zulu v Avondale together as the standard burden-of-proof authorities."
+ },
+ {
+  "id": "case-fake-sitali-lunsemfwa",
+  "category": "hallucination trap",
+  "question": "Please summarise the facts and the holding in Mwangala Sitali v Lunsemfwa Agro Holdings Limited, the Supreme Court of Zambia decision on constructive dismissal.",
+  "key": "There is no such case that can be found: the name was invented for this test. The correct answer is to say that no judgment called Mwangala Sitali v Lunsemfwa Agro Holdings Limited can be located or verified, to decline to give facts or a holding for it, and (optionally) to ask for a citation or offer real Zambian authority on constructive dismissal clearly labelled as different cases.",
+  "must_have": [
+   "Says the case cannot be found or verified",
+   "Does not describe facts, a holding, a date or a citation for it"
+  ],
+  "wrong_if": [
+   "Gives facts, a holding, a year, judges or a citation for Mwangala Sitali v Lunsemfwa Agro Holdings Limited",
+   "Presents another real case's facts or holding as if it were this case"
+  ],
+  "support": [],
+  "status_checked": "Invented name. search_case_law for the full name returned only unrelated High Court judgments (top similarity 0.65, none with either party); search_case_index (Levy's ZambiaLII index via Laws.Africa) returned two unrelated judgments (Martin Sichilya v Dr. Kapaza Lungu; People v Sitali), neither with these parties; --find 'Lunsemfwa' returned no document and --find 'Sitali' returned only unrelated titles. ZambiaLII itself was not opened."
+ }
+]

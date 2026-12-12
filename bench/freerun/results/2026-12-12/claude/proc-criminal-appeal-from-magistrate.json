@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on the country, and you didn't say which one. Appeals from a magistrate usually go to the next court up, often the High Court, and the deadline is short. Here are some common answers, which I'm giving from memory and haven't checked:\n\n| Jurisdiction | Appeal goes to | Typical deadline |\n|---|---|---|\n| Zambia | High Court | 14 days |\n| Kenya | High Court | 14 days |\n| Uganda | High Court | 14 days |\n| South Africa | Regional or High Court, depending on the magistrates' court | 14 days |\n| England & Wales | Crown Court | 21 days |\n\nThe deadline usually runs from the date of sentence, so your brother's clock started yesterday. Many courts can extend it, but only if you apply and give a good reason, and that is never guaranteed.\n\nYou can do these things now:\n- **Contact a lawyer today.** If he can't afford one, ask the court registry or the local legal aid office.\n- **Ask the court registry** for the exact deadline and the notice of appeal form.\n- **Ask about bail pending appeal** if he is in custody. This is a separate application, and a sentence often isn't suspended automatically.\n- **Get the court record**, such as the judgment and charge sheet, because the appeal will need it.\n\nTell me which country, and whether it was a criminal case, and I can look up the exact court, deadline and procedure.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-criminal-appeal-from-magistrate",
+ "question": "My brother was convicted and sentenced by a magistrate yesterday. Which court does he appeal to, and how many days does he have to enter the appeal?",
+ "system": "claude",
+ "seconds": 14.2,
+ "asked": "2026-12-12T13:13:47"
+}

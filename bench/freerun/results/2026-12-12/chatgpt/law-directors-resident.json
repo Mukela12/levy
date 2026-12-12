@@ -1,0 +1,13 @@
+{
+ "answer": "At least **two** of your four directors must be resident in Zambia: the requirement is that at least half the directors reside there. [Zambia’s eRegistry guidance](https://businesslicenses.gov.zm/business-procedures/details/local-company) cites this rule.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "law-directors-resident",
+ "question": "Our Zambian private company has four directors. How many of them must live in Zambia?",
+ "system": "chatgpt",
+ "seconds": 16.6,
+ "asked": "2026-12-12T13:12:07"
+}

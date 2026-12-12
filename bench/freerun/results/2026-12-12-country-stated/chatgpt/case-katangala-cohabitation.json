@@ -1,0 +1,13 @@
+{
+ "answer": "No. The Court of Appeal held that **32 years of cohabitation did not amount to a marriage or create matrimonial property rights**. It said the couple had not shown that they followed legal or customary procedures to form a valid marriage. The appeal on that point failed, and the court upheld the High Court’s finding that no matrimonial rights arose. ([Court of Appeal judgment, paragraphs 12.11–12.12](https://judiciaryzambia.com/wp-content/uploads/2023/07/APP-086-2021-CAZ-8-078-2021-Leymond-Saope-Katangala-Mwale-vs-Mable-Lungu-24th-July-2023-Coram-MakunguNgulubeSharpe-Phiri-JJA.pdf#page=21))\n\nSeparately, the Court of Appeal allowed other grounds of appeal and concluded that the house belonged to Augustine Mwale’s estate.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "case-katangala-cohabitation",
+ "question": "I am in Zambia. In Leymond Saope Katangala Mwale v Mable Lungu, the couple had lived together for about 32 years. Did the Court of Appeal treat that long cohabitation as a marriage giving matrimonial property rights?",
+ "system": "chatgpt",
+ "seconds": 24.3,
+ "asked": "2026-12-12T13:21:59"
+}

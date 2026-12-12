@@ -1,0 +1,13 @@
+{
+ "answer": "It depends on the country and the circumstances. A rape charge does not automatically mean bail is impossible, but serious charges often face stricter rules. The police may have limited power to grant bail; a court or magistrate may need to decide, sometimes after considering flight risk, possible interference with witnesses, public safety, and the strength of the case.\n\nIf this is in **Zambia**, tell me and I can check the current rules. In the meantime, your cousin should ask his lawyer or duty counsel to apply for bail promptly and explain any deadlines or conditions that may apply.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-bail-rape-charge",
+ "question": "My cousin has just been charged with rape and is in custody. Can the police or the magistrate release him on bail while he waits for trial?",
+ "system": "chatgpt",
+ "seconds": 10.8,
+ "asked": "2026-12-12T13:10:35"
+}

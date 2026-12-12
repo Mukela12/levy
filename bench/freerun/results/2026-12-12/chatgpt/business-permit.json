@@ -1,0 +1,13 @@
+{
+ "answer": "Generally, **no**. A Zambian business visitor permit is for temporary business activities such as meetings, consultations, negotiations, or exploring investment opportunities. It does not authorize taking up employment, including employment with the company being visited. Zambia’s Immigration and Deportation Act requires a person to hold the appropriate permit to work in Zambia.\n\nIf the person will perform work for the company, they should confirm the required permit with the **Zambia Department of Immigration** before starting. The answer can depend on what activities they will actually carry out and their status.\n\nSources: [Zambia Department of Immigration — Business Visa](https://www.zambiaimmigration.gov.zm/business-visa/), [Immigration and Deportation Act No. 18 of 2010](https://www.zambiaimmigration.gov.zm/wp-content/uploads/2020/09/Immigration-and-Deportation-Act.pdf)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "business-permit",
+ "question": "Can a person holding a Zambian business visitor permit take up employment in the company they are visiting?",
+ "system": "chatgpt",
+ "seconds": 27.0,
+ "asked": "2026-12-12T12:55:25"
+}

@@ -1,0 +1,13 @@
+{
+ "answer": "The answer depends on the country, so tell me where he was charged and I can be more specific. Here is how it usually works in common-law systems.\n\n**Police**\n- Police can sometimes release a suspect on bail, often called police bail or bond, before the first court appearance.\n- For a serious offence like rape, police usually won't release the suspect. Many countries restrict or bar police bail for it. Even where it's allowed, they often hold the suspect until he appears in court.\n\n**Magistrate**\n- In many countries, a magistrate can hear a bail application at the first appearance, even if the trial will be in a higher court. Some countries instead reserve bail for serious offences to the High Court or Crown Court.\n- Bail for rape is often harder to get than for lesser offences. In some places the accused must show exceptional circumstances. In others the court starts from a presumption in favour of bail and refuses only for compelling reasons.\n\n**What courts usually weigh**\n- Whether he is likely to flee or miss court dates.\n- Whether he might interfere with the complainant or witnesses. This weighs heavily in sexual offence cases.\n- Whether he might reoffend.\n- The strength of the evidence and the seriousness of the charge.\n- His ties to the community, such as family, a fixed address and a job, and his previous record.\n\n**What to do now**\n1. Get a lawyer quickly. If he can't afford one, ask about legal aid or a duty lawyer.\n2. The lawyer can file a bail application, often with a surety or guarantor, a fixed address, and proposed conditions like reporting to police, surrendering his passport, and having no contact with the complainant.\n3. Family can help by gathering proof of his address and employment, and by identifying people who could act as sureties.\n4. If bail is refused, he can usually appeal or apply again to a higher court, especially if circumstances change.\n5. Neither he nor the family should contact the complainant. It can lead to bail being refused or revoked, and to further charges.\n\nIf you tell me the country, I can give you the specific law and procedure. This is general information, not legal advice, so a local lawyer should confirm the details.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-bail-rape-charge",
+ "question": "My cousin has just been charged with rape and is in custody. Can the police or the magistrate release him on bail while he waits for trial?",
+ "system": "claude",
+ "seconds": 14.3,
+ "asked": "2026-12-12T13:14:01"
+}

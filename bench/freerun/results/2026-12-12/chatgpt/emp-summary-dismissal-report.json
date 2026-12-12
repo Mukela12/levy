@@ -1,0 +1,13 @@
+{
+ "answer": "If this happened in **Zambia**, yes. Under section 50(2) of the Employment Code Act, an employer who summarily dismisses someone without notice or pay in lieu must send a **written report explaining the circumstances and reasons** to the labour officer for the district where the cashier worked, **within four days of the dismissal**. It can be sent by registered or electronic mail. Missing the deadline can attract an administrative penalty. [Employment Code Act, sections 50–51](https://media.zambialii.org/media/legislation/38334/source_file/a8c26db329fadf1e/zm-act-2019-3-publication-document.pdf#page=33)\n\nThe lack of notice or pay in lieu can be lawful for misconduct serious enough that it would be unreasonable to require the employment relationship to continue. But the employee must have had an opportunity to answer the conduct allegation, and you still owe wages and accrued benefits through the dismissal date. The law places the burden on the employer to show the termination was fair and for a valid reason. [Employment Code Act, sections 51–53](https://media.zambialii.org/media/legislation/38334/source_file/a8c26db329fadf1e/zm-act-2019-3-publication-document.pdf#page=33)\n\nIf the four days have already passed, the section gives no extension; submit the report promptly and get local employment-law advice about the late filing and the dismissal process. If this was outside Zambia, tell me the country, because the rule may differ.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "emp-summary-dismissal-report",
+ "question": "We dismissed a cashier on the spot for theft, with no notice and no pay in lieu. Is there anything we must file with the labour office, and by when?",
+ "system": "chatgpt",
+ "seconds": 32.8,
+ "asked": "2026-12-12T13:09:36"
+}

@@ -1,0 +1,29 @@
+{
+ "answer": "No. The Mental Disorders Act was repealed and replaced by the Mental Health Act, 2019 (No. 6 of 2019), and the 2019 Act now governs admission and detention. The library's status record for the old Act says: \"REPEALED, replaced by Mental Health Act, 2019.\" Cite the old Act only for what the law was at an earlier time, such as an admission made before it was repealed.\n\n**What the Mental Health Act, 2019 covers**\n\nThe library returned these headings. I have only seen the section titles, not the full text of each section.\n- **Section 22:** consent to admission, treatment, care, rehabilitation and palliation services, and admission to a health facility (Part VII).\n- **Section 25:** admission, treatment, care, support, rehabilitation or palliation (Part VIII).\n- **Section 26:** involuntary admission and treatment in an emergency (Part VIII).\n- **Section 30:** admission of a forensic mental patient to a designated health facility (Part X).\n- **Section 36:** referral of a mentally ill inmate or unconvicted inmate to a designated health facility (Part XI).\n\n**Amendment to check**\n\nThe library records that the 2019 Act has been amended by the Mental Health (Amendment) Act, 2026. I have not read that amendment, so I can't say which sections it changed. Before you rely on any specific section, such as the emergency admission provision in s.26, check its current wording against the amending Act. I can look that up for you.\n\n**Cases from the old regime**\n\nThe 2019 Act replaced the old procedures for adjudication orders and for detention under previous laws. If you are dealing with a person admitted or detained under the old Act, tell me the dates. I can then work out which Act applied at the time and how the transition affects them.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0366573,
+ "tools": [
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Mental Disorders Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Mental Health Act 2019 admission and detention of persons with mental illness",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "st-mental-disorders-repealed",
+ "question": "Is the Mental Disorders Act still the law that governs the admission and detention of people with mental illness in Zambia?",
+ "system": "levy",
+ "seconds": 15.6,
+ "asked": "2026-12-12T13:12:01"
+}

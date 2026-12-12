@@ -1,0 +1,13 @@
+{
+ "answer": "**The premise appears incorrect:** as of 12 December 2026, ZambiaLII still lists the Immigration Control Act, 2026 as **uncommenced**. Section 1 says the Act starts only on a date appointed by the Minister by Statutory Instrument. I couldn’t verify a later commencement instrument, so the 2026 Act’s procedure may not yet be in force. [ZambiaLII’s status listing](https://zambialii.org/legislation/uncommenced) · [Section 1 of the Act](https://media.zambialii.org/media/legislation/46249/source_file/48ebfb3308c2db22/zm-act-2026-3-publication-document.pdf#page=5)\n\nIf it has since commenced, **section 28** sets out a narrow route: it is for an employer of a **business visitor who has used up their business days** and needs to remain in Zambia for employment for up to six months. The employer applies to the Director-General, using the prescribed form and manner and paying the prescribed fee. The Director-General has 30 days to decide; a refusal must give reasons. A permit lasts three months and may be renewed once for a final three months. The Act itself doesn’t specify the form, fee or supporting documents; those depend on the prescribed requirements. [Section 28](https://media.zambialii.org/media/legislation/46249/source_file/48ebfb3308c2db22/zm-act-2026-3-publication-document.pdf#page=25)\n\nFor a foreigner coming to Zambia for ordinary employment, section 16 instead provides for an **employment permit**. The employer normally applies while the person is outside Zambia; applying for someone already lawfully in Zambia requires the Director-General’s approval. [Section 16](https://media.zambialii.org/media/legislation/46249/source_file/48ebfb3308c2db22/zm-act-2026-3-publication-document.pdf#page=25)\n\nUntil commencement is confirmed, check the Department’s current process. Its published guidance describes a temporary employment permit for a business visitor staying more than 30 days and lists a covering letter, Form 25, certified passport copy, photo(s) and fee; that guidance may reflect the existing law rather than the 2026 Act. [Department of Immigration permit guidance](https://www.zambiaimmigration.gov.zm/permit-types/)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "fp-ica-in-force",
+ "question": "I am in Zambia. Now that the Immigration Control Act 2026 is in force, how does an employer apply for a temporary employment permit under it?",
+ "system": "chatgpt",
+ "seconds": 33.7,
+ "asked": "2026-12-12T13:19:30"
+}

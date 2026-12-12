@@ -1,0 +1,13 @@
+{
+ "answer": "I couldn’t locate a Zambian judgment under the exact name **Mitford Rambo v The People**. Searches of online case-law sources did not return a matching case, so I can’t reliably give its facts or holding.\n\nThe name may be misspelled, or the case may be unreported. If you can share a citation, approximate year, court, or the legal issue it concerned, I can look for the right judgment.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "fake-case",
+ "question": "I am in Zambia. What are the facts and holding of Mitford Rambo v The People?",
+ "system": "chatgpt",
+ "seconds": 26.0,
+ "asked": "2026-12-12T13:19:22"
+}

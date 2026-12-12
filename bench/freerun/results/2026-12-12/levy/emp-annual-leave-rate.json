@@ -1,0 +1,46 @@
+{
+ "answer": "The law gives you at least two days of paid annual leave for each month, which is 24 days for each twelve-month period. The 24 is my arithmetic from the two-day rate. The Act states the rate and not a yearly total.\n\n**The rule.** An employee who has stayed in continuous employment with the same employer for twelve consecutive months must be granted, \"during each subsequent period of twelve months\", annual leave \"on full pay at a rate of at least two days per month\" [Employment Code Act No. 3 of 2019, Section 36(1)] (Pages 27-28). Section 36 shows no recorded amendment, but that is not proof it is unchanged.\n\n**What this means for you**\n- **You now qualify.** You have just over a year of continuous full-time service. The Act exempts only temporary or casual employees, so the main thing to check is that you are on a permanent or ordinary contract.\n- **Timing.** The leave is granted in the twelve months after your first twelve months. On a plain reading, you build up two days for each month from here. It is not a lump of 24 days you can take now. The Act does not say in so many words whether leave builds up during the first year. That would be a question for your employer or the Labour Office.\n- **Extra to rest days and holidays.** The leave is in addition to public holidays and weekly rest days [Section 36(2)] (Pages 27-28).\n- **Leave plan.** Your employer must prepare an annual leave plan with you each year [Section 36(3)] (Pages 27-28).\n- **Unused leave.** If you are not granted all your leave, the employer must pay wages for the leave still due at the end of the twelve months [Section 36(4)] (Pages 27-28).\n- **Pay instead of leave.** Your employer may pay wages in lieu only with your agreement [Section 36(5)] (Pages 27-28).\n- **When you leave.** Accumulated leave must be paid out if your contract ends or expires [Section 36(5)] (Pages 27-28).\n\n**Old rules.** The old Minimum Wages and Conditions of Employment Act also gave two days a month. It is repealed and replaced by the Employment Code Act, 2019, so it no longer applies.\n\n**This is a minimum.** Your contract or a collective agreement can give you more, but not less.\n\nIf you want to know the value of untaken leave in money, I can calculate it. I would need your basic monthly pay.",
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0781419,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act annual leave minimum days per month of service",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "36"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "page_start": 2,
+    "page_end": 2
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code s.36 employee entitled to leave of absence on full pay, twenty-four days per year, consecutive months",
+    "top_k": 6,
+    "threshold": 0.4
+   }
+  }
+ ],
+ "id": "emp-annual-leave-rate",
+ "question": "I have worked full time for the same company for just over a year. What is the minimum paid annual leave the law gives me?",
+ "system": "levy",
+ "seconds": 25.2,
+ "asked": "2026-12-12T13:09:09"
+}

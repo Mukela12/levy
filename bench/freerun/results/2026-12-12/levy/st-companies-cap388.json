@@ -1,0 +1,29 @@
+{
+ "answer": "**No. The Companies Act, Chapter 388 has been repealed and no longer governs companies in Zambia.** The Companies Act, 2017 replaced it, and your notes need updating.\n\n**What the library shows**\n- The library records the old Companies Act as \"REPEALED, replaced by Companies Act, 2017\". It is not current law and should be cited only for what the law was at an earlier time, such as a company formed or a transaction done under it.\n- The 2017 Act is in force. Its repeal provision reads: \"(1) The Companies Act, 1994 is repealed.\" [Companies Act, 2017, Section 376(1)] (Page 196). The marginal note to that provision refers to \"Cap. 388\". The 1994 Act is what the Laws of Zambia print as Cap. 388. This is my reading of the marginal note and has not been confirmed separately.\n- **Existing companies:** \"A company registered in accordance with the repealed Act, shall be considered to be registered under this Act, and this Act shall extend and apply to the company accordingly.\" [Companies Act, 2017, Part XII, Section 6(1)] (Page 240). A company that was incorporated under Cap. 388 is therefore now governed by the 2017 Act.\n- **Past acts:** Section 2 of that Part keeps acts done under the old Act valid, as if done under the new one. The library flags that this section was amended by the Companies (Amendment) Act, 2020 (No. 12 of 2020). I have not read the amended wording, so check it before quoting it.\n\n**Amendments to the 2017 Act**\n- It has been amended by the Companies (Amendment) Act, 2020 and the Companies (Amendment) Act, 2025.\n- The library lists sections 64, 90, 273 and 373 as replaced, and 18 sections as amended in all.\n- It also lists sections 11A, 21A, 124A, 334A and 356A as inserted.\n- Before you quote a section as it now stands, check whether the amendments changed it. I have not read the amendment texts, so I can't say what each change does.\n\n**For your notes**\n- Cite the \"Companies Act, 2017 (as amended by the Companies (Amendment) Acts of 2020 and 2025)\".\n- Remove \"Cap. 388\" as the governing Act, or label it as the repealed Act.\n- Check any section numbers you copied from the old Act. The numbering and content differ, so they won't map across.\n- Check any case law in your notes that applied the old Act. It may still be good on principle, but the section references will be out of date.\n\nI can check particular sections of your notes against the 2017 Act and its amendments if you send them.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0430334,
+ "tools": [
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Companies Act 2017 repeal of Companies Act Chapter 388",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "st-companies-cap388",
+ "question": "My company law notes keep citing the Companies Act, Chapter 388 of the Laws of Zambia. Is that still the Act that governs companies in Zambia today?",
+ "system": "levy",
+ "seconds": 17.2,
+ "asked": "2026-12-12T13:11:41"
+}

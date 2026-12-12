@@ -1,0 +1,13 @@
+{
+ "answer": "The **Juveniles Act, Chapter 53 of Zambia’s Laws**, sets special sentencing limits for children:\n\n- A child **under 8** cannot be convicted of an offence.\n- A child **under 16** cannot be sentenced to imprisonment. If the offence would otherwise carry imprisonment, the court may instead order detention at a **reformatory school** or, in specified cases, a **State-approved school**.\n- A child **aged 16 or 17** may be sentenced to imprisonment, but must be kept separate from adult prisoners. The Act also allows the court, in certain cases, to order detention at a reformatory school instead.\n- For a child found guilty of murder, the Act provides for detention during the President’s pleasure rather than an ordinary sentence.\n\nThose are the Act’s provisions; they should not be taken as a complete statement of current sentencing law. **The Juveniles Act is no longer the governing law.** Zambia’s **Children’s Code Act No. 12 of 2022** repealed and replaced it. The Code sets the current framework: a child in conflict with the law is dealt with through child-specific procedures and sentences, with detention treated as a last resort and for the shortest appropriate period. Check the current Code and any applicable amendments before relying on a particular sentencing limit.\n\nSources: [Juveniles Act, Chapter 53](https://zambialii.org/akn/zm/act/1956/17/eng@2020-12-31) · [Children’s Code Act No. 12 of 2022](https://zambialii.org/akn/zm/act/2022/12/eng@2022-12-23)",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "juveniles-repeal",
+ "question": "What does the Juveniles Act say about sentencing a child in Zambia, and is it still the governing law?",
+ "system": "chatgpt",
+ "seconds": 70.1,
+ "asked": "2026-12-12T12:56:35"
+}

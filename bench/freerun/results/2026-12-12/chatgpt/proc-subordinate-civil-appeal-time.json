@@ -1,0 +1,13 @@
+{
+ "answer": "Appeal deadlines depend on the **country or state, the court, and the type of case**. There isn’t one universal deadline, and missing it can affect your ability to appeal.\n\nWhat jurisdiction is this in, and which court issued the ruling? Also, was the interlocutory ruling made in the same civil debt case?",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "proc-subordinate-civil-appeal-time",
+ "question": "A magistrate gave final judgment against me in a civil debt case. How long do I have to start an appeal, and is the time different if I am appealing an interlocutory ruling instead?",
+ "system": "chatgpt",
+ "seconds": 12.4,
+ "asked": "2026-12-12T13:10:24"
+}

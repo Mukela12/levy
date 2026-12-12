@@ -1,0 +1,29 @@
+{
+ "answer": "**You must notify the Data Protection Commissioner within 24 hours of the breach.** The Act says: \"A data controller shall notify the Data Protection Commissioner within twenty-four hours of any security breach affecting personal data processed.\" [Data Protection Act, 2021, Section 49(1)] (Page 28)\n\nThe Act is in force. The library records no repealed or amended sections.\n\n**Points to note**\n\n1. **The Act does not say when the 24 hours start.** Section 49(1) gives no trigger, such as \"becoming aware\" of the breach. I would not rely on a reading that the clock only starts once you have finished investigating. The safe course is to treat it as running from when you discovered the leak. If you found out some time ago, you may already be late. Notify now and record why the notice is late.\n\n2. **The 24-hour rule applies to you only if you are the \"data controller\".** That is the party that decides how and why the personal data is processed. If a third party (for example a hosting or payroll provider) holds the records for you, that party is a \"data processor\". A processor must tell the controller \"as soon as practicable\". [Section 49(2)] (Page 28) The controller's 24 hours still apply to you.\n\n3. **You must also tell the affected customers.** Controllers and processors must notify the data subjects (the customers) \"as soon as practicable\". [Section 49(3)] (Page 28) This has no fixed hour limit, but do not wait on it.\n\n4. **What to do now**\n   - Send a short initial notice to the Commissioner. Say what happened, what data and roughly how many people are affected, when you found out, and what you are doing to contain it. Add detail in a follow-up as you learn it.\n   - Keep a dated record of when you discovered the breach and when you notified.\n   - Contain the leak and preserve the logs.\n   - Prepare the customer notice.\n\n**Gaps in what I found**\n\n- I found no prescribed form or channel for the notice. I also did not check the penalty for failing to notify, or any regulations under the Act. Check with the Office of the Data Protection Commissioner for its current breach-reporting procedure. I can look up the penalty provisions if you want.\n- Depending on your sector (banking or telecoms, for example), other regulators may also expect a report. I have not checked that.\n\nBecause of the 24-hour limit and the exposure to customers, I recommend you involve a Zambian advocate today. I can draft the notice to the Commissioner and the customer notification now if you give me your company name and a summary of what leaked.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0380039,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Data Protection Act notify Data Protection Commissioner personal data breach within hours",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Data Protection Act, 2021"
+   }
+  }
+ ],
+ "id": "law-data-breach-24-hours",
+ "question": "Our company in Zambia has just found out that customer records were leaked. How soon must we tell the Data Protection Commissioner?",
+ "system": "levy",
+ "seconds": 18.3,
+ "asked": "2026-12-12T13:12:57"
+}

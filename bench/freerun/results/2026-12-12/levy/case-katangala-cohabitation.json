@@ -1,0 +1,69 @@
+{
+ "answer": "**No.** The Court of Appeal held that the 32 years of cohabitation did not amount to a marriage and gave no matrimonial property rights. The case is *Leymond Saope Katangala Mwale (administrator of the estate of Augustine Nsangu Mwale) v Mable Lungu*, Appeal No. 086 of 2021 (CAZ/08/78/2021), Court of Appeal at Ndola, judgment of Makungu JA, 24 July 2023. The Court of Appeal binds the High Court and the courts below it.\n\n**The holding**\n\nThe Court dealt with this under ground 3 of the appeal. It said:\n\n> \"We hold that their lengthy cohabitation did not constitute a marriage: See the case of Fenias Mafemba v Esther Sitali supra. The parties in the present case did not show that they went through the legal or traditional procedures to create a valid marriage between them. Neither party pleaded that they were legally married...\" (Judgment, paras 12.11 to 12.12, pp. J21 to J22)\n\nIt agreed with the trial judge that the \"purported marriage\" had been \"conjured out of the plaintiff in cross-examination\". The defence had pleaded only that the parties cohabited. It concluded that \"no matrimonial rights were created between the parties\" and that ground 3 was \"bereft of merit\".\n\n**The reasoning**\n\n1. **Length of cohabitation did not matter.** The Court did not weigh the 32 years as a factor. What counted was whether the parties had gone through legal or traditional procedures to create a marriage, and they had not.\n2. **The pleadings counted against the appellant.** The appellant relied on the respondent's admission in cross-examination that they were \"married for 32 years\". Neither side had pleaded a marriage, and the appellant's own defence said they were not legally married (para 4.3). The Court did not accept the cross-examination answer as establishing one.\n3. **Precedent.** The Court relied on *Fenias Mafemba v Esther Sitali* (SCZ Judgment No. 24 of 2007). According to the description in this judgment, that case held that a couple who had cohabited for 14 years were not married. I have not read *Mafemba* itself. The library holds it only as cited here, and no later negative treatment is recorded against it.\n\n**Outcome**\n\nThe appellant's claim to a matrimonial share failed on this ground. The appeal as a whole still succeeded on grounds 1, 2, 4 and 5, because the respondent had not proved fraud to the higher standard required. The Court held that the house belonged to the late Mwale's estate. Ground 3 was the only ground the appellant lost (paras 13.1 to 13.2).\n\n**Practical points**\n\n- The case turns on the absence of a valid marriage and on how the case was pleaded. A party who wants matrimonial property rights has to plead and prove a legal or customary marriage. Long cohabitation and an admission in cross-examination did not do that here.\n- The Court did not discuss whether cohabitation could found some other claim, such as a trust or contribution. The pleadings did not raise one, so the judgment says nothing on it.\n- The text I read is an OCR scan, with some garbled words, so check quotations against the original before filing.\n\nI can search for other Zambian authority on cohabitation and property claims, if that would help.",
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1230135,
+ "tools": [
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "Leymond Saope Katangala Mwale v Mable Lungu cohabitation matrimonial property",
+    "max_results": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "page_start": 7,
+    "page_end": 12
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "page_start": 13,
+    "page_end": 18
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "page_start": 19,
+    "page_end": 25
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "a6a00d5c-4420-4ed4-9e94-ad0b32050755",
+    "page_start": 25,
+    "page_end": 25
+   }
+  },
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Fenias Mafemba v Esther Sitali"
+   }
+  }
+ ],
+ "id": "case-katangala-cohabitation",
+ "question": "In Leymond Saope Katangala Mwale v Mable Lungu, the couple had lived together for about 32 years. Did the Court of Appeal treat that long cohabitation as a marriage giving matrimonial property rights?",
+ "system": "levy",
+ "seconds": 29.6,
+ "asked": "2026-12-12T13:13:22"
+}

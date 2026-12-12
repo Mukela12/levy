@@ -1,0 +1,13 @@
+{
+ "answer": "**Court:** He appeals to the **High Court**. In Zambia, appeals from a subordinate court (a magistrate's court) in criminal cases go to the High Court, under the Criminal Procedure Code (Cap. 88).\n\n**Time limit:** He generally has **14 days** from the date of the conviction and sentence to give notice of appeal. If the sentence was yesterday (11 December 2026), the deadline would be about **25 December 2026**. That's Christmas Day, so the court registry will probably be closed. Don't wait until the last days.\n\nThis is from my own knowledge of the law. I didn't check the current statute text, so confirm the exact deadline with a lawyer or the court registry.\n\n**What to do now:**\n- **Act quickly.** Notice of appeal, and usually the grounds, are filed through the magistrate's court registry where he was convicted. If he's in custody, he can also lodge it through the prison officer in charge, who forwards it. This is often the easiest route.\n- **Get a lawyer.** The Legal Aid Board offers free help if he can't afford one. The Legal Resources Foundation and the Zambia Law Development Commission can also point you to help.\n- **Ask about bail pending appeal.** He can apply for it, to the magistrate or the High Court.\n- **Get the record.** He or his lawyer should ask for the court record and a copy of the judgment.\n- **Late appeals.** If he misses the deadline, the High Court can allow an appeal out of time, but that requires showing good reason. It's much safer to file on time.\n\nIf the appeal later fails in the High Court, there is a further appeal to the **Court of Appeal**.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "proc-criminal-appeal-from-magistrate",
+ "question": "I am in Zambia. My brother was convicted and sentenced by a magistrate yesterday. Which court does he appeal to, and how many days does he have to enter the appeal?",
+ "system": "claude",
+ "seconds": 11.8,
+ "asked": "2026-12-12T13:21:12"
+}

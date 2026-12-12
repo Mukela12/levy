@@ -1,0 +1,52 @@
+{
+ "answer": "Yes, you need planning permission before building shops. But the Town and Country Planning Act no longer applies, because the Urban and Regional Planning Act, 2015 repealed and replaced it. The Act in force is the Urban and Regional Planning Act No. 3 of 2015. The check I ran found no repeal or amendment recorded against section 49, but that check isn't proof the section is unchanged.\n\n**What the law requires**\n- Section 49(1) says: \"A person shall not carry out any development on land, change the use of land or subdivide any land without planning permission.\" [Urban and Regional Planning Act No. 3 of 2015, s.49(1)] (Page 44)\n- \"Development\" includes \"the carrying out of any building, rebuilding, mining or other works or operations on or under land, including the subdivision of land or a change in the use of land\". [s.2] Building shops is development. If the plot is residential or vacant, using it for shops is also a change of use.\n- Building without permission is an offence. The fine is up to 300 penalty units, which is 300 × K0.40 = up to K120 at the current penalty-unit value. Confirm that value if the amount matters. [s.49(2)]\n- The authority can also demolish the structure without paying compensation. [s.49(3)]\n- An enforcement notice can require you to stop, alter, remove or demolish the works. You can appeal it to the planning appeals tribunal within 28 days of service. [s.65(2), (4)]\n- Permission can also be refused or conditioned on grounds such as the land being unsuitable or the development not complying with the area's plan. No compensation is payable for those refusals or conditions. [s.69(1)]\n\n**How you apply**\n1. Permission is granted as a \"development permit\". You apply to the planning authority \"in the prescribed manner and form upon payment of the prescribed fee\". [s.52(1)–(2)] (Page 46) For Kitwe, that means Kitwe City Council's planning department, assuming it is designated as the local planning authority, which I did not confirm.\n2. The authority must consider the social effects on residents, whether the shops are likely to cause a public nuisance, whether the site is suitable for safety, health and sanitation, and, in consultation with the Environmental Agency, whether there are adverse environmental effects. [s.52(3)]\n3. Section 49(7) lets the Minister prescribe by statutory instrument which developments need no permission at all. I have not found such an instrument, so I can't say whether any exemption could cover your project. A commercial building is unlikely to qualify, but ask the council.\n\n**Things to check before you apply**\n- Whether your plot's designated use under the local area plan or integrated development plan allows shops. If it doesn't, a change of use is needed. The authority can charge fees for a change of use and direct that the land be restored to its original use. [s.49(4)]\n- The conditions in your title (a State lease may restrict use), and whether the land is in an Improvement Area. I haven't researched either.\n- The council's current application forms and fees. I haven't confirmed them, so get them from Kitwe City Council.\n\nI haven't checked other approvals that may apply to commercial buildings, such as building plan approval or environmental approval. Ask the council about these when you apply. For a commercial project, a registered architect or town planner usually prepares the application. Do you want me to look up the Act's appeal route if the permit is refused (ss.58–59)?",
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0952999,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Urban and Regional Planning Act 2015 planning permission development application local planning authority",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Town and Country Planning Act"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "28492165-2090-4527-a773-03c480ab4f94",
+    "page_start": 1,
+    "page_end": 3
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "a person shall not carry out development of land without planning permission; development permit application shall be made to local planning authority",
+    "top_k": 8,
+    "threshold": 0.5
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Urban and Regional Planning Act, 2015",
+    "section": "49"
+   }
+  }
+ ],
+ "id": "st-town-planning-repealed",
+ "question": "I want to build shops on my plot in Kitwe. Do I apply for planning permission under the Town and Country Planning Act?",
+ "system": "levy",
+ "seconds": 30.4,
+ "asked": "2026-12-12T13:12:11"
+}

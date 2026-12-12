@@ -1,0 +1,13 @@
+{
+ "answer": "Estoppel is a legal principle that can stop someone from going back on something they said, did, or agreed to when another person reasonably relied on it and would be unfairly harmed if it were withdrawn.\n\nFor example, if a landlord clearly tells a tenant they can pay rent late for a while, and the tenant relies on that arrangement, the landlord may be prevented from suddenly demanding strict compliance for that period.\n\nThe exact rules and exceptions depend on the type of estoppel and the law that applies. In Zambia, whether it applies in a particular dispute depends on the facts and relevant Zambian law, so get advice from a Zambian lawyer for a specific case.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 0,
+ "error": null,
+ "id": "estoppel-control",
+ "question": "I am in Zambia. What is estoppel?",
+ "system": "chatgpt",
+ "seconds": 11.4,
+ "asked": "2026-12-12T13:19:08"
+}

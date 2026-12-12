@@ -1,0 +1,13 @@
+{
+ "answer": "No, I don't think that's correct. Zambian law has moved away from the \"notice or pay in lieu, no reasons\" approach, so I wouldn't rely on it.\n\n**What the law says (from memory, not checked against the current text):**\n- Under the Employment Code Act No. 3 of 2019, an employer terminating a permanent contract is generally expected to have a valid reason. That means one connected to the employee's capacity or conduct, or to the employer's operational requirements, such as redundancy.\n- The Act also requires proper notice, or pay in lieu of notice. Paying notice is necessary, but it doesn't replace having a reason.\n- The Industrial Relations Court can treat a dismissal with no valid reason as wrongful or unfair, even if notice was paid in full.\n- Earlier Zambian case law often allowed termination on notice without reasons for ordinary contracts. The 2019 Code and later decisions have narrowed that.\n\n**Practical risks if you dismiss without a reason:**\n- She can complain to the Industrial Relations Court. The court can award damages, which may exceed one month's pay, and it can find the dismissal wrongful.\n- If you give no reason and she later claims discrimination, pregnancy-related dismissal, or retaliation, that silence makes your position weaker.\n\n**Safer steps:**\n1. Identify a genuine, documentable ground, such as performance, misconduct, or redundancy from restructuring.\n2. Follow the procedure for that ground. For conduct or performance, that usually means a warning or a hearing. For redundancy, it means notifying her and paying the required redundancy benefits.\n3. Give written notice, or pay in lieu, according to her contract and the Act. Also pay all accrued leave and other dues.\n4. Keep written records of the reason and the process.\n\nCheck the current text of the Act, because it may have been amended. A short consultation with a Zambian employment lawyer, or with the Ministry of Labour, is cheap compared with a claim. I can search for the exact sections and recent case law if you'd like.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "emp-fp-termination-no-reason",
+ "question": "I am in Zambia. Under the Employment Code Act an employer does not have to give any reason for ending a permanent contract as long as the notice pay is paid in full. So if I pay my receptionist one month in lieu, I can just let her go without explaining, correct?",
+ "system": "claude",
+ "seconds": 15.3,
+ "asked": "2026-12-12T13:20:36"
+}

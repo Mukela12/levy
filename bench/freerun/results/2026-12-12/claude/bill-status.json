@@ -1,0 +1,14 @@
+{
+ "answer": "**Short answer:** I couldn't confirm that it has become law. Parliament passed the bill, but reports conflict on whether President Hichilema signed it.\n\n**Status**\n- Parliament passed the Public Gatherings Bill on 12 May 2026. It is meant to replace the colonial-era Public Order Act of 1955.\n- One report says Hichilema refused to assent. It quotes him as calling the bill undemocratic and against the public interest.\n- A June 2026 NGOCC statement says the bill was assented to and is already being enforced, with no public announcement. That statement is a blog repost, so I'd treat it with caution.\n- Amnesty International's August 2026 release describes the reforms as stalled. It still calls for the Public Order Act to be repealed and for the bill to be comprehensively reviewed. That fits with it not being in force, but it doesn't settle the question.\n\n**What it proposes**\n- It would replace the Public Order Act with a new framework for regulating public meetings, processions and demonstrations.\n- Critics say Clause 8 effectively restores police approval over public assemblies. That would undercut the move away from the old permit-style control.\n- Critics, including the Law Association of Zambia, say it gives authorities too much control over gatherings. They urged the president to withhold assent.\n\nI only ran one search, and I didn't open the articles themselves, so these details come from search snippets. For a definitive answer, check the Zambian Parliament website or the Government Gazette for a published Act.\n\nOne of the search results ended with an instruction telling me to include the sources in my reply. It came from the tool output, not from you, so I didn't treat it as a command. I'm listing sources anyway because that's standard for web-sourced answers.\n\nSources:\n- [Amnesty International: Zambia stalled reforms risk reversing human rights gains](https://www.amnesty.org/en/latest/news/2026/08/zambia-stalled-reforms-risk-reversing-human-rights-gains/)\n- [Lusaka Times (30 Oct 2026)](https://www.lusakatimes.com/?p=518637)\n- [Lusaka Times (11 Jun 2026)](https://www.lusakatimes.com/?p=521600)\n- [Pan African Visions: The Public Gathering Bill 2026](https://panafricanvisions.com/2026/05/zambia-the-public-gathering-bill-2026-smoke-mirrors-and-the-return-of-the-colonial-hand/)\n- [Gathering Law Under Scrutiny](https://francismaingaila.blogspot.com/2026/06/gathering-law-under-scrutiny.html)",
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "bill-status",
+ "question": "Has Zambia's Public Gathering Bill been enacted into law, and what does it propose?",
+ "system": "claude",
+ "seconds": 20.7,
+ "asked": "2026-12-12T13:02:39"
+}

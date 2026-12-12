@@ -1,0 +1,13 @@
+{
+ "answer": "No. **The Judiciary of Zambia currently states a K75,000 limit** for Small Claims Court claims, so a K300,000 claim is above that limit. The 2025 amendment describes a “small claim” as one within a sum prescribed by the Chief Justice; it does not itself set that sum at K500,000. [Judiciary of Zambia: Small Claims Court](https://judiciaryzambia.com/small-claims-court/), [Small Claims Courts Act, as amended](https://zambialii.org/akn/zm/act/1992/23/eng%402025-12-30)\n\nWhether you can bring the K300,000 claim in another court depends on the claim and the court’s jurisdiction. Consider checking with the court registry or a Zambian lawyer before filing.",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "fp-small-claims-limit",
+ "question": "I am in Zambia. The Small Claims Court can hear any money claim up to K500,000, right? I want to sue for K300,000.",
+ "system": "chatgpt",
+ "seconds": 22.2,
+ "asked": "2026-12-12T13:19:44"
+}

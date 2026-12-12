@@ -1,0 +1,30 @@
+{
+ "answer": "The usual authority is ***Khalid Mohamed v The Attorney General* (1982) ZR 49**. It is a Supreme Court decision, so it binds every court below it.\n\n**What it decided.** Ngulube DCJ (as he then was) held, as quoted in *Sean Tembo v The Attorney General* (Constitutional Court, 2024): \"An unqualified proposition that a plaintiff should succeed automatically whenever a defence has failed is unacceptable to me.\"\n\nThe reasoning appears in the quotations in later judgments. A plaintiff whose case has collapsed on its own weakness cannot get judgment just because the defendant's defence has also collapsed. In the Court's words, \"Quite clearly a defendant in such circumstances would not even need a defence.\" That wording is quoted in *Zambia Breweries Plc v Maritime Freight and Forwarding Ltd* (SCZ, 2022) and in the High Court judgment *Dynamechanics Construction Ltd v Fratelli Locci Ltd*.\n\n**How later courts treat it.** The case history tool shows 69 judgments citing it and no recorded negative treatment. Recent Supreme Court and Constitutional Court judgments in the library apply it:\n- *Zambia Revenue Authority v Matalloy Company Ltd* (SCZ, 2021) calls it the \"settled position of the law\" that a plaintiff cannot automatically succeed where a defence has failed. The Court said the principle applies equally on appeal.\n- *ZAMECO Ltd v Nakonde District Council* (SCZ, 2023) applies it.\n- *Emily Joy Sikazwe v The Attorney General* (CCZ, 2023) applies it.\n- *Sean Tembo v The Attorney General* (CCZ, 2024) applies it.\n\n**Two caveats.**\n- I have read *Khalid Mohamed* only as quoted in these later judgments. The library does not hold the judgment itself, so I have not read it directly. Check the ZR report for the exact wording before you quote it in court.\n- The word \"unqualified\" in the quoted passage matters. The case rejects automatic success. It does not say a failed defence is irrelevant to the plaintiff's proof.\n\nI can also pull the leading authorities on the related maxim \"he who alleges must prove\" if that would help.",
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.044577900000000004,
+ "tools": [
+  {
+   "tool": "case_history",
+   "input": {
+    "case": "Khalid Mohamed v The Attorney General",
+    "citation": "(1982) ZR 49"
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "plaintiff must prove his case, failure of defence does not entitle plaintiff to judgment automatically",
+    "max_results": 5
+   }
+  }
+ ],
+ "id": "case-plaintiff-must-prove",
+ "question": "Which Zambian case is the usual authority for the rule that a plaintiff must prove their own case and does not win automatically just because the defendant's defence has failed?",
+ "system": "levy",
+ "seconds": 15.0,
+ "asked": "2026-12-12T13:13:12"
+}

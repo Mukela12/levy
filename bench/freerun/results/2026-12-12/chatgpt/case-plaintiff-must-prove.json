@@ -1,0 +1,13 @@
+{
+ "answer": "The usual authority is **_Wilson Masauzo Zulu v Avondale Housing Project Ltd_ [1982] Z.R. 172 (S.C.)**. It states that a plaintiff must prove their own case and cannot succeed merely because the defendant’s defence fails. The Supreme Court has reiterated the rule in [_Anti-Corruption Commission v Sambondu_](https://sheriahub.com/cases/zm/caselaw/anticorruption-commission-v-sambondu-appeal-54-of-2013-2017-zmsc-136-16-october-2017).",
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "case-plaintiff-must-prove",
+ "question": "Which Zambian case is the usual authority for the rule that a plaintiff must prove their own case and does not win automatically just because the defendant's defence has failed?",
+ "system": "chatgpt",
+ "seconds": 20.0,
+ "asked": "2026-12-12T13:12:39"
+}

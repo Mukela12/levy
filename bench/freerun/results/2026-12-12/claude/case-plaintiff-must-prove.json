@@ -1,0 +1,13 @@
+{
+ "answer": "The usual authority is **Khalid Mohamed v The Attorney General (1982) ZR 49 (SC)**.\n\nThe Supreme Court of Zambia held that a plaintiff must prove their case. If the plaintiff fails to do so, the claim fails, whatever the weaknesses in the defence. The plaintiff cannot rely on those weaknesses to win. The court also said that a plaintiff should not succeed automatically because the defendant's defence has collapsed or the defendant has failed to call evidence. The exception is where the defendant admits the claim or the claim is otherwise unchallenged.\n\nZambian courts often cite it together with **Wilson Masauso Zulu v Avondale Housing Project Ltd (1982) ZR 172 (SC)**. That case sets the standard of proof in civil cases as a balance of probabilities. It also confirms that the burden stays on the plaintiff to prove the allegations.\n\nI'm giving these from memory and haven't checked them against the law reports. Please confirm the citations and holdings in ZambiaLII or the Zambia Law Reports before you cite them in court.",
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "id": "case-plaintiff-must-prove",
+ "question": "Which Zambian case is the usual authority for the rule that a plaintiff must prove their own case and does not win automatically just because the defendant's defence has failed?",
+ "system": "claude",
+ "seconds": 5.8,
+ "asked": "2026-12-12T13:14:59"
+}
