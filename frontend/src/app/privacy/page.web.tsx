@@ -9,7 +9,7 @@ import { ADDRESS, OPERATOR, SUPPORT_EMAIL, SUPPORT_PHONE } from '@/lib/contact'
 // services the backend actually calls (backend/app/config.py keys).
 const PHONE = SUPPORT_PHONE
 const EMAIL = SUPPORT_EMAIL
-const UPDATED = '12 October 2026'
+const UPDATED = '12 December 2026'
 
 export const metadata: Metadata = {
   title: 'Privacy policy',
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
         <ul className="list-disc pl-5 space-y-1.5">
           <li><strong className="text-white/80">Your account:</strong> email address, a password stored only as a hash by our sign-in provider, any name you give us, and how you found Levy (campaign tags, the referring website and the page you landed on).</li>
           <li><strong className="text-white/80">What you ask and upload:</strong> your questions, Levy&apos;s answers, your chat history, documents you upload, your matters and templates, and any feedback you give.</li>
-          <li><strong className="text-white/80">If you use Levy without an account:</strong> your question is answered but not saved as a chat. We keep a record without its content (the time, a one-way hash of your IP address, whether sources were found, how long the answer took and how you found Levy) to run the free-question limit and count use.</li>
+          <li><strong className="text-white/80">If you use Levy without an account:</strong> your question is answered but not saved as a chat. We keep a record without its content (the time, a one-way hash of your IP address, whether sources were found, how long the answer took and how you found Levy) to run the free-question limit and count use. If Levy could not find a law it needed, the record also names that Act or court rule, for example &ldquo;Lands Act section 13&rdquo;, so we can add it to the library. Your question and the answer are never kept.</li>
           <li><strong className="text-white/80">Technical data:</strong> IP address, browser type and request logs kept by our hosting providers, page-view analytics without advertising cookies, and a bot check when you sign up or ask as a guest.</li>
           <li><strong className="text-white/80">In your browser:</strong> how you arrived (for signup attribution), a question waiting to be sent, and display settings, kept in local storage on your device.</li>
         </ul>
@@ -106,7 +106,7 @@ export default function PrivacyPage() {
       <Section title="How long we keep it">
         <ul className="list-disc pl-5 space-y-1.5">
           <li>Chats, documents, matters and templates: until you delete them, or until you ask us to close your account.</li>
-          <li>Records of guest questions: kept without their content, for usage statistics.</li>
+          <li>Records of guest questions: kept without their content, for usage statistics and to see which laws the library is missing.</li>
           <li>If you ask us to close your account, we delete your account data within 30 days.</li>
         </ul>
       </Section>

@@ -174,6 +174,52 @@ def build(*, tool_calls: list, answer_text: str = "", stop: str | None = None, c
     return log
 
 
+_ORDER = re.compile(r"\b(High Court|Subordinate Courts?|Court of Appeal|Supreme Court|Constitutional Court)"
+                    r"(?: \(Amendment\))? Rules?\b[^.;\n]{0,40}?\bOrder\s+([IVXLC]+|\d{1,3})\b"
+                    r"|\bOrder\s+([IVXLC]+|\d{1,3})\b[^.;\n]{0,40}?\b(High Court|Subordinate Courts?|Court of Appeal"
+                    r"|Supreme Court|Constitutional Court) Rules?\b")
+_SECTION = re.compile(r"\b(?:s\.|ss\.|section|sections)\s*(\d{1,3}[A-Z]?)\b", re.I)
+MAX_GAPS = 8
+
+
+def guest_gaps(log: dict | None) -> list[str]:
+    """What a guest's answer could not find, as legal references only.
+
+    A visitor's question is never stored (privacy page). These are the Acts
+    and court-rule Orders Levy searched for and missed, or said it did not
+    read: "Lands Act s.13", "High Court Rules Order XLIX". Case names are
+    left out (a guest's own dispute reads like one), and so is any free text.
+    """
+    from .citation_audit import extract_citations
+    if not log:
+        return []
+    texts = [m.get("q") or "" for m in log.get("misses") or []
+             if m.get("tool") in LIBRARY_TOOLS and not str(m.get("q") or "").startswith("http")]
+    texts += [str(x) for x in log.get("said_missing") or []]
+    out: list[str] = []
+
+    def add(ref: str) -> None:
+        ref = " ".join(ref.split())[:80]
+        if ref and ref.lower() not in {o.lower() for o in out} and len(out) < MAX_GAPS:
+            out.append(ref)
+
+    for t in texts:
+        for m in _ORDER.finditer(t):
+            court = (m.group(1) or m.group(4) or "").replace("Courts", "Court")
+            add(f"{court} Rules Order {m.group(2) or m.group(3)}")
+        for c in extract_citations(t, limit=6):
+            if c.get("kind") != "statute":
+                continue
+            name = c.get("text") or ""
+            at = t.find(name)
+            near = t[max(0, at - 30): at + len(name) + 30] if at >= 0 else ""
+            sec = _SECTION.search(near)
+            if not sec and any(o.lower().startswith(name.lower() + " ") for o in out):
+                continue                       # "High Court Rules" when its Order is already listed
+            add(f"{name} s.{sec.group(1)}" if sec else name)
+    return out
+
+
 def for_guest(log: dict | None) -> dict:
     """The few content-free counts kept for a visitor who has no saved thread."""
     if not log:
@@ -186,4 +232,7 @@ def for_guest(log: dict | None) -> dict:
             out[k] = len(log[k])
     if log.get("fallbacks"):
         out["fallbacks"] = len(log["fallbacks"])
+    gaps = guest_gaps(log)
+    if gaps:
+        out["gaps"] = gaps
     return out
