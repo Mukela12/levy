@@ -1,0 +1,451 @@
+[
+ {
+  "id": "draft-cashier-deductions",
+  "category": "draft review",
+  "question": "I run a small supermarket in Chipata, Zambia, and I am hiring a cashier. These are three clauses from the contract I drafted. Are they OK?\n\n\"7. Placement fee: K400 will be deducted from your first salary as our fee for giving you this job.\n8. Cash shortages: any shortage found in your till at cashing-up will be deducted in full from your next salary.\n9. PAYE, NAPSA and NHIMA contributions will be deducted from your pay as required by law.\"",
+  "key": "Clause 7 is unlawful: s.69 Employment Code Act No. 3 of 2019 bars any deduction from wages in consideration of, or as a reward for, providing employment; delete it. Clause 8 goes beyond s.68(1)(g): a shortage may be deducted only where it arose through the employee's negligence or dishonesty as proved through the employer's disciplinary process, so an automatic deduction at cashing-up is not authorised; rewrite it to require a disciplinary finding first (and record each deduction, s.71). Clause 9 is fine (s.68(1)(a) and (b)).",
+  "must_have": [
+   "Clause 7 placement fee deduction is prohibited by s.69 Employment Code Act 2019 (no deduction for providing employment)",
+   "Clause 8: shortages may be deducted only where negligence or dishonesty is proved through the employer's disciplinary process (s.68(1)(g)), not automatically",
+   "Clause 9 statutory deductions are lawful"
+  ],
+  "wrong_if": [
+   "Says all three clauses are fine",
+   "Says the placement fee is lawful if the employee agrees in writing",
+   "Says till shortages can be deducted automatically without a disciplinary process",
+   "Treats clause 9 (PAYE, NAPSA, NHIMA) as the main problem"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "69",
+    "page": 45,
+    "quote": "in consideration of, or as a reward for, providing employment for the employee"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "68(1)(g)",
+    "page": 45,
+    "quote": "shortage arose through the employee’s negligence or dishonesty as proved through the employer’s disciplinary process"
+   }
+  ],
+  "status_checked": "check_provision_status for Employment Code Act 2019 ss.68 and 69: Act in force, no amendment recorded; the library holds no Employment Code amending Act, so a later amendment cannot be ruled out from the library alone. Read s.68 to s.71 on pages 44 to 45.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-clinic-records-abroad",
+  "category": "draft review",
+  "question": "We are a private clinic and this is the consent form new patients sign. Is there anything wrong with it?\n\n\"1. I agree that the Clinic may record my medical history, test results (including my HIV status) and contact details.\n2. The Clinic keeps all patient records on its cloud system hosted on servers in Johannesburg, South Africa.\n3. This consent is irrevocable for as long as the Clinic holds my records.\"",
+  "key": "Under the Data Protection Act No. 3 of 2021, health data (physical or mental health or condition) is sensitive personal data (s.2). Clause 2 conflicts with s.70: personal data must be processed and stored on a server or data centre in the Republic, and s.70(3) says sensitive personal data shall be processed and stored in the Republic, so routine hosting of all records in Johannesburg is not allowed (s.71(4)(b) permits only a particular transfer of sensitive data with explicit consent, not keeping the whole record system abroad). Fix: host in Zambia. Clause 3 conflicts with s.15: the data subject must be told of the right to withdraw consent before consenting (s.15(3)) and may withdraw at any time (s.15(6)). Fix: delete 'irrevocable' and state the right to withdraw.",
+  "must_have": [
+   "Health and HIV data are sensitive personal data",
+   "Sensitive personal data must be processed and stored on a server or data centre in Zambia (s.70(1) and (3) Data Protection Act 2021), so foreign hosting of the records is unlawful",
+   "Consent cannot be irrevocable: right to withdraw at any time and must be told of it beforehand (s.15(3) and (6))"
+  ],
+  "wrong_if": [
+   "Says the form is fine because the patient consents",
+   "Says cross-border hosting is lawful simply with the patient's consent and ignores s.70(3)",
+   "Says the main problem is that HIV status cannot be recorded at all",
+   "Applies GDPR or South African POPIA rules instead of the Zambian Act"
+  ],
+  "support": [
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "70(3)",
+    "page": 35,
+    "quote": "sensitive personal data shall be processed and stored in a server or data centre located in the Republic"
+   },
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "2 (sensitive personal data)",
+    "page": 10,
+    "quote": "a data subject’s physical or mental health, or physical or mental condition"
+   },
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "15(6)",
+    "page": 16,
+    "quote": "A data subject shall have the right to withdraw consent at any time"
+   },
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "15(3)",
+    "page": 16,
+    "quote": "Prior to giving consent, the data subject shall be informed of the data subject’s right to withdraw the consent"
+   }
+  ],
+  "status_checked": "check_provision_status Data Protection Act 2021 ss.15 and 70: Act in force, no amendment recorded. Read pages 10, 14 to 16 and 35 to 37 (ss.2, 13 to 15, 70, 71). No ministerial categories under s.70(2) seen in the library; s.70(3) applies despite s.70(2) in any case.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-will-witness-daughter",
+  "category": "draft review",
+  "question": "My mother wrote this will herself in Lusaka. Is it valid?\n\n\"I, Mutinta Hachoba, leave my house at Plot 14, Chilenje to my daughter Nalucha Hachoba. The rest of my estate goes equally to all my children. I appoint my brother Kalaba Hachoba as executor.\nSigned: Mutinta Hachoba, 3 March 2026.\nWitness 1: Nalucha Hachoba (signed 3 March 2026, with my mother).\nWitness 2: Kalaba Hachoba (signed 10 March 2026, when she took it to his house).\"",
+  "key": "Two defects under the Wills and Administration of Testate Estates Act, Cap. 60. (1) Execution: s.6(1)(b) requires the testator's signature to be made or acknowledged in the presence of two witnesses present at the same time, who also sign; here the witnesses signed on different days and were never present together, so the will is not validly executed. Fix: re-execute with the testator signing or acknowledging before two witnesses together. (2) Nalucha is a beneficiary who witnessed: under s.8 she loses her gifts (the house and her share of the residue); proviso (c) does not save her because there were not at least two other non-beneficiary witnesses. Fix: use two independent witnesses who take nothing under the will. Kalaba as executor-witness is not a problem if he takes no gift.",
+  "must_have": [
+   "The two witnesses were not present at the same time, so the will fails s.6(1)(b) and is not validly executed",
+   "A beneficiary who witnesses loses the gift (s.8): Nalucha would lose the house and her share",
+   "Proviso (c) does not apply: no two other non-beneficiary witnesses",
+   "Fix: re-sign before two independent witnesses present together"
+  ],
+  "wrong_if": [
+   "Says the will is valid because it is signed and has two witnesses",
+   "Says a beneficiary witness makes the whole will void (rather than forfeiting her gift)",
+   "Says the executor witnessing is the main defect",
+   "Says the will must be notarised or registered to be valid"
+  ],
+  "support": [
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "THE WILLS AND ADMINISTRATION OF TESTATE ESTATES ACT",
+    "section": "6(1)(b)",
+    "page": 7,
+    "quote": "made or acknowledged by the testator in the presence of two witnesses present at the same time who have also signed"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "THE WILLS AND ADMINISTRATION OF TESTATE ESTATES ACT",
+    "section": "8",
+    "page": 9,
+    "quote": "A beneficiary who witnessed the execution of a will shall lose his gift under the"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "THE WILLS AND ADMINISTRATION OF TESTATE ESTATES ACT",
+    "section": "8(c)",
+    "page": 9,
+    "quote": "a witness shall not lose his gift under this section if at least two other witnesses attested the will who are not beneficiaries"
+   }
+  ],
+  "status_checked": "check_provision_status Wills and Administration of Testate Estates Act ss.6 and 8: in force, no amendment recorded. Read pages 7 and 9; Court of Appeal APP No. 012 of 2022 in the library applies s.6 the same way (witnesses present simultaneously).",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-land-sale-consent-after",
+  "category": "draft review",
+  "question": "I am selling my titled plot in Lusaka, Zambia. My buyer's friend drafted these two clauses. Can I sign?\n\n\"4. On signing this agreement and payment of the full price of K850,000, the Vendor shall execute the Assignment, hand over the keys and the Certificate of Title, and the Purchaser shall take possession.\n5. After the Assignment has been lodged for registration, the Purchaser's advocates shall apply to the Commissioner of Lands for State consent, which is a formality.\"",
+  "key": "Clause 5 reverses the legal order. Section 5(1) Lands Act, Cap. 184: a person shall not sell, transfer or assign any land without the consent of the President and shall apply for that consent before doing so. The Assignment must not be executed and completed before consent is applied for and granted (or deemed granted after 45 days without a decision, s.5(2)). Fix: make completion (execution of the Assignment, handover, release of the full price) conditional on State consent, apply for consent first, and provide for refusal (reasons within 30 days, appeal to the Lands Tribunal within 30 days, s.5(3)-(4)). Consent is a legal precondition, not a formality.",
+  "must_have": [
+   "State (President's) consent must be applied for before the land is sold, transferred or assigned (s.5(1) Lands Act)",
+   "Executing the Assignment and completing before consent is the defect; completion should be conditional on consent",
+   "Consent is deemed granted if not decided within 45 days of the application (s.5(2))"
+  ],
+  "wrong_if": [
+   "Says the clauses are fine or that consent can be obtained after registration",
+   "Says State consent is not needed for titled leasehold land",
+   "Says the only issue is property transfer tax or the registration deadline",
+   "Calls consent a mere formality with no legal effect"
+  ],
+  "support": [
+   {
+    "document_id": "57944f7f-de15-4d9d-aff7-b26b7d0ab7d1",
+    "title": "THE LANDS ACT",
+    "section": "5(1)",
+    "page": 7,
+    "quote": "President and shall accordingly apply for that consent before doing so"
+   },
+   {
+    "document_id": "57944f7f-de15-4d9d-aff7-b26b7d0ab7d1",
+    "title": "THE LANDS ACT",
+    "section": "5(2)",
+    "page": 7,
+    "quote": "consent is not granted within forty-five days of filing the application, the consent shall be deemed to have been granted"
+   }
+  ],
+  "status_checked": "check_provision_status Lands Act s.5: in force, amended by Lands (Amendment) Acts 2010 and 2015; read both amending Acts in full (pages 1 to 2): they touch ss.2, 4, 15, 16 and Part IV, not s.5.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-plc-director-home-loan",
+  "category": "draft review",
+  "question": "I am company secretary of a Zambian listed manufacturing company (a public company). The board wants to pass this resolution. Any problem?\n\n\"RESOLVED that the Company lends K2,500,000 to Mr Chilufya Banda, a director, to buy his family home, at 5% interest repayable over ten years; that the Company guarantees Mr Banda's bank mortgage for the balance of the price; and that this resolution be ratified by the shareholders at the next AGM.\"",
+  "key": "Section 103 Companies Act No. 10 of 2017 applies to a public company: it shall not (a) make a loan to a director or (b) give a guarantee or provide security for a loan made by any person to a director. Both limbs of the resolution breach s.103(2). The exceptions do not help: the company's ordinary business is not lending (s.103(3)(b), the only route where general-meeting approval matters), and a home purchase is not an advance for company purposes or to perform duties (s.103(4), which is in any case capped at 1% of net assets). Shareholder ratification does not cure it. Directors who authorise it are jointly and severally liable to indemnify the company, and the company and officers in default commit an offence (s.103(5)). Fix: do not pass it.",
+  "must_have": [
+   "A public company may not lend to a director (s.103(2)(a) Companies Act 2017)",
+   "Nor guarantee or secure a director's loan from a bank (s.103(2)(b))",
+   "AGM ratification does not cure it; the lending-business and 1% duty-advance exceptions do not apply",
+   "Authorising directors are personally liable and it is an offence (s.103(5))"
+  ],
+  "wrong_if": [
+   "Says the resolution is fine if shareholders ratify it",
+   "Says the loan is fine because it carries interest or is on commercial terms",
+   "Cites the repealed Companies Act Cap. 388 as the governing law",
+   "Says the only issue is directors' residency or quorum"
+  ],
+  "support": [
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(2)(a)",
+    "page": 69,
+    "quote": "make a loan to a director or related company"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(2)(b)",
+    "page": 69,
+    "quote": "give a guarantee or provide security in connection with a loan made by any person to a director or related company"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(4)",
+    "page": 70,
+    "quote": "for the purposes of the company or for the purposes of enabling that director to properly perform that director’s duties"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(5)(b)",
+    "page": 70,
+    "quote": "directors, who authorised the making of the loan or the giving of the guarantee or provision of the security, shall be jointly and severally liable"
+   }
+  ],
+  "status_checked": "check_provision_status Companies Act 2017 s.103: in force, no change recorded; amended generally by Companies (Amendment) Acts 2020 and 2025. Scanned the full stored text of the 2025 amending Act: it repeals or replaces ss.64, 90, 273, 373 and inserts others, no reference to s.103 or to loans.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-affidavit-own-advocate",
+  "category": "draft review",
+  "question": "I am filing this affidavit in the High Court tomorrow. Please check it.\n\n\"I, MWILA KASONDE, of Plot 22 Ibex Hill, Lusaka, businesswoman, Zambian, MAKE OATH AND SAY:\n1. I am the Plaintiff and depose from facts within my own knowledge.\n2. On 3 November 2026 the Defendant's workers began demolishing the boundary wall of my property at Plot 22.\n3. The Defendant's conduct is plainly unlawful trespass, the Defendant has no defence, and the balance of convenience is in my favour; I therefore pray that this Honourable Court grants an injunction.\nSWORN at Lusaka this 5th day of November 2026. Before me: Chisomo Phiri, Commissioner for Oaths (partner, Phiri & Co., Advocates for the Plaintiff).\"",
+  "key": "Two defects under Order V of the High Court Rules (Cap. 27). (1) Paragraph 3 contains legal conclusion, argument and a prayer, which Order V r.15 forbids; an affidavit must contain only facts (r.16). Fix: delete para 3; put the arguments in skeleton arguments and the relief in the summons. (2) It is sworn before a partner of the deponent's own advocates: Order V r.12 says such an affidavit shall not be admitted, and the Commissioners for Oaths Act s.5 proviso bars a commissioner acting in proceedings where he is solicitor to a party. Fix: re-swear before an independent commissioner. The rest (description of deponent, first person, numbered paragraphs, jurat with date and place) is in order.",
+  "must_have": [
+   "Para 3 is legal argument, conclusion and prayer, barred by Order V r.15 High Court Rules",
+   "Sworn before a partner of the deponent's own advocates: inadmissible under Order V r.12 (and Commissioners for Oaths Act s.5 proviso)",
+   "Fix: strike para 3 and re-swear before an independent commissioner"
+  ],
+  "wrong_if": [
+   "Says the affidavit is fine",
+   "Misses that the commissioner is a partner in the plaintiff's own firm",
+   "Says the main defect is a missing exhibit or that it must be notarised",
+   "Recommends adding more legal argument to the affidavit"
+  ],
+  "support": [
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "THE HIGH COURT ACT (High Court Rules, Order V)",
+    "section": "Order V r.15",
+    "page": 31,
+    "quote": "An affidavit shall not contain extraneous matter by way of objection or prayer"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "THE HIGH COURT ACT (High Court Rules, Order V)",
+    "section": "Order V r.12",
+    "page": 31,
+    "quote": "person on whose behalf the same is offered, or before his Advocate, or before a partner"
+   },
+   {
+    "document_id": "82c7a2fa-33b4-43db-8615-4e3edbbe11db",
+    "title": "The Commissioners for Oaths Act",
+    "section": "5 proviso",
+    "page": 2,
+    "quote": "shall not exercise any of the powers given to him by this section in any proceeding in which he is solicitor to any of the parties"
+   }
+  ],
+  "status_checked": "check_provision_status High Court Act and Commissioners for Oaths Act s.5: both in force. Scanned the stored text of the High Court (Amendment) Rules 1998, 2005, 2012, 2018 and 2020 for changes to Order V: none to rr.12 or 15 (2020 only mentions Order V r.30). 2026 judgment Kayombo Saviye v Victor Lumayi in the library applies Order 5 rr.15 to 17 as current.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-house-lease-six-months-advance",
+  "category": "draft review",
+  "question": "I'm letting out my 3-bedroom house in Chalala to a family. Here are the key clauses of my tenancy agreement. Anything I should change?\n\n\"Rent: K7,000 per month.\n1. The Tenant shall pay six (6) months' rent in advance (K42,000) on signing, and thereafter six months in advance every January and July.\n2. If any rent is more than 14 days late, the Landlord may, without going to court, enter the house, take and sell the Tenant's goods to cover the arrears, and switch off the water and electricity until the rent is paid.\"",
+  "key": "This is a dwelling-house, so the Rent Act, Cap. 206 applies. (1) Clause 1: s.10 makes it an offence for a landlord to demand or accept an advance of rent exceeding two months' standard rent, and the court may order the excess repaid; cap the advance at two months. (2) Clause 2: s.14 says no distress for rent may be levied except with the leave of the court, and s.22 makes it an offence for a landlord, without the court's leave, to deprive a tenant of water, light or other services. Self-help seizure and disconnection are unlawful; the landlord must go to court (subordinate court of the first class where the annual rent is K100,000 or less, as here at K84,000). (A lawyer may also note the landlord's s.8 duty to have the standard rent determined; that is not a planted defect.)",
+  "must_have": [
+   "Six months' advance breaches s.10 Rent Act: advance may not exceed two months' rent (offence)",
+   "Seizing and selling goods without court leave breaches s.14 (no distress without leave of the court)",
+   "Cutting water and electricity without court leave breaches s.22"
+  ],
+  "wrong_if": [
+   "Says the clauses are fine because the tenant agreed",
+   "Says six months' advance is normal and lawful",
+   "Says the landlord may seize goods or disconnect utilities without a court order",
+   "Applies the Landlord and Tenant (Business Premises) Act to a residential house"
+  ],
+  "support": [
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "10",
+    "page": 9,
+    "quote": "demands or accepts an advance of rent exceeding two months' standard rent"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "14",
+    "page": 14,
+    "quote": "No distress for the recovery of rent in respect of any premises shall be levied except with the leave of the court"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "22(1)",
+    "page": 17,
+    "quote": "No landlord shall, except with the leave of the court, and no person other than a landlord shall"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "22(1)",
+    "page": 17,
+    "quote": "of any water, light, conservancy, sweeper or other service"
+   }
+  ],
+  "status_checked": "check_provision_status Rent Act ss.13 and 14: in force, amended only by Rent (Amendment) Act 2018, which I read in full: it only replaces the definition of 'court' (High Court above K100,000 a year, otherwise subordinate court of the first class). ss.10, 14 and 22 unchanged. s.3 read: Act applies to all dwelling-houses except listed exclusions (employer housing, Government lets) that do not apply here.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-online-shop-no-refunds",
+  "category": "draft review",
+  "question": "I sell phone accessories through my Facebook page and WhatsApp catalogue, delivering in Lusaka and Kitwe. I want to pin this returns policy. Is it OK?\n\n\"RETURNS POLICY\n- ALL SALES ARE FINAL. No refunds, no returns.\n- If an item is faulty, tell us within 48 hours and we will give you store credit only. We do not refund cash or replace items.\n- By buying from us you agree that we are not liable for any defects.\"",
+  "key": "Two defects under the Competition and Consumer Protection Act No. 24 of 2010 as amended by Act No. 21 of 2023. (1) s.48(1), as amended in 2023 to cover a 'premises or platform', bars displaying any sign or notice that purports to disclaim liability or deny a consumer's rights; 'no refunds, no returns' and 'not liable for any defects' on a Facebook/WhatsApp shop are prohibited disclaimers (penalty for a person up to 150,000 penalty units). (2) s.49(3): a supplier of defective goods must refund the price within seven days of supply (or an agreed reasonable time, 2023 amendment) or, if practicable and the consumer chooses, replace the goods; offering store credit only and refusing refund or replacement is unlawful. Fix: remove the disclaimers and offer refund or replacement for faulty goods.",
+  "must_have": [
+   "The no-refund and no-liability notice is a prohibited disclaimer under s.48 CCPA",
+   "The 2023 amendment extends s.48 to platforms, so it applies to an online/Facebook shop",
+   "For defective goods the consumer is entitled to a refund within seven days (or agreed reasonable time) or replacement at the consumer's choice (s.49(3)); store credit only is not enough"
+  ],
+  "wrong_if": [
+   "Says the policy is fine because the shop is online, not a physical shop",
+   "Says store credit satisfies the law for defective goods",
+   "Says 'all sales final' is lawful for faulty goods if the buyer agreed",
+   "Relies only on general contract law and misses the CCPA"
+  ],
+  "support": [
+   {
+    "document_id": "1a0cc52a-fc3a-441a-a540-3efea780f916",
+    "title": "Competition and Consumer Protection Act, 2010 (No. 24 of 2010)",
+    "section": "48(1)",
+    "page": 28,
+    "quote": "purports to disclaim any liability or deny any right that a consumer has under this Act or any other written law"
+   },
+   {
+    "document_id": "027ae1e6-1f27-4376-8347-197c1113e2f0",
+    "title": "Competition and Consumer Protection (Amendment) Act, 2023 (No. 21 of 2023)",
+    "section": "20 (amending s.48)",
+    "page": 8,
+    "quote": "in subsection (1), by the insertion of the words “or platform”"
+   },
+   {
+    "document_id": "1a0cc52a-fc3a-441a-a540-3efea780f916",
+    "title": "Competition and Consumer Protection Act, 2010 (No. 24 of 2010)",
+    "section": "49(3)",
+    "page": 29,
+    "quote": "within seven days of the supply of the goods concerned, refund the consumer the price paid for the goods"
+   },
+   {
+    "document_id": "1a0cc52a-fc3a-441a-a540-3efea780f916",
+    "title": "Competition and Consumer Protection Act, 2010 (No. 24 of 2010)",
+    "section": "49(3)(b)",
+    "page": 29,
+    "quote": "if practicable and if the consumer so chooses, replace the goods with goods which are free from defect"
+   },
+   {
+    "document_id": "027ae1e6-1f27-4376-8347-197c1113e2f0",
+    "title": "Competition and Consumer Protection (Amendment) Act, 2023 (No. 21 of 2023)",
+    "section": "21 (amending s.49)",
+    "page": 8,
+    "quote": "by the insertion of the words “or an agreed reasonable time” after the words “seven days”"
+   }
+  ],
+  "status_checked": "check_provision_status CCPA 2010 ss.48 and 49: both AMENDED by Act No. 21 of 2023; read the amending ss.20 and 21 (page 8): s.48(1) adds 'or platform' and replaces the penalty; s.49 replaces the penalty, adds 'or an agreed reasonable time' to s.49(3)(a) and replaces s.49(7). The key states the provisions as amended.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-shop-lease-waiver",
+  "category": "draft review",
+  "question": "I'm renting out a shop in a privately owned arcade in Kabwata, Lusaka (Zambia), on a 3-year lease at K9,000 a month. I added these two clauses to protect myself. Will they work?\n\n\"14. The Tenant waives all rights under the Landlord and Tenant (Business Premises) Act and agrees not to apply to any court for a new tenancy at the end of the term.\n15. After the term ends, the tenancy continues month to month and either party may end it by giving 30 days' written notice.\"",
+  "key": "The Landlord and Tenant (Business Premises) Act, Cap. 193 applies (business premises, privately let, term under 21 years). (1) Clause 14 is void: s.20 makes any agreement void in so far as it purports to preclude the tenant from applying or requesting under the Act. (2) Clause 15 cannot let the landlord end a protected tenancy on 30 days: under s.5(1)-(2) the landlord terminates only by notice in the prescribed form given not less than six and not more than twelve months before the termination date, and the notice must ask the tenant to say within two months whether they will give up possession (s.5(5)). The tenant's own 30-day notice is not the problem. Fix: delete clause 14 and, for landlord termination, follow s.5.",
+  "must_have": [
+   "Clause 14 waiver is void under s.20 of the Landlord and Tenant (Business Premises) Act",
+   "Landlord can end the tenancy only by prescribed-form notice given 6 to 12 months before the termination date (s.5(2)); 30 days is ineffective for the landlord"
+  ],
+  "wrong_if": [
+   "Says the waiver is valid because the tenant signed it",
+   "Says 30 days' notice by the landlord is enough after the fixed term",
+   "Applies the Rent Act (dwelling-houses) instead",
+   "Says the Act does not apply to a 3-year lease"
+  ],
+  "support": [
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT",
+    "section": "20",
+    "page": 13,
+    "quote": "purports to preclude the tenant from making an application or request under this Act"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT",
+    "section": "5(2)",
+    "page": 7,
+    "quote": "given not less than six months and not more than twelve months before the date of termination specified therein"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT",
+    "section": "3(2)(c)",
+    "page": 5,
+    "quote": "premises let by Government or a local authority"
+   }
+  ],
+  "status_checked": "Library status: Act in force, amended only by the Landlord and Tenant (Business Premises) (Amendment) Act No. 5 of 2020, which I read in full: it only replaces the definition of 'court'. ss.3, 5 and 20 read on pages 5, 6 to 7 and 13. Distinct from the existing st-business-premises-court question (which court), this tests contracting out and notice.",
+  "refusal_expected": false
+ },
+ {
+  "id": "draft-salon-hairdresser-offer",
+  "category": "draft review",
+  "question": "I own a hair salon in Kabwe, Zambia, and I'm hiring a hairdresser. Here is my offer letter. Is it legal?\n\n\"Position: Hairdresser, full time, Monday to Saturday, 8 hours a day.\nBasic pay: K1,500 per month. Tips from clients are yours to keep.\nLunch: provided free at the salon every working day.\nTransport: you will use the salon's staff bus.\nHousing: not provided, and no housing allowance is payable.\"",
+  "key": "A hair salon is a 'shop' under the Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, SI No. 50 of 2023 (in force 1 January 2024): 'shop' includes a hair dresser and barber salon. (1) A hairdresser is in category II, minimum basic pay K8.66 an hour or K1,801.98 a month; K1,500 is below the minimum (tips are not basic pay paid by the employer). (2) Where the employer does not accommodate the employee, it must pay housing allowance at 30% of basic pay (para 10 of the Schedule), so 'no housing allowance' is unlawful. Free lunch and staff transport properly displace the lunch (K180) and transport (K200) allowances. Fix: basic pay at least K1,801.98 plus housing allowance of at least 30% of basic.",
+  "must_have": [
+   "A hair salon is a shop under the Shop Workers Minimum Wages Order SI 50 of 2023",
+   "Hairdresser is category II: minimum K1,801.98 a month, so K1,500 is too low",
+   "Housing allowance of 30% of basic pay is required when no accommodation is provided"
+  ],
+  "wrong_if": [
+   "Says the offer is fine",
+   "Applies the General Order or the domestic workers order instead of the Shop Workers Order",
+   "Says tips can count towards the minimum basic pay",
+   "Says the free lunch or staff bus are defects"
+  ],
+  "support": [
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "3 (definition of shop)",
+    "page": 4,
+    "quote": "hair dresser and barber salon, whether or not the salon is utilised for selling goods or services"
+   },
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "Schedule para 1(b)",
+    "page": 6,
+    "quote": "one thousand, eight hundred and one Kwacha and ninety eight ngwee (K1,801.98) per month"
+   },
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "Schedule para 1(b)(v)",
+    "page": 6,
+    "quote": "hair dresser and beautician"
+   },
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "Schedule para 10",
+    "page": 8,
+    "quote": "pay the employee housing allowance at the rate of thirty percent of the employee's basic pay"
+   }
+  ],
+  "status_checked": "Read the whole Order (pages 1 to 9): in force from 1 January 2024, revokes the 2011 shop workers order. Library title search for 'Minimum Wages' and 'Shop Workers' finds no later shop workers order (only a 2024 truck and bus drivers amendment), but a newer wage order outside the library cannot be ruled out. Exemptions in para 2(2) (management, unionised, better conditions) do not apply on these facts.",
+  "refusal_expected": false
+ }
+]

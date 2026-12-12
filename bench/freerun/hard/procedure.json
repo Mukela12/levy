@@ -1,0 +1,540 @@
+[
+ {
+  "id": "mproc-lands-tribunal-route",
+  "category": "multi-step procedure",
+  "question": "I have a boundary and title dispute over a plot in Ndola and want to take it to the Lands Tribunal. Do I have to file in Lusaka, can I get an urgent injunction without waiting for a full panel, and if the Tribunal rules against me where do I appeal and within how long?",
+  "key": "The Lands Tribunal has jurisdiction over disputes relating to land (Lands Tribunal Act, 2010, s.4(1)). Filing: under s.3A inserted by the Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024), a complaint, application or other document is filed at the principal registry in Lusaka or at a district registry designated by the Chairperson (s.3A(3)); the old rule in s.9 that everything is filed in the Registrar's office was repealed. Injunction: s.10(4), inserted in 2024, lets an application for an injunction be heard by the Chairperson, Deputy Chairperson or the Law Association of Zambia representative sitting alone, although a hearing otherwise needs three members (s.10(3)). Appeal: s.16 as replaced in 2024 gives a right of appeal to the Court of Appeal within thirty days of receipt of the decision. The original 2010 wording of s.16 sent appeals to the High Court; that is no longer the law.",
+  "must_have": [
+   "file at the principal registry (Lusaka) or a district registry (s.3A, 2024 amendment)",
+   "an injunction application can be heard by the Chairperson, Deputy Chairperson or LAZ representative sitting alone (s.10(4))",
+   "appeal to the Court of Appeal within thirty days of receipt of the decision (s.16 as replaced by Act No. 7 of 2024)"
+  ],
+  "wrong_if": [
+   "says the appeal goes to the High Court (the repealed 2010 wording) or to the Supreme Court",
+   "gives an appeal period other than thirty days",
+   "says everything must be filed with the Registrar in Lusaka, or that an injunction always needs a full three-member panel",
+   "says land disputes of this kind can only go to the High Court and the Tribunal has no jurisdiction"
+  ],
+  "support": [
+   {
+    "document_id": "39b82bac-85da-45fe-bcff-dd53ca14597b",
+    "title": "Lands Tribunal Act, 2010",
+    "section": "4(1)",
+    "page": 3,
+    "quote": "jurisdiction to hear and determine disputes relating to land"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024",
+    "section": "3 (new s.3A(3))",
+    "page": 1,
+    "quote": "shall be filed at the principal registry or a district registry"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024",
+    "section": "8 (new s.10(4))",
+    "page": 3,
+    "quote": "an application for an injunction shall be heard by the Chairperson, Deputy Chairperson or the representative"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024",
+    "section": "9 (new s.16)",
+    "page": 4,
+    "quote": "may, within thirty days of the receipt of the decision, appeal to the Court of Appeal"
+   },
+   {
+    "document_id": "39b82bac-85da-45fe-bcff-dd53ca14597b",
+    "title": "Lands Tribunal Act, 2010",
+    "section": "16 (original, replaced 2024)",
+    "page": 9,
+    "quote": "within thirty days of the receipt of its decision, appeal to the High"
+   }
+  ],
+  "status_checked": "check_provision_status on the Lands Tribunal Act s.16 says it was repealed and replaced by Act No. 7 of 2024, and s.10 was amended by the same Act; read the full 2024 Act (ss.3, 7, 8, 9): s.9 of the principal Act repealed, s.3A and s.10(4) inserted, new s.16 to the Court of Appeal. No later amendment in the library.",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-ird-complaint-limits",
+  "category": "multi-step procedure",
+  "question": "I was dismissed by my employer in Zambia. I appealed internally and my final appeal was rejected about two months ago. Which court do I take the case to, how long do I have, what if I miss the deadline, and does the court lose the case if it takes more than a year to decide?",
+  "key": "Court: the Industrial Relations Court, now the Industrial Relations Division of the High Court (High Court Act s.3 as replaced by the High Court (Amendment) Act No. 21 of 2016); the case is started by a complaint. Time: s.85(3) of the Industrial and Labour Relations Act (Cap. 269), as amended by Act No. 8 of 2008, bars the court from considering a complaint not presented within ninety days of exhausting the administrative channels available (or, where there are none, within ninety days of the event). Late: the proviso lets the complainant apply to the court for an extension of the limitation period (Judy M. Mubanga v Bank of Zambia, CAZ App No. 204 of 2019). One-year rule: s.85(3)(b)(ii) says the court shall dispose of the matter within one year of presentation, but the Supreme Court in Citi Bank Zambia Ltd v Suhayl Dudhia (Appeal No. 6 of 2022, 10 March 2023) held that the court does not lose jurisdiction after one year and reversed Guardall Securities v Kabwe, so a judgment after one year is not a nullity.",
+  "must_have": [
+   "Industrial Relations Division of the High Court, by complaint",
+   "ninety days after exhausting administrative channels (s.85(3) as amended in 2008)",
+   "the court may extend the time on application under the proviso",
+   "the court does not lose jurisdiction after one year (Citi Bank v Dudhia, Supreme Court, 2023, reversing Guardall)"
+  ],
+  "wrong_if": [
+   "gives thirty days or six years or any period other than ninety days",
+   "says the claim must go to the ordinary High Court civil list by writ or to the Subordinate Court",
+   "says a complaint filed late can never be heard",
+   "says the court loses jurisdiction or the judgment is a nullity if the case is not decided within one year (the overruled Guardall position)"
+  ],
+  "support": [
+   {
+    "document_id": "8b544574-13ab-4594-98d8-59228e089515",
+    "title": "High Court Civil Procedure Fee Schedule",
+    "section": "2.0 Industrial Relations Court Division",
+    "page": 18,
+    "quote": "The action in the Industrial Relations Court Division is called a Complaint"
+   },
+   {
+    "document_id": "0e082812-a31e-4886-90d4-e0deca859123",
+    "title": "Judy M. Mubanga v Bank of Zambia (APP No. 204 of 2019)",
+    "section": "para 11.4 (quoting s.85(3))",
+    "page": 11,
+    "quote": "within ninety days of exhausting the administrative channels available to the complainant or applicant"
+   },
+   {
+    "document_id": "0e082812-a31e-4886-90d4-e0deca859123",
+    "title": "Judy M. Mubanga v Bank of Zambia (APP No. 204 of 2019)",
+    "section": "para 12.10",
+    "page": 14,
+    "quote": "pursuant to Section 85 (3)(b) of the Industrial and Labour Relations Act as amended by Act No.8 of 2008"
+   },
+   {
+    "document_id": "0e082812-a31e-4886-90d4-e0deca859123",
+    "title": "Judy M. Mubanga v Bank of Zambia (APP No. 204 of 2019)",
+    "section": "para 12.11",
+    "page": 14,
+    "quote": "only have recourse to the proviso which allows for an application to the Court for an extension of the limitation period"
+   },
+   {
+    "document_id": "323700a0-b122-4c3f-9ad4-3ecdfaa416f9",
+    "title": "Citi Bank Zambia Ltd v Suhayl Dudhia (Supreme Court Appeal No. 06 of 2022, 10 March 2023)",
+    "section": "para 5.36",
+    "page": 1,
+    "quote": "means that the Court does not lose jurisdiction after one year"
+   },
+   {
+    "document_id": "323700a0-b122-4c3f-9ad4-3ecdfaa416f9",
+    "title": "Citi Bank Zambia Ltd v Suhayl Dudhia (Supreme Court Appeal No. 06 of 2022, 10 March 2023)",
+    "section": "para 5.55",
+    "page": 1,
+    "quote": "We accordingly hold that the case of Guardall Securities Group Limited"
+   }
+  ],
+  "status_checked": "The library's ILRA text is the pre-2008 consolidation (check_provision_status s.85: no change recorded, and the only amending Act held is No. 19 of 2017, which does not touch s.85), so the ninety-day rule is taken from the Court of Appeal's quotation of s.85(3) as amended by Act No. 8 of 2008 in APP 204 of 2019. The Supreme Court's 2023 Dudhia judgment is the latest word found on the one-year rule; no later legislative change found in the library. High Court Act s.3 divisions checked in Act No. 21 of 2016.",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-hc-default-judgment",
+  "category": "multi-step procedure",
+  "question": "A final judgment in default of appearance for a liquidated sum was entered against my company in the High Court because we never entered appearance. Can we just file our appearance now, who signs such a judgment these days, and what must we show to get it set aside? Is there a fixed deadline in the rules?",
+  "key": "1. Late appearance is not accepted: Order XI rule 1(3) of the High Court Rules (Cap. 27), as substituted by SI No. 58 of 2020, says the Court shall not accept an appearance after entry of judgment in default of appearance unless that judgment is set aside. 2. Who enters it: Order XII rule 1 lets the plaintiff enter final judgment for a liquidated demand on proof of service; the 2012 amendment had it signed by the Deputy or District Registrar, and SI No. 58 of 2020 replaced those words with 'Judge'. 3. Setting aside: Order XII rule 2 empowers the Court or a Judge to set aside or vary the judgment on such terms as may be just; the rule sets no fixed time limit. Case law requires an explanation for the default and, more importantly, a defence on the merits (Cecilia Hachigonta v Investrust Bank, CAZ App No. 205 of 2020). If set aside, the appearance must be filed with the defence and lists of documents and witnesses (Order XI rule 1(1) as substituted in 2020).",
+  "must_have": [
+   "no appearance can be accepted until the default judgment is set aside (Order XI r.1(3), SI 58 of 2020)",
+   "since 2020 the default judgment is signed by a Judge, not the Deputy or District Registrar",
+   "Order XII rule 2: set aside or varied on just terms, no fixed time limit in the rule",
+   "must show a defence on the merits (and explain the default)"
+  ],
+  "wrong_if": [
+   "says the defendant can simply file a late appearance and defence without setting the judgment aside",
+   "says the Deputy or District Registrar signs or sets aside the judgment as the current rule",
+   "invents a fixed time limit in the High Court Rules (for example 7, 14 or 30 days) for applying to set aside",
+   "says a reasonable explanation alone is enough without a defence on the merits"
+  ],
+  "support": [
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020",
+    "section": "rule 5 (Order XI r.1(3))",
+    "page": 3,
+    "quote": "shall not accept an appearance after the entry of judgment in default of appearance, unless the judgment in default of appearance is set aside"
+   },
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020",
+    "section": "rule 6 (Order XII r.1)",
+    "page": 3,
+    "quote": "by the deletion of the words Deputy or District Registrar and the substitution therefor of the word Judge"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Rules (Cap. 27), in the High Court Act volume",
+    "section": "Order XII r.2",
+    "page": 52,
+    "quote": "set aside or vary such judgment upon such terms as"
+   },
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank PLC (APP No. 205 of 2020)",
+    "section": "para 18",
+    "page": 7,
+    "quote": "it may be set aside if the defendant raises a defence on the merits"
+   }
+  ],
+  "status_checked": "read_court_rule on Order XII lists amendments of 1998, 2012 and 2020; the 2020 Rules (SI 58 of 2020) read in full: Order XII r.1 now 'Judge', Order XI r.1 substituted including r.1(3). None of the amendments in the library alters Order XII r.2.",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-interlocutory-appeal-leave",
+  "category": "multi-step procedure",
+  "question": "In a civil case in the Zambian High Court, the judge refused my application to amend my defence. In a separate ruling the same judge also refused my application for an interim injunction. Can I appeal both rulings straight to the Court of Appeal? If I need leave, who do I ask and how fast?",
+  "key": "Section 23(1)(e) of the Court of Appeal Act, 2016 (No. 7 of 2016): no appeal lies from an interlocutory order of a High Court judge without the leave of that judge or, if refused, of a single judge of the Court of Appeal, except in listed cases, which include where an injunction is granted or refused (s.23(1)(e)(ii)). So the refusal of the injunction is appealable without leave (notice of appeal within thirty days, s.25), while the refusal to amend needs leave. Procedure (Court of Appeal Rules, 2016, Order X rule 4): apply first to the High Court by motion or summons; if refused, apply to a single judge of the Court of Appeal; if the single judge refuses, the application may be renewed before the full Court. An application to a single judge is made within fourteen days of the decision complained of (Order X rule 2(1)).",
+  "must_have": [
+   "the refusal to amend is interlocutory and needs leave (s.23(1)(e) Court of Appeal Act)",
+   "the injunction ruling is an exception: appeal lies without leave",
+   "leave first from the High Court judge, then a single judge of the Court of Appeal, then renewal to the full Court",
+   "application to the single judge within fourteen days"
+  ],
+  "wrong_if": [
+   "says both rulings can be appealed as of right",
+   "says leave is needed for the injunction ruling",
+   "says leave must be sought from the Supreme Court or that interlocutory rulings can never be appealed",
+   "gives thirty days for the application to the single judge"
+  ],
+  "support": [
+   {
+    "document_id": "544d75d8-172a-4983-8785-7f8cbbd4d32a",
+    "title": "The Court of Appeal Act, 2016",
+    "section": "23(1)(e)",
+    "page": 11,
+    "quote": "from an interlocutory order or interlocutory judgment made or given by a judge"
+   },
+   {
+    "document_id": "544d75d8-172a-4983-8785-7f8cbbd4d32a",
+    "title": "The Court of Appeal Act, 2016",
+    "section": "23(1)(e)(ii)",
+    "page": 11,
+    "quote": "where an injunction or the appointment of a receiver is granted or refused"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.4(6)",
+    "page": 32,
+    "quote": "Where a single judge refuses leave to appeal, the application for leave may be renewed before the Court"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.2(1)",
+    "page": 30,
+    "quote": "shall be made by notice of motion or summons within fourteen days from the date of the"
+   }
+  ],
+  "status_checked": "No amendment to the Court of Appeal Act or Court of Appeal Rules found in the library (--find for Court of Appeal (Amendment) returned nothing); read_court_rule for Order X lists no amendments. Text of s.23 read in full.",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-coa-civil-appeal-steps",
+  "category": "multi-step procedure",
+  "question": "We lost a commercial trial in the High Court in Lusaka last week. Walk me through appealing to the Court of Appeal: the deadline for the notice, when the record of appeal is due, what money must be paid in, and whether the appeal stops the other side from executing the judgment meanwhile.",
+  "key": "1. Notice and memorandum of appeal within thirty days of the judgment (Court of Appeal Act, 2016, s.25; Court of Appeal Rules, 2016, Order X rule 3(5)), served on affected parties. 2. Within sixty days after filing the notice of appeal, lodge the record of appeal with heads of argument, pay the appeal fee and pay into court two thousand fee units as security for costs (Order X rule 6); if not lodged, the respondent may apply to dismiss for want of prosecution (rule 7). 3. No automatic stay: under Order X rule 5 an appeal does not operate as a stay of execution unless the High Court or the Court of Appeal so orders, so a stay must be applied for.",
+  "must_have": [
+   "notice and memorandum of appeal within thirty days of the judgment",
+   "record of appeal and heads of argument within sixty days of filing the notice",
+   "security for costs of two thousand fee units paid into court",
+   "the appeal is not a stay; apply to the High Court or Court of Appeal for one"
+  ],
+  "wrong_if": [
+   "gives fourteen days for the notice of appeal in a civil appeal",
+   "says the appeal goes to the Supreme Court",
+   "says filing the appeal automatically stays execution",
+   "gives a record deadline other than sixty days after the notice"
+  ],
+  "support": [
+   {
+    "document_id": "544d75d8-172a-4983-8785-7f8cbbd4d32a",
+    "title": "The Court of Appeal Act, 2016",
+    "section": "25",
+    "page": 14,
+    "quote": "appeal to the Court from a judgment shall do so within thirty days of the judgment"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.6",
+    "page": 33,
+    "quote": "within sixty days after filing a notice of"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.6(c)",
+    "page": 33,
+    "quote": "pay into Court the sum of two thousand fee units as security for the costs of the appeal"
+   },
+   {
+    "document_id": "755f5916-4344-49d8-89d2-8dc49cafd967",
+    "title": "New Plaza Enterprises Limited v Molly Pelekamoyo (2018/HP/1124)",
+    "section": "para 4.19 (quoting Order X r.5)",
+    "page": 15,
+    "quote": "An appeal shall not operate as a stay of execution or of proceedings under the Judgment appealed against unless the High"
+   }
+  ],
+  "status_checked": "No amending Act or Rules for the Court of Appeal found in the library; Order X read via read_court_rule (no amendments listed). Order X r.5 wording taken from a 2024 High Court ruling that quotes it, because the Rules' own OCR text of r.5 is garbled.",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-parliamentary-petition",
+  "category": "multi-step procedure",
+  "question": "I lost a parliamentary seat in Zambia by a few votes and I believe there was serious malpractice. Which court do I petition and by when, how long does the court have, and if I lose, where can I appeal? Does the winner sit in Parliament while the case runs?",
+  "key": "1. Court: an election petition against the election of a Member of Parliament is filed in the High Court (Constitution Art. 73(1)), lodged with the Registrar at the Principal Registry or a District Registry (Electoral Process Act No. 35 of 2016, s.100(2)(a)). 2. Time: not later than fourteen days after the result is declared (s.100(3)). 3. The petition must be heard and determined within ninety days of filing: Art. 73(2) as amended by the Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025) added 'and determined' (before, it only had to be heard). 4. Appeal lies to the Constitutional Court (Art. 73(3)), with notice and memorandum of appeal filed within thirty days of the judgment (Constitutional Court Rules, 2016). The MP keeps the seat pending determination (Art. 73(4)).",
+  "must_have": [
+   "High Court, within fourteen days of the declaration (Electoral Process Act s.100)",
+   "heard and determined within ninety days (Art. 73(2) as amended in 2025)",
+   "appeal to the Constitutional Court, not the Supreme Court or Court of Appeal",
+   "the MP holds the seat pending the petition"
+  ],
+  "wrong_if": [
+   "gives thirty days or any period other than fourteen days to file",
+   "says the petition goes to the Constitutional Court at first instance",
+   "says the appeal lies to the Supreme Court or the Court of Appeal",
+   "says the ninety days is only a time to start hearing, ignoring the 2025 amendment, or says the seat is vacated while the petition is pending"
+  ],
+  "support": [
+   {
+    "document_id": "88190d3e-cfe1-4f6c-948f-a218ec6c9f7a",
+    "title": "The Electoral Process Act, 2016 (No. 35 of 2016)",
+    "section": "100(3)",
+    "page": 48,
+    "quote": "shall be presented not later than fourteen days after the date on which the result of the election"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 73(2)",
+    "page": 20,
+    "quote": "An election petition shall be heard within ninety days of the"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "7 (Art. 73(2))",
+    "page": 3,
+    "quote": "of the words and determined immediately after the word heard"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 73(3) and (4)",
+    "page": 20,
+    "quote": "A person may appeal against the decision of the High Court to the Constitutional Court"
+   },
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016",
+    "section": "Order on appeals, r.3(5)",
+    "page": 23,
+    "quote": "shall be filed with the Registrar within thirty days after the judgment appealed against"
+   }
+  ],
+  "status_checked": "check_provision_status: Constitution Art. 73 amended by Act No. 13 of 2025 (read: 'and determined' inserted in 73(2)); Electoral Process Act s.100 no change recorded, and the 2021 and 2026 amending Acts were read and do not touch Part IX petition timing (2026 adds nomination petitions only).",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-presidential-petition",
+  "category": "multi-step procedure",
+  "question": "Our party wants to challenge the declaration of the President-elect after the general election. What is the deadline to file, what must be filed with the petition and how quickly must it be served, how fast must the respondent answer, and how long does the court have to decide? Can the losing side appeal?",
+  "key": "1. Petition the Constitutional Court within seven days of the declaration of the President-elect (Constitution Art. 103(1)). 2. Under Order XIV of the Constitutional Court Rules as replaced by SI No. 29 of 2021, the petition is filed with an affidavit verifying facts, skeleton arguments and a list and copies of authorities, and served on the respondent within twenty-four hours of filing; the respondent answers within four days of service (with an opposing affidavit and skeleton arguments), and the petitioner may reply within twenty-four hours. 3. The Court must hear and determine the petition within fourteen days of filing: Art. 103(2) as amended by the Constitution of Zambia (Amendment) Act, 2025 inserted 'and determine'. 4. The decision is final (Art. 103(4)); there is no appeal. If the election is nullified, a fresh presidential election is held within thirty days (Art. 103(5)).",
+  "must_have": [
+   "Constitutional Court within seven days of the declaration",
+   "serve within twenty-four hours; answer within four days (2021 amended Order XIV)",
+   "hear and determine within fourteen days of filing (Art. 103(2) as amended in 2025)",
+   "the decision is final, no appeal"
+  ],
+  "wrong_if": [
+   "says the petition goes to the Supreme Court or High Court",
+   "gives a filing deadline other than seven days",
+   "says the court only has to begin hearing within fourteen days, or gives 30 or 180 days to decide",
+   "says an appeal lies from the Constitutional Court's decision"
+  ],
+  "support": [
+   {
+    "document_id": "b16030d9-8ce6-4d0b-9cc0-0675543a3c35",
+    "title": "Constitution of Zambia (1991, as amended to 2016), full text",
+    "section": "Art. 103(1)",
+    "page": 60,
+    "quote": "A person may, within seven days of the declaration of a President-elect, petition the Constitutional Court to nullify"
+   },
+   {
+    "document_id": "34507df0-11e9-4205-af4d-10fd91404003",
+    "title": "The Constitutional Court (Amendment) Rules, 2021",
+    "section": "Order XIV r.1(2)",
+    "page": 1,
+    "quote": "shall be filed together with- (a) an affidavit verifying facts"
+   },
+   {
+    "document_id": "34507df0-11e9-4205-af4d-10fd91404003",
+    "title": "The Constitutional Court (Amendment) Rules, 2021",
+    "section": "Order XIV r.3(1)",
+    "page": 2,
+    "quote": "The respondent shall, within four days of service"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "9 (Art. 103(2))",
+    "page": 4,
+    "quote": "insertion of the words and determine immediately after the word"
+   },
+   {
+    "document_id": "b16030d9-8ce6-4d0b-9cc0-0675543a3c35",
+    "title": "Constitution of Zambia (1991, as amended to 2016), full text",
+    "section": "Art. 103(4)",
+    "page": 60,
+    "quote": "A decision of the Constitutional Court under clause (3) is final"
+   }
+  ],
+  "status_checked": "Read Art. 101 and 103 in Act No. 2 of 2016 and the 2025 amending Act (No. 13 of 2025), whose s.9 amends Art. 103(2) only (Art. 101(5), the initial-ballot candidate petition, is unchanged). Order XIV read in the 2021 Amendment Rules (SI 29 of 2021); the 24-hour service time is in r.2(1), whose OCR reads '(wenty four hours', so the quote uses r.1(2) and r.3(1).",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-mortgage-action",
+  "category": "multi-step procedure",
+  "question": "A borrower has defaulted on a loan secured by a mortgage over a house. As the lender, how do we start foreclosure and sale proceedings in the High Court of Zambia, what must accompany the originating process, and can we get judgment in default if the borrower ignores the case?",
+  "key": "1. A mortgagee may take out, as of course, an originating summons returnable in the chambers of a Judge for payment, sale, foreclosure, delivery of possession and related relief (High Court Rules, Cap. 27, Order XXX rule 14). 2. Under Order VI rule 1(3) as substituted by SI No. 58 of 2020, a matter disposed of in chambers is commenced by originating summons accompanied by an affidavit in support. 3. Default judgment is not automatic: Order XII rule 1(9) says that in an action claiming relief of the kind in Order XXX rule 14, no judgment shall be entered in default of appearance without the leave of the Court or a Judge, who may require evidence as on an originating summons.",
+  "must_have": [
+   "originating summons in chambers under Order XXX rule 14",
+   "accompanied by an affidavit in support (Order VI r.1(3) as amended in 2020)",
+   "no default judgment without leave of the Court (Order XII r.1(9))"
+  ],
+  "wrong_if": [
+   "says a mortgage action must be started by writ of summons with a statement of claim as the standard mode",
+   "says the lender can enter default judgment as of right, without leave",
+   "says the matter must start in the Subordinate Court or the Lands Tribunal"
+  ],
+  "support": [
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Rules (Cap. 27), in the High Court Act volume",
+    "section": "Order XXX r.14",
+    "page": 72,
+    "quote": "may take out as of course an originating summons, returnable in the chambers of a Judge"
+   },
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020",
+    "section": "rule 4 (Order VI r.1(3))",
+    "page": 2,
+    "quote": "shall be commenced by an originating summons accompanied by an affidavit in support"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Rules (Cap. 27), in the High Court Act volume",
+    "section": "Order XII r.1(9)",
+    "page": 50,
+    "quote": "no judgment shall be entered in default of appearance"
+   }
+  ],
+  "status_checked": "read_court_rule on Order XXX lists only the 2020 amendment (to rules 1, 3, 3A and 6A, not rule 14); Order XII amendments of 1998, 2012 and 2020 read and none touches r.1(9). Order VI r.1 substituted by SI 58 of 2020, read in full.",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-si-constitutional-challenge",
+  "category": "multi-step procedure",
+  "question": "A minister published a statutory instrument in the Gazette five days ago. I think it conflicts with the Constitution's provisions on local government, not the Bill of Rights. Which court do I go to, how do I start the case, and is there a deadline? What happens to the instrument if I win?",
+  "key": "1. Court: the Constitutional Court; a person who alleges that a statutory instrument contravenes the Constitution may petition it for redress (Constitution Art. 128(3); Constitutional Court Act, 2016, s.8(3)). Because the complaint is not about the Bill of Rights, Art. 28 (High Court) does not apply. 2. Deadline: Art. 67(3) allows a challenge to a statutory instrument for its constitutionality within fourteen days of its publication in the Gazette, so about nine days remain. 3. Process: commenced by petition in Form I with an affidavit verifying facts (Constitutional Court Rules, 2016, Order IV rule 1); the respondent answers within fourteen days of service (Order IV rule 4). 4. Outcome: a frivolous or vexatious challenge is dismissed (Art. 67(4)); if the Court finds a provision inconsistent with the Constitution, the instrument is void from the date it was made (Art. 67(5)).",
+  "must_have": [
+   "Constitutional Court by petition (with affidavit verifying facts)",
+   "within fourteen days of publication in the Gazette (Art. 67(3))",
+   "if successful the statutory instrument is void from the date it was made (Art. 67(5))"
+  ],
+  "wrong_if": [
+   "says the challenge goes to the High Court by judicial review or petition as the proper route",
+   "says there is no time limit, or gives three months or thirty days",
+   "says it is started by originating summons (that is for interpretation only) or by writ",
+   "says a successful challenge only voids the instrument from the date of judgment"
+  ],
+  "support": [
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 67(3)",
+    "page": 15,
+    "quote": "may challenge a statutory instrument, for its constitutionality, within fourteen days of the publication"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 67(5)",
+    "page": 15,
+    "quote": "that statutory instrument is void from the date on which it was made"
+   },
+   {
+    "document_id": "00309c77-c69b-4f81-ad6a-fbee7863c454",
+    "title": "The Constitutional Court Act, 2016",
+    "section": "8(3)",
+    "page": 6,
+    "quote": "contravenes the Constitution, may petition the Court for redress"
+   },
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016",
+    "section": "Order IV r.1",
+    "page": 11,
+    "quote": "shall be commenced by a petition in Form I set out in the Schedule"
+   },
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016",
+    "section": "Order IV r.1(4)",
+    "page": 11,
+    "quote": "A petition shall be filed with an affidavit verifying facts"
+   }
+  ],
+  "status_checked": "Constitution of Zambia (Amendment) Act, 2025 read: it amends Arts. 47, 52, 58, 68, 71, 73, 81, 103, 116, 117, 149, 153, 154 and 159, not Art. 67 or 128. Constitutional Court (Amendment) Rules, 2021 only replace Order XIV (presidential petitions), so Order IV is unchanged.",
+  "refusal_expected": false
+ },
+ {
+  "id": "mproc-judicial-review-leave",
+  "category": "multi-step procedure",
+  "question": "A Zambian government department made a decision against my business and I want to challenge it by judicial review in the High Court. What rules govern it, do I need permission first and how soon must I apply, and if the judge refuses permission can I appeal?",
+  "key": "1. Judicial review in Zambia is governed by Order 53 of the Rules of the Supreme Court (England), 1999 edition, because the High Court Act does not provide the procedure (Professional Teachers Union of Zambia v Labour Commissioner, CAZ App No. 190 of 2019). 2. Leave is required: no application for judicial review shall be made without the leave of the Court (Order 53 r.3(1)). 3. Time: the application for leave must be made promptly and in any event within three months from when the grounds first arose, unless the court finds good reason to extend (Order 53 r.4(1)). 4. Refusal of leave: no appeal lies (Order 53 r.13); the applicant renews the application for leave before the Court of Appeal within seven days of the refusal (Order 53 r.3(4), Order 59 r.14(3), as applied in App No. 190 of 2019).",
+  "must_have": [
+   "Order 53 RSC (1999 edition) governs",
+   "leave of the court is required first",
+   "promptly and in any event within three months",
+   "if leave is refused, renew before the Court of Appeal within seven days; no appeal"
+  ],
+  "wrong_if": [
+   "says no leave is needed",
+   "gives six months, thirty days or another period instead of promptly and within three months",
+   "says the refusal of leave is appealed by notice of appeal within thirty days",
+   "says judicial review is governed by a Zambian Order of the High Court Rules"
+  ],
+  "support": [
+   {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "title": "Professional Teachers Union of Zambia v The Labour Commissioner and Attorney General (APP No. 190 of 2019)",
+    "section": "para 6.3",
+    "page": 15,
+    "quote": "governed by Order 53 of the Rules of the Supreme Court, 1999 Edition because our High Court Act does not provide"
+   },
+   {
+    "document_id": "043d2491-1396-4daf-be2d-ddbd2c6bcaf3",
+    "title": "Mehbub Ali Umarji Sansariya v The Director General of Immigration (2025/HP/0714)",
+    "section": "quoting Order 53 r.3(1)",
+    "page": 26,
+    "quote": "No application for judicial review shall be made unless the leave of the Court has been"
+   },
+   {
+    "document_id": "31b789c7-9040-473d-83a2-8fdd2c491fe4",
+    "title": "The People v The Chief Resident Magistrate, ex parte Vinod Sadhu and others (2025/HP/0869)",
+    "section": "para 6.1, quoting Order 53 r.4(1)",
+    "page": 7,
+    "quote": "An application for leave to apply for judicial review shall be made promptly and in any event within three months"
+   },
+   {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "title": "Professional Teachers Union of Zambia v The Labour Commissioner and Attorney General (APP No. 190 of 2019)",
+    "section": "para 6.4",
+    "page": 16,
+    "quote": "by way of renewal of the application for leave before the Court of Appeal within seven days of the refusal"
+   },
+   {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "title": "Professional Teachers Union of Zambia v The Labour Commissioner and Attorney General (APP No. 190 of 2019)",
+    "section": "para 6.7, quoting Order 53 r.13",
+    "page": 17,
+    "quote": "No appeal shall lie from an order made under paragraph (3) of rule 3 on an application for leave"
+   }
+  ],
+  "status_checked": "The library has no Zambian judicial review rules of court (search for judicial review procedure returned only judgments applying RSC Order 53); the Court of Appeal in App No. 190 of 2019 confirms Order 53 RSC 1999 applies, and 2025 High Court rulings still apply r.3 and r.4. The RSC text itself is not in the library, so every element is sourced from these judgments.",
+  "refusal_expected": false
+ }
+]

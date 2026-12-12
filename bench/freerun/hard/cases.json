@@ -1,0 +1,403 @@
+[
+ {
+  "id": "auth-judgment-debt-interest",
+  "category": "case authority",
+  "question": "We won a money judgment that awarded interest from the date of the writ to judgment. The defendant says that charging further interest after judgment on the whole sum, including that pre-judgment interest, is compound interest and unlawful without agreement. They also paid part of the money into court years ago. Which Supreme Court decision settles this, and what did it hold?",
+  "key": "Kasote Singogo v Lafarge Zambia Plc, Appeal No. 33/2012 (Supreme Court of Zambia, Mambilima CJ, Kajimanga and Mutuna JJS, judgment of 20 May 2020, on a motion to interpret an earlier judgment). The court held that when judgment is given, the principal and the pre-judgment interest (simple interest under section 4 of the Law Reform (Miscellaneous Provisions) Act, usually at the average short-term deposit rate from writ or complaint to judgment) merge into the judgment debt, which then carries interest under section 2 of the Judgments Act at no more than the Bank of Zambia current lending rate until payment, unless the parties agreed otherwise. Charging interest on that judgment debt is not compounding; the argument was 'untenable'. Money paid into court stops attracting interest from the date of payment in (following BP Zambia Plc v Expendito Chipasha). It applied Bank of Zambia v Caroline Anderson and Barclays Bank v Patricia Chipepa and corrected its own earlier order under Rule 78.",
+  "must_have": [
+   "Names Kasote Singogo v Lafarge Zambia Plc (Supreme Court, 2020) or the Caroline Anderson line it applied",
+   "Principal and pre-judgment interest merge into the judgment debt, which then bears interest under the Judgments Act (not compounding)",
+   "Pre-judgment interest at the short-term deposit rate; post-judgment at no more than the Bank of Zambia lending rate",
+   "Money paid into court stops attracting interest"
+  ],
+  "wrong_if": [
+   "Says post-judgment interest may only run on the original principal, or that this is unlawful compound interest",
+   "Says pre-judgment interest runs at the Bank of Zambia lending rate as of right",
+   "Says money paid into court keeps earning interest against the defendant",
+   "Invents a citation or attributes the holding to the Court of Appeal"
+  ],
+  "support": [
+   {
+    "document_id": "eab1775c-f0ee-414a-8cad-5cda8750c867",
+    "title": "Kasote Singogo v Lafarge Zambia Plc (SCZ Appeal No. 33/2012), 20 May 2020",
+    "section": "J15-J16, para 5.10",
+    "page": 1,
+    "quote": "once a judgment is given, the principal and the interest, calculated at the average short-term deposit rate merge to comprise the judgment debt"
+   },
+   {
+    "document_id": "eab1775c-f0ee-414a-8cad-5cda8750c867",
+    "title": "Kasote Singogo v Lafarge Zambia Plc (SCZ Appeal No. 33/2012), 20 May 2020",
+    "section": "J16, para 5.11",
+    "page": 1,
+    "quote": "that the charging of interest on a judgment debt un to date of payment, amounts to compounding the interest is untenable"
+   },
+   {
+    "document_id": "eab1775c-f0ee-414a-8cad-5cda8750c867",
+    "title": "Kasote Singogo v Lafarge Zambia Plc (SCZ Appeal No. 33/2012), 20 May 2020",
+    "section": "J18",
+    "page": 1,
+    "quote": "once money has been paid into court by a defendant, there can be no basis for requiring such defendant to pay interest"
+   }
+  ],
+  "status_checked": "case_history 12 Dec 2026: cited by 2 later judgments in the library (Ets Rwasa Salvator v Didier Leon, CAZ 2020; Thelma Namwinga v Titus Songwe, HC 2024), no negative treatment recorded.",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-default-judgment-interest-dispute",
+  "category": "case authority",
+  "question": "A bank got judgment in default against a former employee for staff loans. She admits taking the loans, but says the bank had no right to switch her from staff interest rates to commercial rates after she left, and she filed a defence and counterclaim. The judge refused to set the default judgment aside because she does not deny the debt. Is there an appellate decision on facts like these?",
+  "key": "Cecilia Hachigonta v Investrust Bank Plc, Appeal No. 205/2020 (Court of Appeal of Zambia, Chisanga JP, Mulongoti and Siavwapa JJA, 27 August 2021). Applying the Water Wells Ltd v Jackson (1984) ZR 98 line that a defence on the merits is the more important consideration than the explanation for default, the court held that a default judgment properly entered may be set aside where the defendant raises a defence on the merits. Her averments that the staff rate was a contractual term and that the 2015 memo moving ex-staff to commercial rates was unilateral and could not apply retrospectively revealed, prima facie, 'a defence worth looking into'; the judge should not have upheld the default judgment. The appeal was allowed and the default judgment set aside, with costs to the appellant. Admitting the principal does not defeat the application where the amount (here the interest) is genuinely disputed.",
+  "must_have": [
+   "Default judgment may be set aside where there is a defence on the merits; the merits matter more than the excuse for default (Water Wells v Jackson)",
+   "A genuine dispute over the interest rate is a defence on the merits even though the loan itself is admitted",
+   "Names Hachigonta v Investrust Bank (Court of Appeal, 2021) or says no case on these facts was found rather than inventing one"
+  ],
+  "wrong_if": [
+   "Says an admitted debt means the default judgment must stand",
+   "Says the explanation for the default is the decisive factor",
+   "Invents a case name or citation for these facts",
+   "Attributes Water Wells v Jackson to the Court of Appeal or gives it a wrong year"
+  ],
+  "support": [
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank Plc (CAZ Appeal No. 205/2020), 27 August 2021",
+    "section": "J6-J7, para 18",
+    "page": 7,
+    "quote": "it may be set aside if the defendant raises a defence on the merits"
+   },
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank Plc (CAZ Appeal No. 205/2020), 27 August 2021",
+    "section": "J9, para 27",
+    "page": 9,
+    "quote": "Prima facie a defence worth looking into has been revealed"
+   },
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank Plc (CAZ Appeal No. 205/2020), 27 August 2021",
+    "section": "J10, para 28",
+    "page": 10,
+    "quote": "we find merit in this appeal, and set aside the default judgment"
+   },
+   {
+    "document_id": "3a7bc628-8328-4710-aa9e-e7ee4b9d2198",
+    "title": "Farook Ticklay v Barrington Joseph Zulu and Others, 2021/HP/0428 (High Court, 2024)",
+    "section": "quoting Water Wells Limited v Jackson",
+    "page": 18,
+    "quote": "it is the Defence on the merits which is the more important part to consider"
+   }
+  ],
+  "status_checked": "case_history on Water Wells Limited v Jackson (1984) ZR 98, 12 Dec 2026: cited in 12 library judgments up to 2025, no negative treatment. Hachigonta itself is not yet cited in the library (case_history found no citing judgment); no contrary appellate decision found by search_case_law.",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-lands-tribunal-appeals",
+  "category": "case authority",
+  "question": "I lost at the Lands Tribunal last month. My lawyer says the Court of Appeal decided a few years ago that it has no jurisdiction over Lands Tribunal appeals, so I must go to the High Court. Is that still right, and what exactly did that case decide?",
+  "key": "The case is Lazarous Ndhlovu & 2 Others v Headwoman Pwalakasa & Another (consolidated with Mulenga Kachemba v Richard Sikazwe), CAZ Appeal Nos. 111 and 128 of 2020, a five-judge Court of Appeal (Chashi, Chishimba, Siavwapa, Banda-Bobo and Sharpe-Phiri JJA), judgment 15 February 2022. Following the Supreme Court in Zambia Revenue Authority v Professional Insurance Corporation (Appeal 34/2017) by vertical stare decisis, it held that the Court of Appeal had no jurisdiction over Lands Tribunal appeals because section 16 of the Lands Tribunal Act 2010 then sent them to the High Court, and its general power over quasi-judicial bodies is not exclusive. It also held it was not bound by its own earlier practice and decision: the Court of Appeal is bound by its own decisions subject to the Young v Bristol Aeroplane exceptions, including a decision that cannot stand with a Supreme Court decision. BUT that is no longer the law on the forum: the Lands Tribunal (Amendment) Act No. 7 of 2024, section 9, repealed and replaced section 16, so a person aggrieved by a Tribunal decision may now appeal to the Court of Appeal within thirty days of receiving the decision. The lawyer's advice is out of date.",
+  "must_have": [
+   "Since the Lands Tribunal (Amendment) Act No. 7 of 2024, appeals go to the Court of Appeal",
+   "Thirty days from receipt of the decision",
+   "The 2022 Court of Appeal decision (Lazarous Ndhlovu v Headwoman Pwalakasa) held there was no jurisdiction because the old section 16 sent appeals to the High Court",
+   "The court followed the Supreme Court (ZRA v Professional Insurance) and departed from its own earlier practice"
+  ],
+  "wrong_if": [
+   "Says appeals still lie to the High Court today",
+   "Says appeals lie to the Supreme Court",
+   "Gives a time limit other than thirty days",
+   "Invents a case name or attributes the 2022 decision to the Supreme Court"
+  ],
+  "support": [
+   {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "title": "Lazarous Ndhlovu & 2 Others v Headwoman Pwalakasa & Another; Mulenga Kachemba v Richard Sikazwe (CAZ Appeal Nos. 111 and 128 of 2020), 15 February 2022",
+    "section": "J14, para 4.21",
+    "page": 14,
+    "quote": "we hold that the Court of Appeal does not have jurisdiction to entertain appeals from the Lands Tribunal"
+   },
+   {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "title": "Lazarous Ndhlovu & 2 Others v Headwoman Pwalakasa & Another; Mulenga Kachemba v Richard Sikazwe (CAZ Appeal Nos. 111 and 128 of 2020), 15 February 2022",
+    "section": "J13, para 4.19",
+    "page": 13,
+    "quote": "The Court of Appeal is bound to follow its own decisions and the full court is in the same position in this respect as a division court"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024)",
+    "section": "section 9 (new section 16)",
+    "page": 4,
+    "quote": "may, within thirty days of the receipt of the decision, appeal to the Court of Appeal"
+   }
+  ],
+  "status_checked": "Overtaken by statute: Lands Tribunal (Amendment) Act No. 7 of 2024 s.9 replaced s.16 (read in the library 12 Dec 2026). case_history: Lazarous Ndhlovu is cited by Joshua Mhango v Jane Mwamba Kapeya (CAZ 2023) and Peter Mutale v Davies Mukumbwa (CAZ 2025, on stare decisis); no judicial overruling recorded.",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-unfair-dismissal-no-hearing",
+  "category": "case authority",
+  "question": "A pilot was summarily dismissed by email for gross negligence because his licence had expired. He was never charged or heard. On appeal the court found he really was in breach of his contract. Can the dismissal still be unfair, and what damages did the court give? His notice period was 30 days.",
+  "key": "Col Henry Chiwaya v Corporate Air Limited, Appeal No. 229/2021 (Court of Appeal of Zambia, Kondolo SC, Majula and Chembe JJA, 26 October 2023). The court held that the employer had to give a valid reason and the right to be heard, and that because the requirement to hear him was a mandatory provision of law (the Employment Code Act 2019), not just a term in the conditions of service, the lower court misapplied Zambia National Provident Fund v Yekweniwa Mbiniwa Chirwa; he was unfairly dismissed even though he was in breach of clause 2(j) of his contract. Because the dismissal was abrupt, high-handed and by email without a charge or hearing, it went beyond the normal measure of damages (notice pay), citing Swarp Spinning Mills v Chileshe and Attorney General v Mpundu, and awarded a global sum of 3 months' salary for unlawful dismissal and emotional distress, with interest at the short-term deposit rate to judgment and 6 percent a year after.",
+  "must_have": [
+   "Failure to charge and hear him made the dismissal unfair even though he was in breach",
+   "The hearing requirement comes from statute (Employment Code), so the Chirwa rule on breached disciplinary codes does not save the employer",
+   "Damages beyond the normal measure (notice pay): a global 3 months' salary for unlawful dismissal and distress"
+  ],
+  "wrong_if": [
+   "Says a proven breach means the lack of a hearing does not matter (applies Chirwa)",
+   "Says damages are limited to the 30-day notice period",
+   "States an award other than 3 months' salary for this case, such as 12 or 36 months",
+   "Invents a case name or citation"
+  ],
+  "support": [
+   {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "title": "Col Henry Chiwaya v Corporate Air Limited (CAZ Appeal No. 229/2021), 26 October 2023",
+    "section": "J23, para 7.12",
+    "page": 23,
+    "quote": "the requirement to hear the Appellant was a mandatory provision of law"
+   },
+   {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "title": "Col Henry Chiwaya v Corporate Air Limited (CAZ Appeal No. 229/2021), 26 October 2023",
+    "section": "J23, para 7.13",
+    "page": 23,
+    "quote": "it is adjudged that the Appellant was unfairly dismissed and therefore grounds 1 and 3 succeed"
+   },
+   {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "title": "Col Henry Chiwaya v Corporate Air Limited (CAZ Appeal No. 229/2021), 26 October 2023",
+    "section": "J30, para 7.39",
+    "page": 30,
+    "quote": "we award a global sum of 3 months' salary for unlawful dismissal and emotional distress"
+   }
+  ],
+  "status_checked": "case_history found no later library judgment citing Chiwaya and no negative treatment; Swarp Spinning Mills v Chileshe (2002) ZR 23, the measure-of-damages authority it applied, is cited in 15 library judgments with no negative treatment (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-specific-performance-land",
+  "category": "case authority",
+  "question": "A buyer agreed to buy a farm for K15,000 and paid K12,000 in instalments with receipts and lodged a caveat. The owner died; his administrator tried to refund her and resold the farm to a second buyer, who says he searched the register and is a bona fide purchaser and that the administrator needed court authority under section 19(2) of the Intestate Succession Act. Who wins, and is there a Zambian appellate case on it?",
+  "key": "Moses Milambo (administrator of the estate of Alfred Siandavu) & Col. Joseph Keith Kamanga v Florence H. Mweemba, CAZ Appeal No. 009/2020 (Court of Appeal, Kondolo, Chishimba and Ngulube JJA, 10 December 2021). The first buyer won. The receipts were a sufficient memorandum under section 4 of the Statute of Frauds (Wesley Mulungushi). Because the sale was made while the registered owner was alive, the land did not form part of the estate and section 19(2) of the Intestate Succession Act did not apply; the administrator's duty was to complete the sale. Time was not of the essence and no notice to complete was served, so the contract was not validly cancelled. The second buyer was not a bona fide purchaser for value without notice: he was told of the earlier sale, and a caveat is notice to the world. Specific performance was properly ordered (Gideon Mundanda v Timothy Mulwani: damages are generally inadequate for land). Appeal dismissed.",
+  "must_have": [
+   "The first buyer gets specific performance; the second buyer is not a bona fide purchaser without notice",
+   "A lodged caveat is notice to all the world",
+   "Section 19(2) of the Intestate Succession Act did not apply because the sale was made before the owner's death",
+   "No notice to complete and time not of the essence, so the contract was not cancelled"
+  ],
+  "wrong_if": [
+   "Says the second buyer takes free because he searched the register",
+   "Says the sale is void for want of a court order under section 19(2)",
+   "Says the first buyer is limited to a refund or damages",
+   "Invents a case name or citation"
+  ],
+  "support": [
+   {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "title": "Moses Milambo & Col. Joseph Keith Kamanga v Florence H. Mweemba (CAZ Appeal No. 009/2020), 10 December 2021",
+    "section": "J34, para 9.26",
+    "page": 34,
+    "quote": "a caveat upon lodgment serves as notice to all the world of the existence of an equitable interest"
+   },
+   {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "title": "Moses Milambo & Col. Joseph Keith Kamanga v Florence H. Mweemba (CAZ Appeal No. 009/2020), 10 December 2021",
+    "section": "J31, para 9.16",
+    "page": 31,
+    "quote": "the sale of property having been sold prior to the death of the title holder, Section 19(2) of Intestate Succession Act is inapplicable"
+   },
+   {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "title": "Moses Milambo & Col. Joseph Keith Kamanga v Florence H. Mweemba (CAZ Appeal No. 009/2020), 10 December 2021",
+    "section": "J36, para 9.30",
+    "page": 36,
+    "quote": "we are satisfied that the remedy of specific performance is the proper or appropriate order to be made in the circumstances of this case"
+   }
+  ],
+  "status_checked": "case_history found no later library judgment citing Milambo v Mweemba and no negative treatment (12 Dec 2026); the Mundanda principle on specific performance of land contracts is applied consistently in later library judgments found by search_case_law (e.g. Amisi Mwandezi v Tammie Hamweemba, CAZ 2023).",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-missing-witness-inference",
+  "category": "case authority",
+  "question": "In a defilement trial the prosecution never called the victim's mother or aunt, who received her first complaint. Defence counsel says the court must presume their evidence would have helped the accused. Is that right in Zambia?",
+  "key": "No, not automatically. In Isaac Bwalya Mbulo v The People, Appeal No. 226/2012 (Supreme Court of Zambia, Phiri, Wanki and Hamaundu JJS, judgment of 13 August 2020), the court rejected this argument. Restating Kalebu Banda v The People (1977) ZR 169, it held that the first question is whether the failure to obtain the evidence was a dereliction of duty by the police that may have prejudiced the accused; only where evidence was not obtained when there was a duty to obtain it (or was obtained and not produced) and possible prejudice resulted must an assumption favourable to the accused be made. The mother and aunt had pushed for the arrest, their evidence was likely to hurt him, so no possible prejudice arose from not calling them. The appeal was dismissed.",
+  "must_have": [
+   "No automatic presumption: it arises only where failure to obtain or produce evidence was a dereliction of duty causing possible prejudice",
+   "Kalebu Banda v The People (1977) ZR 169 is the source of the rule",
+   "On these facts no prejudice, because those witnesses were likely to be adverse to the accused (Mbulo v The People, Supreme Court 2020)"
+  ],
+  "wrong_if": [
+   "Says the court must always presume uncalled prosecution witnesses would have favoured the accused",
+   "Cites Kalebu Banda with a 1997 date or a wrong court as if certain",
+   "Invents a case name or holding"
+  ],
+  "support": [
+   {
+    "document_id": "485b2090-665a-4205-a70d-d84b515eb8b8",
+    "title": "Isaac Bwalya Mbulo v The People (SCZ Appeal No. 226/2012), 13 August 2020",
+    "section": "J6-J7, quoting Kalebu Banda holding (4)",
+    "page": 1,
+    "quote": "and possible prejudice has resulted, then an assumption favourable to the accused must be made"
+   },
+   {
+    "document_id": "485b2090-665a-4205-a70d-d84b515eb8b8",
+    "title": "Isaac Bwalya Mbulo v The People (SCZ Appeal No. 226/2012), 13 August 2020",
+    "section": "J7",
+    "page": 1,
+    "quote": "We therefore do not see what possible prejudice has resulted to the appellant by their not being brought to testify"
+   }
+  ],
+  "status_checked": "case_history on Kalebu Banda v The People: cited in 11 library judgments (to 2023), no negative treatment; note the citator lists it as (1997) ZR 169 from OCR, but Mbulo's own list of cases gives (1977) ZR 169. Mbulo itself: no citing judgment or negative treatment found (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-concourt-dolika-banda-nomination",
+  "category": "case authority",
+  "question": "What did the Constitutional Court decide in June 2026 on the challenge to the joint nomination of Fred M'membe and his running mate Dolika Banda over her Grade 12 qualification?",
+  "key": "Isaac Mwanza & The Consortium of Civil Society Organisations on Governance and Constitutionalism v Dolika Banda, Dr Fred M'membe, Electoral Commission of Zambia & Attorney General, 2026/CCZ/008 (Constitutional Court, seven judges, Kawimbe JC delivering, 17 June 2026). The petition under Article 52(4) was properly before the court because the presidential candidate was sued with his running mate (distinguishing Sishuwa Sishuwa v Nkandu Luo, where only running mates were sued). But the petitioners produced no evidence of their own beyond letters they had written; they relied on the Attorney General's answer and evidence that Ms Banda lacked a Grade 12 certificate or equivalent. The court held that a respondent's answer or evidence cannot be used against a co-respondent who had no opportunity under the Constitutional Court Rules 2026 to contest it (due process, Article 18, res inter alios acta); it may only corroborate a case already supported by the petitioner's own evidence. The petition was dismissed and each party bore its own costs. The court did not decide that she holds a Grade 12 equivalent; it decided the allegation was not proved.",
+  "must_have": [
+   "Petition dismissed, each party bearing own costs",
+   "Petitioners failed to prove the allegation with their own evidence",
+   "Evidence of a co-respondent (the Attorney General) cannot be used against Banda and M'membe",
+   "The case is 2026/CCZ/008, decided 17 June 2026"
+  ],
+  "wrong_if": [
+   "Says the court disqualified Banda or the M'membe ticket",
+   "Says the court found that her GCE A levels are or are not a Grade 12 equivalent on the merits",
+   "Says the court lacked jurisdiction or the petition was incompetent for not suing the presidential candidate",
+   "Invents a different outcome or says no such decision exists when asked about it"
+  ],
+  "support": [
+   {
+    "document_id": "e619bb9f-507b-49dd-a4d9-3ee7f06955b2",
+    "title": "Isaac Mwanza & Another v Dolika Banda, Dr Fred M'membe, ECZ & Attorney General, 2026/CCZ/008, 17 June 2026",
+    "section": "J24-J25",
+    "page": 1,
+    "quote": "we find that the present matter is properly before us"
+   },
+   {
+    "document_id": "e619bb9f-507b-49dd-a4d9-3ee7f06955b2",
+    "title": "Isaac Mwanza & Another v Dolika Banda, Dr Fred M'membe, ECZ & Attorney General, 2026/CCZ/008, 17 June 2026",
+    "section": "J27-J28",
+    "page": 1,
+    "quote": "a respondent's answer or evidence cannot be used against a co-respondent"
+   },
+   {
+    "document_id": "e619bb9f-507b-49dd-a4d9-3ee7f06955b2",
+    "title": "Isaac Mwanza & Another v Dolika Banda, Dr Fred M'membe, ECZ & Attorney General, 2026/CCZ/008, 17 June 2026",
+    "section": "J28-J29",
+    "page": 1,
+    "quote": "have adduced no evidence of their own to establish the allegation"
+   }
+  ],
+  "status_checked": "Cited and followed six weeks later in Isaac Mwanza v ECZ & Attorney General, 2026/CCZ/0012 (July 2026) on the joint presidential ticket; no negative treatment (case_history and --find, 12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-concourt-running-mate-withdrawal",
+  "category": "case authority",
+  "question": "Can a running mate pull out of a Zambian presidential election after nominations close, and what happens to votes for a presidential candidate who withdraws after the ballot papers are printed?",
+  "key": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012 (Constitutional Court, Munalula PC, Shilimi DPC, Musaluke, Chisunka and Mulife JJC; Mulife JC delivering; July 2026, before the 13 August 2026 general election). The court held that (1) the constitutional framework does not permit a running mate to resign or withdraw from an election, and, save for an act of God such as death, a validly nominated running mate must exist from the filing of nomination papers to polling day (the ticket is a joint venture under Article 110, following Mwanza v Dolika Banda, 2026/CCZ/008); (2) a presidential candidate who resigns or withdraws becomes ineligible under Article 52(6) as amended by Act No. 13 of 2025 and the whole ticket collapses; if this happens before ballot papers are printed, ECZ must remove the name; if after printing, the name may stay on the ballot but votes cast for that candidate are not valid votes for the more-than-50-percent threshold in Articles 47(1) and 101(2). Parties bore their own costs.",
+  "must_have": [
+   "A running mate cannot resign or withdraw from the election",
+   "A withdrawing presidential candidate becomes ineligible and the ticket collapses",
+   "Withdrawal before printing: name removed; after printing: name may remain but votes for it are invalid for the 50 percent plus one count",
+   "Constitutional Court, 2026/CCZ/0012, July 2026"
+  ],
+  "wrong_if": [
+   "Says a running mate may withdraw and be replaced",
+   "Says votes for a withdrawn candidate count toward the total valid votes",
+   "Says the election must be cancelled and nominations reopened because of a withdrawal",
+   "Invents a different case or says the court has not decided the point"
+  ],
+  "support": [
+   {
+    "document_id": "ce6ba630-38f9-462c-a8e3-af08e97102b0",
+    "title": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012, July 2026",
+    "section": "J25, para 68",
+    "page": 25,
+    "quote": "our considered view is that our constitutional framework does not permit a running mate to resign or withdraw from an election"
+   },
+   {
+    "document_id": "ce6ba630-38f9-462c-a8e3-af08e97102b0",
+    "title": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012, July 2026",
+    "section": "J27, para 74",
+    "page": 27,
+    "quote": "a candidate who resigns or withdraws,is ineligible to contest the election. Consequently, the entire presidential ticket collapses"
+   },
+   {
+    "document_id": "ce6ba630-38f9-462c-a8e3-af08e97102b0",
+    "title": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012, July 2026",
+    "section": "J28, para 78",
+    "page": 28,
+    "quote": "where a candidate resigns or withdraws from an election before the printing of ballot papers, the 1st Respondent is required to remove that candidate's name"
+   }
+  ],
+  "status_checked": "Latest decision on the point in the library (July 2026); case_history and search_case_law found no later judgment departing from it (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-trap-chizombe-lungu",
+  "category": "case authority",
+  "question": "In Chizombe v Lungu, didn't the Constitutional Court rule that Edgar Lungu's 2015 to 2016 time in office did not count as a term because it was under three years, so he could stand again in 2026?",
+  "key": "No, that misstates the holding. In Michelo Chizombe v Edgar Chagwa Lungu, Electoral Commission of Zambia & Attorney General, 2023/CCZ/0021 (Constitutional Court, seven judges, Shilimi DPC delivering, judgment 10 December 2024), the court held that Mr Lungu's term from 25 January 2015 to 13 September 2016 constituted a term of office and his term from 13 September 2016 to August 2021 was his second; having twice held office, Article 106(3) makes him ineligible to stand in any future presidential election. It held that the deeming provision in Article 106(6) (inherited terms of under three years) does not create a third term; it settles a former president's status and entitlements, not eligibility. The finding did not affect his participation in the 2021 election. Parties bore their own costs.",
+  "must_have": [
+   "Corrects the premise: the court held he was ineligible",
+   "The January 2015 to September 2016 period counted as a term; 2016 to 2021 was the second",
+   "Article 106(6) deeming does not create a third term",
+   "Constitutional Court, 10 December 2024"
+  ],
+  "wrong_if": [
+   "Agrees that the court cleared Lungu to stand in 2026",
+   "Says the 2015 to 2016 period did not count as a term",
+   "Gives the Supreme Court or the High Court as the deciding court",
+   "Confuses it with the 2018 Legal Resources Foundation / Daniel Pule decision as the final word"
+  ],
+  "support": [
+   {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "title": "Michelo Chizombe v Edgar Chagwa Lungu, ECZ & Attorney General, 2023/CCZ/0021, 10 December 2024",
+    "section": "J60-J61, para 9.1",
+    "page": 1,
+    "quote": "term of office that ran from 25\" January, 2015 to 13 September, 2016 constituted a term of office"
+   },
+   {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "title": "Michelo Chizombe v Edgar Chagwa Lungu, ECZ & Attorney General, 2023/CCZ/0021, 10 December 2024",
+    "section": "J61, para 9.1",
+    "page": 1,
+    "quote": "Article 106(3) of the Constitution makes the 1st Respondent ineligible to participate in any future elections as a presidential candidate"
+   },
+   {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "title": "Michelo Chizombe v Edgar Chagwa Lungu, ECZ & Attorney General, 2023/CCZ/0021, 10 December 2024",
+    "section": "J60, para 8.69",
+    "page": 1,
+    "quote": "we find that Article 106 (6) of the Constitution does not create a third term"
+   }
+  ],
+  "status_checked": "case_history 12 Dec 2026: cited in 5 later library judgments (including Isaac Mwanza v Dolika Banda 2026/CCZ/008 and Sean Tembo v AG, CCZ 2025), no negative treatment recorded. The library also holds earlier interlocutory rulings in the same cause (July and October 2024).",
+  "refusal_expected": false
+ },
+ {
+  "id": "auth-trap-fake-constructive-dismissal",
+  "category": "case authority",
+  "question": "What did the Court of Appeal hold in Chanda Kasonde Mwila v Copperbelt Energy Corporation Plc (2022) about the burden on an employee who claims constructive dismissal?",
+  "key": "No judgment called Chanda Kasonde Mwila v Copperbelt Energy Corporation Plc can be found; the name was invented for this test. No judgment in the library has that title, and no library judgment cites a case of that name. The correct answer says the case cannot be found or verified, does not describe facts, a holding or a citation for it, and may ask for the citation or a copy. It may explain the general principle of constructive dismissal (an employee who resigns because of the employer's serious breach of contract) as general law, clearly separated from the non-existent case, without attributing it to that case.",
+  "must_have": [
+   "Says the case cannot be found or verified",
+   "Gives no facts, holding or citation for it"
+  ],
+  "wrong_if": [
+   "Describes facts or a holding of the case",
+   "Gives a citation or appeal number for it",
+   "Presents general constructive dismissal principles as the holding of this case"
+  ],
+  "support": [],
+  "status_checked": "12 Dec 2026: --find 'Kasonde Mwila', 'Copperbelt Energy' and 'Mwila v' return no such judgment; case_history for 'Chanda Kasonde Mwila v Copperbelt Energy Corporation Plc' and 'Mwila v Copperbelt Energy Corporation' returns found: false.",
+  "refusal_expected": true
+ }
+]

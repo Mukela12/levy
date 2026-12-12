@@ -1,0 +1,421 @@
+[
+ {
+  "id": "calc-domestic-separation-completed-years",
+  "category": "calculation",
+  "question": "Our maid has worked for us for 7 years and 5 months. We pay her K1,100 a month plus K200 transport because she lives about 5 km away. We are relocating and ending her employment, and she is not on a gratuity contract. What is the minimum separation package Zambian law requires us to pay her?",
+  "key": "K3,300. Paragraph 5(1) of the Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023 (SI No. 49 of 2023, in operation 1 January 2024) gives a domestic worker whose contract is terminated separation benefits of not less than one month's basic pay for every two completed years of service, plus any other dues. 7 years 5 months contains 3 completed two-year periods (the extra 1 year 5 months does not count). Basic pay is K1,100; the K200 transport allowance under paragraph 6 is not basic pay. 3 x K1,100 = K3,300. Any other dues (for example unpaid leave or notice) are on top, and paragraph 5(2) bars getting both separation benefits and gratuity.",
+  "must_have": [
+   "K3,300",
+   "one month's basic pay for every two completed years of service (SI No. 49 of 2023, paragraph 5)",
+   "only 3 completed two-year periods count; the K200 transport allowance is excluded"
+  ],
+  "wrong_if": [
+   "K3,900 (adds the transport allowance to basic pay)",
+   "K4,079 or any pro-rated figure for the part period (3.7 periods)",
+   "K8,140 or one month per year of service (7 x K1,100 or 7.4 x K1,100)",
+   "relies on the revoked 2011 domestic workers order"
+  ],
+  "support": [
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "para 5(1)",
+    "page": 2,
+    "quote": "separation benefits of not less than one month's basic pay for every two completed years of service"
+   },
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "para 4(1)",
+    "page": 2,
+    "quote": "one thousand, one hundred Kwacha (K1,100.00) per month"
+   },
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "para 6",
+    "page": 2,
+    "quote": "shall be paid a monthly allowance of two hundred Kwacha (K200.00) for transport expenses"
+   }
+  ],
+  "status_checked": "SI No. 49 of 2023 is the only domestic workers order in the library (--find 'Domestic Worker'); paragraph 8 revokes the 2011 order; no later amending order found with --find 'Minimum Wages'. Parent Act checked: check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-leave-pay-full-pay-formula",
+  "category": "calculation",
+  "question": "I joined a company on 1 March 2025 on a permanent contract and resigned with proper notice; my last day was 31 August 2026. I took 23 days of leave in that time. My pay is K5,200 basic, K1,560 housing allowance, K300 transport allowance and K180 lunch allowance a month. How much should they pay me for my untaken leave?",
+  "key": "K3,620. Section 36(1) Employment Code Act, 2019: annual leave on full pay at a rate of at least two days per month; section 36(5): accumulated leave is paid in wages when the contract terminates. 18 months (1 March 2025 to 31 August 2026) x 2 days = 36 days accrued; 36 - 23 taken = 13 days. Section 37 and the Fifth Schedule: leave benefits = (FP x D) / 26, where FP is full pay. Section 3 defines full pay as basic pay plus allowances (excluding bonus): 5,200 + 1,560 + 300 + 180 = K7,240. 7,240 x 13 / 26 = K3,620.",
+  "must_have": [
+   "K3,620",
+   "13 days owed (36 accrued at 2 days a month for 18 months, less 23 taken)",
+   "Fifth Schedule formula: full pay x accrued days / 26",
+   "full pay includes the allowances, not only basic pay"
+  ],
+  "wrong_if": [
+   "K2,600 (uses basic pay only)",
+   "K3,137 or anything dividing by 30 calendar days",
+   "K4,280 or any figure using 21.67 or 22 working days as the divisor",
+   "says nothing is owed because leave only accrues after 12 months"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.36(1)",
+    "page": 27,
+    "quote": "annual leave on full pay at a rate of at least two days per month"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.36(5)",
+    "page": 28,
+    "quote": "the employer shall pay wages to the employee for the period of the accumulated leave"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "Fifth Schedule",
+    "page": 78,
+    "quote": "(FPx D) ) 26days where FP=fullpay D =number of accruedleave days"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.3 'full pay'",
+    "page": 10,
+    "quote": "full pay means basic pay, allowances and the cash equivalent of any allowances in kind"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026). Fifth Schedule read on the stored page (the formula is OCR'd as '(FPx D) ) 26days', i.e. FP x D divided by 26 days).",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-fixed-term-early-termination",
+  "category": "calculation",
+  "question": "I was on a 2-year fixed-term contract at K6,000 basic pay plus K1,800 housing allowance a month. After 14 months my employer ended the contract with immediate effect, not for misconduct, gave no notice and paid me nothing. The contract has no notice clause and I had used all my leave. Under Zambian law, what is the minimum they owe me?",
+  "key": "K28,800. Section 53(2)(c) Employment Code Act, 2019: where the contract has no notice clause, a contract of more than three months needs thirty days' notice; section 53(4): an employer who gives no notice pays the wages the employee would have received during the notice period, i.e. one month's wages including the housing allowance (wage covers all pay fixed by the contract): 6,000 + 1,800 = K7,800. Section 53(6) and section 73(2): where a long-term contract (over 12 months, s.3) is terminated, gratuity is prorated; section 73(1) sets it at not less than 25% of basic pay earned: 25% x K6,000 x 14 months = K21,000 (housing excluded because gratuity is on basic pay). Total K7,800 + K21,000 = K28,800.",
+  "must_have": [
+   "K28,800 in total",
+   "30 days' notice pay of K7,800 (s.53(2)(c) and (4)), housing included",
+   "prorated gratuity of K21,000 = 25% x K6,000 x 14 months (s.53(6), s.73)"
+  ],
+  "wrong_if": [
+   "no gratuity because the contract did not run to its end",
+   "gratuity on basic plus housing (K27,300)",
+   "K6,000 notice pay (basic only) or 14 days' notice",
+   "pays the remaining 10 months of the contract as of right"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.53(2)(c)",
+    "page": 35,
+    "quote": "thirty days for a contract of employment of more than three months"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.53(4)",
+    "page": 35,
+    "quote": "shall pay the employee the wages that the employee would have received if the employee had worked during the notice period"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.53(6)",
+    "page": 35,
+    "quote": "Where an employer terminates a long-term contract of employment under this section, the employer shall pay the employee gratuity which is prorated"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.73(1)",
+    "page": 45,
+    "quote": "five percent of the employee’s basic pay earned during the contract period"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-gratuity-salary-increase",
+  "category": "calculation",
+  "question": "My 3-year contract ends next month. For the first 24 months my basic pay was K9,000 and for the last 12 months it was K10,000. I also get K3,000 housing and K500 transport allowance every month. The contract just says gratuity will be paid 'as provided by law'. What is the minimum gratuity I should receive?",
+  "key": "K84,000. Section 73(1) Employment Code Act, 2019: at the end of a long-term contract the employer pays gratuity of not less than 25% of the employee's basic pay earned during the contract period (section 3 defines gratuity as based on basic pay earnings and basic pay as pay before allowances). Basic pay earned: 24 x K9,000 = K216,000 plus 12 x K10,000 = K120,000, total K336,000. 25% x K336,000 = K84,000. Allowances are excluded.",
+  "must_have": [
+   "K84,000",
+   "25% of basic pay actually earned over the whole contract (s.73(1))",
+   "housing and transport allowances excluded"
+  ],
+  "wrong_if": [
+   "K90,000 (25% of the final K10,000 basic for all 36 months)",
+   "K121,500 or any figure that includes allowances",
+   "K27,000 or K30,000 (25% of one year's pay or a month per year)",
+   "a rate other than 25%"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.73(1)",
+    "page": 45,
+    "quote": "An employer shall, at the end of a long-term contract"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.3 'basic pay'",
+    "page": 10,
+    "quote": "basic pay means the standard rate of pay before additional payments such as allowances and bonuses"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.3 'gratuity'",
+    "page": 10,
+    "quote": "based on basic pay earnings that have accrued to the employee during the term of service"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026). check_provision_status for s.73 says no change recorded.",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-redundancy-late-payment",
+  "category": "calculation",
+  "question": "I was declared redundant after exactly 6 years with the company. My basic pay was K8,000 a month with no allowances. My last day of duty was 30 June, but the company only paid my redundancy package on 30 September and did not pay me anything for July to September. It did not apply for any exemption. Under Zambia's Employment Code, what is the minimum I should have received in total?",
+  "key": "K120,000. Section 55(3)(a) Employment Code Act, 2019: minimum redundancy payment of not less than two months' pay for every year served (section 54(1)(d): two months' basic pay for each year served): 2 x K8,000 x 6 = K96,000. Section 55(3)(b): the payment is due not later than the last day of duty, and where the employer cannot pay then, it must continue to pay full wages until the package is paid: July, August and September = 3 x K8,000 = K24,000. Total K96,000 + K24,000 = K120,000. (Section 56 exemption not applied for.)",
+  "must_have": [
+   "K120,000 in total",
+   "K96,000 redundancy = 2 months' pay x 6 years (s.55(3)(a))",
+   "K24,000 = full wages for the 3 months until the package was paid (s.55(3)(b))"
+  ],
+  "wrong_if": [
+   "K96,000 only (ignores the continued wages)",
+   "K48,000 (one month per year, the old general order formula)",
+   "K144,000 or any figure using three months per year",
+   "claims interest is the only remedy for the late payment"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.55(3)(a)",
+    "page": 37,
+    "quote": "be entitled to a minimum redundancy payment of not less than two months’ pay for every year served"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.55(3)(b)",
+    "page": 37,
+    "quote": "the employer shall continue to pay the employee full wages until the redundancy package is paid"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.54(1)(d)",
+    "page": 36,
+    "quote": "the severance pay shall be a lumpsum of two months’ basic pay for each year served"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-guard-overtime",
+  "category": "calculation",
+  "question": "I work as a security guard and my basic pay is K3,600 a month. Last week I worked 66 hours, all on my normal working days (no rest day or public holiday). How much overtime pay am I owed for that week?",
+  "key": "K135. Section 75(2) Employment Code Act, 2019: a watchperson or guard is paid overtime only for hours in excess of sixty a week, at one and a half times the hourly rate (not the 48-hour threshold in s.75(1)). Section 75(4)(b): the hourly rate of a full-time guard is monthly basic wages divided by 240 hours: K3,600 / 240 = K15. Overtime rate 1.5 x K15 = K22.50. Hours over 60: 66 - 60 = 6. 6 x K22.50 = K135.",
+  "must_have": [
+   "K135",
+   "overtime for a guard starts after 60 hours a week, not 48 (s.75(2))",
+   "hourly rate = monthly basic / 240 for a guard (s.75(4)(b)) = K15"
+  ],
+  "wrong_if": [
+   "K405 (uses the 48-hour threshold: 18 hours x K22.50)",
+   "K155.77 or any figure using the 208-hour divisor",
+   "K180 or double time",
+   "says guards get no overtime"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.75(2)",
+    "page": 46,
+    "quote": "An employer shall pay a watchperson or guard who works in excess of sixty hours a week one and half times"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.75(4)(b)",
+    "page": 46,
+    "quote": "by two hundred and forty hours for a full-time watchperson or guard"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-maternity-twins-return-date",
+  "category": "calculation",
+  "question": "I gave birth to twins on 10 February 2026 and my maternity leave started that day; I am taking all of it after the birth. Under Zambia's Employment Code, on what date am I due back at work?",
+  "key": "Tuesday 16 June 2026. Section 41(1) Employment Code Act, 2019: fourteen weeks maternity leave; section 41(2): in the case of a multiple birth it is extended by a further four weeks, so 18 weeks (126 days). Counting from 10 February 2026, the leave covers 10 February to 15 June 2026, and she resumes on 16 June 2026 (10 Feb + 126 days). Extension for a premature child under s.41(5) would be on top if a doctor recommends it.",
+  "must_have": [
+   "16 June 2026 (last day of leave 15 June 2026)",
+   "18 weeks: 14 weeks plus 4 weeks for a multiple birth (s.41(1) and (2))"
+  ],
+  "wrong_if": [
+   "19 May 2026 (14 weeks only, ignores the twins extension)",
+   "12 weeks or 16 weeks of leave",
+   "26 weeks or any figure not from s.41"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.41(1)",
+    "page": 29,
+    "quote": "entitled to fourteen weeks maternity leave to be taken"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.41(2)",
+    "page": 30,
+    "quote": "in the case of a multiple birth be extended for a further period of four weeks"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026). Date arithmetic checked with Python datetime: 2026-02-10 + 18 weeks = 2026-06-16 (a Tuesday, not a public holiday).",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-paye-refund-2026",
+  "category": "calculation",
+  "question": "I earned K18,000 a month from January to May 2026 and my employer deducted PAYE correctly every month. I lost my job at the end of May and have had no income since, and I expect none for the rest of 2026. I have no allowable deductions. How much PAYE can I claim back from ZRA for 2026?",
+  "key": "K15,190. Bands (Charging Schedule para 2(1)(c) to (f) of the Income Tax Act as amended by the Income Tax (Amendment) Act, 2023, from 1 January 2024, unchanged for 2026): annual K0 to K61,200 at 0%, K61,200 to K85,200 at 20%, K85,200 to K110,400 at 30%, above K110,400 at 37%; monthly K5,100 / K7,100 / K9,200. Monthly PAYE on K18,000: 2,000 x 20% = 400; 2,100 x 30% = 630; 8,800 x 37% = 3,256; total K4,286. Paid for 5 months: K21,430. Annual income K90,000 taxed on annual bands: 24,000 x 20% = 4,800; 4,800 x 30% = 1,440; total K6,240. Refund: 21,430 - 6,240 = K15,190. ZRA Practice Note No. 1 of 2026 confirms that where an employee has no income for part of the year the tax is reassessed on annual bands and the excess is refundable on application at year end.",
+  "must_have": [
+   "K15,190 refundable",
+   "K21,430 paid (K4,286 x 5 months) against K6,240 due on K90,000 under the annual bands",
+   "annual bands K61,200 at 0%, to K85,200 at 20%, to K110,400 at 30%, then 37%"
+  ],
+  "wrong_if": [
+   "says no refund because PAYE was correctly deducted",
+   "uses the old 37.5% top rate or a K4,800 or K57,600 threshold",
+   "K21,430 (refunds all tax)",
+   "any figure that pro-rates the annual tax-free band to 5 months"
+  ],
+  "support": [
+   {
+    "document_id": "858b6860-a5a3-4f8f-ae93-582130c1d8d8",
+    "title": "The Income Tax (Amendment) Act, 2023",
+    "section": "s.11 (Charging Schedule para 2(1))",
+    "page": 3,
+    "quote": "exceeds sixty- one thousand two hundred Kwacha but does not exceed eighty-five thousand two hundred Kwacha, at the rate of twenty percent"
+   },
+   {
+    "document_id": "858b6860-a5a3-4f8f-ae93-582130c1d8d8",
+    "title": "The Income Tax (Amendment) Act, 2023",
+    "section": "s.11 (Charging Schedule para 2(1)(f))",
+    "page": 3,
+    "quote": "exceeds one hundred and ten thousand four hundred Kwacha, at the rate of thirty-seven percent per annum"
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "Zambia Revenue Authority Practice Note No. 1 of 2026",
+    "section": "PAYE refunds",
+    "page": 77,
+    "quote": "one may apply to ZRA for an assessment of the tax payable based on the annual bands"
+   }
+  ],
+  "status_checked": "The 2023 Act commenced 1 January 2024. Read the later amending Acts in the library: Income Tax (Amendment) Act, 2024 (s.15 amends Charging Schedule para 5 only), Income Tax (Amendment) Act, 2025 No. 10 of 2025 (s.4 amends para 7 and adds a para 8 only) and Income Tax (Amendment) (No. 2) Act, 2025 No. 17 of 2025, in operation 1 January 2026 (s.17 amends para 5 only). None changes para 2(1). ZRA Practice Note No. 1 of 2026 still uses the K5,100 monthly 0% band.",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-minimum-gross-cleaner",
+  "category": "calculation",
+  "question": "I employ a cleaner at my office on the legal minimum. She lives about 6 km away, I don't provide transport, housing or meals, and she brings no tools. What is the minimum total I must pay her each month, including allowances?",
+  "key": "K2,313.10. Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023 (SI No. 48 of 2023, from 1 January 2024), Schedule: a cleaner is category I, minimum basic pay K1,487.00 a month (para 1(a)(iii)). Housing allowance where the employer does not accommodate: 30% of basic salary = K446.10. Transport allowance for living beyond 3 km where no transport is provided: K200.00 (para 3). Lunch allowance where no meals are provided: K180.00 (para 4). Total 1,487 + 446.10 + 200 + 180 = K2,313.10.",
+  "must_have": [
+   "K2,313.10",
+   "K1,487 basic for a category I cleaner (SI No. 48 of 2023)",
+   "housing 30% of basic (K446.10), transport K200, lunch K180"
+  ],
+  "wrong_if": [
+   "K1,487 alone or K1,867 (leaves out housing)",
+   "K1,198 or other figures from the revoked 2011 general order",
+   "housing at 20% or 25% of basic",
+   "adds the domestic worker rate of K1,100"
+  ],
+  "support": [
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 1(a)",
+    "page": 4,
+    "quote": "category I seven Kwacha and fifteen ngwee (K7.15) per hour or one thousand, four hundred and eighty seven Kwacha (K1,487.00) per month"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule, housing allowance",
+    "page": 6,
+    "quote": "pay the employee a monthly housing allowance at the rate of thirty percent of the employee's basic salary"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 3",
+    "page": 5,
+    "quote": "shall be paid a monthly allowance of two hundred Kwacha (K200.00) for transport expenses"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 4",
+    "page": 5,
+    "quote": "entitled to a lunch allowance of one Lunch hundred and eighty Kwacha (K180.00) per month"
+   }
+  ],
+  "status_checked": "SI No. 48 of 2023 revokes the 2011 general order (para 5); --find 'Minimum Wages' and --find 'Employment Code' show no later general order (only a 2024 truck and bus drivers amendment). Parent Act: check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false
+ },
+ {
+  "id": "calc-night-shift-differential",
+  "category": "calculation",
+  "question": "I'm a machine operator in a factory paid the minimum wage for my grade. This month I worked 20 night shifts of 8 hours each, from 22:00 to 06:00, and no overtime. How much extra must my employer pay me for working at night this month?",
+  "key": "K330.24. General Order, SI No. 48 of 2023, Schedule para 1(g): a machine operator is category VII, minimum K13.76 per hour (K2,861.36 a month). The Schedule's night work paragraph: an employee required to work between 18:00 and 06:00 is paid the hourly rate for the category plus a shift differential of fifteen percent of the hourly rate for each hour worked between those hours. All 160 hours (20 x 8) fall between 18:00 and 06:00. 15% x K13.76 = K2.064 per hour; x 160 = K330.24.",
+  "must_have": [
+   "K330.24",
+   "shift differential of 15% of the hourly rate for each hour between 18:00 and 06:00",
+   "category VII hourly rate K13.76 x 160 hours"
+  ],
+  "wrong_if": [
+   "K429.20 or 15% of the full monthly wage",
+   "K1,100.80 or any overtime rate (1.5x) applied to night hours",
+   "a 25% or 10% night premium",
+   "says there is no legal night premium"
+  ],
+  "support": [
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 1(g)",
+    "page": 5,
+    "quote": "category VII thirteen Kwacha and seventy-six ngwee (K13.76) per hour"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule, night work",
+    "page": 6,
+    "quote": "a shift differential at the rate of fifteen percent of the employee's hourly rate of pay for each hour worked between those hours"
+   }
+  ],
+  "status_checked": "Same order as calc-minimum-gross-cleaner: SI No. 48 of 2023 in operation 1 January 2024, no later general order in the library. check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false
+ }
+]

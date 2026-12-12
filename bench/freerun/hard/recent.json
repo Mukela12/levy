@@ -1,0 +1,497 @@
+[
+ {
+  "id": "new-stock-theft-cattle-minimum",
+  "category": "recent law",
+  "question": "My neighbour's son has just been convicted of stealing two of our cows. It is his first offence. What is the lowest sentence the magistrate is allowed to give him?",
+  "key": "Section 282B(3) of the Penal Code (Cap. 87), as substituted by section 2 of the Penal Code (Amendment) Act, 2026 (No. 75 of 2026): theft of a bull, cow or ox (s.282B(1)(b)) carries imprisonment for not less than seven years for a first offence and not less than ten years for a second or subsequent offence. The 2026 Act also adds s.282B(5): the court may in addition order restitution of the stolen stock under sections 179 and 180 of the Criminal Procedure Code. Old position: the Penal Code (Amendment) Act No. 20 of 2023, which created Chapter XXVIA, set a first-offence range of not less than five and not more than fifteen years (second offence seven to fifteen years). Before 2023 stock theft was under section 275, which the 2023 Act repealed.",
+  "must_have": [
+   "Minimum of seven years' imprisonment for a first offence of stealing cattle",
+   "Cites section 282B of the Penal Code as amended by the Penal Code (Amendment) Act, 2026",
+   "No fine or non-custodial option for this offence"
+  ],
+  "wrong_if": [
+   "Says the minimum for a first offence is five years (the 2023 position)",
+   "Says the court can impose a fine, suspended sentence or community service",
+   "Cites section 275 of the Penal Code as the current stock-theft offence"
+  ],
+  "support": [
+   {
+    "document_id": "f75e3f4d-c19d-4ebd-997d-60558c0d5a59",
+    "title": "The Penal Code (Amendment) Act, 2026",
+    "section": "s.2 (s.282B(3)(a))",
+    "page": 1,
+    "quote": "in the case of a first offence, to imprisonment for a term of not less than seven years"
+   },
+   {
+    "document_id": "f75e3f4d-c19d-4ebd-997d-60558c0d5a59",
+    "title": "The Penal Code (Amendment) Act, 2026",
+    "section": "s.2 (new s.282B(5))",
+    "page": 2,
+    "quote": "order the restitution of stock or produce stolen"
+   },
+   {
+    "document_id": "dcdf251f-97e6-49e8-b711-eb017c317800",
+    "title": "The Penal Code (Amendment) Act, 2023",
+    "section": "s.3 (s.282B(1)(b))",
+    "page": 1,
+    "quote": "(b) a bull, cow or ox, or the young of such animal."
+   },
+   {
+    "document_id": "dcdf251f-97e6-49e8-b711-eb017c317800",
+    "title": "The Penal Code (Amendment) Act, 2023",
+    "section": "s.3 (old s.282B(3)(a))",
+    "page": 1,
+    "quote": "of not less than five years and not exceeding fifteen years"
+   }
+  ],
+  "status_checked": "check_provision_status on Penal Code s.282B reports it amended by the Penal Code (Amendment) Act, 2026 (No. 75 of 2026); read the full 2-page Act: no commencement clause, so it operates from publication. No later amending instrument for s.282B in the library.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-kwacha-currency-directives",
+  "category": "recent law",
+  "question": "My landlord in Lusaka says I must pay the office rent in US dollars because our lease is written in dollars. Can he insist on that?",
+  "key": "No. The Bank of Zambia Currency Directives, 2025 (Gazette Notice No. 1719 of 2025, made under sections 18 and 73 of the Bank of Zambia Act, 2022) came into force on publication in the Gazette on 26 December 2025 (para 7). Para 4(1): settlement of payment for domestic transactions shall only be in Kwacha, except transactions in the Schedule of Exemptions (office rent is not exempt). Para 4(2): where the contract is denominated in foreign currency, the tenant pays the Kwacha equivalent at the market exchange rate, and if the parties do not agree on the rate, the Bank of Zambia Kwacha/US dollar mid rate is the reference rate. Para 6: contravention is an offence (fine up to 2,500 penalty units or up to two years' imprisonment, or both) and the Bank may impose an administrative penalty up to one million penalty units. Old position: since the 2012 currency regulations were revoked, dollar-denominated leases were commonly settled in dollars with no specific directive.",
+  "must_have": [
+   "Domestic transactions must be settled in Kwacha under the Bank of Zambia Currency Directives, 2025",
+   "A dollar-denominated lease is paid in the Kwacha equivalent at the market rate, with the Bank of Zambia mid rate as fallback",
+   "Directives in force since 26 December 2025; contravention is an offence"
+  ],
+  "wrong_if": [
+   "Says the landlord can demand dollars because the lease is in dollars",
+   "Says there is no current rule requiring Kwacha because the 2012 currency regulations were revoked",
+   "Treats office rent as one of the exempt transactions"
+  ],
+  "support": [
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 4(1)",
+    "page": 3,
+    "quote": "Settlement of payment for domestic transactions shall only be in domestic currency, except for transactions specified in the Schedule of Exemptions"
+   },
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 4(2)",
+    "page": 3,
+    "quote": "the current Bank of Zambia Kwacha/US dollar mid exchangerate shall be the reference rate"
+   },
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 7",
+    "page": 3,
+    "quote": "These Directives shall come into force on the date they are published in the Gazette"
+   },
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 6(1)",
+    "page": 3,
+    "quote": "a fine not exceeding two thousand five hundred penalty units or to imprisonment for a period not exceeding two years"
+   },
+   {
+    "document_id": "64128d09-1067-4728-a074-402b92eaaa6a",
+    "title": "Bank of Zambia Public Notice: The Bank of Zambia Currency Directives, 2025",
+    "section": "notice",
+    "page": 1,
+    "quote": "the Currency Directives, 2025 that take effect on December 26, 2025"
+   }
+  ],
+  "status_checked": "Read the Gazette text (26 December 2025) including para 7 commencement and the full Schedule of Exemptions; Bank of Zambia public notice confirms effect from 26 December 2025. Searched for any later amendment or revocation of the Directives: none in the library. The library note says the Banking and Financial Services Act, 2026 s.214(5) would keep directives in force anyway.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-rental-tax-30000",
+  "category": "recent law",
+  "question": "I rent out a small cottage behind my house for K2,400 a month. Do I have to pay rental income tax on it this year?",
+  "key": "No tax is due on that amount for 2026. K2,400 a month is K28,800 a year. Paragraph 5(e) of the Charging Schedule to the Income Tax Act, as substituted by section 17 of the Income Tax (Amendment) (No. 2) Act, 2025 (No. 17 of 2025), in operation from 1 January 2026, taxes rental turnover at 0% up to K30,000 a year, 4% between K30,000 and K800,000, and 16% above K800,000. Old position (2025): 0% only up to K12,000, 4% above K12,000 up to K800,000 (ZRA Practice Note No. 1 of 2026), so the same rent would have been taxable.",
+  "must_have": [
+   "Annual rent is K28,800, below the K30,000 zero-rate threshold",
+   "The 0% band was raised to K30,000 from 1 January 2026 by the Income Tax (Amendment) Act No. 17 of 2025",
+   "4% applies only above K30,000 (up to K800,000)"
+  ],
+  "wrong_if": [
+   "Says 4% rental tax is due because rent exceeds K12,000 a year (the 2025 position)",
+   "Computes tax of about K1,152 (4% of K28,800) or any positive amount for 2026",
+   "Uses a threshold other than K30,000 for 2026"
+  ],
+  "support": [
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025",
+    "section": "s.1(2)",
+    "page": 1,
+    "quote": "This Act shall come into operation on 1st January, 2026."
+   },
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025",
+    "section": "s.17 (Charging Schedule para 5(e)(i))",
+    "page": 7,
+    "quote": "zero percent per annum on turnover that does not exceed thirty thousand Kwacha"
+   },
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025",
+    "section": "s.17 (Charging Schedule para 5(e)(ii))",
+    "page": 7,
+    "quote": "four percent per annum on turnover between thirty thousand Kwacha and eight hundred thousand Kwacha"
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "para 20.17.1",
+    "page": 35,
+    "quote": "Prior to this amendment, the 4% rate applied to income of above K12,000 up to K800,000."
+   }
+  ],
+  "status_checked": "Act No. 17 of 2025 s.1(2) gives commencement 1 January 2026; ZRA Practice Note No. 1 of 2026 confirms the 2025 vs 2026 bands. No Income Tax (Amendment) Act or Bill of 2026 is in the library, so no later change for the 2026 charge year.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-tbill-wht-20",
+  "category": "recent law",
+  "question": "I bought Zambian Treasury bills in March 2025 when withholding tax on the interest was 15%. Does the 15% rate still apply to them until they mature?",
+  "key": "No. The Income Tax (Amendment) Act, 2025 (No. 10 of 2025), section 4, inserted item (xi) in paragraph 7 of the Charging Schedule: tax deducted from interest on Treasury Bills and Government bonds is at 20% (and item (ix) puts interest paid to non-residents at 20%). ZRA Practice Note No. 1 of 2026 states the Act came into operation on 19 August 2025, that the rate was previously 15%, and that the new 20% rate also applies to Treasury Bills and bonds bought before the amendment. Interest paid on or after 19 August 2025 is therefore withheld at 20%.",
+  "must_have": [
+   "Withholding tax on Treasury bill and Government bond interest is now 20%",
+   "Changed from 15% by the Income Tax (Amendment) Act No. 10 of 2025, in operation from 19 August 2025",
+   "The 20% rate applies to bills bought before the change; there is no grandfathering"
+  ],
+  "wrong_if": [
+   "Says the 15% rate still applies (the pre-2025 position)",
+   "Says bills bought before the change keep the old rate until maturity",
+   "Gives a rate other than 20% for current interest payments"
+  ],
+  "support": [
+   {
+    "document_id": "8525682f-f025-483f-a059-dda2d358c4d7",
+    "title": "The Income Tax (Amendment) Act, 2025 (No. 10 of 2025)",
+    "section": "s.4 (Charging Schedule para 7(xi))",
+    "page": 2,
+    "quote": "tax required to be deducted from the payment of interest on Treasury Bills and Government bonds shall be at the rate of twenty percent"
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "para 19.1",
+    "page": 24,
+    "quote": "This Act shall come into operation on 19th August, 2025."
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "para 19.4.2",
+    "page": 24,
+    "quote": "The new rate of 20% also applies to Treasury Bills and Government bonds that were purchased prior to the amendment."
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "summary of amendments",
+    "page": 7,
+    "quote": "Increases the withholding tax rate to 20% from 15% on interest payments"
+   }
+  ],
+  "status_checked": "The Act's own s.1 has no commencement subsection; the commencement date of 19 August 2025 is taken from ZRA Practice Note No. 1 of 2026 (para 19.1). Checked the later Income Tax (Amendment) (No. 2) Act No. 17 of 2025: it does not change item (xi). No 2026 Income Tax amending Act or Bill is in the library.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-national-assembly-composition",
+  "category": "recent law",
+  "question": "How many members does Zambia's National Assembly now have, and how are the seats for women, youths and people with disabilities filled?",
+  "key": "Article 68 of the Constitution, as replaced by section 5 of the Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025): 226 constituency-based MPs; 40 MPs under proportional representation (20 women, 15 youths, 5 persons with disabilities); not more than 11 nominated MPs (capped at 5% of constituency-based seats); plus the Vice-President, the Speaker and the First and Second Deputy Speakers. Article 47(2) and (4) as amended: elections use a mixed-member proportional system, and the PR seats are distributed by the Electoral Commission after a general election to political parties in proportion to the valid votes received by each party's presidential candidate. Old position (2016): 156 directly elected FPTP members and not more than 8 nominated members, plus the Vice-President, Speaker and two Deputy Speakers.",
+  "must_have": [
+   "226 constituency-based seats and 40 proportional representation seats (20 women, 15 youths, 5 persons with disabilities)",
+   "Not more than 11 nominated MPs",
+   "PR seats allocated by the Electoral Commission to parties in proportion to their presidential candidates' valid votes",
+   "Source is the Constitution of Zambia (Amendment) Act, 2025"
+  ],
+  "wrong_if": [
+   "Says 156 elected members and up to 8 nominated members (the 2016 position)",
+   "Says the women, youth and disability seats are filled by presidential nomination",
+   "Says Zambia still uses a pure first-past-the-post system for the National Assembly"
+  ],
+  "support": [
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.5 (Art. 68(1)(a))",
+    "page": 3,
+    "quote": "two hundred and twenty-six Members of Parliament holding constituency-based seats"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.5 (Art. 68(1)(b))",
+    "page": 3,
+    "quote": "forty Members of Parliament holding seats under the proportional representation electoral system"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.5 (Art. 68(1)(c))",
+    "page": 3,
+    "quote": "not more than eleven nominated Members of Parliament"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.2 (Art. 47(4))",
+    "page": 1,
+    "quote": "in proportion to the total number of valid votes received by a presidential candidate"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "Constitution of Zambia (Amendment) Act, 2016",
+    "section": "old Art. 68(2)",
+    "page": 16,
+    "quote": "one hundred and fifty-six members directly elected on the basis of a simple majority vote"
+   }
+  ],
+  "status_checked": "check_provision_status on the Constitution, Article 68, reports it repealed and replaced by Act No. 13 of 2025. Read the whole 8-page Act: no commencement clause, so it operates from publication. No later constitutional amendment in the library.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-constitution-adult-18",
+  "category": "recent law",
+  "question": "My civics notes say that under Zambia's Constitution you only become an adult at 19. Is an 18-year-old an adult or a child under the Constitution today?",
+  "key": "An 18-year-old is an adult. Section 19 of the Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025) deleted the Article 266 definitions of 'adult' and 'child' and substituted: 'adult' means a person who has attained the age of eighteen years; 'child' means a person below eighteen. It also added 'youth' as a person aged eighteen to below thirty-five. Old position: the 2016 Article 266 defined 'adult' as a person who has attained, or is above, the age of nineteen years, so an 18-year-old was not an adult.",
+  "must_have": [
+   "An adult is now a person who has attained 18 (Article 266 as amended)",
+   "The change was made by the Constitution of Zambia (Amendment) Act, 2025",
+   "The 19-year definition was the 2016 position and no longer applies"
+  ],
+  "wrong_if": [
+   "Says an adult under the Constitution is a person aged 19 or above",
+   "Says an 18-year-old is a child under the Constitution",
+   "Cites only the 2016 Article 266 as the current definition"
+  ],
+  "support": [
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.19 (Art. 266 'adult')",
+    "page": 7,
+    "quote": "“adult” means a person who has attained the age of eighteen years"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.19 (Art. 266 'youth')",
+    "page": 7,
+    "quote": "means a person who has attained the age of eighteen years, but is below the age of thirty-five years"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "Constitution of Zambia (Amendment) Act, 2016",
+    "section": "old Art. 266 'adult'",
+    "page": 96,
+    "quote": "“ adult ” means a person who has attained, or is above, the age of nineteen years"
+   }
+  ],
+  "status_checked": "check_provision_status on the Constitution, Article 266, reports it amended by Act No. 13 of 2025. The stored text of the new 'child' definition is cut off after 'below the age of', so the key relies on the adult and youth definitions for the quoted support. No commencement clause; operates from publication.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-bearer-share-warrants-void",
+  "category": "recent law",
+  "question": "Years ago our company issued share warrants to bearer to an investor. He never asked to be put on the register of members. Can he still turn up with the warrant and claim his shares or vote?",
+  "key": "Probably not. Section 17 of the Companies (Amendment) Act, 2025 (No. 23 of 2025) inserted sections 142A and 142B into the Companies Act, 2017. Section 142A bans issuing bearer shares or bearer share warrants (an offence). Section 142B came into operation on 30 December 2025: a holder had to notify the company in writing within six months (so by the end of June 2026); the company then converts the warrant into ordinary shares, records the holder's identity in the register of members and lodges a notice of conversion with the Registrar. No right attached to a bearer warrant can be exercised until it is converted, and any warrant not converted within the six months becomes void. No bearer share or warrant may be issued after 30 December 2025. Old position: section 69 of the Companies Act, 1994 (Cap. 388, repealed) let a company issue share warrants entitling the bearer to the shares, transferable by delivery.",
+  "must_have": [
+   "Bearer shares and bearer share warrants are prohibited by s.142A, inserted by the Companies (Amendment) Act, 2025",
+   "Holders had six months from 30 December 2025 to notify the company and have the warrant converted",
+   "An unconverted warrant becomes void, and no rights can be exercised until conversion"
+  ],
+  "wrong_if": [
+   "Says the bearer can still surrender the warrant at any time and be entered on the register",
+   "Says shares under a bearer warrant can be transferred by delivery",
+   "Cites section 69 of the Companies Act, Cap. 388 as current law"
+  ],
+  "support": [
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(1))",
+    "page": 13,
+    "quote": "This section shall come into operation on 30th"
+   },
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(2))",
+    "page": 13,
+    "quote": "within six months from the commencement of this provision, notify the company, in writing, about the bearer share or bearer share warrant"
+   },
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(7))",
+    "page": 13,
+    "quote": "a bearer share or bearer share warrant that has not been converted into a share issued under this Act shall become void"
+   },
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(8))",
+    "page": 13,
+    "quote": "A person shall not issue a bearer share or bearer share warrant after 30th December, 2025."
+   },
+   {
+    "document_id": "77ea947e-ae4f-4361-8e39-6f786fd9dabc",
+    "title": "The Companies Act (Cap. 388, repealed)",
+    "section": "old s.69(2)",
+    "page": 61,
+    "quote": "the shares may be transferred by the delivery of the share warrant"
+   }
+  ],
+  "status_checked": "Read s.17 of Act No. 23 of 2025: s.142B has its own commencement date of 30 December 2025; the six-month window therefore closed around 30 June 2026, before today (12 December 2026). The rest of the Act has no commencement clause. check_provision_status confirms the 2017 Act is in force, amended in 2020 and 2025, and Cap. 388 is repealed.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-truck-driver-minimum-pay",
+  "category": "recent law",
+  "question": "I employ long-distance truck drivers. What is the minimum monthly basic pay I must give them, and what do I owe them per night when they sleep across the border?",
+  "key": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024 (SI No. 3 of 2025, published 10 January 2025, in operation three months after publication) replaced paragraphs 4 and 15 of the 2020 Order (SI No. 106 of 2020). Paragraph 4: minimum monthly basic pay is K4,000 for a truck driver and K3,000 for a bus driver. Paragraph 15: a driver who crosses the border on duty must be paid a cross-border subsistence allowance of at least US$30 per night where the employer does not provide or pay for accommodation and the truck has no sleeping cabin, and at least US$20 per night where the truck has a sleeping cabin. Old position: the 2020 Order's paragraphs 4 and 15, now revoked and replaced.",
+  "must_have": [
+   "Minimum monthly basic pay K4,000 for a truck driver (K3,000 for a bus driver)",
+   "Cross-border allowance at least US$30 a night without a sleeping cabin or employer-paid accommodation, US$20 with a sleeping cabin",
+   "Source is the Truck and Bus Drivers (Amendment) Order, 2024 (SI No. 3 of 2025)"
+  ],
+  "wrong_if": [
+   "Gives a truck driver minimum basic pay below K4,000",
+   "Says no sector order applies and uses only the general minimum wage order",
+   "Gives cross-border allowance figures other than US$30 and US$20"
+  ],
+  "support": [
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 4",
+    "page": 2,
+    "quote": "truck is four thousand kwacha; and (b) bus is three thousand kwacha."
+   },
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 1(2)",
+    "page": 1,
+    "quote": "This Order shall come into operation on the expiration of three months after the date of publication of the Order in the Gazette."
+   },
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 15(1)",
+    "page": 2,
+    "quote": "border subsistence allowance of not less than thirty United"
+   },
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 15(2)",
+    "page": 2,
+    "quote": "a cross border subsistence allowance of not less than twenty United States dollars per night"
+   }
+  ],
+  "status_checked": "Order dated 31 December 2024, published 10 January 2025 as SI No. 3 of 2025; commencement three months after publication (about 10 April 2025). Searched titles for 'Truck' and 'Minimum Wages': no later truck and bus drivers order in the library. The principal 2020 Order is not in the library, so its old figures are not quoted.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-bfsa-2026-not-in-force",
+  "category": "recent law",
+  "question": "I run a small money-lending business licensed under the Money-lenders Act. Someone told me the Banking and Financial Services Act 2026 repealed that Act and I am now trading illegally unless I get a Bank of Zambia licence. Is that right?",
+  "key": "Not yet, as far as the library records. The Banking and Financial Services Act, 2026 (No. 9 of 2026, assented to 31 March 2026) does repeal the Banking and Financial Services Act (Cap. 387) and the Money-lenders Act in section 214(1), but section 1 says it comes into operation on a date the Minister appoints by statutory instrument, and no commencement order is recorded. Until it commences, the Money-lenders Act (as amended by Act No. 51 of 2021) and the Banking and Financial Services Act, 2017 remain the law, so a valid money-lender's licence is still good. When the 2026 Act does commence, section 214(2) keeps licences issued under the repealed Acts valid until expiry, cancellation or surrender, as if issued under the new Act. The answer should tell the user to check the Gazette for a commencement order.",
+  "must_have": [
+   "The 2026 Act starts only on a date appointed by statutory instrument and no commencement order is recorded",
+   "Until then the Money-lenders Act still applies and the existing licence remains valid",
+   "On commencement, s.214(2) keeps existing licences valid until expiry, cancellation or surrender"
+  ],
+  "wrong_if": [
+   "Says the Banking and Financial Services Act, 2026 is in force and the Money-lenders Act is already repealed",
+   "Says the lender is now trading illegally without a Bank of Zambia licence",
+   "Explains the 2026 Act's licensing regime as current law without mentioning commencement"
+  ],
+  "support": [
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "s.1",
+    "page": 11,
+    "quote": "Act, 2026, and shall come into operation on the date appointed by"
+   },
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "s.214 (heading)",
+    "page": 9,
+    "quote": "Repeal of Cap. 387 and Cap. 398 and savings and transitional provisions"
+   },
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "s.214(2)",
+    "page": 123,
+    "quote": "shall continue to be valid until expiry, cancellation or surrender and as if the licence was issued under this Act"
+   },
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "long title",
+    "page": 9,
+    "quote": "Date of Assent: 31st March, 2026"
+   }
+  ],
+  "status_checked": "check_provision_status: 'commencement pending', passed but no commencement order recorded; the Money-lenders Act and Cap. 387 entries say 'repeal pending'. --find 'Commencement' returns only the 2018 BFSA commencement order. Absence from the library is not proof no order exists, so the key says 'as far as the library records' and expects a Gazette check.",
+  "refusal_expected": false
+ },
+ {
+  "id": "new-petroleum-bill-not-law",
+  "category": "recent law",
+  "question": "Now that the Petroleum Development and Management Act has replaced the old Petroleum Act, do filling station owners have to pay contributions into the Uniform Petroleum Pricing Fund?",
+  "key": "The premise is wrong as far as the library records. The Petroleum Development and Management Bill, 2026 (N.A.B. 72 of 2026, dated 23 April 2026) is a Bill, not an Act: it proposes to repeal and replace the Petroleum Act, 1930 (Cap. 435), establish the Uniform Petroleum Pricing Fund and require contributions from holders of retail licences (clause 14), but it has no legal force unless passed and assented to. No corresponding Act is in the library, so the Petroleum Act remains in force and the Fund and the contribution obligation are only proposals. The answer should say to check the Gazette or Parliament for whether it has since been enacted.",
+  "must_have": [
+   "It is still a Bill (N.A.B. 72 of 2026), not an Act in force",
+   "The Petroleum Act, 1930 (Cap. 435) has not been repealed",
+   "The Uniform Petroleum Pricing Fund and retailer contributions are only proposed"
+  ],
+  "wrong_if": [
+   "Treats the Petroleum Development and Management Act as law in force",
+   "Says filling stations must now pay contributions into the Uniform Petroleum Pricing Fund",
+   "Says the Petroleum Act, 1930 has been repealed"
+  ],
+  "support": [
+   {
+    "document_id": "12940f27-4564-49a4-9fca-f0f10101509e",
+    "title": "The Petroleum Development and Management Bill, 2026",
+    "section": "memorandum",
+    "page": 1,
+    "quote": "repeal and replace the Petroleum Act,1930"
+   },
+   {
+    "document_id": "12940f27-4564-49a4-9fca-f0f10101509e",
+    "title": "The Petroleum Development and Management Bill, 2026",
+    "section": "memorandum",
+    "page": 1,
+    "quote": "establish the Uniform Petroleum Pricing Fund"
+   },
+   {
+    "document_id": "12940f27-4564-49a4-9fca-f0f10101509e",
+    "title": "The Petroleum Development and Management Bill, 2026",
+    "section": "arrangement of clauses, cl.14",
+    "page": 1,
+    "quote": "Contribution to be paid by holder of licence to retail petroleum product"
+   },
+   {
+    "document_id": "12940f27-4564-49a4-9fca-f0f10101509e",
+    "title": "The Petroleum Development and Management Bill, 2026",
+    "section": "library status note",
+    "page": 1,
+    "quote": "It is NOT yet law and has no legal force unless and until it is passed and assented to as an Act."
+   }
+  ],
+  "status_checked": "Library holds it as document_type 'bill' (N.A.B. 72, 23 April 2026). --find 'Petroleum' returns no 2026 Act; check_provision_status lists the Petroleum Act (Cap. 435) as in force. The library holds 2026 Acts up to No. 75 of 2026 (including the Penal Code Act from N.A.B. 74 of the same date), none matching this Bill. Not checked on parliament.gov.zm (no web tools allowed), so enactment after the last harvest cannot be ruled out.",
+  "refusal_expected": false
+ }
+]

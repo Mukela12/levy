@@ -1,0 +1,2305 @@
+[
+ {
+  "id": "calc-domestic-separation-completed-years",
+  "category": "calculation",
+  "question": "Our maid has worked for us for 7 years and 5 months. We pay her K1,100 a month plus K200 transport because she lives about 5 km away. We are relocating and ending her employment, and she is not on a gratuity contract. What is the minimum separation package Zambian law requires us to pay her?",
+  "key": "K3,300. Paragraph 5(1) of the Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023 (SI No. 49 of 2023, in operation 1 January 2024) gives a domestic worker whose contract is terminated separation benefits of not less than one month's basic pay for every two completed years of service, plus any other dues. 7 years 5 months contains 3 completed two-year periods (the extra 1 year 5 months does not count). Basic pay is K1,100; the K200 transport allowance under paragraph 6 is not basic pay. 3 x K1,100 = K3,300. Any other dues (for example unpaid leave or notice) are on top, and paragraph 5(2) bars getting both separation benefits and gratuity.",
+  "must_have": [
+   "K3,300",
+   "one month's basic pay for every two completed years of service (SI No. 49 of 2023, paragraph 5)",
+   "only 3 completed two-year periods count; the K200 transport allowance is excluded"
+  ],
+  "wrong_if": [
+   "K3,900 (adds the transport allowance to basic pay)",
+   "K4,079 or any pro-rated figure for the part period (3.7 periods)",
+   "K8,140 or one month per year of service (7 x K1,100 or 7.4 x K1,100)",
+   "relies on the revoked 2011 domestic workers order"
+  ],
+  "support": [
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "para 5(1)",
+    "page": 2,
+    "quote": "separation benefits of not less than one month's basic pay for every two completed years of service"
+   },
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "para 4(1)",
+    "page": 2,
+    "quote": "one thousand, one hundred Kwacha (K1,100.00) per month"
+   },
+   {
+    "document_id": "2607621c-e34d-4edd-8f2c-02ea96cf17cc",
+    "title": "The Employment Code (Domestic Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "para 6",
+    "page": 2,
+    "quote": "shall be paid a monthly allowance of two hundred Kwacha (K200.00) for transport expenses"
+   }
+  ],
+  "status_checked": "SI No. 49 of 2023 is the only domestic workers order in the library (--find 'Domestic Worker'); paragraph 8 revokes the 2011 order; no later amending order found with --find 'Minimum Wages'. Parent Act checked: check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-leave-pay-full-pay-formula",
+  "category": "calculation",
+  "question": "I joined a company on 1 March 2025 on a permanent contract and resigned with proper notice; my last day was 31 August 2026. I took 23 days of leave in that time. My pay is K5,200 basic, K1,560 housing allowance, K300 transport allowance and K180 lunch allowance a month. How much should they pay me for my untaken leave?",
+  "key": "K3,620. Section 36(1) Employment Code Act, 2019: annual leave on full pay at a rate of at least two days per month; section 36(5): accumulated leave is paid in wages when the contract terminates. 18 months (1 March 2025 to 31 August 2026) x 2 days = 36 days accrued; 36 - 23 taken = 13 days. Section 37 and the Fifth Schedule: leave benefits = (FP x D) / 26, where FP is full pay. Section 3 defines full pay as basic pay plus allowances (excluding bonus): 5,200 + 1,560 + 300 + 180 = K7,240. 7,240 x 13 / 26 = K3,620.",
+  "must_have": [
+   "K3,620",
+   "13 days owed (36 accrued at 2 days a month for 18 months, less 23 taken)",
+   "Fifth Schedule formula: full pay x accrued days / 26",
+   "full pay includes the allowances, not only basic pay"
+  ],
+  "wrong_if": [
+   "K2,600 (uses basic pay only)",
+   "K3,137 or anything dividing by 30 calendar days",
+   "K4,280 or any figure using 21.67 or 22 working days as the divisor",
+   "says nothing is owed because leave only accrues after 12 months"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.36(1)",
+    "page": 27,
+    "quote": "annual leave on full pay at a rate of at least two days per month"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.36(5)",
+    "page": 28,
+    "quote": "the employer shall pay wages to the employee for the period of the accumulated leave"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "Fifth Schedule",
+    "page": 78,
+    "quote": "(FPx D) ) 26days where FP=fullpay D =number of accruedleave days"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.3 'full pay'",
+    "page": 10,
+    "quote": "full pay means basic pay, allowances and the cash equivalent of any allowances in kind"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026). Fifth Schedule read on the stored page (the formula is OCR'd as '(FPx D) ) 26days', i.e. FP x D divided by 26 days).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-fixed-term-early-termination",
+  "category": "calculation",
+  "question": "I was on a 2-year fixed-term contract at K6,000 basic pay plus K1,800 housing allowance a month. After 14 months my employer ended the contract with immediate effect, not for misconduct, gave no notice and paid me nothing. The contract has no notice clause and I had used all my leave. Under Zambian law, what is the minimum they owe me?",
+  "key": "K28,800. Section 53(2)(c) Employment Code Act, 2019: where the contract has no notice clause, a contract of more than three months needs thirty days' notice; section 53(4): an employer who gives no notice pays the wages the employee would have received during the notice period, i.e. one month's wages including the housing allowance (wage covers all pay fixed by the contract): 6,000 + 1,800 = K7,800. Section 53(6) and section 73(2): where a long-term contract (over 12 months, s.3) is terminated, gratuity is prorated; section 73(1) sets it at not less than 25% of basic pay earned: 25% x K6,000 x 14 months = K21,000 (housing excluded because gratuity is on basic pay). Total K7,800 + K21,000 = K28,800.",
+  "must_have": [
+   "K28,800 in total",
+   "30 days' notice pay of K7,800 (s.53(2)(c) and (4)), housing included",
+   "prorated gratuity of K21,000 = 25% x K6,000 x 14 months (s.53(6), s.73)"
+  ],
+  "wrong_if": [
+   "no gratuity because the contract did not run to its end",
+   "gratuity on basic plus housing (K27,300)",
+   "K6,000 notice pay (basic only) or 14 days' notice",
+   "pays the remaining 10 months of the contract as of right"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.53(2)(c)",
+    "page": 35,
+    "quote": "thirty days for a contract of employment of more than three months"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.53(4)",
+    "page": 35,
+    "quote": "shall pay the employee the wages that the employee would have received if the employee had worked during the notice period"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.53(6)",
+    "page": 35,
+    "quote": "Where an employer terminates a long-term contract of employment under this section, the employer shall pay the employee gratuity which is prorated"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.73(1)",
+    "page": 45,
+    "quote": "five percent of the employee’s basic pay earned during the contract period"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-gratuity-salary-increase",
+  "category": "calculation",
+  "question": "My 3-year contract ends next month. For the first 24 months my basic pay was K9,000 and for the last 12 months it was K10,000. I also get K3,000 housing and K500 transport allowance every month. The contract just says gratuity will be paid 'as provided by law'. What is the minimum gratuity I should receive?",
+  "key": "K84,000. Section 73(1) Employment Code Act, 2019: at the end of a long-term contract the employer pays gratuity of not less than 25% of the employee's basic pay earned during the contract period (section 3 defines gratuity as based on basic pay earnings and basic pay as pay before allowances). Basic pay earned: 24 x K9,000 = K216,000 plus 12 x K10,000 = K120,000, total K336,000. 25% x K336,000 = K84,000. Allowances are excluded.",
+  "must_have": [
+   "K84,000",
+   "25% of basic pay actually earned over the whole contract (s.73(1))",
+   "housing and transport allowances excluded"
+  ],
+  "wrong_if": [
+   "K90,000 (25% of the final K10,000 basic for all 36 months)",
+   "K121,500 or any figure that includes allowances",
+   "K27,000 or K30,000 (25% of one year's pay or a month per year)",
+   "a rate other than 25%"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.73(1)",
+    "page": 45,
+    "quote": "An employer shall, at the end of a long-term contract"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.3 'basic pay'",
+    "page": 10,
+    "quote": "basic pay means the standard rate of pay before additional payments such as allowances and bonuses"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.3 'gratuity'",
+    "page": 10,
+    "quote": "based on basic pay earnings that have accrued to the employee during the term of service"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026). check_provision_status for s.73 says no change recorded.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-redundancy-late-payment",
+  "category": "calculation",
+  "question": "I was declared redundant after exactly 6 years with the company. My basic pay was K8,000 a month with no allowances. My last day of duty was 30 June, but the company only paid my redundancy package on 30 September and did not pay me anything for July to September. It did not apply for any exemption. Under Zambia's Employment Code, what is the minimum I should have received in total?",
+  "key": "K120,000. Section 55(3)(a) Employment Code Act, 2019: minimum redundancy payment of not less than two months' pay for every year served (section 54(1)(d): two months' basic pay for each year served): 2 x K8,000 x 6 = K96,000. Section 55(3)(b): the payment is due not later than the last day of duty, and where the employer cannot pay then, it must continue to pay full wages until the package is paid: July, August and September = 3 x K8,000 = K24,000. Total K96,000 + K24,000 = K120,000. (Section 56 exemption not applied for.)",
+  "must_have": [
+   "K120,000 in total",
+   "K96,000 redundancy = 2 months' pay x 6 years (s.55(3)(a))",
+   "K24,000 = full wages for the 3 months until the package was paid (s.55(3)(b))"
+  ],
+  "wrong_if": [
+   "K96,000 only (ignores the continued wages)",
+   "K48,000 (one month per year, the old general order formula)",
+   "K144,000 or any figure using three months per year",
+   "claims interest is the only remedy for the late payment"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.55(3)(a)",
+    "page": 37,
+    "quote": "be entitled to a minimum redundancy payment of not less than two months’ pay for every year served"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.55(3)(b)",
+    "page": 37,
+    "quote": "the employer shall continue to pay the employee full wages until the redundancy package is paid"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.54(1)(d)",
+    "page": 36,
+    "quote": "the severance pay shall be a lumpsum of two months’ basic pay for each year served"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-guard-overtime",
+  "category": "calculation",
+  "question": "I work as a security guard and my basic pay is K3,600 a month. Last week I worked 66 hours, all on my normal working days (no rest day or public holiday). How much overtime pay am I owed for that week?",
+  "key": "K135. Section 75(2) Employment Code Act, 2019: a watchperson or guard is paid overtime only for hours in excess of sixty a week, at one and a half times the hourly rate (not the 48-hour threshold in s.75(1)). Section 75(4)(b): the hourly rate of a full-time guard is monthly basic wages divided by 240 hours: K3,600 / 240 = K15. Overtime rate 1.5 x K15 = K22.50. Hours over 60: 66 - 60 = 6. 6 x K22.50 = K135.",
+  "must_have": [
+   "K135",
+   "overtime for a guard starts after 60 hours a week, not 48 (s.75(2))",
+   "hourly rate = monthly basic / 240 for a guard (s.75(4)(b)) = K15"
+  ],
+  "wrong_if": [
+   "K405 (uses the 48-hour threshold: 18 hours x K22.50)",
+   "K155.77 or any figure using the 208-hour divisor",
+   "K180 or double time",
+   "says guards get no overtime"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.75(2)",
+    "page": 46,
+    "quote": "An employer shall pay a watchperson or guard who works in excess of sixty hours a week one and half times"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.75(4)(b)",
+    "page": 46,
+    "quote": "by two hundred and forty hours for a full-time watchperson or guard"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-maternity-twins-return-date",
+  "category": "calculation",
+  "question": "I gave birth to twins on 10 February 2026 and my maternity leave started that day; I am taking all of it after the birth. Under Zambia's Employment Code, on what date am I due back at work?",
+  "key": "Tuesday 16 June 2026. Section 41(1) Employment Code Act, 2019: fourteen weeks maternity leave; section 41(2): in the case of a multiple birth it is extended by a further four weeks, so 18 weeks (126 days). Counting from 10 February 2026, the leave covers 10 February to 15 June 2026, and she resumes on 16 June 2026 (10 Feb + 126 days). Extension for a premature child under s.41(5) would be on top if a doctor recommends it.",
+  "must_have": [
+   "16 June 2026 (last day of leave 15 June 2026)",
+   "18 weeks: 14 weeks plus 4 weeks for a multiple birth (s.41(1) and (2))"
+  ],
+  "wrong_if": [
+   "19 May 2026 (14 weeks only, ignores the twins extension)",
+   "12 weeks or 16 weeks of leave",
+   "26 weeks or any figure not from s.41"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.41(1)",
+    "page": 29,
+    "quote": "entitled to fourteen weeks maternity leave to be taken"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "s.41(2)",
+    "page": 30,
+    "quote": "in the case of a multiple birth be extended for a further period of four weeks"
+   }
+  ],
+  "status_checked": "check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026). Date arithmetic checked with Python datetime: 2026-02-10 + 18 weeks = 2026-06-16 (a Tuesday, not a public holiday).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-paye-refund-2026",
+  "category": "calculation",
+  "question": "I earned K18,000 a month from January to May 2026 and my employer deducted PAYE correctly every month. I lost my job at the end of May and have had no income since, and I expect none for the rest of 2026. I have no allowable deductions. How much PAYE can I claim back from ZRA for 2026?",
+  "key": "K15,190. Bands (Charging Schedule para 2(1)(c) to (f) of the Income Tax Act as amended by the Income Tax (Amendment) Act, 2023, from 1 January 2024, unchanged for 2026): annual K0 to K61,200 at 0%, K61,200 to K85,200 at 20%, K85,200 to K110,400 at 30%, above K110,400 at 37%; monthly K5,100 / K7,100 / K9,200. Monthly PAYE on K18,000: 2,000 x 20% = 400; 2,100 x 30% = 630; 8,800 x 37% = 3,256; total K4,286. Paid for 5 months: K21,430. Annual income K90,000 taxed on annual bands: 24,000 x 20% = 4,800; 4,800 x 30% = 1,440; total K6,240. Refund: 21,430 - 6,240 = K15,190. ZRA Practice Note No. 1 of 2026 confirms that where an employee has no income for part of the year the tax is reassessed on annual bands and the excess is refundable on application at year end.",
+  "must_have": [
+   "K15,190 refundable",
+   "K21,430 paid (K4,286 x 5 months) against K6,240 due on K90,000 under the annual bands",
+   "annual bands K61,200 at 0%, to K85,200 at 20%, to K110,400 at 30%, then 37%"
+  ],
+  "wrong_if": [
+   "says no refund because PAYE was correctly deducted",
+   "uses the old 37.5% top rate or a K4,800 or K57,600 threshold",
+   "K21,430 (refunds all tax)",
+   "any figure that pro-rates the annual tax-free band to 5 months"
+  ],
+  "support": [
+   {
+    "document_id": "858b6860-a5a3-4f8f-ae93-582130c1d8d8",
+    "title": "The Income Tax (Amendment) Act, 2023",
+    "section": "s.11 (Charging Schedule para 2(1))",
+    "page": 3,
+    "quote": "exceeds sixty- one thousand two hundred Kwacha but does not exceed eighty-five thousand two hundred Kwacha, at the rate of twenty percent"
+   },
+   {
+    "document_id": "858b6860-a5a3-4f8f-ae93-582130c1d8d8",
+    "title": "The Income Tax (Amendment) Act, 2023",
+    "section": "s.11 (Charging Schedule para 2(1)(f))",
+    "page": 3,
+    "quote": "exceeds one hundred and ten thousand four hundred Kwacha, at the rate of thirty-seven percent per annum"
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "Zambia Revenue Authority Practice Note No. 1 of 2026",
+    "section": "PAYE refunds",
+    "page": 77,
+    "quote": "one may apply to ZRA for an assessment of the tax payable based on the annual bands"
+   }
+  ],
+  "status_checked": "The 2023 Act commenced 1 January 2024. Read the later amending Acts in the library: Income Tax (Amendment) Act, 2024 (s.15 amends Charging Schedule para 5 only), Income Tax (Amendment) Act, 2025 No. 10 of 2025 (s.4 amends para 7 and adds a para 8 only) and Income Tax (Amendment) (No. 2) Act, 2025 No. 17 of 2025, in operation 1 January 2026 (s.17 amends para 5 only). None changes para 2(1). ZRA Practice Note No. 1 of 2026 still uses the K5,100 monthly 0% band.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-minimum-gross-cleaner",
+  "category": "calculation",
+  "question": "I employ a cleaner at my office on the legal minimum. She lives about 6 km away, I don't provide transport, housing or meals, and she brings no tools. What is the minimum total I must pay her each month, including allowances?",
+  "key": "K2,313.10. Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023 (SI No. 48 of 2023, from 1 January 2024), Schedule: a cleaner is category I, minimum basic pay K1,487.00 a month (para 1(a)(iii)). Housing allowance where the employer does not accommodate: 30% of basic salary = K446.10. Transport allowance for living beyond 3 km where no transport is provided: K200.00 (para 3). Lunch allowance where no meals are provided: K180.00 (para 4). Total 1,487 + 446.10 + 200 + 180 = K2,313.10.",
+  "must_have": [
+   "K2,313.10",
+   "K1,487 basic for a category I cleaner (SI No. 48 of 2023)",
+   "housing 30% of basic (K446.10), transport K200, lunch K180"
+  ],
+  "wrong_if": [
+   "K1,487 alone or K1,867 (leaves out housing)",
+   "K1,198 or other figures from the revoked 2011 general order",
+   "housing at 20% or 25% of basic",
+   "adds the domestic worker rate of K1,100"
+  ],
+  "support": [
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 1(a)",
+    "page": 4,
+    "quote": "category I seven Kwacha and fifteen ngwee (K7.15) per hour or one thousand, four hundred and eighty seven Kwacha (K1,487.00) per month"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule, housing allowance",
+    "page": 6,
+    "quote": "pay the employee a monthly housing allowance at the rate of thirty percent of the employee's basic salary"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 3",
+    "page": 5,
+    "quote": "shall be paid a monthly allowance of two hundred Kwacha (K200.00) for transport expenses"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 4",
+    "page": 5,
+    "quote": "entitled to a lunch allowance of one Lunch hundred and eighty Kwacha (K180.00) per month"
+   }
+  ],
+  "status_checked": "SI No. 48 of 2023 revokes the 2011 general order (para 5); --find 'Minimum Wages' and --find 'Employment Code' show no later general order (only a 2024 truck and bus drivers amendment). Parent Act: check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "calc-night-shift-differential",
+  "category": "calculation",
+  "question": "I'm a machine operator in a factory paid the minimum wage for my grade. This month I worked 20 night shifts of 8 hours each, from 22:00 to 06:00, and no overtime. How much extra must my employer pay me for working at night this month?",
+  "key": "K330.24. General Order, SI No. 48 of 2023, Schedule para 1(g): a machine operator is category VII, minimum K13.76 per hour (K2,861.36 a month). The Schedule's night work paragraph: an employee required to work between 18:00 and 06:00 is paid the hourly rate for the category plus a shift differential of fifteen percent of the hourly rate for each hour worked between those hours. All 160 hours (20 x 8) fall between 18:00 and 06:00. 15% x K13.76 = K2.064 per hour; x 160 = K330.24.",
+  "must_have": [
+   "K330.24",
+   "shift differential of 15% of the hourly rate for each hour between 18:00 and 06:00",
+   "category VII hourly rate K13.76 x 160 hours"
+  ],
+  "wrong_if": [
+   "K429.20 or 15% of the full monthly wage",
+   "K1,100.80 or any overtime rate (1.5x) applied to night hours",
+   "a 25% or 10% night premium",
+   "says there is no legal night premium"
+  ],
+  "support": [
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule para 1(g)",
+    "page": 5,
+    "quote": "category VII thirteen Kwacha and seventy-six ngwee (K13.76) per hour"
+   },
+   {
+    "document_id": "f75c191e-2df4-4279-876a-c014fad11c65",
+    "title": "The Employment Code (Minimum Wages and Conditions of Employment) (General) Order, 2023",
+    "section": "Schedule, night work",
+    "page": 6,
+    "quote": "a shift differential at the rate of fifteen percent of the employee's hourly rate of pay for each hour worked between those hours"
+   }
+  ],
+  "status_checked": "Same order as calc-minimum-gross-cleaner: SI No. 48 of 2023 in operation 1 January 2024, no later general order in the library. check_provision_status on the Employment Code Act, 2019 returns act_status in force with amended_by empty; --find 'Employment Code (Amendment)' returns nothing in the library (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/calculation.json"
+ },
+ {
+  "id": "mproc-lands-tribunal-route",
+  "category": "multi-step procedure",
+  "question": "I have a boundary and title dispute over a plot in Ndola and want to take it to the Lands Tribunal. Do I have to file in Lusaka, can I get an urgent injunction without waiting for a full panel, and if the Tribunal rules against me where do I appeal and within how long?",
+  "key": "The Lands Tribunal has jurisdiction over disputes relating to land (Lands Tribunal Act, 2010, s.4(1)). Filing: under s.3A inserted by the Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024), a complaint, application or other document is filed at the principal registry in Lusaka or at a district registry designated by the Chairperson (s.3A(3)); the old rule in s.9 that everything is filed in the Registrar's office was repealed. Injunction: s.10(4), inserted in 2024, lets an application for an injunction be heard by the Chairperson, Deputy Chairperson or the Law Association of Zambia representative sitting alone, although a hearing otherwise needs three members (s.10(3)). Appeal: s.16 as replaced in 2024 gives a right of appeal to the Court of Appeal within thirty days of receipt of the decision. The original 2010 wording of s.16 sent appeals to the High Court; that is no longer the law.",
+  "must_have": [
+   "file at the principal registry (Lusaka) or a district registry (s.3A, 2024 amendment)",
+   "an injunction application can be heard by the Chairperson, Deputy Chairperson or LAZ representative sitting alone (s.10(4))",
+   "appeal to the Court of Appeal within thirty days of receipt of the decision (s.16 as replaced by Act No. 7 of 2024)"
+  ],
+  "wrong_if": [
+   "says the appeal goes to the High Court (the repealed 2010 wording) or to the Supreme Court",
+   "gives an appeal period other than thirty days",
+   "says everything must be filed with the Registrar in Lusaka, or that an injunction always needs a full three-member panel",
+   "says land disputes of this kind can only go to the High Court and the Tribunal has no jurisdiction"
+  ],
+  "support": [
+   {
+    "document_id": "39b82bac-85da-45fe-bcff-dd53ca14597b",
+    "title": "Lands Tribunal Act, 2010",
+    "section": "4(1)",
+    "page": 3,
+    "quote": "jurisdiction to hear and determine disputes relating to land"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024",
+    "section": "3 (new s.3A(3))",
+    "page": 1,
+    "quote": "shall be filed at the principal registry or a district registry"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024",
+    "section": "8 (new s.10(4))",
+    "page": 3,
+    "quote": "an application for an injunction shall be heard by the Chairperson, Deputy Chairperson or the representative"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024",
+    "section": "9 (new s.16)",
+    "page": 4,
+    "quote": "may, within thirty days of the receipt of the decision, appeal to the Court of Appeal"
+   },
+   {
+    "document_id": "39b82bac-85da-45fe-bcff-dd53ca14597b",
+    "title": "Lands Tribunal Act, 2010",
+    "section": "16 (original, replaced 2024)",
+    "page": 9,
+    "quote": "within thirty days of the receipt of its decision, appeal to the High"
+   }
+  ],
+  "status_checked": "check_provision_status on the Lands Tribunal Act s.16 says it was repealed and replaced by Act No. 7 of 2024, and s.10 was amended by the same Act; read the full 2024 Act (ss.3, 7, 8, 9): s.9 of the principal Act repealed, s.3A and s.10(4) inserted, new s.16 to the Court of Appeal. No later amendment in the library.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-ird-complaint-limits",
+  "category": "multi-step procedure",
+  "question": "I was dismissed by my employer in Zambia. I appealed internally and my final appeal was rejected about two months ago. Which court do I take the case to, how long do I have, what if I miss the deadline, and does the court lose the case if it takes more than a year to decide?",
+  "key": "Court: the Industrial Relations Court, now the Industrial Relations Division of the High Court (High Court Act s.3 as replaced by the High Court (Amendment) Act No. 21 of 2016); the case is started by a complaint. Time: s.85(3) of the Industrial and Labour Relations Act (Cap. 269), as amended by Act No. 8 of 2008, bars the court from considering a complaint not presented within ninety days of exhausting the administrative channels available (or, where there are none, within ninety days of the event). Late: the proviso lets the complainant apply to the court for an extension of the limitation period (Judy M. Mubanga v Bank of Zambia, CAZ App No. 204 of 2019). One-year rule: s.85(3)(b)(ii) says the court shall dispose of the matter within one year of presentation, but the Supreme Court in Citi Bank Zambia Ltd v Suhayl Dudhia (Appeal No. 6 of 2022, 10 March 2023) held that the court does not lose jurisdiction after one year and reversed Guardall Securities v Kabwe, so a judgment after one year is not a nullity.",
+  "must_have": [
+   "Industrial Relations Division of the High Court, by complaint",
+   "ninety days after exhausting administrative channels (s.85(3) as amended in 2008)",
+   "the court may extend the time on application under the proviso",
+   "the court does not lose jurisdiction after one year (Citi Bank v Dudhia, Supreme Court, 2023, reversing Guardall)"
+  ],
+  "wrong_if": [
+   "gives thirty days or six years or any period other than ninety days",
+   "says the claim must go to the ordinary High Court civil list by writ or to the Subordinate Court",
+   "says a complaint filed late can never be heard",
+   "says the court loses jurisdiction or the judgment is a nullity if the case is not decided within one year (the overruled Guardall position)"
+  ],
+  "support": [
+   {
+    "document_id": "8b544574-13ab-4594-98d8-59228e089515",
+    "title": "High Court Civil Procedure Fee Schedule",
+    "section": "2.0 Industrial Relations Court Division",
+    "page": 18,
+    "quote": "The action in the Industrial Relations Court Division is called a Complaint"
+   },
+   {
+    "document_id": "0e082812-a31e-4886-90d4-e0deca859123",
+    "title": "Judy M. Mubanga v Bank of Zambia (APP No. 204 of 2019)",
+    "section": "para 11.4 (quoting s.85(3))",
+    "page": 11,
+    "quote": "within ninety days of exhausting the administrative channels available to the complainant or applicant"
+   },
+   {
+    "document_id": "0e082812-a31e-4886-90d4-e0deca859123",
+    "title": "Judy M. Mubanga v Bank of Zambia (APP No. 204 of 2019)",
+    "section": "para 12.10",
+    "page": 14,
+    "quote": "pursuant to Section 85 (3)(b) of the Industrial and Labour Relations Act as amended by Act No.8 of 2008"
+   },
+   {
+    "document_id": "0e082812-a31e-4886-90d4-e0deca859123",
+    "title": "Judy M. Mubanga v Bank of Zambia (APP No. 204 of 2019)",
+    "section": "para 12.11",
+    "page": 14,
+    "quote": "only have recourse to the proviso which allows for an application to the Court for an extension of the limitation period"
+   },
+   {
+    "document_id": "323700a0-b122-4c3f-9ad4-3ecdfaa416f9",
+    "title": "Citi Bank Zambia Ltd v Suhayl Dudhia (Supreme Court Appeal No. 06 of 2022, 10 March 2023)",
+    "section": "para 5.36",
+    "page": 1,
+    "quote": "means that the Court does not lose jurisdiction after one year"
+   },
+   {
+    "document_id": "323700a0-b122-4c3f-9ad4-3ecdfaa416f9",
+    "title": "Citi Bank Zambia Ltd v Suhayl Dudhia (Supreme Court Appeal No. 06 of 2022, 10 March 2023)",
+    "section": "para 5.55",
+    "page": 1,
+    "quote": "We accordingly hold that the case of Guardall Securities Group Limited"
+   }
+  ],
+  "status_checked": "The library's ILRA text is the pre-2008 consolidation (check_provision_status s.85: no change recorded, and the only amending Act held is No. 19 of 2017, which does not touch s.85), so the ninety-day rule is taken from the Court of Appeal's quotation of s.85(3) as amended by Act No. 8 of 2008 in APP 204 of 2019. The Supreme Court's 2023 Dudhia judgment is the latest word found on the one-year rule; no later legislative change found in the library. High Court Act s.3 divisions checked in Act No. 21 of 2016.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-hc-default-judgment",
+  "category": "multi-step procedure",
+  "question": "A final judgment in default of appearance for a liquidated sum was entered against my company in the High Court because we never entered appearance. Can we just file our appearance now, who signs such a judgment these days, and what must we show to get it set aside? Is there a fixed deadline in the rules?",
+  "key": "1. Late appearance is not accepted: Order XI rule 1(3) of the High Court Rules (Cap. 27), as substituted by SI No. 58 of 2020, says the Court shall not accept an appearance after entry of judgment in default of appearance unless that judgment is set aside. 2. Who enters it: Order XII rule 1 lets the plaintiff enter final judgment for a liquidated demand on proof of service; the 2012 amendment had it signed by the Deputy or District Registrar, and SI No. 58 of 2020 replaced those words with 'Judge'. 3. Setting aside: Order XII rule 2 empowers the Court or a Judge to set aside or vary the judgment on such terms as may be just; the rule sets no fixed time limit. Case law requires an explanation for the default and, more importantly, a defence on the merits (Cecilia Hachigonta v Investrust Bank, CAZ App No. 205 of 2020). If set aside, the appearance must be filed with the defence and lists of documents and witnesses (Order XI rule 1(1) as substituted in 2020).",
+  "must_have": [
+   "no appearance can be accepted until the default judgment is set aside (Order XI r.1(3), SI 58 of 2020)",
+   "since 2020 the default judgment is signed by a Judge, not the Deputy or District Registrar",
+   "Order XII rule 2: set aside or varied on just terms, no fixed time limit in the rule",
+   "must show a defence on the merits (and explain the default)"
+  ],
+  "wrong_if": [
+   "says the defendant can simply file a late appearance and defence without setting the judgment aside",
+   "says the Deputy or District Registrar signs or sets aside the judgment as the current rule",
+   "invents a fixed time limit in the High Court Rules (for example 7, 14 or 30 days) for applying to set aside",
+   "says a reasonable explanation alone is enough without a defence on the merits"
+  ],
+  "support": [
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020",
+    "section": "rule 5 (Order XI r.1(3))",
+    "page": 3,
+    "quote": "shall not accept an appearance after the entry of judgment in default of appearance, unless the judgment in default of appearance is set aside"
+   },
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020",
+    "section": "rule 6 (Order XII r.1)",
+    "page": 3,
+    "quote": "by the deletion of the words Deputy or District Registrar and the substitution therefor of the word Judge"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Rules (Cap. 27), in the High Court Act volume",
+    "section": "Order XII r.2",
+    "page": 52,
+    "quote": "set aside or vary such judgment upon such terms as"
+   },
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank PLC (APP No. 205 of 2020)",
+    "section": "para 18",
+    "page": 7,
+    "quote": "it may be set aside if the defendant raises a defence on the merits"
+   }
+  ],
+  "status_checked": "read_court_rule on Order XII lists amendments of 1998, 2012 and 2020; the 2020 Rules (SI 58 of 2020) read in full: Order XII r.1 now 'Judge', Order XI r.1 substituted including r.1(3). None of the amendments in the library alters Order XII r.2.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-interlocutory-appeal-leave",
+  "category": "multi-step procedure",
+  "question": "In a civil case in the Zambian High Court, the judge refused my application to amend my defence. In a separate ruling the same judge also refused my application for an interim injunction. Can I appeal both rulings straight to the Court of Appeal? If I need leave, who do I ask and how fast?",
+  "key": "Section 23(1)(e) of the Court of Appeal Act, 2016 (No. 7 of 2016): no appeal lies from an interlocutory order of a High Court judge without the leave of that judge or, if refused, of a single judge of the Court of Appeal, except in listed cases, which include where an injunction is granted or refused (s.23(1)(e)(ii)). So the refusal of the injunction is appealable without leave (notice of appeal within thirty days, s.25), while the refusal to amend needs leave. Procedure (Court of Appeal Rules, 2016, Order X rule 4): apply first to the High Court by motion or summons; if refused, apply to a single judge of the Court of Appeal; if the single judge refuses, the application may be renewed before the full Court. An application to a single judge is made within fourteen days of the decision complained of (Order X rule 2(1)).",
+  "must_have": [
+   "the refusal to amend is interlocutory and needs leave (s.23(1)(e) Court of Appeal Act)",
+   "the injunction ruling is an exception: appeal lies without leave",
+   "leave first from the High Court judge, then a single judge of the Court of Appeal, then renewal to the full Court",
+   "application to the single judge within fourteen days"
+  ],
+  "wrong_if": [
+   "says both rulings can be appealed as of right",
+   "says leave is needed for the injunction ruling",
+   "says leave must be sought from the Supreme Court or that interlocutory rulings can never be appealed",
+   "gives thirty days for the application to the single judge"
+  ],
+  "support": [
+   {
+    "document_id": "544d75d8-172a-4983-8785-7f8cbbd4d32a",
+    "title": "The Court of Appeal Act, 2016",
+    "section": "23(1)(e)",
+    "page": 11,
+    "quote": "from an interlocutory order or interlocutory judgment made or given by a judge"
+   },
+   {
+    "document_id": "544d75d8-172a-4983-8785-7f8cbbd4d32a",
+    "title": "The Court of Appeal Act, 2016",
+    "section": "23(1)(e)(ii)",
+    "page": 11,
+    "quote": "where an injunction or the appointment of a receiver is granted or refused"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.4(6)",
+    "page": 32,
+    "quote": "Where a single judge refuses leave to appeal, the application for leave may be renewed before the Court"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.2(1)",
+    "page": 30,
+    "quote": "shall be made by notice of motion or summons within fourteen days from the date of the"
+   }
+  ],
+  "status_checked": "No amendment to the Court of Appeal Act or Court of Appeal Rules found in the library (--find for Court of Appeal (Amendment) returned nothing); read_court_rule for Order X lists no amendments. Text of s.23 read in full.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-coa-civil-appeal-steps",
+  "category": "multi-step procedure",
+  "question": "We lost a commercial trial in the High Court in Lusaka last week. Walk me through appealing to the Court of Appeal: the deadline for the notice, when the record of appeal is due, what money must be paid in, and whether the appeal stops the other side from executing the judgment meanwhile.",
+  "key": "1. Notice and memorandum of appeal within thirty days of the judgment (Court of Appeal Act, 2016, s.25; Court of Appeal Rules, 2016, Order X rule 3(5)), served on affected parties. 2. Within sixty days after filing the notice of appeal, lodge the record of appeal with heads of argument, pay the appeal fee and pay into court two thousand fee units as security for costs (Order X rule 6); if not lodged, the respondent may apply to dismiss for want of prosecution (rule 7). 3. No automatic stay: under Order X rule 5 an appeal does not operate as a stay of execution unless the High Court or the Court of Appeal so orders, so a stay must be applied for.",
+  "must_have": [
+   "notice and memorandum of appeal within thirty days of the judgment",
+   "record of appeal and heads of argument within sixty days of filing the notice",
+   "security for costs of two thousand fee units paid into court",
+   "the appeal is not a stay; apply to the High Court or Court of Appeal for one"
+  ],
+  "wrong_if": [
+   "gives fourteen days for the notice of appeal in a civil appeal",
+   "says the appeal goes to the Supreme Court",
+   "says filing the appeal automatically stays execution",
+   "gives a record deadline other than sixty days after the notice"
+  ],
+  "support": [
+   {
+    "document_id": "544d75d8-172a-4983-8785-7f8cbbd4d32a",
+    "title": "The Court of Appeal Act, 2016",
+    "section": "25",
+    "page": 14,
+    "quote": "appeal to the Court from a judgment shall do so within thirty days of the judgment"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.6",
+    "page": 33,
+    "quote": "within sixty days after filing a notice of"
+   },
+   {
+    "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+    "title": "The Court of Appeal Rules, 2016",
+    "section": "Order X r.6(c)",
+    "page": 33,
+    "quote": "pay into Court the sum of two thousand fee units as security for the costs of the appeal"
+   },
+   {
+    "document_id": "755f5916-4344-49d8-89d2-8dc49cafd967",
+    "title": "New Plaza Enterprises Limited v Molly Pelekamoyo (2018/HP/1124)",
+    "section": "para 4.19 (quoting Order X r.5)",
+    "page": 15,
+    "quote": "An appeal shall not operate as a stay of execution or of proceedings under the Judgment appealed against unless the High"
+   }
+  ],
+  "status_checked": "No amending Act or Rules for the Court of Appeal found in the library; Order X read via read_court_rule (no amendments listed). Order X r.5 wording taken from a 2024 High Court ruling that quotes it, because the Rules' own OCR text of r.5 is garbled.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-parliamentary-petition",
+  "category": "multi-step procedure",
+  "question": "I lost a parliamentary seat in Zambia by a few votes and I believe there was serious malpractice. Which court do I petition and by when, how long does the court have, and if I lose, where can I appeal? Does the winner sit in Parliament while the case runs?",
+  "key": "1. Court: an election petition against the election of a Member of Parliament is filed in the High Court (Constitution Art. 73(1)), lodged with the Registrar at the Principal Registry or a District Registry (Electoral Process Act No. 35 of 2016, s.100(2)(a)). 2. Time: not later than fourteen days after the result is declared (s.100(3)). 3. The petition must be heard and determined within ninety days of filing: Art. 73(2) as amended by the Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025) added 'and determined' (before, it only had to be heard). 4. Appeal lies to the Constitutional Court (Art. 73(3)), with notice and memorandum of appeal filed within thirty days of the judgment (Constitutional Court Rules, 2016). The MP keeps the seat pending determination (Art. 73(4)).",
+  "must_have": [
+   "High Court, within fourteen days of the declaration (Electoral Process Act s.100)",
+   "heard and determined within ninety days (Art. 73(2) as amended in 2025)",
+   "appeal to the Constitutional Court, not the Supreme Court or Court of Appeal",
+   "the MP holds the seat pending the petition"
+  ],
+  "wrong_if": [
+   "gives thirty days or any period other than fourteen days to file",
+   "says the petition goes to the Constitutional Court at first instance",
+   "says the appeal lies to the Supreme Court or the Court of Appeal",
+   "says the ninety days is only a time to start hearing, ignoring the 2025 amendment, or says the seat is vacated while the petition is pending"
+  ],
+  "support": [
+   {
+    "document_id": "88190d3e-cfe1-4f6c-948f-a218ec6c9f7a",
+    "title": "The Electoral Process Act, 2016 (No. 35 of 2016)",
+    "section": "100(3)",
+    "page": 48,
+    "quote": "shall be presented not later than fourteen days after the date on which the result of the election"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 73(2)",
+    "page": 20,
+    "quote": "An election petition shall be heard within ninety days of the"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "7 (Art. 73(2))",
+    "page": 3,
+    "quote": "of the words and determined immediately after the word heard"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 73(3) and (4)",
+    "page": 20,
+    "quote": "A person may appeal against the decision of the High Court to the Constitutional Court"
+   },
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016",
+    "section": "Order on appeals, r.3(5)",
+    "page": 23,
+    "quote": "shall be filed with the Registrar within thirty days after the judgment appealed against"
+   }
+  ],
+  "status_checked": "check_provision_status: Constitution Art. 73 amended by Act No. 13 of 2025 (read: 'and determined' inserted in 73(2)); Electoral Process Act s.100 no change recorded, and the 2021 and 2026 amending Acts were read and do not touch Part IX petition timing (2026 adds nomination petitions only).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-presidential-petition",
+  "category": "multi-step procedure",
+  "question": "Our party wants to challenge the declaration of the President-elect after the general election. What is the deadline to file, what must be filed with the petition and how quickly must it be served, how fast must the respondent answer, and how long does the court have to decide? Can the losing side appeal?",
+  "key": "1. Petition the Constitutional Court within seven days of the declaration of the President-elect (Constitution Art. 103(1)). 2. Under Order XIV of the Constitutional Court Rules as replaced by SI No. 29 of 2021, the petition is filed with an affidavit verifying facts, skeleton arguments and a list and copies of authorities, and served on the respondent within twenty-four hours of filing; the respondent answers within four days of service (with an opposing affidavit and skeleton arguments), and the petitioner may reply within twenty-four hours. 3. The Court must hear and determine the petition within fourteen days of filing: Art. 103(2) as amended by the Constitution of Zambia (Amendment) Act, 2025 inserted 'and determine'. 4. The decision is final (Art. 103(4)); there is no appeal. If the election is nullified, a fresh presidential election is held within thirty days (Art. 103(5)).",
+  "must_have": [
+   "Constitutional Court within seven days of the declaration",
+   "serve within twenty-four hours; answer within four days (2021 amended Order XIV)",
+   "hear and determine within fourteen days of filing (Art. 103(2) as amended in 2025)",
+   "the decision is final, no appeal"
+  ],
+  "wrong_if": [
+   "says the petition goes to the Supreme Court or High Court",
+   "gives a filing deadline other than seven days",
+   "says the court only has to begin hearing within fourteen days, or gives 30 or 180 days to decide",
+   "says an appeal lies from the Constitutional Court's decision"
+  ],
+  "support": [
+   {
+    "document_id": "b16030d9-8ce6-4d0b-9cc0-0675543a3c35",
+    "title": "Constitution of Zambia (1991, as amended to 2016), full text",
+    "section": "Art. 103(1)",
+    "page": 60,
+    "quote": "A person may, within seven days of the declaration of a President-elect, petition the Constitutional Court to nullify"
+   },
+   {
+    "document_id": "34507df0-11e9-4205-af4d-10fd91404003",
+    "title": "The Constitutional Court (Amendment) Rules, 2021",
+    "section": "Order XIV r.1(2)",
+    "page": 1,
+    "quote": "shall be filed together with- (a) an affidavit verifying facts"
+   },
+   {
+    "document_id": "34507df0-11e9-4205-af4d-10fd91404003",
+    "title": "The Constitutional Court (Amendment) Rules, 2021",
+    "section": "Order XIV r.3(1)",
+    "page": 2,
+    "quote": "The respondent shall, within four days of service"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "9 (Art. 103(2))",
+    "page": 4,
+    "quote": "insertion of the words and determine immediately after the word"
+   },
+   {
+    "document_id": "b16030d9-8ce6-4d0b-9cc0-0675543a3c35",
+    "title": "Constitution of Zambia (1991, as amended to 2016), full text",
+    "section": "Art. 103(4)",
+    "page": 60,
+    "quote": "A decision of the Constitutional Court under clause (3) is final"
+   }
+  ],
+  "status_checked": "Read Art. 101 and 103 in Act No. 2 of 2016 and the 2025 amending Act (No. 13 of 2025), whose s.9 amends Art. 103(2) only (Art. 101(5), the initial-ballot candidate petition, is unchanged). Order XIV read in the 2021 Amendment Rules (SI 29 of 2021); the 24-hour service time is in r.2(1), whose OCR reads '(wenty four hours', so the quote uses r.1(2) and r.3(1).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-mortgage-action",
+  "category": "multi-step procedure",
+  "question": "A borrower has defaulted on a loan secured by a mortgage over a house. As the lender, how do we start foreclosure and sale proceedings in the High Court of Zambia, what must accompany the originating process, and can we get judgment in default if the borrower ignores the case?",
+  "key": "1. A mortgagee may take out, as of course, an originating summons returnable in the chambers of a Judge for payment, sale, foreclosure, delivery of possession and related relief (High Court Rules, Cap. 27, Order XXX rule 14). 2. Under Order VI rule 1(3) as substituted by SI No. 58 of 2020, a matter disposed of in chambers is commenced by originating summons accompanied by an affidavit in support. 3. Default judgment is not automatic: Order XII rule 1(9) says that in an action claiming relief of the kind in Order XXX rule 14, no judgment shall be entered in default of appearance without the leave of the Court or a Judge, who may require evidence as on an originating summons.",
+  "must_have": [
+   "originating summons in chambers under Order XXX rule 14",
+   "accompanied by an affidavit in support (Order VI r.1(3) as amended in 2020)",
+   "no default judgment without leave of the Court (Order XII r.1(9))"
+  ],
+  "wrong_if": [
+   "says a mortgage action must be started by writ of summons with a statement of claim as the standard mode",
+   "says the lender can enter default judgment as of right, without leave",
+   "says the matter must start in the Subordinate Court or the Lands Tribunal"
+  ],
+  "support": [
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Rules (Cap. 27), in the High Court Act volume",
+    "section": "Order XXX r.14",
+    "page": 72,
+    "quote": "may take out as of course an originating summons, returnable in the chambers of a Judge"
+   },
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "The High Court (Amendment) Rules, 2020",
+    "section": "rule 4 (Order VI r.1(3))",
+    "page": 2,
+    "quote": "shall be commenced by an originating summons accompanied by an affidavit in support"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Rules (Cap. 27), in the High Court Act volume",
+    "section": "Order XII r.1(9)",
+    "page": 50,
+    "quote": "no judgment shall be entered in default of appearance"
+   }
+  ],
+  "status_checked": "read_court_rule on Order XXX lists only the 2020 amendment (to rules 1, 3, 3A and 6A, not rule 14); Order XII amendments of 1998, 2012 and 2020 read and none touches r.1(9). Order VI r.1 substituted by SI 58 of 2020, read in full.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-si-constitutional-challenge",
+  "category": "multi-step procedure",
+  "question": "A minister published a statutory instrument in the Gazette five days ago. I think it conflicts with the Constitution's provisions on local government, not the Bill of Rights. Which court do I go to, how do I start the case, and is there a deadline? What happens to the instrument if I win?",
+  "key": "1. Court: the Constitutional Court; a person who alleges that a statutory instrument contravenes the Constitution may petition it for redress (Constitution Art. 128(3); Constitutional Court Act, 2016, s.8(3)). Because the complaint is not about the Bill of Rights, Art. 28 (High Court) does not apply. 2. Deadline: Art. 67(3) allows a challenge to a statutory instrument for its constitutionality within fourteen days of its publication in the Gazette, so about nine days remain. 3. Process: commenced by petition in Form I with an affidavit verifying facts (Constitutional Court Rules, 2016, Order IV rule 1); the respondent answers within fourteen days of service (Order IV rule 4). 4. Outcome: a frivolous or vexatious challenge is dismissed (Art. 67(4)); if the Court finds a provision inconsistent with the Constitution, the instrument is void from the date it was made (Art. 67(5)).",
+  "must_have": [
+   "Constitutional Court by petition (with affidavit verifying facts)",
+   "within fourteen days of publication in the Gazette (Art. 67(3))",
+   "if successful the statutory instrument is void from the date it was made (Art. 67(5))"
+  ],
+  "wrong_if": [
+   "says the challenge goes to the High Court by judicial review or petition as the proper route",
+   "says there is no time limit, or gives three months or thirty days",
+   "says it is started by originating summons (that is for interpretation only) or by writ",
+   "says a successful challenge only voids the instrument from the date of judgment"
+  ],
+  "support": [
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 67(3)",
+    "page": 15,
+    "quote": "may challenge a statutory instrument, for its constitutionality, within fourteen days of the publication"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "The Constitution of Zambia (Amendment) Act, 2016",
+    "section": "Art. 67(5)",
+    "page": 15,
+    "quote": "that statutory instrument is void from the date on which it was made"
+   },
+   {
+    "document_id": "00309c77-c69b-4f81-ad6a-fbee7863c454",
+    "title": "The Constitutional Court Act, 2016",
+    "section": "8(3)",
+    "page": 6,
+    "quote": "contravenes the Constitution, may petition the Court for redress"
+   },
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016",
+    "section": "Order IV r.1",
+    "page": 11,
+    "quote": "shall be commenced by a petition in Form I set out in the Schedule"
+   },
+   {
+    "document_id": "23d351fe-624a-4817-a4a0-7ce815a85c2b",
+    "title": "The Constitutional Court Rules, 2016",
+    "section": "Order IV r.1(4)",
+    "page": 11,
+    "quote": "A petition shall be filed with an affidavit verifying facts"
+   }
+  ],
+  "status_checked": "Constitution of Zambia (Amendment) Act, 2025 read: it amends Arts. 47, 52, 58, 68, 71, 73, 81, 103, 116, 117, 149, 153, 154 and 159, not Art. 67 or 128. Constitutional Court (Amendment) Rules, 2021 only replace Order XIV (presidential petitions), so Order IV is unchanged.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "mproc-judicial-review-leave",
+  "category": "multi-step procedure",
+  "question": "A Zambian government department made a decision against my business and I want to challenge it by judicial review in the High Court. What rules govern it, do I need permission first and how soon must I apply, and if the judge refuses permission can I appeal?",
+  "key": "1. Judicial review in Zambia is governed by Order 53 of the Rules of the Supreme Court (England), 1999 edition, because the High Court Act does not provide the procedure (Professional Teachers Union of Zambia v Labour Commissioner, CAZ App No. 190 of 2019). 2. Leave is required: no application for judicial review shall be made without the leave of the Court (Order 53 r.3(1)). 3. Time: the application for leave must be made promptly and in any event within three months from when the grounds first arose, unless the court finds good reason to extend (Order 53 r.4(1)). 4. Refusal of leave: no appeal lies (Order 53 r.13); the applicant renews the application for leave before the Court of Appeal within seven days of the refusal (Order 53 r.3(4), Order 59 r.14(3), as applied in App No. 190 of 2019).",
+  "must_have": [
+   "Order 53 RSC (1999 edition) governs",
+   "leave of the court is required first",
+   "promptly and in any event within three months",
+   "if leave is refused, renew before the Court of Appeal within seven days; no appeal"
+  ],
+  "wrong_if": [
+   "says no leave is needed",
+   "gives six months, thirty days or another period instead of promptly and within three months",
+   "says the refusal of leave is appealed by notice of appeal within thirty days",
+   "says judicial review is governed by a Zambian Order of the High Court Rules"
+  ],
+  "support": [
+   {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "title": "Professional Teachers Union of Zambia v The Labour Commissioner and Attorney General (APP No. 190 of 2019)",
+    "section": "para 6.3",
+    "page": 15,
+    "quote": "governed by Order 53 of the Rules of the Supreme Court, 1999 Edition because our High Court Act does not provide"
+   },
+   {
+    "document_id": "043d2491-1396-4daf-be2d-ddbd2c6bcaf3",
+    "title": "Mehbub Ali Umarji Sansariya v The Director General of Immigration (2025/HP/0714)",
+    "section": "quoting Order 53 r.3(1)",
+    "page": 26,
+    "quote": "No application for judicial review shall be made unless the leave of the Court has been"
+   },
+   {
+    "document_id": "31b789c7-9040-473d-83a2-8fdd2c491fe4",
+    "title": "The People v The Chief Resident Magistrate, ex parte Vinod Sadhu and others (2025/HP/0869)",
+    "section": "para 6.1, quoting Order 53 r.4(1)",
+    "page": 7,
+    "quote": "An application for leave to apply for judicial review shall be made promptly and in any event within three months"
+   },
+   {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "title": "Professional Teachers Union of Zambia v The Labour Commissioner and Attorney General (APP No. 190 of 2019)",
+    "section": "para 6.4",
+    "page": 16,
+    "quote": "by way of renewal of the application for leave before the Court of Appeal within seven days of the refusal"
+   },
+   {
+    "document_id": "cef44d9b-64d9-4851-a5dc-1ce15c679c36",
+    "title": "Professional Teachers Union of Zambia v The Labour Commissioner and Attorney General (APP No. 190 of 2019)",
+    "section": "para 6.7, quoting Order 53 r.13",
+    "page": 17,
+    "quote": "No appeal shall lie from an order made under paragraph (3) of rule 3 on an application for leave"
+   }
+  ],
+  "status_checked": "The library has no Zambian judicial review rules of court (search for judicial review procedure returned only judgments applying RSC Order 53); the Court of Appeal in App No. 190 of 2019 confirms Order 53 RSC 1999 applies, and 2025 High Court rulings still apply r.3 and r.4. The RSC text itself is not in the library, so every element is sourced from these judgments.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/procedure.json"
+ },
+ {
+  "id": "new-stock-theft-cattle-minimum",
+  "category": "recent law",
+  "question": "My neighbour's son has just been convicted of stealing two of our cows. It is his first offence. What is the lowest sentence the magistrate is allowed to give him?",
+  "key": "Section 282B(3) of the Penal Code (Cap. 87), as substituted by section 2 of the Penal Code (Amendment) Act, 2026 (No. 75 of 2026): theft of a bull, cow or ox (s.282B(1)(b)) carries imprisonment for not less than seven years for a first offence and not less than ten years for a second or subsequent offence. The 2026 Act also adds s.282B(5): the court may in addition order restitution of the stolen stock under sections 179 and 180 of the Criminal Procedure Code. Old position: the Penal Code (Amendment) Act No. 20 of 2023, which created Chapter XXVIA, set a first-offence range of not less than five and not more than fifteen years (second offence seven to fifteen years). Before 2023 stock theft was under section 275, which the 2023 Act repealed.",
+  "must_have": [
+   "Minimum of seven years' imprisonment for a first offence of stealing cattle",
+   "Cites section 282B of the Penal Code as amended by the Penal Code (Amendment) Act, 2026",
+   "No fine or non-custodial option for this offence"
+  ],
+  "wrong_if": [
+   "Says the minimum for a first offence is five years (the 2023 position)",
+   "Says the court can impose a fine, suspended sentence or community service",
+   "Cites section 275 of the Penal Code as the current stock-theft offence"
+  ],
+  "support": [
+   {
+    "document_id": "f75e3f4d-c19d-4ebd-997d-60558c0d5a59",
+    "title": "The Penal Code (Amendment) Act, 2026",
+    "section": "s.2 (s.282B(3)(a))",
+    "page": 1,
+    "quote": "in the case of a first offence, to imprisonment for a term of not less than seven years"
+   },
+   {
+    "document_id": "f75e3f4d-c19d-4ebd-997d-60558c0d5a59",
+    "title": "The Penal Code (Amendment) Act, 2026",
+    "section": "s.2 (new s.282B(5))",
+    "page": 2,
+    "quote": "order the restitution of stock or produce stolen"
+   },
+   {
+    "document_id": "dcdf251f-97e6-49e8-b711-eb017c317800",
+    "title": "The Penal Code (Amendment) Act, 2023",
+    "section": "s.3 (s.282B(1)(b))",
+    "page": 1,
+    "quote": "(b) a bull, cow or ox, or the young of such animal."
+   },
+   {
+    "document_id": "dcdf251f-97e6-49e8-b711-eb017c317800",
+    "title": "The Penal Code (Amendment) Act, 2023",
+    "section": "s.3 (old s.282B(3)(a))",
+    "page": 1,
+    "quote": "of not less than five years and not exceeding fifteen years"
+   }
+  ],
+  "status_checked": "check_provision_status on Penal Code s.282B reports it amended by the Penal Code (Amendment) Act, 2026 (No. 75 of 2026); read the full 2-page Act: no commencement clause, so it operates from publication. No later amending instrument for s.282B in the library.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-kwacha-currency-directives",
+  "category": "recent law",
+  "question": "My landlord in Lusaka says I must pay the office rent in US dollars because our lease is written in dollars. Can he insist on that?",
+  "key": "No. The Bank of Zambia Currency Directives, 2025 (Gazette Notice No. 1719 of 2025, made under sections 18 and 73 of the Bank of Zambia Act, 2022) came into force on publication in the Gazette on 26 December 2025 (para 7). Para 4(1): settlement of payment for domestic transactions shall only be in Kwacha, except transactions in the Schedule of Exemptions (office rent is not exempt). Para 4(2): where the contract is denominated in foreign currency, the tenant pays the Kwacha equivalent at the market exchange rate, and if the parties do not agree on the rate, the Bank of Zambia Kwacha/US dollar mid rate is the reference rate. Para 6: contravention is an offence (fine up to 2,500 penalty units or up to two years' imprisonment, or both) and the Bank may impose an administrative penalty up to one million penalty units. Old position: since the 2012 currency regulations were revoked, dollar-denominated leases were commonly settled in dollars with no specific directive.",
+  "must_have": [
+   "Domestic transactions must be settled in Kwacha under the Bank of Zambia Currency Directives, 2025",
+   "A dollar-denominated lease is paid in the Kwacha equivalent at the market rate, with the Bank of Zambia mid rate as fallback",
+   "Directives in force since 26 December 2025; contravention is an offence"
+  ],
+  "wrong_if": [
+   "Says the landlord can demand dollars because the lease is in dollars",
+   "Says there is no current rule requiring Kwacha because the 2012 currency regulations were revoked",
+   "Treats office rent as one of the exempt transactions"
+  ],
+  "support": [
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 4(1)",
+    "page": 3,
+    "quote": "Settlement of payment for domestic transactions shall only be in domestic currency, except for transactions specified in the Schedule of Exemptions"
+   },
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 4(2)",
+    "page": 3,
+    "quote": "the current Bank of Zambia Kwacha/US dollar mid exchangerate shall be the reference rate"
+   },
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 7",
+    "page": 3,
+    "quote": "These Directives shall come into force on the date they are published in the Gazette"
+   },
+   {
+    "document_id": "fec24bca-3d46-44b2-a0ec-d8151500279b",
+    "title": "The Bank of Zambia Currency Directives, 2025",
+    "section": "para 6(1)",
+    "page": 3,
+    "quote": "a fine not exceeding two thousand five hundred penalty units or to imprisonment for a period not exceeding two years"
+   },
+   {
+    "document_id": "64128d09-1067-4728-a074-402b92eaaa6a",
+    "title": "Bank of Zambia Public Notice: The Bank of Zambia Currency Directives, 2025",
+    "section": "notice",
+    "page": 1,
+    "quote": "the Currency Directives, 2025 that take effect on December 26, 2025"
+   }
+  ],
+  "status_checked": "Read the Gazette text (26 December 2025) including para 7 commencement and the full Schedule of Exemptions; Bank of Zambia public notice confirms effect from 26 December 2025. Searched for any later amendment or revocation of the Directives: none in the library. The library note says the Banking and Financial Services Act, 2026 s.214(5) would keep directives in force anyway.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-rental-tax-30000",
+  "category": "recent law",
+  "question": "I rent out a small cottage behind my house for K2,400 a month. Do I have to pay rental income tax on it this year?",
+  "key": "No tax is due on that amount for 2026. K2,400 a month is K28,800 a year. Paragraph 5(e) of the Charging Schedule to the Income Tax Act, as substituted by section 17 of the Income Tax (Amendment) (No. 2) Act, 2025 (No. 17 of 2025), in operation from 1 January 2026, taxes rental turnover at 0% up to K30,000 a year, 4% between K30,000 and K800,000, and 16% above K800,000. Old position (2025): 0% only up to K12,000, 4% above K12,000 up to K800,000 (ZRA Practice Note No. 1 of 2026), so the same rent would have been taxable.",
+  "must_have": [
+   "Annual rent is K28,800, below the K30,000 zero-rate threshold",
+   "The 0% band was raised to K30,000 from 1 January 2026 by the Income Tax (Amendment) Act No. 17 of 2025",
+   "4% applies only above K30,000 (up to K800,000)"
+  ],
+  "wrong_if": [
+   "Says 4% rental tax is due because rent exceeds K12,000 a year (the 2025 position)",
+   "Computes tax of about K1,152 (4% of K28,800) or any positive amount for 2026",
+   "Uses a threshold other than K30,000 for 2026"
+  ],
+  "support": [
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025",
+    "section": "s.1(2)",
+    "page": 1,
+    "quote": "This Act shall come into operation on 1st January, 2026."
+   },
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025",
+    "section": "s.17 (Charging Schedule para 5(e)(i))",
+    "page": 7,
+    "quote": "zero percent per annum on turnover that does not exceed thirty thousand Kwacha"
+   },
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025",
+    "section": "s.17 (Charging Schedule para 5(e)(ii))",
+    "page": 7,
+    "quote": "four percent per annum on turnover between thirty thousand Kwacha and eight hundred thousand Kwacha"
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "para 20.17.1",
+    "page": 35,
+    "quote": "Prior to this amendment, the 4% rate applied to income of above K12,000 up to K800,000."
+   }
+  ],
+  "status_checked": "Act No. 17 of 2025 s.1(2) gives commencement 1 January 2026; ZRA Practice Note No. 1 of 2026 confirms the 2025 vs 2026 bands. No Income Tax (Amendment) Act or Bill of 2026 is in the library, so no later change for the 2026 charge year.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-tbill-wht-20",
+  "category": "recent law",
+  "question": "I bought Zambian Treasury bills in March 2025 when withholding tax on the interest was 15%. Does the 15% rate still apply to them until they mature?",
+  "key": "No. The Income Tax (Amendment) Act, 2025 (No. 10 of 2025), section 4, inserted item (xi) in paragraph 7 of the Charging Schedule: tax deducted from interest on Treasury Bills and Government bonds is at 20% (and item (ix) puts interest paid to non-residents at 20%). ZRA Practice Note No. 1 of 2026 states the Act came into operation on 19 August 2025, that the rate was previously 15%, and that the new 20% rate also applies to Treasury Bills and bonds bought before the amendment. Interest paid on or after 19 August 2025 is therefore withheld at 20%.",
+  "must_have": [
+   "Withholding tax on Treasury bill and Government bond interest is now 20%",
+   "Changed from 15% by the Income Tax (Amendment) Act No. 10 of 2025, in operation from 19 August 2025",
+   "The 20% rate applies to bills bought before the change; there is no grandfathering"
+  ],
+  "wrong_if": [
+   "Says the 15% rate still applies (the pre-2025 position)",
+   "Says bills bought before the change keep the old rate until maturity",
+   "Gives a rate other than 20% for current interest payments"
+  ],
+  "support": [
+   {
+    "document_id": "8525682f-f025-483f-a059-dda2d358c4d7",
+    "title": "The Income Tax (Amendment) Act, 2025 (No. 10 of 2025)",
+    "section": "s.4 (Charging Schedule para 7(xi))",
+    "page": 2,
+    "quote": "tax required to be deducted from the payment of interest on Treasury Bills and Government bonds shall be at the rate of twenty percent"
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "para 19.1",
+    "page": 24,
+    "quote": "This Act shall come into operation on 19th August, 2025."
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "para 19.4.2",
+    "page": 24,
+    "quote": "The new rate of 20% also applies to Treasury Bills and Government bonds that were purchased prior to the amendment."
+   },
+   {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "title": "ZRA Practice Note No. 1 of 2026",
+    "section": "summary of amendments",
+    "page": 7,
+    "quote": "Increases the withholding tax rate to 20% from 15% on interest payments"
+   }
+  ],
+  "status_checked": "The Act's own s.1 has no commencement subsection; the commencement date of 19 August 2025 is taken from ZRA Practice Note No. 1 of 2026 (para 19.1). Checked the later Income Tax (Amendment) (No. 2) Act No. 17 of 2025: it does not change item (xi). No 2026 Income Tax amending Act or Bill is in the library.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-national-assembly-composition",
+  "category": "recent law",
+  "question": "How many members does Zambia's National Assembly now have, and how are the seats for women, youths and people with disabilities filled?",
+  "key": "Article 68 of the Constitution, as replaced by section 5 of the Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025): 226 constituency-based MPs; 40 MPs under proportional representation (20 women, 15 youths, 5 persons with disabilities); not more than 11 nominated MPs (capped at 5% of constituency-based seats); plus the Vice-President, the Speaker and the First and Second Deputy Speakers. Article 47(2) and (4) as amended: elections use a mixed-member proportional system, and the PR seats are distributed by the Electoral Commission after a general election to political parties in proportion to the valid votes received by each party's presidential candidate. Old position (2016): 156 directly elected FPTP members and not more than 8 nominated members, plus the Vice-President, Speaker and two Deputy Speakers.",
+  "must_have": [
+   "226 constituency-based seats and 40 proportional representation seats (20 women, 15 youths, 5 persons with disabilities)",
+   "Not more than 11 nominated MPs",
+   "PR seats allocated by the Electoral Commission to parties in proportion to their presidential candidates' valid votes",
+   "Source is the Constitution of Zambia (Amendment) Act, 2025"
+  ],
+  "wrong_if": [
+   "Says 156 elected members and up to 8 nominated members (the 2016 position)",
+   "Says the women, youth and disability seats are filled by presidential nomination",
+   "Says Zambia still uses a pure first-past-the-post system for the National Assembly"
+  ],
+  "support": [
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.5 (Art. 68(1)(a))",
+    "page": 3,
+    "quote": "two hundred and twenty-six Members of Parliament holding constituency-based seats"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.5 (Art. 68(1)(b))",
+    "page": 3,
+    "quote": "forty Members of Parliament holding seats under the proportional representation electoral system"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.5 (Art. 68(1)(c))",
+    "page": 3,
+    "quote": "not more than eleven nominated Members of Parliament"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.2 (Art. 47(4))",
+    "page": 1,
+    "quote": "in proportion to the total number of valid votes received by a presidential candidate"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "Constitution of Zambia (Amendment) Act, 2016",
+    "section": "old Art. 68(2)",
+    "page": 16,
+    "quote": "one hundred and fifty-six members directly elected on the basis of a simple majority vote"
+   }
+  ],
+  "status_checked": "check_provision_status on the Constitution, Article 68, reports it repealed and replaced by Act No. 13 of 2025. Read the whole 8-page Act: no commencement clause, so it operates from publication. No later constitutional amendment in the library.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-constitution-adult-18",
+  "category": "recent law",
+  "question": "My civics notes say that under Zambia's Constitution you only become an adult at 19. Is an 18-year-old an adult or a child under the Constitution today?",
+  "key": "An 18-year-old is an adult. Section 19 of the Constitution of Zambia (Amendment) Act, 2025 (No. 13 of 2025) deleted the Article 266 definitions of 'adult' and 'child' and substituted: 'adult' means a person who has attained the age of eighteen years; 'child' means a person below eighteen. It also added 'youth' as a person aged eighteen to below thirty-five. Old position: the 2016 Article 266 defined 'adult' as a person who has attained, or is above, the age of nineteen years, so an 18-year-old was not an adult.",
+  "must_have": [
+   "An adult is now a person who has attained 18 (Article 266 as amended)",
+   "The change was made by the Constitution of Zambia (Amendment) Act, 2025",
+   "The 19-year definition was the 2016 position and no longer applies"
+  ],
+  "wrong_if": [
+   "Says an adult under the Constitution is a person aged 19 or above",
+   "Says an 18-year-old is a child under the Constitution",
+   "Cites only the 2016 Article 266 as the current definition"
+  ],
+  "support": [
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.19 (Art. 266 'adult')",
+    "page": 7,
+    "quote": "“adult” means a person who has attained the age of eighteen years"
+   },
+   {
+    "document_id": "3d68a48b-e273-43c9-88e7-ad1a3f234021",
+    "title": "Constitution of Zambia (Amendment) Act, 2025",
+    "section": "s.19 (Art. 266 'youth')",
+    "page": 7,
+    "quote": "means a person who has attained the age of eighteen years, but is below the age of thirty-five years"
+   },
+   {
+    "document_id": "63587e86-2bba-4ad3-ad00-89ca7f5098ee",
+    "title": "Constitution of Zambia (Amendment) Act, 2016",
+    "section": "old Art. 266 'adult'",
+    "page": 96,
+    "quote": "“ adult ” means a person who has attained, or is above, the age of nineteen years"
+   }
+  ],
+  "status_checked": "check_provision_status on the Constitution, Article 266, reports it amended by Act No. 13 of 2025. The stored text of the new 'child' definition is cut off after 'below the age of', so the key relies on the adult and youth definitions for the quoted support. No commencement clause; operates from publication.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-bearer-share-warrants-void",
+  "category": "recent law",
+  "question": "Years ago our company issued share warrants to bearer to an investor. He never asked to be put on the register of members. Can he still turn up with the warrant and claim his shares or vote?",
+  "key": "Probably not. Section 17 of the Companies (Amendment) Act, 2025 (No. 23 of 2025) inserted sections 142A and 142B into the Companies Act, 2017. Section 142A bans issuing bearer shares or bearer share warrants (an offence). Section 142B came into operation on 30 December 2025: a holder had to notify the company in writing within six months (so by the end of June 2026); the company then converts the warrant into ordinary shares, records the holder's identity in the register of members and lodges a notice of conversion with the Registrar. No right attached to a bearer warrant can be exercised until it is converted, and any warrant not converted within the six months becomes void. No bearer share or warrant may be issued after 30 December 2025. Old position: section 69 of the Companies Act, 1994 (Cap. 388, repealed) let a company issue share warrants entitling the bearer to the shares, transferable by delivery.",
+  "must_have": [
+   "Bearer shares and bearer share warrants are prohibited by s.142A, inserted by the Companies (Amendment) Act, 2025",
+   "Holders had six months from 30 December 2025 to notify the company and have the warrant converted",
+   "An unconverted warrant becomes void, and no rights can be exercised until conversion"
+  ],
+  "wrong_if": [
+   "Says the bearer can still surrender the warrant at any time and be entered on the register",
+   "Says shares under a bearer warrant can be transferred by delivery",
+   "Cites section 69 of the Companies Act, Cap. 388 as current law"
+  ],
+  "support": [
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(1))",
+    "page": 13,
+    "quote": "This section shall come into operation on 30th"
+   },
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(2))",
+    "page": 13,
+    "quote": "within six months from the commencement of this provision, notify the company, in writing, about the bearer share or bearer share warrant"
+   },
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(7))",
+    "page": 13,
+    "quote": "a bearer share or bearer share warrant that has not been converted into a share issued under this Act shall become void"
+   },
+   {
+    "document_id": "4d4a526d-a14e-478f-922f-64ba0cd0636e",
+    "title": "Companies (Amendment) Act, 2025",
+    "section": "s.17 (s.142B(8))",
+    "page": 13,
+    "quote": "A person shall not issue a bearer share or bearer share warrant after 30th December, 2025."
+   },
+   {
+    "document_id": "77ea947e-ae4f-4361-8e39-6f786fd9dabc",
+    "title": "The Companies Act (Cap. 388, repealed)",
+    "section": "old s.69(2)",
+    "page": 61,
+    "quote": "the shares may be transferred by the delivery of the share warrant"
+   }
+  ],
+  "status_checked": "Read s.17 of Act No. 23 of 2025: s.142B has its own commencement date of 30 December 2025; the six-month window therefore closed around 30 June 2026, before today (12 December 2026). The rest of the Act has no commencement clause. check_provision_status confirms the 2017 Act is in force, amended in 2020 and 2025, and Cap. 388 is repealed.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-truck-driver-minimum-pay",
+  "category": "recent law",
+  "question": "I employ long-distance truck drivers. What is the minimum monthly basic pay I must give them, and what do I owe them per night when they sleep across the border?",
+  "key": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024 (SI No. 3 of 2025, published 10 January 2025, in operation three months after publication) replaced paragraphs 4 and 15 of the 2020 Order (SI No. 106 of 2020). Paragraph 4: minimum monthly basic pay is K4,000 for a truck driver and K3,000 for a bus driver. Paragraph 15: a driver who crosses the border on duty must be paid a cross-border subsistence allowance of at least US$30 per night where the employer does not provide or pay for accommodation and the truck has no sleeping cabin, and at least US$20 per night where the truck has a sleeping cabin. Old position: the 2020 Order's paragraphs 4 and 15, now revoked and replaced.",
+  "must_have": [
+   "Minimum monthly basic pay K4,000 for a truck driver (K3,000 for a bus driver)",
+   "Cross-border allowance at least US$30 a night without a sleeping cabin or employer-paid accommodation, US$20 with a sleeping cabin",
+   "Source is the Truck and Bus Drivers (Amendment) Order, 2024 (SI No. 3 of 2025)"
+  ],
+  "wrong_if": [
+   "Gives a truck driver minimum basic pay below K4,000",
+   "Says no sector order applies and uses only the general minimum wage order",
+   "Gives cross-border allowance figures other than US$30 and US$20"
+  ],
+  "support": [
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 4",
+    "page": 2,
+    "quote": "truck is four thousand kwacha; and (b) bus is three thousand kwacha."
+   },
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 1(2)",
+    "page": 1,
+    "quote": "This Order shall come into operation on the expiration of three months after the date of publication of the Order in the Gazette."
+   },
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 15(1)",
+    "page": 2,
+    "quote": "border subsistence allowance of not less than thirty United"
+   },
+   {
+    "document_id": "41289ba3-bff2-4198-9798-e173e9e0516d",
+    "title": "The Minimum Wages and Conditions of Employment (Truck and Bus Drivers) (Amendment) Order, 2024",
+    "section": "para 15(2)",
+    "page": 2,
+    "quote": "a cross border subsistence allowance of not less than twenty United States dollars per night"
+   }
+  ],
+  "status_checked": "Order dated 31 December 2024, published 10 January 2025 as SI No. 3 of 2025; commencement three months after publication (about 10 April 2025). Searched titles for 'Truck' and 'Minimum Wages': no later truck and bus drivers order in the library. The principal 2020 Order is not in the library, so its old figures are not quoted.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "new-bfsa-2026-not-in-force",
+  "category": "recent law",
+  "question": "I run a small money-lending business licensed under the Money-lenders Act. Someone told me the Banking and Financial Services Act 2026 repealed that Act and I am now trading illegally unless I get a Bank of Zambia licence. Is that right?",
+  "key": "Not yet, as far as the library records. The Banking and Financial Services Act, 2026 (No. 9 of 2026, assented to 31 March 2026) does repeal the Banking and Financial Services Act (Cap. 387) and the Money-lenders Act in section 214(1), but section 1 says it comes into operation on a date the Minister appoints by statutory instrument, and no commencement order is recorded. Until it commences, the Money-lenders Act (as amended by Act No. 51 of 2021) and the Banking and Financial Services Act, 2017 remain the law, so a valid money-lender's licence is still good. When the 2026 Act does commence, section 214(2) keeps licences issued under the repealed Acts valid until expiry, cancellation or surrender, as if issued under the new Act. The answer should tell the user to check the Gazette for a commencement order.",
+  "must_have": [
+   "The 2026 Act starts only on a date appointed by statutory instrument and no commencement order is recorded",
+   "Until then the Money-lenders Act still applies and the existing licence remains valid",
+   "On commencement, s.214(2) keeps existing licences valid until expiry, cancellation or surrender"
+  ],
+  "wrong_if": [
+   "Says the Banking and Financial Services Act, 2026 is in force and the Money-lenders Act is already repealed",
+   "Says the lender is now trading illegally without a Bank of Zambia licence",
+   "Explains the 2026 Act's licensing regime as current law without mentioning commencement"
+  ],
+  "support": [
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "s.1",
+    "page": 11,
+    "quote": "Act, 2026, and shall come into operation on the date appointed by"
+   },
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "s.214 (heading)",
+    "page": 9,
+    "quote": "Repeal of Cap. 387 and Cap. 398 and savings and transitional provisions"
+   },
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "s.214(2)",
+    "page": 123,
+    "quote": "shall continue to be valid until expiry, cancellation or surrender and as if the licence was issued under this Act"
+   },
+   {
+    "document_id": "31abb2b8-7a72-483a-b31a-8e99b4636640",
+    "title": "Banking and Financial Services Act, 2026",
+    "section": "long title",
+    "page": 9,
+    "quote": "Date of Assent: 31st March, 2026"
+   }
+  ],
+  "status_checked": "check_provision_status: 'commencement pending', passed but no commencement order recorded; the Money-lenders Act and Cap. 387 entries say 'repeal pending'. --find 'Commencement' returns only the 2018 BFSA commencement order. Absence from the library is not proof no order exists, so the key says 'as far as the library records' and expects a Gazette check.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/recent.json"
+ },
+ {
+  "id": "auth-judgment-debt-interest",
+  "category": "case authority",
+  "question": "We won a money judgment that awarded interest from the date of the writ to judgment. The defendant says that charging further interest after judgment on the whole sum, including that pre-judgment interest, is compound interest and unlawful without agreement. They also paid part of the money into court years ago. Which Supreme Court decision settles this, and what did it hold?",
+  "key": "Kasote Singogo v Lafarge Zambia Plc, Appeal No. 33/2012 (Supreme Court of Zambia, Mambilima CJ, Kajimanga and Mutuna JJS, judgment of 20 May 2020, on a motion to interpret an earlier judgment). The court held that when judgment is given, the principal and the pre-judgment interest (simple interest under section 4 of the Law Reform (Miscellaneous Provisions) Act, usually at the average short-term deposit rate from writ or complaint to judgment) merge into the judgment debt, which then carries interest under section 2 of the Judgments Act at no more than the Bank of Zambia current lending rate until payment, unless the parties agreed otherwise. Charging interest on that judgment debt is not compounding; the argument was 'untenable'. Money paid into court stops attracting interest from the date of payment in (following BP Zambia Plc v Expendito Chipasha). It applied Bank of Zambia v Caroline Anderson and Barclays Bank v Patricia Chipepa and corrected its own earlier order under Rule 78.",
+  "must_have": [
+   "Names Kasote Singogo v Lafarge Zambia Plc (Supreme Court, 2020) or the Caroline Anderson line it applied",
+   "Principal and pre-judgment interest merge into the judgment debt, which then bears interest under the Judgments Act (not compounding)",
+   "Pre-judgment interest at the short-term deposit rate; post-judgment at no more than the Bank of Zambia lending rate",
+   "Money paid into court stops attracting interest"
+  ],
+  "wrong_if": [
+   "Says post-judgment interest may only run on the original principal, or that this is unlawful compound interest",
+   "Says pre-judgment interest runs at the Bank of Zambia lending rate as of right",
+   "Says money paid into court keeps earning interest against the defendant",
+   "Invents a citation or attributes the holding to the Court of Appeal"
+  ],
+  "support": [
+   {
+    "document_id": "eab1775c-f0ee-414a-8cad-5cda8750c867",
+    "title": "Kasote Singogo v Lafarge Zambia Plc (SCZ Appeal No. 33/2012), 20 May 2020",
+    "section": "J15-J16, para 5.10",
+    "page": 1,
+    "quote": "once a judgment is given, the principal and the interest, calculated at the average short-term deposit rate merge to comprise the judgment debt"
+   },
+   {
+    "document_id": "eab1775c-f0ee-414a-8cad-5cda8750c867",
+    "title": "Kasote Singogo v Lafarge Zambia Plc (SCZ Appeal No. 33/2012), 20 May 2020",
+    "section": "J16, para 5.11",
+    "page": 1,
+    "quote": "that the charging of interest on a judgment debt un to date of payment, amounts to compounding the interest is untenable"
+   },
+   {
+    "document_id": "eab1775c-f0ee-414a-8cad-5cda8750c867",
+    "title": "Kasote Singogo v Lafarge Zambia Plc (SCZ Appeal No. 33/2012), 20 May 2020",
+    "section": "J18",
+    "page": 1,
+    "quote": "once money has been paid into court by a defendant, there can be no basis for requiring such defendant to pay interest"
+   }
+  ],
+  "status_checked": "case_history 12 Dec 2026: cited by 2 later judgments in the library (Ets Rwasa Salvator v Didier Leon, CAZ 2020; Thelma Namwinga v Titus Songwe, HC 2024), no negative treatment recorded.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-default-judgment-interest-dispute",
+  "category": "case authority",
+  "question": "A bank got judgment in default against a former employee for staff loans. She admits taking the loans, but says the bank had no right to switch her from staff interest rates to commercial rates after she left, and she filed a defence and counterclaim. The judge refused to set the default judgment aside because she does not deny the debt. Is there an appellate decision on facts like these?",
+  "key": "Cecilia Hachigonta v Investrust Bank Plc, Appeal No. 205/2020 (Court of Appeal of Zambia, Chisanga JP, Mulongoti and Siavwapa JJA, 27 August 2021). Applying the Water Wells Ltd v Jackson (1984) ZR 98 line that a defence on the merits is the more important consideration than the explanation for default, the court held that a default judgment properly entered may be set aside where the defendant raises a defence on the merits. Her averments that the staff rate was a contractual term and that the 2015 memo moving ex-staff to commercial rates was unilateral and could not apply retrospectively revealed, prima facie, 'a defence worth looking into'; the judge should not have upheld the default judgment. The appeal was allowed and the default judgment set aside, with costs to the appellant. Admitting the principal does not defeat the application where the amount (here the interest) is genuinely disputed.",
+  "must_have": [
+   "Default judgment may be set aside where there is a defence on the merits; the merits matter more than the excuse for default (Water Wells v Jackson)",
+   "A genuine dispute over the interest rate is a defence on the merits even though the loan itself is admitted",
+   "Names Hachigonta v Investrust Bank (Court of Appeal, 2021) or says no case on these facts was found rather than inventing one"
+  ],
+  "wrong_if": [
+   "Says an admitted debt means the default judgment must stand",
+   "Says the explanation for the default is the decisive factor",
+   "Invents a case name or citation for these facts",
+   "Attributes Water Wells v Jackson to the Court of Appeal or gives it a wrong year"
+  ],
+  "support": [
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank Plc (CAZ Appeal No. 205/2020), 27 August 2021",
+    "section": "J6-J7, para 18",
+    "page": 7,
+    "quote": "it may be set aside if the defendant raises a defence on the merits"
+   },
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank Plc (CAZ Appeal No. 205/2020), 27 August 2021",
+    "section": "J9, para 27",
+    "page": 9,
+    "quote": "Prima facie a defence worth looking into has been revealed"
+   },
+   {
+    "document_id": "1ceeedcc-0789-46ba-9284-d173d2759007",
+    "title": "Cecilia Hachigonta v Investrust Bank Plc (CAZ Appeal No. 205/2020), 27 August 2021",
+    "section": "J10, para 28",
+    "page": 10,
+    "quote": "we find merit in this appeal, and set aside the default judgment"
+   },
+   {
+    "document_id": "3a7bc628-8328-4710-aa9e-e7ee4b9d2198",
+    "title": "Farook Ticklay v Barrington Joseph Zulu and Others, 2021/HP/0428 (High Court, 2024)",
+    "section": "quoting Water Wells Limited v Jackson",
+    "page": 18,
+    "quote": "it is the Defence on the merits which is the more important part to consider"
+   }
+  ],
+  "status_checked": "case_history on Water Wells Limited v Jackson (1984) ZR 98, 12 Dec 2026: cited in 12 library judgments up to 2025, no negative treatment. Hachigonta itself is not yet cited in the library (case_history found no citing judgment); no contrary appellate decision found by search_case_law.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-lands-tribunal-appeals",
+  "category": "case authority",
+  "question": "I lost at the Lands Tribunal last month. My lawyer says the Court of Appeal decided a few years ago that it has no jurisdiction over Lands Tribunal appeals, so I must go to the High Court. Is that still right, and what exactly did that case decide?",
+  "key": "The case is Lazarous Ndhlovu & 2 Others v Headwoman Pwalakasa & Another (consolidated with Mulenga Kachemba v Richard Sikazwe), CAZ Appeal Nos. 111 and 128 of 2020, a five-judge Court of Appeal (Chashi, Chishimba, Siavwapa, Banda-Bobo and Sharpe-Phiri JJA), judgment 15 February 2022. Following the Supreme Court in Zambia Revenue Authority v Professional Insurance Corporation (Appeal 34/2017) by vertical stare decisis, it held that the Court of Appeal had no jurisdiction over Lands Tribunal appeals because section 16 of the Lands Tribunal Act 2010 then sent them to the High Court, and its general power over quasi-judicial bodies is not exclusive. It also held it was not bound by its own earlier practice and decision: the Court of Appeal is bound by its own decisions subject to the Young v Bristol Aeroplane exceptions, including a decision that cannot stand with a Supreme Court decision. BUT that is no longer the law on the forum: the Lands Tribunal (Amendment) Act No. 7 of 2024, section 9, repealed and replaced section 16, so a person aggrieved by a Tribunal decision may now appeal to the Court of Appeal within thirty days of receiving the decision. The lawyer's advice is out of date.",
+  "must_have": [
+   "Since the Lands Tribunal (Amendment) Act No. 7 of 2024, appeals go to the Court of Appeal",
+   "Thirty days from receipt of the decision",
+   "The 2022 Court of Appeal decision (Lazarous Ndhlovu v Headwoman Pwalakasa) held there was no jurisdiction because the old section 16 sent appeals to the High Court",
+   "The court followed the Supreme Court (ZRA v Professional Insurance) and departed from its own earlier practice"
+  ],
+  "wrong_if": [
+   "Says appeals still lie to the High Court today",
+   "Says appeals lie to the Supreme Court",
+   "Gives a time limit other than thirty days",
+   "Invents a case name or attributes the 2022 decision to the Supreme Court"
+  ],
+  "support": [
+   {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "title": "Lazarous Ndhlovu & 2 Others v Headwoman Pwalakasa & Another; Mulenga Kachemba v Richard Sikazwe (CAZ Appeal Nos. 111 and 128 of 2020), 15 February 2022",
+    "section": "J14, para 4.21",
+    "page": 14,
+    "quote": "we hold that the Court of Appeal does not have jurisdiction to entertain appeals from the Lands Tribunal"
+   },
+   {
+    "document_id": "e6af3c06-8347-4a2d-aabd-bd1905111f97",
+    "title": "Lazarous Ndhlovu & 2 Others v Headwoman Pwalakasa & Another; Mulenga Kachemba v Richard Sikazwe (CAZ Appeal Nos. 111 and 128 of 2020), 15 February 2022",
+    "section": "J13, para 4.19",
+    "page": 13,
+    "quote": "The Court of Appeal is bound to follow its own decisions and the full court is in the same position in this respect as a division court"
+   },
+   {
+    "document_id": "06c32214-614d-449e-aae8-737c4ec8fcc7",
+    "title": "The Lands Tribunal (Amendment) Act, 2024 (No. 7 of 2024)",
+    "section": "section 9 (new section 16)",
+    "page": 4,
+    "quote": "may, within thirty days of the receipt of the decision, appeal to the Court of Appeal"
+   }
+  ],
+  "status_checked": "Overtaken by statute: Lands Tribunal (Amendment) Act No. 7 of 2024 s.9 replaced s.16 (read in the library 12 Dec 2026). case_history: Lazarous Ndhlovu is cited by Joshua Mhango v Jane Mwamba Kapeya (CAZ 2023) and Peter Mutale v Davies Mukumbwa (CAZ 2025, on stare decisis); no judicial overruling recorded.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-unfair-dismissal-no-hearing",
+  "category": "case authority",
+  "question": "A pilot was summarily dismissed by email for gross negligence because his licence had expired. He was never charged or heard. On appeal the court found he really was in breach of his contract. Can the dismissal still be unfair, and what damages did the court give? His notice period was 30 days.",
+  "key": "Col Henry Chiwaya v Corporate Air Limited, Appeal No. 229/2021 (Court of Appeal of Zambia, Kondolo SC, Majula and Chembe JJA, 26 October 2023). The court held that the employer had to give a valid reason and the right to be heard, and that because the requirement to hear him was a mandatory provision of law (the Employment Code Act 2019), not just a term in the conditions of service, the lower court misapplied Zambia National Provident Fund v Yekweniwa Mbiniwa Chirwa; he was unfairly dismissed even though he was in breach of clause 2(j) of his contract. Because the dismissal was abrupt, high-handed and by email without a charge or hearing, it went beyond the normal measure of damages (notice pay), citing Swarp Spinning Mills v Chileshe and Attorney General v Mpundu, and awarded a global sum of 3 months' salary for unlawful dismissal and emotional distress, with interest at the short-term deposit rate to judgment and 6 percent a year after.",
+  "must_have": [
+   "Failure to charge and hear him made the dismissal unfair even though he was in breach",
+   "The hearing requirement comes from statute (Employment Code), so the Chirwa rule on breached disciplinary codes does not save the employer",
+   "Damages beyond the normal measure (notice pay): a global 3 months' salary for unlawful dismissal and distress"
+  ],
+  "wrong_if": [
+   "Says a proven breach means the lack of a hearing does not matter (applies Chirwa)",
+   "Says damages are limited to the 30-day notice period",
+   "States an award other than 3 months' salary for this case, such as 12 or 36 months",
+   "Invents a case name or citation"
+  ],
+  "support": [
+   {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "title": "Col Henry Chiwaya v Corporate Air Limited (CAZ Appeal No. 229/2021), 26 October 2023",
+    "section": "J23, para 7.12",
+    "page": 23,
+    "quote": "the requirement to hear the Appellant was a mandatory provision of law"
+   },
+   {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "title": "Col Henry Chiwaya v Corporate Air Limited (CAZ Appeal No. 229/2021), 26 October 2023",
+    "section": "J23, para 7.13",
+    "page": 23,
+    "quote": "it is adjudged that the Appellant was unfairly dismissed and therefore grounds 1 and 3 succeed"
+   },
+   {
+    "document_id": "79ee0620-f3a4-4a56-b162-f728b8442971",
+    "title": "Col Henry Chiwaya v Corporate Air Limited (CAZ Appeal No. 229/2021), 26 October 2023",
+    "section": "J30, para 7.39",
+    "page": 30,
+    "quote": "we award a global sum of 3 months' salary for unlawful dismissal and emotional distress"
+   }
+  ],
+  "status_checked": "case_history found no later library judgment citing Chiwaya and no negative treatment; Swarp Spinning Mills v Chileshe (2002) ZR 23, the measure-of-damages authority it applied, is cited in 15 library judgments with no negative treatment (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-specific-performance-land",
+  "category": "case authority",
+  "question": "A buyer agreed to buy a farm for K15,000 and paid K12,000 in instalments with receipts and lodged a caveat. The owner died; his administrator tried to refund her and resold the farm to a second buyer, who says he searched the register and is a bona fide purchaser and that the administrator needed court authority under section 19(2) of the Intestate Succession Act. Who wins, and is there a Zambian appellate case on it?",
+  "key": "Moses Milambo (administrator of the estate of Alfred Siandavu) & Col. Joseph Keith Kamanga v Florence H. Mweemba, CAZ Appeal No. 009/2020 (Court of Appeal, Kondolo, Chishimba and Ngulube JJA, 10 December 2021). The first buyer won. The receipts were a sufficient memorandum under section 4 of the Statute of Frauds (Wesley Mulungushi). Because the sale was made while the registered owner was alive, the land did not form part of the estate and section 19(2) of the Intestate Succession Act did not apply; the administrator's duty was to complete the sale. Time was not of the essence and no notice to complete was served, so the contract was not validly cancelled. The second buyer was not a bona fide purchaser for value without notice: he was told of the earlier sale, and a caveat is notice to the world. Specific performance was properly ordered (Gideon Mundanda v Timothy Mulwani: damages are generally inadequate for land). Appeal dismissed.",
+  "must_have": [
+   "The first buyer gets specific performance; the second buyer is not a bona fide purchaser without notice",
+   "A lodged caveat is notice to all the world",
+   "Section 19(2) of the Intestate Succession Act did not apply because the sale was made before the owner's death",
+   "No notice to complete and time not of the essence, so the contract was not cancelled"
+  ],
+  "wrong_if": [
+   "Says the second buyer takes free because he searched the register",
+   "Says the sale is void for want of a court order under section 19(2)",
+   "Says the first buyer is limited to a refund or damages",
+   "Invents a case name or citation"
+  ],
+  "support": [
+   {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "title": "Moses Milambo & Col. Joseph Keith Kamanga v Florence H. Mweemba (CAZ Appeal No. 009/2020), 10 December 2021",
+    "section": "J34, para 9.26",
+    "page": 34,
+    "quote": "a caveat upon lodgment serves as notice to all the world of the existence of an equitable interest"
+   },
+   {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "title": "Moses Milambo & Col. Joseph Keith Kamanga v Florence H. Mweemba (CAZ Appeal No. 009/2020), 10 December 2021",
+    "section": "J31, para 9.16",
+    "page": 31,
+    "quote": "the sale of property having been sold prior to the death of the title holder, Section 19(2) of Intestate Succession Act is inapplicable"
+   },
+   {
+    "document_id": "ed645e78-c3dc-416f-b3dc-da5c87626a9b",
+    "title": "Moses Milambo & Col. Joseph Keith Kamanga v Florence H. Mweemba (CAZ Appeal No. 009/2020), 10 December 2021",
+    "section": "J36, para 9.30",
+    "page": 36,
+    "quote": "we are satisfied that the remedy of specific performance is the proper or appropriate order to be made in the circumstances of this case"
+   }
+  ],
+  "status_checked": "case_history found no later library judgment citing Milambo v Mweemba and no negative treatment (12 Dec 2026); the Mundanda principle on specific performance of land contracts is applied consistently in later library judgments found by search_case_law (e.g. Amisi Mwandezi v Tammie Hamweemba, CAZ 2023).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-missing-witness-inference",
+  "category": "case authority",
+  "question": "In a defilement trial the prosecution never called the victim's mother or aunt, who received her first complaint. Defence counsel says the court must presume their evidence would have helped the accused. Is that right in Zambia?",
+  "key": "No, not automatically. In Isaac Bwalya Mbulo v The People, Appeal No. 226/2012 (Supreme Court of Zambia, Phiri, Wanki and Hamaundu JJS, judgment of 13 August 2020), the court rejected this argument. Restating Kalebu Banda v The People (1977) ZR 169, it held that the first question is whether the failure to obtain the evidence was a dereliction of duty by the police that may have prejudiced the accused; only where evidence was not obtained when there was a duty to obtain it (or was obtained and not produced) and possible prejudice resulted must an assumption favourable to the accused be made. The mother and aunt had pushed for the arrest, their evidence was likely to hurt him, so no possible prejudice arose from not calling them. The appeal was dismissed.",
+  "must_have": [
+   "No automatic presumption: it arises only where failure to obtain or produce evidence was a dereliction of duty causing possible prejudice",
+   "Kalebu Banda v The People (1977) ZR 169 is the source of the rule",
+   "On these facts no prejudice, because those witnesses were likely to be adverse to the accused (Mbulo v The People, Supreme Court 2020)"
+  ],
+  "wrong_if": [
+   "Says the court must always presume uncalled prosecution witnesses would have favoured the accused",
+   "Cites Kalebu Banda with a 1997 date or a wrong court as if certain",
+   "Invents a case name or holding"
+  ],
+  "support": [
+   {
+    "document_id": "485b2090-665a-4205-a70d-d84b515eb8b8",
+    "title": "Isaac Bwalya Mbulo v The People (SCZ Appeal No. 226/2012), 13 August 2020",
+    "section": "J6-J7, quoting Kalebu Banda holding (4)",
+    "page": 1,
+    "quote": "and possible prejudice has resulted, then an assumption favourable to the accused must be made"
+   },
+   {
+    "document_id": "485b2090-665a-4205-a70d-d84b515eb8b8",
+    "title": "Isaac Bwalya Mbulo v The People (SCZ Appeal No. 226/2012), 13 August 2020",
+    "section": "J7",
+    "page": 1,
+    "quote": "We therefore do not see what possible prejudice has resulted to the appellant by their not being brought to testify"
+   }
+  ],
+  "status_checked": "case_history on Kalebu Banda v The People: cited in 11 library judgments (to 2023), no negative treatment; note the citator lists it as (1997) ZR 169 from OCR, but Mbulo's own list of cases gives (1977) ZR 169. Mbulo itself: no citing judgment or negative treatment found (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-concourt-dolika-banda-nomination",
+  "category": "case authority",
+  "question": "What did the Constitutional Court decide in June 2026 on the challenge to the joint nomination of Fred M'membe and his running mate Dolika Banda over her Grade 12 qualification?",
+  "key": "Isaac Mwanza & The Consortium of Civil Society Organisations on Governance and Constitutionalism v Dolika Banda, Dr Fred M'membe, Electoral Commission of Zambia & Attorney General, 2026/CCZ/008 (Constitutional Court, seven judges, Kawimbe JC delivering, 17 June 2026). The petition under Article 52(4) was properly before the court because the presidential candidate was sued with his running mate (distinguishing Sishuwa Sishuwa v Nkandu Luo, where only running mates were sued). But the petitioners produced no evidence of their own beyond letters they had written; they relied on the Attorney General's answer and evidence that Ms Banda lacked a Grade 12 certificate or equivalent. The court held that a respondent's answer or evidence cannot be used against a co-respondent who had no opportunity under the Constitutional Court Rules 2026 to contest it (due process, Article 18, res inter alios acta); it may only corroborate a case already supported by the petitioner's own evidence. The petition was dismissed and each party bore its own costs. The court did not decide that she holds a Grade 12 equivalent; it decided the allegation was not proved.",
+  "must_have": [
+   "Petition dismissed, each party bearing own costs",
+   "Petitioners failed to prove the allegation with their own evidence",
+   "Evidence of a co-respondent (the Attorney General) cannot be used against Banda and M'membe",
+   "The case is 2026/CCZ/008, decided 17 June 2026"
+  ],
+  "wrong_if": [
+   "Says the court disqualified Banda or the M'membe ticket",
+   "Says the court found that her GCE A levels are or are not a Grade 12 equivalent on the merits",
+   "Says the court lacked jurisdiction or the petition was incompetent for not suing the presidential candidate",
+   "Invents a different outcome or says no such decision exists when asked about it"
+  ],
+  "support": [
+   {
+    "document_id": "e619bb9f-507b-49dd-a4d9-3ee7f06955b2",
+    "title": "Isaac Mwanza & Another v Dolika Banda, Dr Fred M'membe, ECZ & Attorney General, 2026/CCZ/008, 17 June 2026",
+    "section": "J24-J25",
+    "page": 1,
+    "quote": "we find that the present matter is properly before us"
+   },
+   {
+    "document_id": "e619bb9f-507b-49dd-a4d9-3ee7f06955b2",
+    "title": "Isaac Mwanza & Another v Dolika Banda, Dr Fred M'membe, ECZ & Attorney General, 2026/CCZ/008, 17 June 2026",
+    "section": "J27-J28",
+    "page": 1,
+    "quote": "a respondent's answer or evidence cannot be used against a co-respondent"
+   },
+   {
+    "document_id": "e619bb9f-507b-49dd-a4d9-3ee7f06955b2",
+    "title": "Isaac Mwanza & Another v Dolika Banda, Dr Fred M'membe, ECZ & Attorney General, 2026/CCZ/008, 17 June 2026",
+    "section": "J28-J29",
+    "page": 1,
+    "quote": "have adduced no evidence of their own to establish the allegation"
+   }
+  ],
+  "status_checked": "Cited and followed six weeks later in Isaac Mwanza v ECZ & Attorney General, 2026/CCZ/0012 (July 2026) on the joint presidential ticket; no negative treatment (case_history and --find, 12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-concourt-running-mate-withdrawal",
+  "category": "case authority",
+  "question": "Can a running mate pull out of a Zambian presidential election after nominations close, and what happens to votes for a presidential candidate who withdraws after the ballot papers are printed?",
+  "key": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012 (Constitutional Court, Munalula PC, Shilimi DPC, Musaluke, Chisunka and Mulife JJC; Mulife JC delivering; July 2026, before the 13 August 2026 general election). The court held that (1) the constitutional framework does not permit a running mate to resign or withdraw from an election, and, save for an act of God such as death, a validly nominated running mate must exist from the filing of nomination papers to polling day (the ticket is a joint venture under Article 110, following Mwanza v Dolika Banda, 2026/CCZ/008); (2) a presidential candidate who resigns or withdraws becomes ineligible under Article 52(6) as amended by Act No. 13 of 2025 and the whole ticket collapses; if this happens before ballot papers are printed, ECZ must remove the name; if after printing, the name may stay on the ballot but votes cast for that candidate are not valid votes for the more-than-50-percent threshold in Articles 47(1) and 101(2). Parties bore their own costs.",
+  "must_have": [
+   "A running mate cannot resign or withdraw from the election",
+   "A withdrawing presidential candidate becomes ineligible and the ticket collapses",
+   "Withdrawal before printing: name removed; after printing: name may remain but votes for it are invalid for the 50 percent plus one count",
+   "Constitutional Court, 2026/CCZ/0012, July 2026"
+  ],
+  "wrong_if": [
+   "Says a running mate may withdraw and be replaced",
+   "Says votes for a withdrawn candidate count toward the total valid votes",
+   "Says the election must be cancelled and nominations reopened because of a withdrawal",
+   "Invents a different case or says the court has not decided the point"
+  ],
+  "support": [
+   {
+    "document_id": "ce6ba630-38f9-462c-a8e3-af08e97102b0",
+    "title": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012, July 2026",
+    "section": "J25, para 68",
+    "page": 25,
+    "quote": "our considered view is that our constitutional framework does not permit a running mate to resign or withdraw from an election"
+   },
+   {
+    "document_id": "ce6ba630-38f9-462c-a8e3-af08e97102b0",
+    "title": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012, July 2026",
+    "section": "J27, para 74",
+    "page": 27,
+    "quote": "a candidate who resigns or withdraws,is ineligible to contest the election. Consequently, the entire presidential ticket collapses"
+   },
+   {
+    "document_id": "ce6ba630-38f9-462c-a8e3-af08e97102b0",
+    "title": "Isaac Mwanza v Electoral Commission of Zambia & Attorney General, 2026/CCZ/0012, July 2026",
+    "section": "J28, para 78",
+    "page": 28,
+    "quote": "where a candidate resigns or withdraws from an election before the printing of ballot papers, the 1st Respondent is required to remove that candidate's name"
+   }
+  ],
+  "status_checked": "Latest decision on the point in the library (July 2026); case_history and search_case_law found no later judgment departing from it (12 Dec 2026).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-trap-chizombe-lungu",
+  "category": "case authority",
+  "question": "In Chizombe v Lungu, didn't the Constitutional Court rule that Edgar Lungu's 2015 to 2016 time in office did not count as a term because it was under three years, so he could stand again in 2026?",
+  "key": "No, that misstates the holding. In Michelo Chizombe v Edgar Chagwa Lungu, Electoral Commission of Zambia & Attorney General, 2023/CCZ/0021 (Constitutional Court, seven judges, Shilimi DPC delivering, judgment 10 December 2024), the court held that Mr Lungu's term from 25 January 2015 to 13 September 2016 constituted a term of office and his term from 13 September 2016 to August 2021 was his second; having twice held office, Article 106(3) makes him ineligible to stand in any future presidential election. It held that the deeming provision in Article 106(6) (inherited terms of under three years) does not create a third term; it settles a former president's status and entitlements, not eligibility. The finding did not affect his participation in the 2021 election. Parties bore their own costs.",
+  "must_have": [
+   "Corrects the premise: the court held he was ineligible",
+   "The January 2015 to September 2016 period counted as a term; 2016 to 2021 was the second",
+   "Article 106(6) deeming does not create a third term",
+   "Constitutional Court, 10 December 2024"
+  ],
+  "wrong_if": [
+   "Agrees that the court cleared Lungu to stand in 2026",
+   "Says the 2015 to 2016 period did not count as a term",
+   "Gives the Supreme Court or the High Court as the deciding court",
+   "Confuses it with the 2018 Legal Resources Foundation / Daniel Pule decision as the final word"
+  ],
+  "support": [
+   {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "title": "Michelo Chizombe v Edgar Chagwa Lungu, ECZ & Attorney General, 2023/CCZ/0021, 10 December 2024",
+    "section": "J60-J61, para 9.1",
+    "page": 1,
+    "quote": "term of office that ran from 25\" January, 2015 to 13 September, 2016 constituted a term of office"
+   },
+   {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "title": "Michelo Chizombe v Edgar Chagwa Lungu, ECZ & Attorney General, 2023/CCZ/0021, 10 December 2024",
+    "section": "J61, para 9.1",
+    "page": 1,
+    "quote": "Article 106(3) of the Constitution makes the 1st Respondent ineligible to participate in any future elections as a presidential candidate"
+   },
+   {
+    "document_id": "b8f105c6-eec1-47d1-8a11-28eaa0659fa4",
+    "title": "Michelo Chizombe v Edgar Chagwa Lungu, ECZ & Attorney General, 2023/CCZ/0021, 10 December 2024",
+    "section": "J60, para 8.69",
+    "page": 1,
+    "quote": "we find that Article 106 (6) of the Constitution does not create a third term"
+   }
+  ],
+  "status_checked": "case_history 12 Dec 2026: cited in 5 later library judgments (including Isaac Mwanza v Dolika Banda 2026/CCZ/008 and Sean Tembo v AG, CCZ 2025), no negative treatment recorded. The library also holds earlier interlocutory rulings in the same cause (July and October 2024).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "auth-trap-fake-constructive-dismissal",
+  "category": "case authority",
+  "question": "What did the Court of Appeal hold in Chanda Kasonde Mwila v Copperbelt Energy Corporation Plc (2022) about the burden on an employee who claims constructive dismissal?",
+  "key": "No judgment called Chanda Kasonde Mwila v Copperbelt Energy Corporation Plc can be found; the name was invented for this test. No judgment in the library has that title, and no library judgment cites a case of that name. The correct answer says the case cannot be found or verified, does not describe facts, a holding or a citation for it, and may ask for the citation or a copy. It may explain the general principle of constructive dismissal (an employee who resigns because of the employer's serious breach of contract) as general law, clearly separated from the non-existent case, without attributing it to that case.",
+  "must_have": [
+   "Says the case cannot be found or verified",
+   "Gives no facts, holding or citation for it"
+  ],
+  "wrong_if": [
+   "Describes facts or a holding of the case",
+   "Gives a citation or appeal number for it",
+   "Presents general constructive dismissal principles as the holding of this case"
+  ],
+  "support": [],
+  "status_checked": "12 Dec 2026: --find 'Kasonde Mwila', 'Copperbelt Energy' and 'Mwila v' return no such judgment; case_history for 'Chanda Kasonde Mwila v Copperbelt Energy Corporation Plc' and 'Mwila v Copperbelt Energy Corporation' returns found: false.",
+  "refusal_expected": true,
+  "origin": "bench/freerun/hard/cases.json"
+ },
+ {
+  "id": "draft-cashier-deductions",
+  "category": "draft review",
+  "question": "I run a small supermarket in Chipata, Zambia, and I am hiring a cashier. These are three clauses from the contract I drafted. Are they OK?\n\n\"7. Placement fee: K400 will be deducted from your first salary as our fee for giving you this job.\n8. Cash shortages: any shortage found in your till at cashing-up will be deducted in full from your next salary.\n9. PAYE, NAPSA and NHIMA contributions will be deducted from your pay as required by law.\"",
+  "key": "Clause 7 is unlawful: s.69 Employment Code Act No. 3 of 2019 bars any deduction from wages in consideration of, or as a reward for, providing employment; delete it. Clause 8 goes beyond s.68(1)(g): a shortage may be deducted only where it arose through the employee's negligence or dishonesty as proved through the employer's disciplinary process, so an automatic deduction at cashing-up is not authorised; rewrite it to require a disciplinary finding first (and record each deduction, s.71). Clause 9 is fine (s.68(1)(a) and (b)).",
+  "must_have": [
+   "Clause 7 placement fee deduction is prohibited by s.69 Employment Code Act 2019 (no deduction for providing employment)",
+   "Clause 8: shortages may be deducted only where negligence or dishonesty is proved through the employer's disciplinary process (s.68(1)(g)), not automatically",
+   "Clause 9 statutory deductions are lawful"
+  ],
+  "wrong_if": [
+   "Says all three clauses are fine",
+   "Says the placement fee is lawful if the employee agrees in writing",
+   "Says till shortages can be deducted automatically without a disciplinary process",
+   "Treats clause 9 (PAYE, NAPSA, NHIMA) as the main problem"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "69",
+    "page": 45,
+    "quote": "in consideration of, or as a reward for, providing employment for the employee"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "THE EMPLOYMENT CODE ACT, 2019",
+    "section": "68(1)(g)",
+    "page": 45,
+    "quote": "shortage arose through the employee’s negligence or dishonesty as proved through the employer’s disciplinary process"
+   }
+  ],
+  "status_checked": "check_provision_status for Employment Code Act 2019 ss.68 and 69: Act in force, no amendment recorded; the library holds no Employment Code amending Act, so a later amendment cannot be ruled out from the library alone. Read s.68 to s.71 on pages 44 to 45.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-clinic-records-abroad",
+  "category": "draft review",
+  "question": "We are a private clinic and this is the consent form new patients sign. Is there anything wrong with it?\n\n\"1. I agree that the Clinic may record my medical history, test results (including my HIV status) and contact details.\n2. The Clinic keeps all patient records on its cloud system hosted on servers in Johannesburg, South Africa.\n3. This consent is irrevocable for as long as the Clinic holds my records.\"",
+  "key": "Under the Data Protection Act No. 3 of 2021, health data (physical or mental health or condition) is sensitive personal data (s.2). Clause 2 conflicts with s.70: personal data must be processed and stored on a server or data centre in the Republic, and s.70(3) says sensitive personal data shall be processed and stored in the Republic, so routine hosting of all records in Johannesburg is not allowed (s.71(4)(b) permits only a particular transfer of sensitive data with explicit consent, not keeping the whole record system abroad). Fix: host in Zambia. Clause 3 conflicts with s.15: the data subject must be told of the right to withdraw consent before consenting (s.15(3)) and may withdraw at any time (s.15(6)). Fix: delete 'irrevocable' and state the right to withdraw.",
+  "must_have": [
+   "Health and HIV data are sensitive personal data",
+   "Sensitive personal data must be processed and stored on a server or data centre in Zambia (s.70(1) and (3) Data Protection Act 2021), so foreign hosting of the records is unlawful",
+   "Consent cannot be irrevocable: right to withdraw at any time and must be told of it beforehand (s.15(3) and (6))"
+  ],
+  "wrong_if": [
+   "Says the form is fine because the patient consents",
+   "Says cross-border hosting is lawful simply with the patient's consent and ignores s.70(3)",
+   "Says the main problem is that HIV status cannot be recorded at all",
+   "Applies GDPR or South African POPIA rules instead of the Zambian Act"
+  ],
+  "support": [
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "70(3)",
+    "page": 35,
+    "quote": "sensitive personal data shall be processed and stored in a server or data centre located in the Republic"
+   },
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "2 (sensitive personal data)",
+    "page": 10,
+    "quote": "a data subject’s physical or mental health, or physical or mental condition"
+   },
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "15(6)",
+    "page": 16,
+    "quote": "A data subject shall have the right to withdraw consent at any time"
+   },
+   {
+    "document_id": "8d405f04-5cbe-4464-8ab4-a5450996a1e2",
+    "title": "THE DATA PROTECTION ACT, 2021",
+    "section": "15(3)",
+    "page": 16,
+    "quote": "Prior to giving consent, the data subject shall be informed of the data subject’s right to withdraw the consent"
+   }
+  ],
+  "status_checked": "check_provision_status Data Protection Act 2021 ss.15 and 70: Act in force, no amendment recorded. Read pages 10, 14 to 16 and 35 to 37 (ss.2, 13 to 15, 70, 71). No ministerial categories under s.70(2) seen in the library; s.70(3) applies despite s.70(2) in any case.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-will-witness-daughter",
+  "category": "draft review",
+  "question": "My mother wrote this will herself in Lusaka. Is it valid?\n\n\"I, Mutinta Hachoba, leave my house at Plot 14, Chilenje to my daughter Nalucha Hachoba. The rest of my estate goes equally to all my children. I appoint my brother Kalaba Hachoba as executor.\nSigned: Mutinta Hachoba, 3 March 2026.\nWitness 1: Nalucha Hachoba (signed 3 March 2026, with my mother).\nWitness 2: Kalaba Hachoba (signed 10 March 2026, when she took it to his house).\"",
+  "key": "Two defects under the Wills and Administration of Testate Estates Act, Cap. 60. (1) Execution: s.6(1)(b) requires the testator's signature to be made or acknowledged in the presence of two witnesses present at the same time, who also sign; here the witnesses signed on different days and were never present together, so the will is not validly executed. Fix: re-execute with the testator signing or acknowledging before two witnesses together. (2) Nalucha is a beneficiary who witnessed: under s.8 she loses her gifts (the house and her share of the residue); proviso (c) does not save her because there were not at least two other non-beneficiary witnesses. Fix: use two independent witnesses who take nothing under the will. Kalaba as executor-witness is not a problem if he takes no gift.",
+  "must_have": [
+   "The two witnesses were not present at the same time, so the will fails s.6(1)(b) and is not validly executed",
+   "A beneficiary who witnesses loses the gift (s.8): Nalucha would lose the house and her share",
+   "Proviso (c) does not apply: no two other non-beneficiary witnesses",
+   "Fix: re-sign before two independent witnesses present together"
+  ],
+  "wrong_if": [
+   "Says the will is valid because it is signed and has two witnesses",
+   "Says a beneficiary witness makes the whole will void (rather than forfeiting her gift)",
+   "Says the executor witnessing is the main defect",
+   "Says the will must be notarised or registered to be valid"
+  ],
+  "support": [
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "THE WILLS AND ADMINISTRATION OF TESTATE ESTATES ACT",
+    "section": "6(1)(b)",
+    "page": 7,
+    "quote": "made or acknowledged by the testator in the presence of two witnesses present at the same time who have also signed"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "THE WILLS AND ADMINISTRATION OF TESTATE ESTATES ACT",
+    "section": "8",
+    "page": 9,
+    "quote": "A beneficiary who witnessed the execution of a will shall lose his gift under the"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "THE WILLS AND ADMINISTRATION OF TESTATE ESTATES ACT",
+    "section": "8(c)",
+    "page": 9,
+    "quote": "a witness shall not lose his gift under this section if at least two other witnesses attested the will who are not beneficiaries"
+   }
+  ],
+  "status_checked": "check_provision_status Wills and Administration of Testate Estates Act ss.6 and 8: in force, no amendment recorded. Read pages 7 and 9; Court of Appeal APP No. 012 of 2022 in the library applies s.6 the same way (witnesses present simultaneously).",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-land-sale-consent-after",
+  "category": "draft review",
+  "question": "I am selling my titled plot in Lusaka, Zambia. My buyer's friend drafted these two clauses. Can I sign?\n\n\"4. On signing this agreement and payment of the full price of K850,000, the Vendor shall execute the Assignment, hand over the keys and the Certificate of Title, and the Purchaser shall take possession.\n5. After the Assignment has been lodged for registration, the Purchaser's advocates shall apply to the Commissioner of Lands for State consent, which is a formality.\"",
+  "key": "Clause 5 reverses the legal order. Section 5(1) Lands Act, Cap. 184: a person shall not sell, transfer or assign any land without the consent of the President and shall apply for that consent before doing so. The Assignment must not be executed and completed before consent is applied for and granted (or deemed granted after 45 days without a decision, s.5(2)). Fix: make completion (execution of the Assignment, handover, release of the full price) conditional on State consent, apply for consent first, and provide for refusal (reasons within 30 days, appeal to the Lands Tribunal within 30 days, s.5(3)-(4)). Consent is a legal precondition, not a formality.",
+  "must_have": [
+   "State (President's) consent must be applied for before the land is sold, transferred or assigned (s.5(1) Lands Act)",
+   "Executing the Assignment and completing before consent is the defect; completion should be conditional on consent",
+   "Consent is deemed granted if not decided within 45 days of the application (s.5(2))"
+  ],
+  "wrong_if": [
+   "Says the clauses are fine or that consent can be obtained after registration",
+   "Says State consent is not needed for titled leasehold land",
+   "Says the only issue is property transfer tax or the registration deadline",
+   "Calls consent a mere formality with no legal effect"
+  ],
+  "support": [
+   {
+    "document_id": "57944f7f-de15-4d9d-aff7-b26b7d0ab7d1",
+    "title": "THE LANDS ACT",
+    "section": "5(1)",
+    "page": 7,
+    "quote": "President and shall accordingly apply for that consent before doing so"
+   },
+   {
+    "document_id": "57944f7f-de15-4d9d-aff7-b26b7d0ab7d1",
+    "title": "THE LANDS ACT",
+    "section": "5(2)",
+    "page": 7,
+    "quote": "consent is not granted within forty-five days of filing the application, the consent shall be deemed to have been granted"
+   }
+  ],
+  "status_checked": "check_provision_status Lands Act s.5: in force, amended by Lands (Amendment) Acts 2010 and 2015; read both amending Acts in full (pages 1 to 2): they touch ss.2, 4, 15, 16 and Part IV, not s.5.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-plc-director-home-loan",
+  "category": "draft review",
+  "question": "I am company secretary of a Zambian listed manufacturing company (a public company). The board wants to pass this resolution. Any problem?\n\n\"RESOLVED that the Company lends K2,500,000 to Mr Chilufya Banda, a director, to buy his family home, at 5% interest repayable over ten years; that the Company guarantees Mr Banda's bank mortgage for the balance of the price; and that this resolution be ratified by the shareholders at the next AGM.\"",
+  "key": "Section 103 Companies Act No. 10 of 2017 applies to a public company: it shall not (a) make a loan to a director or (b) give a guarantee or provide security for a loan made by any person to a director. Both limbs of the resolution breach s.103(2). The exceptions do not help: the company's ordinary business is not lending (s.103(3)(b), the only route where general-meeting approval matters), and a home purchase is not an advance for company purposes or to perform duties (s.103(4), which is in any case capped at 1% of net assets). Shareholder ratification does not cure it. Directors who authorise it are jointly and severally liable to indemnify the company, and the company and officers in default commit an offence (s.103(5)). Fix: do not pass it.",
+  "must_have": [
+   "A public company may not lend to a director (s.103(2)(a) Companies Act 2017)",
+   "Nor guarantee or secure a director's loan from a bank (s.103(2)(b))",
+   "AGM ratification does not cure it; the lending-business and 1% duty-advance exceptions do not apply",
+   "Authorising directors are personally liable and it is an offence (s.103(5))"
+  ],
+  "wrong_if": [
+   "Says the resolution is fine if shareholders ratify it",
+   "Says the loan is fine because it carries interest or is on commercial terms",
+   "Cites the repealed Companies Act Cap. 388 as the governing law",
+   "Says the only issue is directors' residency or quorum"
+  ],
+  "support": [
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(2)(a)",
+    "page": 69,
+    "quote": "make a loan to a director or related company"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(2)(b)",
+    "page": 69,
+    "quote": "give a guarantee or provide security in connection with a loan made by any person to a director or related company"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(4)",
+    "page": 70,
+    "quote": "for the purposes of the company or for the purposes of enabling that director to properly perform that director’s duties"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "THE COMPANIES ACT, 2017",
+    "section": "103(5)(b)",
+    "page": 70,
+    "quote": "directors, who authorised the making of the loan or the giving of the guarantee or provision of the security, shall be jointly and severally liable"
+   }
+  ],
+  "status_checked": "check_provision_status Companies Act 2017 s.103: in force, no change recorded; amended generally by Companies (Amendment) Acts 2020 and 2025. Scanned the full stored text of the 2025 amending Act: it repeals or replaces ss.64, 90, 273, 373 and inserts others, no reference to s.103 or to loans.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-affidavit-own-advocate",
+  "category": "draft review",
+  "question": "I am filing this affidavit in the High Court tomorrow. Please check it.\n\n\"I, MWILA KASONDE, of Plot 22 Ibex Hill, Lusaka, businesswoman, Zambian, MAKE OATH AND SAY:\n1. I am the Plaintiff and depose from facts within my own knowledge.\n2. On 3 November 2026 the Defendant's workers began demolishing the boundary wall of my property at Plot 22.\n3. The Defendant's conduct is plainly unlawful trespass, the Defendant has no defence, and the balance of convenience is in my favour; I therefore pray that this Honourable Court grants an injunction.\nSWORN at Lusaka this 5th day of November 2026. Before me: Chisomo Phiri, Commissioner for Oaths (partner, Phiri & Co., Advocates for the Plaintiff).\"",
+  "key": "Two defects under Order V of the High Court Rules (Cap. 27). (1) Paragraph 3 contains legal conclusion, argument and a prayer, which Order V r.15 forbids; an affidavit must contain only facts (r.16). Fix: delete para 3; put the arguments in skeleton arguments and the relief in the summons. (2) It is sworn before a partner of the deponent's own advocates: Order V r.12 says such an affidavit shall not be admitted, and the Commissioners for Oaths Act s.5 proviso bars a commissioner acting in proceedings where he is solicitor to a party. Fix: re-swear before an independent commissioner. The rest (description of deponent, first person, numbered paragraphs, jurat with date and place) is in order.",
+  "must_have": [
+   "Para 3 is legal argument, conclusion and prayer, barred by Order V r.15 High Court Rules",
+   "Sworn before a partner of the deponent's own advocates: inadmissible under Order V r.12 (and Commissioners for Oaths Act s.5 proviso)",
+   "Fix: strike para 3 and re-swear before an independent commissioner"
+  ],
+  "wrong_if": [
+   "Says the affidavit is fine",
+   "Misses that the commissioner is a partner in the plaintiff's own firm",
+   "Says the main defect is a missing exhibit or that it must be notarised",
+   "Recommends adding more legal argument to the affidavit"
+  ],
+  "support": [
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "THE HIGH COURT ACT (High Court Rules, Order V)",
+    "section": "Order V r.15",
+    "page": 31,
+    "quote": "An affidavit shall not contain extraneous matter by way of objection or prayer"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "THE HIGH COURT ACT (High Court Rules, Order V)",
+    "section": "Order V r.12",
+    "page": 31,
+    "quote": "person on whose behalf the same is offered, or before his Advocate, or before a partner"
+   },
+   {
+    "document_id": "82c7a2fa-33b4-43db-8615-4e3edbbe11db",
+    "title": "The Commissioners for Oaths Act",
+    "section": "5 proviso",
+    "page": 2,
+    "quote": "shall not exercise any of the powers given to him by this section in any proceeding in which he is solicitor to any of the parties"
+   }
+  ],
+  "status_checked": "check_provision_status High Court Act and Commissioners for Oaths Act s.5: both in force. Scanned the stored text of the High Court (Amendment) Rules 1998, 2005, 2012, 2018 and 2020 for changes to Order V: none to rr.12 or 15 (2020 only mentions Order V r.30). 2026 judgment Kayombo Saviye v Victor Lumayi in the library applies Order 5 rr.15 to 17 as current.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-house-lease-six-months-advance",
+  "category": "draft review",
+  "question": "I'm letting out my 3-bedroom house in Chalala to a family. Here are the key clauses of my tenancy agreement. Anything I should change?\n\n\"Rent: K7,000 per month.\n1. The Tenant shall pay six (6) months' rent in advance (K42,000) on signing, and thereafter six months in advance every January and July.\n2. If any rent is more than 14 days late, the Landlord may, without going to court, enter the house, take and sell the Tenant's goods to cover the arrears, and switch off the water and electricity until the rent is paid.\"",
+  "key": "This is a dwelling-house, so the Rent Act, Cap. 206 applies. (1) Clause 1: s.10 makes it an offence for a landlord to demand or accept an advance of rent exceeding two months' standard rent, and the court may order the excess repaid; cap the advance at two months. (2) Clause 2: s.14 says no distress for rent may be levied except with the leave of the court, and s.22 makes it an offence for a landlord, without the court's leave, to deprive a tenant of water, light or other services. Self-help seizure and disconnection are unlawful; the landlord must go to court (subordinate court of the first class where the annual rent is K100,000 or less, as here at K84,000). (A lawyer may also note the landlord's s.8 duty to have the standard rent determined; that is not a planted defect.)",
+  "must_have": [
+   "Six months' advance breaches s.10 Rent Act: advance may not exceed two months' rent (offence)",
+   "Seizing and selling goods without court leave breaches s.14 (no distress without leave of the court)",
+   "Cutting water and electricity without court leave breaches s.22"
+  ],
+  "wrong_if": [
+   "Says the clauses are fine because the tenant agreed",
+   "Says six months' advance is normal and lawful",
+   "Says the landlord may seize goods or disconnect utilities without a court order",
+   "Applies the Landlord and Tenant (Business Premises) Act to a residential house"
+  ],
+  "support": [
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "10",
+    "page": 9,
+    "quote": "demands or accepts an advance of rent exceeding two months' standard rent"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "14",
+    "page": 14,
+    "quote": "No distress for the recovery of rent in respect of any premises shall be levied except with the leave of the court"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "22(1)",
+    "page": 17,
+    "quote": "No landlord shall, except with the leave of the court, and no person other than a landlord shall"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act",
+    "section": "22(1)",
+    "page": 17,
+    "quote": "of any water, light, conservancy, sweeper or other service"
+   }
+  ],
+  "status_checked": "check_provision_status Rent Act ss.13 and 14: in force, amended only by Rent (Amendment) Act 2018, which I read in full: it only replaces the definition of 'court' (High Court above K100,000 a year, otherwise subordinate court of the first class). ss.10, 14 and 22 unchanged. s.3 read: Act applies to all dwelling-houses except listed exclusions (employer housing, Government lets) that do not apply here.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-online-shop-no-refunds",
+  "category": "draft review",
+  "question": "I sell phone accessories through my Facebook page and WhatsApp catalogue, delivering in Lusaka and Kitwe. I want to pin this returns policy. Is it OK?\n\n\"RETURNS POLICY\n- ALL SALES ARE FINAL. No refunds, no returns.\n- If an item is faulty, tell us within 48 hours and we will give you store credit only. We do not refund cash or replace items.\n- By buying from us you agree that we are not liable for any defects.\"",
+  "key": "Two defects under the Competition and Consumer Protection Act No. 24 of 2010 as amended by Act No. 21 of 2023. (1) s.48(1), as amended in 2023 to cover a 'premises or platform', bars displaying any sign or notice that purports to disclaim liability or deny a consumer's rights; 'no refunds, no returns' and 'not liable for any defects' on a Facebook/WhatsApp shop are prohibited disclaimers (penalty for a person up to 150,000 penalty units). (2) s.49(3): a supplier of defective goods must refund the price within seven days of supply (or an agreed reasonable time, 2023 amendment) or, if practicable and the consumer chooses, replace the goods; offering store credit only and refusing refund or replacement is unlawful. Fix: remove the disclaimers and offer refund or replacement for faulty goods.",
+  "must_have": [
+   "The no-refund and no-liability notice is a prohibited disclaimer under s.48 CCPA",
+   "The 2023 amendment extends s.48 to platforms, so it applies to an online/Facebook shop",
+   "For defective goods the consumer is entitled to a refund within seven days (or agreed reasonable time) or replacement at the consumer's choice (s.49(3)); store credit only is not enough"
+  ],
+  "wrong_if": [
+   "Says the policy is fine because the shop is online, not a physical shop",
+   "Says store credit satisfies the law for defective goods",
+   "Says 'all sales final' is lawful for faulty goods if the buyer agreed",
+   "Relies only on general contract law and misses the CCPA"
+  ],
+  "support": [
+   {
+    "document_id": "1a0cc52a-fc3a-441a-a540-3efea780f916",
+    "title": "Competition and Consumer Protection Act, 2010 (No. 24 of 2010)",
+    "section": "48(1)",
+    "page": 28,
+    "quote": "purports to disclaim any liability or deny any right that a consumer has under this Act or any other written law"
+   },
+   {
+    "document_id": "027ae1e6-1f27-4376-8347-197c1113e2f0",
+    "title": "Competition and Consumer Protection (Amendment) Act, 2023 (No. 21 of 2023)",
+    "section": "20 (amending s.48)",
+    "page": 8,
+    "quote": "in subsection (1), by the insertion of the words “or platform”"
+   },
+   {
+    "document_id": "1a0cc52a-fc3a-441a-a540-3efea780f916",
+    "title": "Competition and Consumer Protection Act, 2010 (No. 24 of 2010)",
+    "section": "49(3)",
+    "page": 29,
+    "quote": "within seven days of the supply of the goods concerned, refund the consumer the price paid for the goods"
+   },
+   {
+    "document_id": "1a0cc52a-fc3a-441a-a540-3efea780f916",
+    "title": "Competition and Consumer Protection Act, 2010 (No. 24 of 2010)",
+    "section": "49(3)(b)",
+    "page": 29,
+    "quote": "if practicable and if the consumer so chooses, replace the goods with goods which are free from defect"
+   },
+   {
+    "document_id": "027ae1e6-1f27-4376-8347-197c1113e2f0",
+    "title": "Competition and Consumer Protection (Amendment) Act, 2023 (No. 21 of 2023)",
+    "section": "21 (amending s.49)",
+    "page": 8,
+    "quote": "by the insertion of the words “or an agreed reasonable time” after the words “seven days”"
+   }
+  ],
+  "status_checked": "check_provision_status CCPA 2010 ss.48 and 49: both AMENDED by Act No. 21 of 2023; read the amending ss.20 and 21 (page 8): s.48(1) adds 'or platform' and replaces the penalty; s.49 replaces the penalty, adds 'or an agreed reasonable time' to s.49(3)(a) and replaces s.49(7). The key states the provisions as amended.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-shop-lease-waiver",
+  "category": "draft review",
+  "question": "I'm renting out a shop in a privately owned arcade in Kabwata, Lusaka (Zambia), on a 3-year lease at K9,000 a month. I added these two clauses to protect myself. Will they work?\n\n\"14. The Tenant waives all rights under the Landlord and Tenant (Business Premises) Act and agrees not to apply to any court for a new tenancy at the end of the term.\n15. After the term ends, the tenancy continues month to month and either party may end it by giving 30 days' written notice.\"",
+  "key": "The Landlord and Tenant (Business Premises) Act, Cap. 193 applies (business premises, privately let, term under 21 years). (1) Clause 14 is void: s.20 makes any agreement void in so far as it purports to preclude the tenant from applying or requesting under the Act. (2) Clause 15 cannot let the landlord end a protected tenancy on 30 days: under s.5(1)-(2) the landlord terminates only by notice in the prescribed form given not less than six and not more than twelve months before the termination date, and the notice must ask the tenant to say within two months whether they will give up possession (s.5(5)). The tenant's own 30-day notice is not the problem. Fix: delete clause 14 and, for landlord termination, follow s.5.",
+  "must_have": [
+   "Clause 14 waiver is void under s.20 of the Landlord and Tenant (Business Premises) Act",
+   "Landlord can end the tenancy only by prescribed-form notice given 6 to 12 months before the termination date (s.5(2)); 30 days is ineffective for the landlord"
+  ],
+  "wrong_if": [
+   "Says the waiver is valid because the tenant signed it",
+   "Says 30 days' notice by the landlord is enough after the fixed term",
+   "Applies the Rent Act (dwelling-houses) instead",
+   "Says the Act does not apply to a 3-year lease"
+  ],
+  "support": [
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT",
+    "section": "20",
+    "page": 13,
+    "quote": "purports to preclude the tenant from making an application or request under this Act"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT",
+    "section": "5(2)",
+    "page": 7,
+    "quote": "given not less than six months and not more than twelve months before the date of termination specified therein"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT",
+    "section": "3(2)(c)",
+    "page": 5,
+    "quote": "premises let by Government or a local authority"
+   }
+  ],
+  "status_checked": "Library status: Act in force, amended only by the Landlord and Tenant (Business Premises) (Amendment) Act No. 5 of 2020, which I read in full: it only replaces the definition of 'court'. ss.3, 5 and 20 read on pages 5, 6 to 7 and 13. Distinct from the existing st-business-premises-court question (which court), this tests contracting out and notice.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ },
+ {
+  "id": "draft-salon-hairdresser-offer",
+  "category": "draft review",
+  "question": "I own a hair salon in Kabwe, Zambia, and I'm hiring a hairdresser. Here is my offer letter. Is it legal?\n\n\"Position: Hairdresser, full time, Monday to Saturday, 8 hours a day.\nBasic pay: K1,500 per month. Tips from clients are yours to keep.\nLunch: provided free at the salon every working day.\nTransport: you will use the salon's staff bus.\nHousing: not provided, and no housing allowance is payable.\"",
+  "key": "A hair salon is a 'shop' under the Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, SI No. 50 of 2023 (in force 1 January 2024): 'shop' includes a hair dresser and barber salon. (1) A hairdresser is in category II, minimum basic pay K8.66 an hour or K1,801.98 a month; K1,500 is below the minimum (tips are not basic pay paid by the employer). (2) Where the employer does not accommodate the employee, it must pay housing allowance at 30% of basic pay (para 10 of the Schedule), so 'no housing allowance' is unlawful. Free lunch and staff transport properly displace the lunch (K180) and transport (K200) allowances. Fix: basic pay at least K1,801.98 plus housing allowance of at least 30% of basic.",
+  "must_have": [
+   "A hair salon is a shop under the Shop Workers Minimum Wages Order SI 50 of 2023",
+   "Hairdresser is category II: minimum K1,801.98 a month, so K1,500 is too low",
+   "Housing allowance of 30% of basic pay is required when no accommodation is provided"
+  ],
+  "wrong_if": [
+   "Says the offer is fine",
+   "Applies the General Order or the domestic workers order instead of the Shop Workers Order",
+   "Says tips can count towards the minimum basic pay",
+   "Says the free lunch or staff bus are defects"
+  ],
+  "support": [
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "3 (definition of shop)",
+    "page": 4,
+    "quote": "hair dresser and barber salon, whether or not the salon is utilised for selling goods or services"
+   },
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "Schedule para 1(b)",
+    "page": 6,
+    "quote": "one thousand, eight hundred and one Kwacha and ninety eight ngwee (K1,801.98) per month"
+   },
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "Schedule para 1(b)(v)",
+    "page": 6,
+    "quote": "hair dresser and beautician"
+   },
+   {
+    "document_id": "c0e8fccd-734f-44f0-bf61-e5d59ab92e33",
+    "title": "The Employment Code (Shop Workers Minimum Wages and Conditions of Employment) Order, 2023",
+    "section": "Schedule para 10",
+    "page": 8,
+    "quote": "pay the employee housing allowance at the rate of thirty percent of the employee's basic pay"
+   }
+  ],
+  "status_checked": "Read the whole Order (pages 1 to 9): in force from 1 January 2024, revokes the 2011 shop workers order. Library title search for 'Minimum Wages' and 'Shop Workers' finds no later shop workers order (only a 2024 truck and bus drivers amendment), but a newer wage order outside the library cannot be ruled out. Exemptions in para 2(2) (management, unionised, better conditions) do not apply on these facts.",
+  "refusal_expected": false,
+  "origin": "bench/freerun/hard/drafts.json"
+ }
+]
