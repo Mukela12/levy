@@ -24,7 +24,7 @@ import json
 import re
 from pathlib import Path
 
-SEARCH_LIBRARY = frozenset({"search_corpus", "search_case_law", "check_provision_status", "case_history",
+SEARCH_LIBRARY = frozenset({"search_corpus", "search_case_law", "check_provision_status", "case_history", "read_court_rule",
                             "get_drafting_precedent"})
 INDEX_TOOLS = frozenset({"search_case_index"})
 SEARCH_WEB = frozenset({"gov_search", "web_search", "news_search"})

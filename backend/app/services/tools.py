@@ -439,6 +439,27 @@ async def _search_corpus(
     }
 
 
+# ─── read_court_rule ─────────────────────────────────────────────────────────
+
+
+async def _read_court_rule(rules: str, order: str, rule: str | None = None) -> dict:
+    """One Order of a set of court rules, whole, with every amendment that names it."""
+    from ..db.supabase import get_db
+    from . import court_rules
+    res = await asyncio.to_thread(court_rules.read, get_db(), rules, order, rule)
+    sources = []
+    if res.get("found"):
+        sources.append({"id": f"rule:{res['document_id']}:{res['order']}", "document_id": res["document_id"],
+                        "act_name": res["rules"], "section": res["order"], "part": "",
+                        "page_start": res["page_start"], "page_end": res["page_end"], "similarity": 1.0,
+                        "content_preview": (res.get("text") or "")[:240]})
+    for a in res.get("amendments") or []:
+        sources.append({"id": f"rule:{a['document_id']}", "document_id": a["document_id"], "act_name": a["title"],
+                        "section": res.get("order", ""), "part": "", "page_start": a["page_start"],
+                        "page_end": a["page_end"], "similarity": 1.0, "content_preview": a["text"][:240]})
+    return {"result": res, "db_sources": sources, "web_sources": []}
+
+
 # ─── check_provision_status ──────────────────────────────────────────────────
 
 
@@ -4569,6 +4590,34 @@ def build_tool_registry(
                 "required": ["query"],
             },
             handler=_recall,
+        ),
+        "read_court_rule": ToolDefinition(
+            name="read_court_rule",
+            description=(
+                "Read one Order of a set of Zambian court rules in full, by its number, with the pages to "
+                "cite and every later amendment Rules passage that names that Order. Use it whenever a "
+                "question names or turns on a specific Order (e.g. 'Order 47', 'Order XLIV r.1', 'the "
+                "garnishee Order', 'stay under the High Court Rules'): it finds what search_corpus misses, "
+                "because the rules number Orders in Roman numerals. Arabic or Roman numbers both work. "
+                "If you do not know the Order's number, search_corpus first. The English Rules of the "
+                "Supreme Court (the White Book, 'RSC Order 49') are not Zambian rules and are not held."
+            ),
+            input_schema={
+                "type": "object",
+                "properties": {
+                    "rules": {
+                        "type": "string",
+                        "enum": ["high_court", "subordinate_court", "court_of_appeal", "constitutional_court"],
+                        "description": "Which court's rules. Industrial Relations Division matters use the "
+                                       "High Court Rules where its own rules are silent.",
+                    },
+                    "order": {"type": "string", "description": "The Order number: '47' or 'XLVII'."},
+                    "rule": {"type": "string", "description": "Optional rule number within the Order, e.g. '3', "
+                                                              "to read from that rule on (for a long Order)."},
+                },
+                "required": ["rules", "order"],
+            },
+            handler=_read_court_rule,
         ),
         "check_provision_status": ToolDefinition(
             name="check_provision_status",

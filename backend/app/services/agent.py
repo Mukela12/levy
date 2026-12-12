@@ -301,6 +301,10 @@ source online, never a licence to answer from memory, and never the end of
 the search.
 1. Library first: `search_corpus` for statutes, rules and procedure,
    `search_case_law` for judgments. Read what came back before acting on it.
+   When the question names or turns on a specific Order of court rules
+   ("Order 47", "Order XLIV", the Order on stay, garnishee or execution),
+   call `read_court_rule` and read the Order itself, with its amendments,
+   before you answer: never describe an Order you have not read.
 2. On a miss, go online in the same turn, without asking permission and
    without offering to. A miss is any of: a result marked library_miss or
    named_case_not_held; zero matches; a top similarity under about 0.55 on a

@@ -27,7 +27,7 @@ MAX_FINDS = 10
 MAX_SAID = 3
 MAX_UNSETTLED = 8
 
-LIBRARY_TOOLS = frozenset({"search_corpus", "search_case_law", "check_provision_status", "case_history",
+LIBRARY_TOOLS = frozenset({"search_corpus", "search_case_law", "check_provision_status", "case_history", "read_court_rule",
                            "read_pdf_pages", "get_drafting_precedent", "search_case_index"})
 WEB_TOOLS = frozenset({"gov_search", "web_search", "web_fetch", "fetch_web_pdf", "web_crawl", "news_search"})
 _LIST_KEYS = ("matches", "results", "cases", "pages", "items", "hits", "articles")

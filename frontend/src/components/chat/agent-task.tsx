@@ -64,6 +64,7 @@ export const TOOL_META: Record<
   draft_skeletal: { label: 'Skeletal', verb: 'Drafting Skeletal Arguments', Icon: Scale },
   draft_order: { label: 'Draft Order', verb: 'Drafting the Draft Order', Icon: Gavel },
   draft_application_bundle: { label: 'Bundle', verb: 'Assembling the application bundle', Icon: FilesIcon },
+  read_court_rule: { label: 'Court rules', verb: 'Reading the Order', Icon: Scale },
   draft_writ_bundle: { label: 'Writ bundle', verb: 'Drafting the writ and its papers', Icon: FilesIcon },
 }
 
@@ -87,6 +88,10 @@ function describeArg(name: string, input: Record<string, unknown>): string {
     if (a && r) return `${a} v ${r}`
     if (a) return a
     return ''
+  }
+  if (name === 'read_court_rule') {
+    const rules = String(input?.rules || '').replace(/_/g, ' ')
+    return `Order ${input?.order ?? ''}${input?.rule ? ` r.${input.rule}` : ''}, ${rules} rules`
   }
   if (name === 'draft_writ_bundle') {
     const p = (input?.plaintiff_name || '') as string
