@@ -60,7 +60,38 @@
           "income tax (amendment)",
           "2014"
         ],
-        "none": []
+        "none": [
+          "practice note",
+          "budget"
+        ]
+      }
+    },
+    {
+      "id": "ilra-amendment-2008",
+      "text": "The Industrial and Labour Relations (Amendment) Act No. 8 of 2008 is not in Levy’s library, so Levy’s copy of the Act may show some sections as they stood before 2008, including the time limit for complaints to the Industrial Relations Division in section 85(3). Judgments Levy holds quote the amended wording.",
+      "when": "industrial (?:and labour )?relations|labour relations act|unfair dismissal|wrongful dismissal|section 85|trade union|collective agreement",
+      "held_if": {
+        "all": [
+          "industrial and labour relations",
+          "2008"
+        ],
+        "none": [
+          "practice note"
+        ]
+      }
+    },
+    {
+      "id": "small-claims-2008",
+      "text": "The Small Claims Court (Amendment) Act No. 14 of 2008 is not in Levy’s library, so Levy’s copy of the Small Claims Courts Act is the 1992 text: it speaks of arbitrators where the courts now have commissioners. Levy holds the 2025 amendment.",
+      "when": "small claims",
+      "held_if": {
+        "all": [
+          "small claims",
+          "2008"
+        ],
+        "none": [
+          "practice note"
+        ]
       }
     }
   ],

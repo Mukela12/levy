@@ -297,7 +297,10 @@ def _ingest_one(item: dict[str, Any]) -> dict[str, Any]:
             .limit(1)
             .execute()
         ).count
-        if held.get("total_chunks") and exact == held["total_chunks"]:
+        # "reparse": the same official PDF with a better text reading (re-OCR),
+        # so the matching hash is the document being replaced, not a duplicate.
+        reparse = item["action"] == "replace" and item.get("reparse") and held["id"] == item.get("document_id")
+        if held.get("total_chunks") and exact == held["total_chunks"] and not reparse:
             if item["action"] == "ingest" or held["id"] == item.get("document_id"):
                 return {
                     "key": item["key"],
@@ -305,10 +308,11 @@ def _ingest_one(item: dict[str, Any]) -> dict[str, Any]:
                     "document_id": held["id"],
                     "chunks": exact,
                 }
-        raise RuntimeError(
-            f"{item['key']}: matching hash is present but its chunk state is inconsistent; "
-            "inspect before retrying"
-        )
+        if not reparse:
+            raise RuntimeError(
+                f"{item['key']}: matching hash is present but its chunk state is inconsistent; "
+                "inspect before retrying"
+            )
 
     document_id = item.get("document_id") or str(uuid.uuid4())
     if item["action"] == "replace":

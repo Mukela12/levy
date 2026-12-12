@@ -1,0 +1,46 @@
+{
+ "description": "re-OCR of two garbled scans, 12 Dec 2026",
+ "items": [
+  {
+   "key": "coa-rules-2016",
+   "action": "replace",
+   "document_id": "68e2bf63-5325-4a59-9f99-fde526be48f7",
+   "title": "The Court of Appeal Rules, 2016",
+   "short_name": "Court of Appeal Rules 2016 (SI No. 65 of 2016)",
+   "act_number": "SI No. 65 of 2016",
+   "year": 2016,
+   "document_type": "court_rule",
+   "original_file": "coa_rules_2016.pdf",
+   "sha256": "74939ef0e3e81c575858c41563be58bca2ea4853f18fffdfe7e48c441830da44",
+   "source_url": "http://www.judiciaryzambia.com/wp-content/uploads/2020/10/The-Court-of-Appeal-Rules-2016.pdf",
+   "scan": true,
+   "parser_file": "coa_rules_2016.ocr.pdf",
+   "ocr_engines": [
+    "apple",
+    "tesseract"
+   ],
+   "reparse": true
+  },
+  {
+   "key": "tax-appeals-tribunal-2015",
+   "action": "replace",
+   "document_id": "33c5f311-205e-4c07-9d4a-b2c6a01841a0",
+   "title": "The Tax Appeals Tribunal",
+   "short_name": "Tax Appeals Tribunal (No. 1 of 2015)",
+   "act_number": "No. 1 of 2015",
+   "year": 2015,
+   "document_type": "act",
+   "original_file": "tat_2015.pdf",
+   "sha256": "fa896e18ca832a296255f3d2d5348ddb1985cd02724145760431d7cef80f3795",
+   "source_url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/THE%20TAX%20APPEALS%20TRIBUNAL%20ACT%202015.pdf",
+   "scan": true,
+   "storage_prefix": "parliament-acts",
+   "parser_file": "tat_2015.ocr.pdf",
+   "ocr_engines": [
+    "apple",
+    "tesseract"
+   ],
+   "reparse": true
+  }
+ ]
+}

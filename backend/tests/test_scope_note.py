@@ -104,6 +104,22 @@ class TaxAmendments(unittest.TestCase):
         self.assertNotIn("tax-amendments-2012-2014", ids)
         self.assertEqual(sn.gaps_for("How is PAYE worked out?", ["the income tax act"]), [])
 
+    def test_a_zra_practice_note_about_the_2014_act_does_not_retire_the_note(self):
+        text = "Section 45 of the Income Tax Act sets the rate."
+        titles = ["the income tax act",
+                  "zra practice note no. 1/2014: income tax (amendment) act no. 18 of 2013 and related 2014 changes"]
+        self.assertIn("tax-amendments-2012-2014", [g["id"] for g in sn.gaps_for(text, titles)])
+
+
+class LabourRelations2008(unittest.TestCase):
+    def test_the_missing_2008_amendment_is_named_for_a_dismissal_complaint(self):
+        titles = ["republic of zambia the industrial and labour relations act",
+                  "the industrial and labour relations (amendment)"]
+        ids = [g["id"] for g in sn.gaps_for("How long do I have to file an unfair dismissal complaint?", titles)]
+        self.assertIn("ilra-amendment-2008", ids)
+        ids = [g["id"] for g in sn.gaps_for("unfair dismissal", titles + ["the industrial and labour relations (amendment) act, 2008"])]
+        self.assertNotIn("ilra-amendment-2008", ids)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -155,6 +155,8 @@ def choose(readings: dict[str, dict]) -> str:
         return next(iter(readings))
     fullest = max(content(page_text(p)) for p in readings.values()) or 1
     full = {e: p for e, p in readings.items() if content(page_text(p)) >= FULLNESS * fullest}
+    if not full:  # a blank page: every engine read nothing
+        return next(iter(readings))
     return min(full, key=lambda e: nonword_rate(page_text(full[e])))
 
 
