@@ -1,0 +1,48 @@
+{
+ "description": "Two Acts no Zambian government site publishes any longer, from archived official sources (13 Dec 2026). The Workers' Compensation Act 1999 is the Workers' Compensation Fund Control Board's own copy (a retype with the gazette page numbers, captured by the Internet Archive from workers.com.zm; the live link is dead). Its text layer drops every capital N, so it is read by OCR. The Industrial and Labour Relations (Amendment) Act 2008 is the gazette scan held by ILO NATLEX (ISN 80488), from the Internet Archive's capture. Parliament's 'Workers' Compensation Act.pdf' and NATLEX's file for the 1999 Act are both the repealed Cap. 271: do not use them.",
+ "run_tag": "official-archives-2026-12-13",
+ "items": [
+  {
+   "key": "workers-compensation-act-1999",
+   "action": "ingest",
+   "title": "The Workers' Compensation Act, 1999",
+   "short_name": "Workers' Compensation Act, 1999 (No. 10 of 1999)",
+   "act_number": "No. 10 of 1999",
+   "year": 1999,
+   "document_type": "act",
+   "original_file": "workers_compensation_act_1999.pdf",
+   "sha256": "ef2da1dd9d58b07421325812f9d0220bff6bc404f2d6040c8a215d4438c0ca0b",
+   "source_url": "https://web.archive.org/web/20221026091033id_/https://www.workers.com.zm/wp-content/uploads/2020/06/Workers-Compensation-Act.pdf",
+   "pages": 86,
+   "scan": true,
+   "storage_prefix": "official-archives",
+   "note": "missing principal Act; library held only the repealed Cap. 271",
+   "parser_file": "workers_compensation_act_1999.ocr.pdf",
+   "ocr_engines": [
+    "apple",
+    "tesseract"
+   ]
+  },
+  {
+   "key": "ilra-amendment-act-2008",
+   "action": "ingest",
+   "title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+   "short_name": "Industrial and Labour Relations (Amendment) Act, 2008 (No. 8 of 2008)",
+   "act_number": "No. 8 of 2008",
+   "year": 2008,
+   "document_type": "act",
+   "original_file": "ilra_amendment_act_2008.pdf",
+   "sha256": "896950402e1e83988b945718495566327dd577502c0b9ef2d6e05bc8af567873",
+   "source_url": "https://web.archive.org/web/20220515032914id_/https://www.ilo.org/dyn/natlex/docs/ELECTRONIC/80488/86947/F1450082114/ZMB80488.pdf",
+   "pages": 10,
+   "scan": true,
+   "storage_prefix": "official-archives",
+   "note": "missing amendment: s.85(3) 90-day complaint limit",
+   "parser_file": "ilra_amendment_act_2008.ocr.pdf",
+   "ocr_engines": [
+    "apple",
+    "tesseract"
+   ]
+  }
+ ]
+}

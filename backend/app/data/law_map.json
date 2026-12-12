@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:10:59+00:00",
+ "generated_at": "2026-12-12T23:28:12+00:00",
  "documents": {
   "42d7a79f-db67-4d29-9371-49a8556b952f": {
    "status": "repealed",
@@ -521,8 +521,8 @@
    "status": "repealed",
    "repealed_by": [
     {
-     "title": "the Workers' Compensation Act, 1999",
-     "id": null,
+     "title": "The Workers' Compensation Act, 1999",
+     "id": "8ef9f3f2-1e9c-4cfc-9caf-27523c1e76db",
      "evidence": "title annotation"
     }
    ],
@@ -536,6 +536,26 @@
    "title": "The Workers' Compensation Act (Cap. 271, 1963) [repealed by the Workers' Compensation Act, 1999]",
    "short_name": "Workers' Compensation Act",
    "year": 1963,
+   "is_global": true
+  },
+  "8ef9f3f2-1e9c-4cfc-9caf-27523c1e76db": {
+   "status": "in force",
+   "repealed_by": [],
+   "repeals": [
+    {
+     "title": "The Workers' Compensation Act (Cap. 271, 1963) [repealed by the Workers' Compensation Act, 1999]",
+     "id": "1744a1cc-411d-4a09-9139-b83894972471"
+    }
+   ],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Workers' Compensation Act, 1999",
+   "short_name": "Workers' Compensation Act, 1999 (No. 10 of 1999)",
+   "year": 1999,
    "is_global": true
   },
   "52974278-343a-4c40-962c-55dfecf8b19a": {
@@ -9157,6 +9177,10 @@
     {
      "title": "The Industrial and Labour Relations (Amendment)",
      "id": "63fde8d5-4b0c-4ed0-80a7-63aadf339372"
+    },
+    {
+     "title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+     "id": "8b83306d-8a03-45b5-92b0-e849fb31932c"
     }
    ],
    "amends": [],
@@ -10534,6 +10558,26 @@
    "title": "The Aviation (Amendment) Act (2012)",
    "short_name": "Aviation (Amendment) Act (2012) (No. 2 of 2012)",
    "year": 2012,
+   "is_global": true
+  },
+  "8b83306d-8a03-45b5-92b0-e849fb31932c": {
+   "status": "amending Act",
+   "repealed_by": [],
+   "repeals": [],
+   "partially_repealed_by": [],
+   "amended_by": [],
+   "amends": [
+    {
+     "title": "REPUBLIC OF ZAMBIA THE INDUSTRIAL AND LABOUR RELATIONS ACT",
+     "id": "33648bd2-14ba-4c4f-be06-f9308fdf6d1d"
+    }
+   ],
+   "enacted_as": [],
+   "repeal_pending_by": [],
+   "will_repeal": [],
+   "title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+   "short_name": "Industrial and Labour Relations (Amendment) Act, 2008 (No. 8 of 2008)",
+   "year": 2008,
    "is_global": true
   },
   "8ba6a509-75d6-4c42-be47-129f1cee9c60": {

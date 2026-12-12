@@ -4,7 +4,7 @@
   "The Presidential Emoluments (Amendment)",
   "The Zambia National Broadcasting Corporation (Amendment) 2010"
  ],
- "generated_at": "2026-12-09T13:05:15+00:00",
+ "generated_at": "2026-12-12T23:30:02+00:00",
  "principals": {
   "00387d35-e23a-491b-8dcf-66d44978e786": {
    "parts": {
@@ -4479,6 +4479,34 @@
    "parts": {},
    "schedules": {},
    "sections": {
+    "104": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "high",
+       "evidence": "Section one hundred and four of the principal Act is amended 21. Section one hundred and four of the principal Act is amended by the deletion of the words \u201c fou",
+       "op": "amended"
+      }
+     ]
+    },
+    "13": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section thirteen of the principal Act is amended in subsection 7. Section thirteen of the principal Act is amended in subsection (1) by the deletion of the word",
+       "op": "amended"
+      }
+     ]
+    },
     "14": {
      "current": "amended",
      "history": [
@@ -4507,6 +4535,76 @@
       }
      ]
     },
+    "16": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "high",
+       "evidence": "Section sixteen of the principal Act is amended in subsection 8. Section sixteen of the principal Act is amended in subsection of section 13 (5) - (a) by the in",
+       "op": "amended"
+      }
+     ]
+    },
+    "18": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "high",
+       "evidence": "Section eighteen of the principal Act is amended in subsection 9. Section eighteen of the principal Act is amended in subsection (1) by\u2014 (a) the deletion of the",
+       "op": "amended"
+      }
+     ]
+    },
+    "21": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "high",
+       "evidence": "Section twenty-one of the principal Act is amended- 10. Section twenty-one of the principal Act is amended- (a) by the insertion immediately after subsection (2",
+       "op": "amended"
+      }
+     ]
+    },
+    "3": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section three of the principal Act is amended\u2014 Amendment 2. Section three of the principal Act is amended\u2014 Amendment (a) by the deletion of the definition of \u201c ",
+       "op": "amended"
+      }
+     ]
+    },
+    "34": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section thirty-four of the principal Act is amended in 11. Section thirty-four of the principal Act is amended in of section 34 subsection (4) by the deletion o",
+       "op": "amended"
+      }
+     ]
+    },
     "36": {
      "current": "amended",
      "history": [
@@ -4518,6 +4616,20 @@
        "confidence": "medium",
        "evidence": "Section 36 (1) of the principal Act is amended by the insertion Amendment 4. Section 36 (1) of the principal Act is amended by the insertion Amendment of the wo",
        "op": "amended"
+      }
+     ]
+    },
+    "4": {
+     "current": "replaced",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "repeal of section four and the substitution therefor of the following:",
+       "op": "replaced"
       }
      ]
     },
@@ -4549,9 +4661,60 @@
       }
      ]
     },
+    "5": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "high",
+       "evidence": "Section five of the principal Act is amended in paragraph (b) 4. Section five of the principal Act is amended in paragraph (b) by the deletion of the words \" a ",
+       "op": "amended"
+      }
+     ]
+    },
+    "63": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section sixty-three of the principal Act is amended in 12. Section sixty-three of the principal Act is amended in of section 63 subsection (3) by the deletion o",
+       "op": "amended"
+      }
+     ]
+    },
+    "64": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section sixty-four of the principal Act is amended\u2014 13. Section sixty-four of the principal Act is amended\u2014 of section 64 (a) in subsection (1) by the insertion",
+       "op": "amended"
+      }
+     ]
+    },
     "65": {
      "current": "amended",
      "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section sixty-five of the principal Act is amended in paragraph 14. Section sixty-five of the principal Act is amended in paragraph of section 65 (a) of subsect",
+       "op": "amended"
+      },
       {
        "by_id": "63fde8d5-4b0c-4ed0-80a7-63aadf339372",
        "by_number": "No. 19 of 2017",
@@ -4559,6 +4722,48 @@
        "by_year": 2017,
        "confidence": "high",
        "evidence": "Section 65 (3) of the principal Act is amended by the insertion Amendment 7. Section 65 (3) of the principal Act is amended by the insertion of section 65 of th",
+       "op": "amended"
+      }
+     ]
+    },
+    "65A": {
+     "current": "inserted",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "insertion immediately new section after section sixty-five of the following new section: 65A Industrial and Labour Relations [No. 8 of 2008 167 65A. (1) A party",
+       "op": "inserted"
+      }
+     ]
+    },
+    "69": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section sixty-nine of the principal Act is amended in 16. Section sixty-nine of the principal Act is amended in paragraph (a) of subsection (1) by- (a), the del",
+       "op": "amended"
+      }
+     ]
+    },
+    "7": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section seven of the principal Act is amended in subsection 5. Section seven of the principal Act is amended in subsection (3) by the deletion of the words \" fo",
        "op": "amended"
       }
      ]
@@ -4587,6 +4792,76 @@
        "by_year": 2017,
        "confidence": "high",
        "evidence": "Section 73 (1) of the principal Act is amended by the insertion Amendment 9. Section 73 (1) of the principal Act is amended by the insertion of section 73 of th",
+       "op": "amended"
+      }
+     ]
+    },
+    "76": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "high",
+       "evidence": "Section seventy-six of the principal Act is amended\u2014 17. Section seventy-six of the principal Act is amended\u2014 (a) by the insertion immediately after subsection ",
+       "op": "amended"
+      }
+     ]
+    },
+    "78": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section seventy-eight of the principal Act is amended- 18. Section seventy-eight of the principal Act is amended- of section 78 (a) in subsection (1) (i) by the",
+       "op": "amended"
+      }
+     ]
+    },
+    "85": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section eighty-five of the principal Act is amended by the 19. Section eighty-five of the principal Act is amended by the of section 85 deletion of subsection (",
+       "op": "amended"
+      }
+     ]
+    },
+    "86": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section eighty-six of the principal Act is amended in 20. Section eighty-six of the principal Act is amended in subsection (1) by the deletion of paragraph (c) ",
+       "op": "amended"
+      }
+     ]
+    },
+    "9": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "8b83306d-8a03-45b5-92b0-e849fb31932c",
+       "by_number": "No. 8 of 2008",
+       "by_title": "The Industrial and Labour Relations (Amendment) Act, 2008",
+       "by_year": 2008,
+       "confidence": "medium",
+       "evidence": "Section nine of the principal Act is amended- 6. Section nine of the principal Act is amended- Amendment of section 7 (a) in subsection (3) by the insertion imm",
        "op": "amended"
       }
      ]
@@ -19181,6 +19456,70 @@
     }
    },
    "title": "The Tropical Diseases Research Centre Act"
+  },
+  "e04d5fc9-95ce-49fd-903b-30e36f7be617": {
+   "parts": {
+    "V": {
+     "current": "replaced",
+     "history": [
+      {
+       "by_id": "33cd4cc4-3919-4a35-9e66-763d9cda4955",
+       "by_number": "Act No. 44 of 2010",
+       "by_title": "Prohibition and Prevention of Money Laundering (Amendment)",
+       "by_year": 2010,
+       "confidence": "medium",
+       "evidence": "repeal of Part V and Repeal and the substitution therefor of the following new Part: replacement of Part V",
+       "op": "replaced"
+      }
+     ]
+    }
+   },
+   "schedules": {},
+   "sections": {
+    "2": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "33cd4cc4-3919-4a35-9e66-763d9cda4955",
+       "by_number": "Act No. 44 of 2010",
+       "by_title": "Prohibition and Prevention of Money Laundering (Amendment)",
+       "by_year": 2010,
+       "confidence": "medium",
+       "evidence": "Section two of the principal Act is amended \u2014",
+       "op": "amended"
+      }
+     ]
+    },
+    "20": {
+     "current": "replaced",
+     "history": [
+      {
+       "by_id": "33cd4cc4-3919-4a35-9e66-763d9cda4955",
+       "by_number": "Act No. 44 of 2010",
+       "by_title": "Prohibition and Prevention of Money Laundering (Amendment)",
+       "by_year": 2010,
+       "confidence": "medium",
+       "evidence": "repeal of section twenty replacemnet -nine and the substitution therefor of the following: of section 29 Jurisdiction",
+       "op": "replaced"
+      }
+     ]
+    },
+    "6": {
+     "current": "amended",
+     "history": [
+      {
+       "by_id": "33cd4cc4-3919-4a35-9e66-763d9cda4955",
+       "by_number": "Act No. 44 of 2010",
+       "by_title": "Prohibition and Prevention of Money Laundering (Amendment)",
+       "by_year": 2010,
+       "confidence": "medium",
+       "evidence": "Section six of the principal Act is amended in subsection Amendment (1) - of section 6 (a) by the deletion of paragraph (a) and the substitution therefor of the",
+       "op": "amended"
+      }
+     ]
+    }
+   },
+   "title": "The Prohibition and Prevention of Money Laundering Act, 2001"
   },
   "e25321d6-8c12-4fc8-b81e-512934d3660f": {
    "parts": {},
