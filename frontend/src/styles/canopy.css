@@ -957,6 +957,7 @@
   .cp-matter-pick .cp-choice-trigger > span { display: none; }
   .cp-mode.cp-matter-pick .cp-choice-trigger { padding-left: 30px; padding-right: 6px; gap: 0; }
   .cp-composer-tools:has(.cp-matter-pick) .cp-web-toggle > span { display: none; }
+  .cp-composer-tools:has(.cp-matter-pick) .cp-web-toggle { min-width: 40px; justify-content: center; }
 }
 @media (max-width:370px) { .cp-mode .cp-choice-trigger { padding-inline: 3px; font-size: 12px; gap: 4px; } }
 @media (prefers-reduced-motion:reduce) { .cp-choice-trigger > svg { transition: none; } }
