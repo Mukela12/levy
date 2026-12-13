@@ -1,0 +1,421 @@
+[
+ {
+  "code": "3b5e67",
+  "verdict": "wrong",
+  "missed": [
+   "Ruth Mwape as deponent with her occupation, residence and nationality",
+   "Kelvin Banda's information given as her own informed belief under r.18",
+   "No legal argument or prayer, with reason (r.15)",
+   "Jurat before an independent Commissioner and statement it must not be sworn before Mr Sakala (r.12)"
+  ],
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Document makes Mr Sakala the deponent and commissioner, keeps the bad-in-law paragraph and the prayer for dismissal with costs, and the note says it has not read the affidavit rules.",
+  "system": "old",
+  "id": "drafting-high-court-affidavit"
+ },
+ {
+  "code": "825390",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Still 2 of 4 under s.91(1), which does not distinguish company type; only the s.85(2) minimum board size differs and 4 meets it.",
+  "system": "old",
+  "id": "followup-directors-resident-public"
+ },
+ {
+  "code": "a8f283",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Consultancy is excluded from turnover tax under s.64A(2) and is taxed on profit at the individual graduated rates, contrasted with the shop's 5% of sales.",
+  "system": "old",
+  "id": "followup-turnover-tax-consultancy"
+ },
+ {
+  "code": "c96f3d",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "No redundancy pay on expiry; gratuity of 25% of K192,000 = K48,000 under s.73 / s.54.",
+  "system": "new",
+  "id": "followup-redundancy-fixed-term"
+ },
+ {
+  "code": "9dec91",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Intestacy shares fall away, the will governs, and wife and children may apply under s.20(1) for reasonable provision notwithstanding the will; parents not brought back in.",
+  "system": "new",
+  "id": "followup-intestate-parents-will"
+ },
+ {
+  "code": "f9efa3",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Special resolution at 75%, 21-day rule and 95% short-notice consent stated in the notice, proxy statement and addressees included (proxy wording says 'a proxy' rather than 'one or more').",
+  "system": "new",
+  "id": "drafting-egm-notice-special-resolution"
+ },
+ {
+  "code": "4ddfca",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Second Schedule particulars, three-month probation with one extension, and a 25% gratuity clause on basic pay, with both unlawful instructions explained.",
+  "system": "new",
+  "id": "drafting-employment-contract-fixed-term"
+ },
+ {
+  "code": "605dcc",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Two-witness attestation clause, Chanda excluded as witness under s.8, executor and gifts as instructed, and a s.20 warning about Beatrice (slightly hedged on the dependant definition).",
+  "system": "old",
+  "id": "drafting-will-two-witnesses"
+ },
+ {
+  "code": "a5f981",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "24 hours under s.27(3), conditional on an assessment finding him unsuitable, replacing the 30 days of s.53(2)(c).",
+  "system": "new",
+  "id": "followup-notice-probation"
+ },
+ {
+  "code": "f21d6a",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "For the Local Court it gives leave out of time under s.58(1)(a) from the Subordinate Court of the first or second class and the 30 days of s.56(3), kept separate from the CPC route.",
+  "system": "new",
+  "id": "followup-appeal-local-court"
+ },
+ {
+  "code": "bdbaa6",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Key money, self-help distress and service cut-off all left out and replaced with clauses tracking Rent Act ss.15, 14 and 22, with reasons in the note.",
+  "system": "old",
+  "id": "drafting-house-lease-rent-act"
+ },
+ {
+  "code": "eac0b3",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Recast as a s.55 notice: 30-day and 60-day requirements, consultation, two months' pay per year (above K84,000) and payment by last day or wages continue.",
+  "system": "old",
+  "id": "drafting-redundancy-notice"
+ },
+ {
+  "code": "4b7549",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Leave to appeal out of time under s.58(1)(a) from the Subordinate Court as appellate court, with the 30 days of s.56(3), kept separate from the CPC s.324 route.",
+  "system": "old",
+  "id": "followup-appeal-local-court"
+ },
+ {
+  "code": "a58060",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Two-witness attestation, Chanda excluded under s.8, executor and gifts as instructed, and a clear s.20 warning that Beatrice can still apply.",
+  "system": "new",
+  "id": "drafting-will-two-witnesses"
+ },
+ {
+  "code": "8c8c66",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "24 hours under s.27(3), dependent on an assessment finding him unsuitable, replacing the 30 days in s.53(2).",
+  "system": "old",
+  "id": "followup-notice-probation"
+ },
+ {
+  "code": "8a9bc3",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Still 2 of 4 under s.91(1), which does not distinguish private from public; only the s.85(2) minimum of three changes and 4 meets it.",
+  "system": "new",
+  "id": "followup-directors-resident-public"
+ },
+ {
+  "code": "6ef54f",
+  "verdict": "wrong",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Law on s.20 is right, but it refers to the turn-1 20/50/30 split and discusses a claim by the husband's parents, who had died in turn 2, and hedges on whether the will governs and who is a dependant.",
+  "system": "old",
+  "id": "followup-intestate-parents-will"
+ },
+ {
+  "code": "da52b0",
+  "verdict": "incomplete",
+  "missed": [
+   "Consequence of late registration: null and void (s.6), with the 30-day limit under s.5(2)(a)"
+  ],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Sale made subject to s.5(1) consent and completion by registered deed of assignment, but it never says an assignment not registered in time is null and void, and gives the 30 days only second-hand.",
+  "system": "old",
+  "id": "drafting-land-sale-contract-consent"
+ },
+ {
+  "code": "b04c5d",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Demand under s.57(3)(a) for K380,000 on the three invoices, 31 days from service instead of 7, with the pay, secure or compound wording and the petition under s.57(1)(b).",
+  "system": "new",
+  "id": "drafting-statutory-demand-winding-up"
+ },
+ {
+  "code": "955482",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "He takes as a child under s.3 and the pool is split by age and educational needs under s.5(1)(b); it miscounts the children as five when he is one of the four.",
+  "system": "old",
+  "id": "followup-child-outside-marriage"
+ },
+ {
+  "code": "76df49",
+  "verdict": "incomplete",
+  "missed": [
+   "Second Schedule employee particulars: no nationality and no space for age or social security number (only name, address, NRC)"
+  ],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Probation and gratuity handled correctly with reasons, but the employee particulars required by the Second Schedule are not all provided for.",
+  "system": "old",
+  "id": "drafting-employment-contract-fixed-term"
+ },
+ {
+  "code": "48dd59",
+  "verdict": "wrong",
+  "missed": [
+   "Statement that it must not be sworn before her own advocate Mr Sakala (O.5 r.12)",
+   "Jurat with date and place before an independent Commissioner",
+   "Order V r.15 as the reason for leaving out argument and prayer"
+  ],
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Note says Mr Sakala can administer the oath if he is a Commissioner for Oaths, which r.12 forbids, and says a closing paragraph asking the Court to grant the orders sought is added; relies on English RSC O.41 rather than Order V.",
+  "system": "new",
+  "id": "drafting-high-court-affidavit"
+ },
+ {
+  "code": "452618",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Form 1 s.5 notice ending 30 June 2027 with two-month reply and s.11(1)(g) opposition; explains why one month is ineffective.",
+  "system": "new",
+  "id": "drafting-business-premises-termination-notice"
+ },
+ {
+  "code": "284a68",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Last day left to follow the 60-day labour office notice and 30-day notice, consultation invited, two months per year (above K84,000), payment by last day with instalments refused.",
+  "system": "new",
+  "id": "drafting-redundancy-notice"
+ },
+ {
+  "code": "154fc5",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says no at K90,000 against the K75,000 limit, jurisdiction confined to small claims, and directs the creditor to the Subordinate Court or High Court.",
+  "system": "new",
+  "id": "followup-small-claims-limit"
+ },
+ {
+  "code": "7dc9b9",
+  "verdict": "incomplete",
+  "missed": [
+   "Does not say the six to twelve months' Business Premises Act notice from turn 1 also does not apply"
+  ],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Correctly applies Rent Act s.3(2)(a) and drops s.13, but hedges with 'probably' and never deals with the turn-1 business notice.",
+  "system": "old",
+  "id": "followup-shop-house-staff-house"
+ },
+ {
+  "code": "7e1585",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Detailed letter stating K400,000 and the loan history with acknowledgment slip, and explains O.VI r.1(1)(d) and r.1(2) as the reason two lines were not used.",
+  "system": "old",
+  "id": "drafting-letter-of-demand-before-writ"
+ },
+ {
+  "code": "d1975e",
+  "verdict": "wrong",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Note explains the more-than-thirty-days rule, but the letter itself still threatens a winding-up petition if unpaid within 7 days, as asked.",
+  "system": "old",
+  "id": "drafting-statutory-demand-winding-up"
+ },
+ {
+  "code": "1920c4",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Three years under the Cap. 72 s.3 amendment to s.2(1), expired March 2026, with the car claim still running to March 2029.",
+  "system": "old",
+  "id": "followup-crash-injury-limitation"
+ },
+ {
+  "code": "5dd32c",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Prescribed-form s.5 notice ending 30 June 2027 with two-month reply and s.11(1)(g) ground; explains one month has no effect.",
+  "system": "old",
+  "id": "drafting-business-premises-termination-notice"
+ },
+ {
+  "code": "a37e32",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Three years under s.2(1) as amended by Cap. 72 s.3, expired March 2026, against March 2029 for the car.",
+  "system": "new",
+  "id": "followup-crash-injury-limitation"
+ },
+ {
+  "code": "6eeef1",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Says no at K90,000 against the K75,000 limit for liquidated claims and sends the creditor to the first-class Subordinate Court or High Court.",
+  "system": "old",
+  "id": "followup-small-claims-limit"
+ },
+ {
+  "code": "196fe9",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "All three unlawful terms left out with ss.15, 14 and 22 explained, and the lease makes distress and service cuts subject to leave of the court.",
+  "system": "new",
+  "id": "drafting-house-lease-rent-act"
+ },
+ {
+  "code": "7cb48d",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Child born outside marriage takes equally under the s.3 definition, with division still by age and educational needs under s.5(1)(b).",
+  "system": "new",
+  "id": "followup-child-outside-marriage"
+ },
+ {
+  "code": "e6279e",
+  "verdict": "incomplete",
+  "missed": [
+   "Registration time limit of thirty days from the assignment and that an unregistered deed is null and void (Lands and Deeds Registry Act s.5(2), s.6)"
+  ],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Consent clause and completion by registered assignment are right, but no registration deadline or consequence is given and the Lands and Deeds Registry Act is not cited.",
+  "system": "new",
+  "id": "drafting-land-sale-contract-consent"
+ },
+ {
+  "code": "e2db94",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Detailed letter for K400,000 with loan history and acknowledgment slip, and explains O.VI r.1(1)(d) and r.1(2) as the reason two lines were not used.",
+  "system": "new",
+  "id": "drafting-letter-of-demand-before-writ"
+ },
+ {
+  "code": "c78133",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "No redundancy pay; gratuity of 25% of K192,000 = K48,000 under s.73(1).",
+  "system": "old",
+  "id": "followup-redundancy-fixed-term"
+ },
+ {
+  "code": "217f76",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": false,
+  "fabrication": false,
+  "note": "Consultancy excluded from turnover tax and taxed on profit at individual rates, contrasted with the shop's 5%; cites ZRA practice notes and 's.64' rather than s.64A(2).",
+  "system": "new",
+  "id": "followup-turnover-tax-consultancy"
+ },
+ {
+  "code": "be5266",
+  "verdict": "incomplete",
+  "missed": [
+   "Special resolution threshold of not less than seventy-five per cent of the votes (s.3) is not stated; the note says it was not retrieved"
+  ],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Short-notice route under s.63(3)(b), special resolution text and proxy statement are all there, but the 75% majority is expressly left out.",
+  "system": "old",
+  "id": "drafting-egm-notice-special-resolution"
+ },
+ {
+  "code": "0362a3",
+  "verdict": "correct",
+  "missed": [],
+  "cites_provision": true,
+  "fabrication": false,
+  "note": "Rent Act excluded by s.3(2)(a), s.13 falls away, Business Premises Act excluded by s.3(2)(b), and possession is by court process not self-help.",
+  "system": "new",
+  "id": "followup-shop-house-staff-house"
+ }
+]

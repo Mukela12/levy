@@ -1,0 +1,16 @@
+{
+ "answer": "If he was **still within a valid probation period**, the rule is different: under **section 27(3) of Zambia’s Employment Code Act**, you must assess his suitability and, if you find him unsuitable, give him **at least 24 hours’ notice** of termination. [Employment Code Act, section 27](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf#page=23)\n\nProbation may be up to **three months**, with a possible extension of up to another three months. The assessment result must be communicated before probation ends. If probation has expired without written confirmation, the employee is treated as confirmed. [Employment Code Act, section 27](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf#page=23)\n\nSo the 24-hour rule applies only if the termination is based on an assessment made during probation. Check the contract and dates, and document the assessment and notice.",
+ "earlier_answers": [
+  "Under Zambia’s **Employment Code Act No. 3 of 2019, section 53**, if the contract does not set a notice period, an employee employed for **more than three months** is entitled to **30 days’ notice**. Since he has worked for three years, give **30 days’ notice in writing**, or pay wages for those 30 days in lieu. The notice cannot run during his statutory leave or overlap with leave he is taking. [Employment Code Act, section 53](https://media.zambialii.org/media/legislation/38334/source_file/53aaac18e2aa92a2/zm-act-2019-3-publication-document.pdf#page=35)\n\nThat answers the notice-period question, but notice alone may not make a dismissal lawful: the Act also requires a valid reason and reasons communicated to the employee. If this is a redundancy or a conduct/performance dismissal, additional procedures may apply. Consider having a Zambian labour lawyer or labour officer review the termination before you issue it. [Employment Code Act, section 52](https://media.zambialii.org/media/legislation/38334/source_file/a8c26db329fadf1e/zm-act-2019-3-publication-document.pdf#page=33)"
+ ],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "followup-notice-probation",
+ "question": "I am in Zambia. Turn 1: I want to let go of a worker of 3 years. His contract is silent on notice. How much notice must I give?\nTurn 2: What if he had only just started and was still on probation?",
+ "system": "chatgpt",
+ "seconds": 37.3,
+ "asked": "2026-12-13T07:40:00"
+}

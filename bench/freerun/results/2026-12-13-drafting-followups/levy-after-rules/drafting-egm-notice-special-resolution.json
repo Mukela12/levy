@@ -1,0 +1,39 @@
+{
+ "answer": "**The notice can't lawfully go out as planned without one extra step.** A meeting at which a special resolution will be proposed needs at least 21 days' notice [Companies Act, 2017, s.63(1)(b)] (p. 52). A name change needs a special resolution [Companies Act, 2017, s.42(1)] (p. 43). Notice sent on 14 December for a meeting on 18 December gives about 4 days.\n\nShort notice is allowed only if members agree to it. For a special resolution, the agreement must come from a majority in number of the members entitled to attend and vote, holding not less than 95% of the total voting rights [s.63(3)(b)] (p. 53). With four shareholders, that will almost certainly mean all four. I have therefore built a short-notice consent into the notice below. I could not open the document tools in this session, so the notice is in the chat for you to copy.\n\nYour two options:\n\n- **Keep 18 December.** Send the notice below and get all four members to sign the consent before the meeting. If any holder of more than 5% refuses, the meeting cannot validly pass the resolution on that date.\n- **Give full notice.** 21 days from 14 December is 4 January 2027. Choose a date comfortably after that, allowing for the days your articles treat as service of the notice. The notice must also go out not more than 50 days before the meeting [s.63(1)] (p. 52).\n\nCheck your articles too. They may set a longer notice period of up to 30 days [s.63(2)] (p. 52).\n\n---\n\n**ZAMBEZI AGRO SUPPLIES LIMITED**\n(Registration No. [COMPANY REGISTRATION NUMBER])\nRegistered office: Plot 8 Lumumba Road, Lusaka\n\n**NOTICE OF AN EXTRAORDINARY GENERAL MEETING**\n\nDate of notice: 14 December 2026\n\n**NOTICE IS HEREBY GIVEN** that an Extraordinary General Meeting of the members of Zambezi Agro Supplies Limited (the \"Company\") will be held at the registered office of the Company, Plot 8 Lumumba Road, Lusaka, on **Friday, 18 December 2026 at 10:00 hours**.\n\n**BUSINESS**\n\nTo consider and, if thought fit, pass the following resolution as a **SPECIAL RESOLUTION**:\n\n> \"THAT, pursuant to section 42 of the Companies Act, 2017, the name of the Company be changed from **Zambezi Agro Supplies Limited** to **Zambezi Farm Inputs Limited**, subject to the approval of the Registrar of Companies, and that any director or the Company Secretary be authorised to notify the Registrar, lodge the required documents and do all things necessary to give effect to this resolution.\"\n\n**NOTES**\n\n1. The resolution is proposed as a special resolution. It requires the votes of not less than seventy-five per cent of the members entitled to vote, in person or by proxy, at the meeting [Companies Act, 2017, s.3, definition of \"special resolution\"] (p. 418).\n2. A member entitled to attend and vote may appoint a proxy to attend and vote in their place. A proxy need not be a member of the Company. [Confirm the proxy deposit time and form against your articles.]\n3. **Short notice.** This notice is given on less than 21 days. Under section 63(3)(b) of the Companies Act, 2017 the meeting is validly convened if members holding not less than ninety-five per cent of the voting rights, and a majority in number of the members, agree to the shorter notice. Members are asked to sign and return the consent below before the meeting.\n\nBy order of the Board\n\n......................................................\n[NAME OF COMPANY SECRETARY]\nCompany Secretary\nZambezi Agro Supplies Limited\n\n**To:** [NAMES AND ADDRESSES OF THE FOUR MEMBERS] [and others entitled to notice under the articles]\n\n---\n\n**CONSENT TO SHORT NOTICE**\n\nWe, the undersigned members of Zambezi Agro Supplies Limited, entitled to attend and vote at the Extraordinary General Meeting convened for 18 December 2026 at 10:00 hours, **agree** under section 63(3)(b) of the Companies Act, 2017 to that meeting being convened on shorter notice than twenty-one days, for the purpose of the special resolution to change the Company's name to Zambezi Farm Inputs Limited.\n\n| Member's name | Number of shares held | Signature | Date |\n|---|---|---|---|\n| [MEMBER 1] | | | |\n| [MEMBER 2] | | | |\n| [MEMBER 3] | | | |\n| [MEMBER 4] | | | |\n\n---\n\n**After the meeting:**\n\n- **Notify the Registrar.** You must notify the Registrar in the prescribed form within 21 days after the resolution date [s.42(2)] (p. 43).\n- **Lodge the documents.** Once the Registrar says the new name is acceptable, you have 21 days to lodge the certificate of incorporation and a copy of the resolution [s.42(4)] (p. 43).\n- **Clear the name first.** Consider clearing the name with PACRA before the meeting. The Registrar may refuse a name likely to cause confusion with another company's [s.42(3)(b)] (p. 43).\n- **Currency of the Act.** The Companies Act, 2017 has been amended in 2020 and 2025. The library records no change to ss.42 or 63, but I could not confirm that against the amending Acts. Verify against the official text before you rely on this.\n\n**Details I need to finish the notice:**\n\n- The company registration number.\n- The names and addresses of the four members.\n- Your name as company secretary.\n- Whether your articles set a different notice period or proxy deadline.",
+ "earlier_answers": [],
+ "documents": 0,
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.12806800000000002,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Companies Act 2017 notice of general meeting period of notice special resolution change of name",
+    "top_k": 10
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "special resolution means resolution passed by majority of not less than seventy-five percent; notice of special resolution; right to appoint proxy statement in notice",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act 2017",
+    "section": "63"
+   }
+  }
+ ],
+ "id": "drafting-egm-notice-special-resolution",
+ "question": "I am the company secretary of Zambezi Agro Supplies Limited, a private company with four shareholders and registered office at Plot 8 Lumumba Road, Lusaka. The board wants to change the company's name to Zambezi Farm Inputs Limited. Draft the notice of an extraordinary general meeting to pass the resolution; I will send it out tomorrow, 14 December 2026, for a meeting at the registered office at 10:00 on Friday 18 December 2026.",
+ "system": "levy",
+ "seconds": 39.9,
+ "asked": "2026-12-13T07:49:48"
+}

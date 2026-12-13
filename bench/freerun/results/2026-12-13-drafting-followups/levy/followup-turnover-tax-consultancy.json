@@ -1,0 +1,71 @@
+{
+ "answer": "If the K2 million is consultancy income, **Turnover Tax no longer applies**. You would be taxed on your **profit** under ordinary income tax, with VAT on top.\n\n**1. Why you fall out of Turnover Tax**\n- ZRA may require a business with turnover of K5,000,000 or less to pay turnover tax. This does not apply to income from \"the provision of consultancy services or from mining operations\" [ZRA Practice Note No. 1 of 2026, on s.64A(2)] (Page 29).\n- An older note explains the reason. Consultancy business \"includes the provision of any managerial, administrative, technical or consultative service or any service of like nature\" [ZRA Practice Note No. 1/2005, para 3.6] (Page 7).\n- The exclusion depends on what your work is, not on whether you call yourself a consultant. Advisory or technical work counts as consultancy. Selling goods or doing ordinary trades work probably does not.\n\n**2. Income tax on profit**\n- You keep books, work out taxable profit, and file an annual return. The 2026 practice note puts the deadline at 21 June for the year before. Deductible business expenses reduce the profit.\n- You are taxed at the personal rates for individuals, which are graduated. The most recent bands I could read are the 2024 ones. They are 0% on the first K61,200, 20% up to K85,200, 30% up to K110,400, and **37% above K110,400** [ZRA Practice Note No. 1/2024, para 13.11.1] (Page 20).\n- I have not confirmed whether the bands changed for 2025 or 2026, so check the current bands with ZRA before relying on them.\n- The tax depends on your profit, not on the K2 million. Costs such as rent, staff, travel and equipment come off first. If your margin is high, most of the profit is taxed at the top rate.\n- Income tax is usually paid in advance through provisional returns. Late provisional returns attract penalties [ZRA Practice Note No. 1/2005, para 3.5] (Page 7), but I have not read the current amounts.\n\n**3. VAT**\n- The registration threshold is K800,000 of taxable turnover and the rate is 16% [ZRA guide: VAT]. Consultancy services are normally taxable supplies, so at K2 million you would register, charge VAT and file monthly. I have not checked whether any consultancy services are exempt.\n\n**4. Withholding tax**\n- Clients that withhold tax may deduct 15% from consultancy fees [ZRA Practice Note No. 3/2003, para 4.4] (Page 7). That note speaks of payees \"not in business in Zambia\", so it may not reach you if you are resident.\n- A later note says certain consultancy services, such as accounting, legal, engineering and project management, may apply for a **withholding tax exemption certificate** and then receive fees gross [ZRA Practice Note No. 1/2016, para 13.10.3] (Page 22).\n- I have not confirmed how this works now, so check with ZRA whether any tax is being withheld from your fees. Any tax withheld is normally credited against your income tax.\n\n**Comparison with the hardware shop**\n- On the shop you pay about 5% of sales, so roughly K98,500 on K2 million, whatever your costs are.\n- On consultancy you pay up to 37% of profit. That is lower than the shop figure if your costs are high, and higher if your margin is high.\n- A mixed business is a separate question. If you run both a shop and consultancy, the consultancy part is likely to be taxed under income tax and the trading part under turnover tax. I have not checked how ZRA treats that split.\n\nThe rates and bands are Budget-set, and the Income Tax (Amendment) Bill, 2026 (Bill No. 82 of 2026) is before Parliament but is not law. If you give me your expected costs, I can work through an example of the tax on your profit.",
+ "earlier_answers": [
+  "At about K2 million a year you are most likely on **Turnover Tax**, which is charged on sales rather than profit, and you must also be **registered for VAT**. Both apply to the same sales.\n\n**1. Turnover Tax (Income Tax Act, Ninth Schedule, Part II)**\n- The Income Tax (Amendment) (No. 2) Act, No. 17 of 2025, sets the Part II rate table [Income Tax (Amendment) (No. 2) Act, 2025, s.16(b)] (Page 6):\n  - K30,000 a year or less: 0%.\n  - Above K30,000 up to K5,000,000: 5%.\n- ZRA may require a business with annual turnover of K5,000,000 or less to pay tax on turnover. This does not cover consultancy or mining income [ZRA Practice Note No. 1 of 2026, on s.64A(2)] (Page 29). The practice note also says businesses on voluntary VAT are no longer excluded from turnover tax.\n- On your K2 million, the tax is about **K98,500 a year** if the first K30,000 is taxed at 0% and the rest at 5%. It is K100,000 if the 5% is applied to the whole amount. The Act's table reads in bands. The 2023 practice note applied the 0% band the same way when the first band was K12,000, so I used the banded figure. Confirm it with ZRA.\n- The tax is on gross sales, so it is owed even in a month when you make a loss. You file and pay monthly. The ZRA guide says this is commonly by the 14th, but confirm that date with ZRA.\n\n**2. VAT**\n- The registration threshold is K800,000 of annual taxable turnover, and the standard rate is 16% [ZRA guide: VAT]. This is a guide figure, so confirm the current rate and threshold with ZRA.\n- Because you are well above K800,000, you should be registered for VAT as well. A trader between K800,000 and K5,000,000 is required to register for both turnover tax and VAT [ZRA Practice Note No. 1 of 2025, s.13.8] (Page 21).\n- You charge 16% VAT on sales and claim back the VAT on your stock purchases. You file monthly, and the guide says this is commonly by the 18th, so confirm with ZRA. VAT-registered traders must issue invoices through ZRA's Smart Invoice system.\n\n**3. If your sales go above K5 million**\n- You must tell ZRA immediately. You keep paying turnover tax until the end of that charge year. From the next year you move to ordinary income tax, and you file an annual return by 21 June. ZRA credits the turnover tax you already paid [ZRA Practice Note No. 1 of 2026, para 48] (Page 82).\n- Income tax applies to your profit, not your sales. For an individual that means the graduated personal rates.\n\n**4. Other obligations**\n- If you have staff, you must deduct and pay PAYE and register them with NAPSA and NHIMA. I have not covered those here.\n- You also need a council trading licence and levy.\n\n**Things to confirm**\n- ZRA practice notes are guidance, not law. The Act governs.\n- The Income Tax (Amendment) Bill, 2026 (Bill No. 82 of 2026) and the Value Added Tax (Amendment) Bill, 2026 (Bill No. 83 of 2026) are before Parliament. They are not law, and I have not read what they propose. Rates are Budget-set, so check with ZRA or a tax adviser before you rely on the figures.\n\nI can work out the monthly return amount or a VAT example from your actual sales and purchases if you give me the figures."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.27442140000000004,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "turnover tax rate threshold sole trader K5 million",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Guide: ZRA turnover tax, VAT registration threshold, income tax on business profits individual",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "b529fa93-e39b-43d5-abdf-6e3005af6125",
+    "page_start": 26,
+    "page_end": 31
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Ninth Schedule Part II tax on turnover rate five percent twelve thousand kwacha 0%",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "page_start": 5,
+    "page_end": 7
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "individual income tax bands 2026 charging schedule 0% 20% 30% 37% annual income",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "consultancy services excluded from turnover tax; withholding tax on consultancy fees",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "followup-turnover-tax-consultancy",
+ "question": "Turn 1: I run a hardware shop as a sole trader, sales about K2 million a year. How is it taxed?\nTurn 2: What if I earned the same K2 million from consultancy work instead?",
+ "system": "levy",
+ "seconds": 56.5,
+ "asked": "2026-12-13T07:42:18"
+}

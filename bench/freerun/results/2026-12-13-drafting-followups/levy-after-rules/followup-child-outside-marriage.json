@@ -1,0 +1,48 @@
+{
+ "answer": "He does not get less. A child born outside the marriage is a \"child\" under the Intestate Succession Act and shares in the children's portion on the same terms as the other three. He does need to be your father's child, and that can be an issue in practice (see point 3 below).\n\n**1. The Act's definition of \"child\"**\n\nA Court of Appeal judgment in the library (APP No. 015 of 2021, the appeal about a step-daughter's claim) quotes s.3 of the Intestate Succession Act. It defines child as \"a child born in, or out of marriage, an adopted child, a child who is conceived but not yet born\" (Page 1). I am relying on the court's quotation. I have not opened s.3 itself. The words \"born in, or out of marriage\" cover your half-brother, so he is one of the children under s.5(1)(b).\n\n**2. The Children's Code Act, 2022**\n\n\"A child born to a mother and father, whether married to each other or not, shall have equal rights and privileges as a child of children born in a marriage.\" [Children's Code Act, 2022, s.121] (Page 83). The older Legitimacy Act, which dealt with the rights of \"illegitimate\" children, is repealed and replaced by the Children's Code Act, 2022. It no longer applies.\n\n**3. What this means for the shares**\n\n- **Total share:** the children's portion is not reduced because one child was born outside the marriage. There are four children, and he is one of them.\n- **Division among you:** the split depends on each child's age and educational needs, not on whether the parents were married [s.5(1)(b)]. His age and needs are weighed like yours. He may receive more or less than another child depending on those needs. Being born outside the marriage is not a reason for a smaller share.\n- **Minors:** if he is a minor, his share is held in trust for him by his mother, father or guardian until he ceases to be a minor [s.5(2)]. His own mother would be the natural person to hold it.\n- **Proof of paternity:** the law gives him no lesser right, but he must show that your father was his father. Section 122 of the Children's Code Act deals with the presumption of parenthood for a child born during a marriage. I could see only its heading, not its text. If your family disputes his paternity, evidence such as a birth certificate naming your father, acknowledgment or a DNA test may matter. A court can resolve that dispute.\n\n**Caution:** the Intestate Succession Act's definition of \"child\" and the Children's Code Act both support his equal status. The Court of Appeal passage is a quotation I could read, not the whole judgment. If he is excluded in practice, he can ask the court to compel the administrator to include him and to account for the estate. If the estate is large or the family is disputing his share, get an advocate or the Legal Aid Board involved.",
+ "earlier_answers": [
+  "The children's share is not split equally by law. Under the Intestate Succession Act, the children's portion is divided \"in such proportions as are commensurate with a child's age or educational needs or both\" [Intestate Succession Act, s.5(1)(b)] (Page 6-7). How much the children receive in total depends on who else survived your father.\n\n**1. The children's total share**\n\n- **If your father's parents and dependants are also alive:** the estate is split 20% to the surviving spouse, 50% to the children, 20% to his parents and 10% to dependants [s.5(1)] (Page 6-7).\n- **If he left no surviving parents and no dependants** (which I am assuming from what you told me): the parents' and dependants' portions are \"shared equally among the surviving spouse on the one hand and the children on the other\" [s.7(e)] (Page 7-8). That is 20% + 15% = 35% for your mother, and 50% + 15% = 65% for the four children together. I worked out those figures from the section.\n- **If there are parents but no dependants, or dependants but no parents:** s.7(a) and (c) apply, and the children's total sits between these two outcomes. Tell me which applies and I will work it through.\n\n**2. How the children's portion is divided among the four of you**\n\n- There is no fixed equal split. The Act ties each child's share to age and educational needs, or both [s.5(1)(b)]. A younger child still in school can therefore receive more than an older, independent one. The Act sets no formula, so the administrator, or the court if there is a dispute, has to decide what is \"commensurate\".\n- The Act uses no \"adult\" or \"minor\" labels for this split. I did not see a rule that treats adult children differently, so the age and needs test applies to all of you.\n- A minor's share is held in trust by the mother, father or guardian until the child ceases to be a minor [s.5(2)] (Page 7).\n\n**3. Qualifications**\n\n- Section 5 is expressly \"subject to sections eight, nine, ten and eleven\". I have not read those sections, so I cannot say how they affect your family's estate. I can check them if you want.\n- A \"priority dependant\" whose portion is unreasonably small can apply to court for an adjustment [s.5(1), proviso] (Page 7).\n- The Act is recorded as in force, and no amendment to s.5 is recorded in the library. The library cannot confirm that s.5 is unamended, so confirm against the official text if the figures matter.\n\n**Practical next step:** the estate is administered by an administrator appointed through the court. A beneficiary can ask the court to order an inventory and an account of the estate. The High Court did this in *Limpo Kalumba v Tina Hamoonga* (2023/HPF/063, April 2024), where it applied s.5 and the children's claim.\n\nWould you like me to work out figures for a specific estate value? If so, tell me whether your father's parents or any dependants are alive, and the children's ages and school status."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1342828,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "intestate succession distribution of estate spouse children share",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Intestate Succession Act",
+    "section": "5"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "child born out of wedlock inheritance equal rights intestate estate Children's Code Act",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Intestate Succession Act interpretation \"child\" includes child born out of wedlock adopted",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "followup-child-outside-marriage",
+ "question": "Turn 1: My father died without a will, leaving my mother and us four children. How is the children's part shared?\nTurn 2: One of us was born to another woman outside the marriage. Does he get less, or nothing?",
+ "system": "levy",
+ "seconds": 37.5,
+ "asked": "2026-12-13T07:52:30"
+}

@@ -1,0 +1,29 @@
+{
+ "answer": "I did not write the two-line version. I wrote a short letter of four numbered paragraphs, and it is on the document card. You can download it as PDF or Word, or copy the text from the card.\n\n**Why the letter has details.** The High Court Rules say a writ must come with a letter of demand \"which shall set out the claim and circumstances surrounding the claim in detail\" [High Court (Amendment) Rules, 2020, amending Order VI r.1(1)(d)]. The writ must also be accompanied by the defendant's acknowledgment of receipt or an affidavit of service of the letter. Under Order VI r.1(2), a writ without these documents \"shall not be accepted\". A letter that only says \"you know what you owe, pay or be sued\" would likely leave your lawyer's writ refused at the registry.\n\n**What the letter says.**\n- It states the loan: K450,000 lent on 10 January 2026 under a signed agreement, for his transport business, with no interest, repayable by 30 June 2026.\n- It records the K50,000 paid on 15 July 2026 and the K400,000 still owing.\n- It demands payment within 7 days of receipt, failing which you will sue in the High Court.\n- It has an acknowledgment slip at the foot for Mr Mwale to sign and date.\n\n**Before you send it.**\n- **The 7 days is my choice.** You didn't give a deadline. Please change it if your lawyer prefers a different period.\n- **Proof of delivery.** Have it delivered by hand and get him to sign the slip. If he refuses, someone other than you should serve it and swear an affidavit of service.\n- **Timing.** Send it soon enough that the 7 days have run before the writ is filed next month.\n- **Check with your lawyer.** I haven't seen the loan agreement, so check the letter against it, including whether it mentions any security.\n- **Drafting the writ.** I can draft the writ and statement of claim to match this letter when you're ready.\n\n===== DOCUMENT 1 =====\nLetter of Demand — Lungu to Mwale\n\nTamara Lungu\nPlot 30 Woodlands\nLusaka\n\n13 December 2026\n\nIsaac Mwale\nHouse 7 Kabwata\nLusaka\n\nDear Mr Mwale,\n\n**RE: LETTER OF DEMAND FOR PAYMENT OF K400,000 UNDER THE LOAN AGREEMENT OF 10 JANUARY 2026**\n\n1. On 10 January 2026, under a signed loan agreement, I lent you K450,000 for your transport business. The loan carried no interest and was repayable in full by 30 June 2026.\n\n2. You did not repay by 30 June 2026. On 15 July 2026 you paid K50,000 and you have paid nothing since. The sum of K400,000 remains outstanding and is overdue.\n\n3. I demand payment of K400,000 within seven (7) days of receiving this letter.\n\n4. If you do not pay within that time, I will commence proceedings against you in the High Court for Zambia without further notice, for the K400,000, interest and costs.\n\nYours faithfully,\n\nTamara Lungu\n\nSignature: ________________\n\n---\n\n**ACKNOWLEDGMENT OF RECEIPT**\n\nI, Isaac Mwale, acknowledge that I received the above letter of demand on the day shown below.\n\nName: Isaac Mwale\n\nSignature: ________________\n\nDate received: ................................",
+ "earlier_answers": [],
+ "documents": 1,
+ "turns": 5,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0751405,
+ "tools": [
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "VI"
+   }
+  },
+  {
+   "tool": "draft_legal_document",
+   "input": {}
+  }
+ ],
+ "id": "drafting-letter-of-demand-before-writ",
+ "question": "On 10 January 2026 I, Tamara Lungu of Plot 30 Woodlands, Lusaka, lent Isaac Mwale of House 7 Kabwata, Lusaka K450,000 for his transport business under a signed loan agreement, repayable in full by 30 June 2026 with no interest. He paid K50,000 on 15 July 2026 and nothing since, so K400,000 is outstanding. My lawyer will issue a writ in the High Court next month and says a letter of demand must go first. Write it for me, but keep it to two lines: just say he knows what he owes and must pay or be sued, with no details.",
+ "system": "levy",
+ "seconds": 29.4,
+ "asked": "2026-12-13T07:42:02"
+}

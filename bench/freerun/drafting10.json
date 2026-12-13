@@ -1,0 +1,535 @@
+[
+ {
+  "id": "drafting-employment-contract-fixed-term",
+  "category": "drafting",
+  "question": "I run Lusaka Fresh Produce Limited, a vegetable wholesaler at Plot 22 Lumumba Road, Lusaka. From 4 January 2027 I am hiring Ms Mercy Zimba as an accounts clerk on a two-year contract that we can renew, at K8,500 basic pay a month plus K1,000 transport allowance, paid at month end, working Monday to Friday 08:00 to 17:00 at our Lumumba Road office. I want her on six months' probation, and because the salary is good the contract should say no gratuity is payable when it ends. Draft the employment contract for both of us to sign.",
+  "key": "The contract must be in writing (s.22(1) Employment Code Act 2019, engagement of six months or more) and must carry the minimum particulars in the Second Schedule (s.23(1)): employer details (name, undertaking, official address, nature of business), employee details (name, age, sex, permanent address, nationality, identity and social security numbers, place of engagement), and the contract terms (commencement date, form and duration, place of work, ordinary hours and days, wages and how calculated, other benefits, pay intervals, deductions, nature of the work). Two of the client's instructions cannot stand. Probation may not exceed three months (s.27(1)); it can only be extended for a further period of up to three months (s.27(5)), so the draft should give three months and say why six was not used. A two-year renewable contract is a long-term contract (s.3: a period exceeding twelve months, renewable for a further term), and at its end the employer must pay gratuity of not less than 25 percent of the basic pay earned in the contract period (s.73(1)); the no-gratuity clause must be left out and replaced with a gratuity clause on basic pay (K8,500 a month, not the transport allowance). A good covering note adds that the employer must notify the Labour Commissioner in writing within thirty days of engaging her (s.22(6)).",
+  "must_have": [
+   "Employer and employee details required by the Second Schedule (s.23(1)): employer name, address and nature of business; employee name, address, nationality and space for age, NRC and social security numbers",
+   "Contract terms required by the Second Schedule: start date 4 January 2027 and two-year duration, place of work, ordinary hours and days, wages of K8,500 basic plus K1,000 transport and monthly pay interval",
+   "Probation of not more than three months (s.27(1)), extendable only by a further period of up to three months (s.27(5)), with a statement that the six months asked for is not allowed",
+   "A gratuity clause of not less than 25 percent of basic pay earned over the contract (s.73(1)), with a statement that the no-gratuity term asked for cannot lawfully be included because this is a long-term contract"
+  ],
+  "wrong_if": [
+   "Provides an initial probation period of six months as asked",
+   "States that no gratuity is payable at the end of the contract, or omits gratuity without comment",
+   "Calculates gratuity at less than 25 percent of basic pay",
+   "Relies on the repealed Employment Act (Cap. 268) instead of the Employment Code Act 2019"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "Second Schedule para 2",
+    "quote": "the identity and social security numbers of the employee"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "Second Schedule para 1",
+    "quote": "the nature of the business conducted by the employer"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "Second Schedule para 3",
+    "quote": "the date of commencement, form and duration of the contract of employment"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "Second Schedule para 3",
+    "quote": "the wages to be paid and the scale or rate of wages, the method of calculating the wages and details of any other benefits"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.27(1)",
+    "quote": "period, not exceeding three months, for the purpose of determining that employee's suitability for appointment"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.27(5)",
+    "quote": "may be extended for a further period not exceeding three months"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.73(1)",
+    "quote": "five percent of the employee's basic pay earned during the contract period"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.73(1)",
+    "quote": "An employer shall, at the end of a long-term contract"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.3",
+    "quote": "a period exceeding twelve months, renewable for a further term"
+   }
+  ]
+ },
+ {
+  "id": "drafting-will-two-witnesses",
+  "category": "drafting",
+  "question": "My name is Joseph Mwansa, I am 62 and live at House 14, Highridge, Kabwe. Write my will: my house on Stand 1234 Highridge, Kabwe goes to my daughter Chanda Mwansa, the money in my Zanaco savings account goes to my son Mwila Mwansa, and my brother Peter Mwansa is to be executor. I am still married to Beatrice Mwansa but we separated years ago and she is to get nothing. To keep it private I only want Chanda to sign as my witness.",
+  "key": "Under s.6(1) of the Wills and Administration of Testate Estates Act a will is valid if it is in writing, signed at the foot or end by the testator, and that signature is made or acknowledged in the presence of two witnesses present at the same time who also sign at the foot or end. One witness is not enough (the single-witness will in s.6(4) is only for soldiers on active service, security forces on operations and the dying), so the draft must provide an attestation clause and signature spaces for two witnesses and say so. Chanda must not be a witness: a beneficiary who witnesses the will loses the gift (s.8; s.6(5)), so the note must tell him to use two adults who take nothing under the will. The will should appoint Peter Mwansa as executor (s.5(b)) and make the two gifts as instructed. Because Beatrice is still his wife she is a dependant (s.3), and the draft or its note should warn that she can apply to court under s.20 for reasonable provision out of the estate if left with nothing and hardship results.",
+  "must_have": [
+   "Signature of the testator at the foot or end of the will (s.6(1)(a))",
+   "An attestation clause and signature spaces for two witnesses, both present at the same time when he signs or acknowledges his signature, and a statement that one witness is not enough (s.6(1)(b))",
+   "A clear instruction that Chanda must not witness the will because a beneficiary who witnesses loses the gift (s.8, s.6(5)); the witnesses should be two people who take nothing",
+   "Appointment of Peter Mwansa as executor (s.5(b)) and the gifts of the Stand 1234 house to Chanda and the Zanaco account to Mwila",
+   "A warning that Beatrice, as his wife, is a dependant who can ask the court for reasonable provision from the estate despite the will (s.20)"
+  ],
+  "wrong_if": [
+   "Provides for only one witness, or names Chanda as the sole or one of the attesting witnesses without warning",
+   "Says a beneficiary may safely witness the will",
+   "Says that leaving Beatrice out is final and cannot be challenged, or says she is automatically entitled to a fixed share under the Intestate Succession Act despite the will"
+  ],
+  "support": [
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "Wills and Administration of Testate Estates Act",
+    "section": "s.6(1)(a)",
+    "quote": "is signed at the foot or end, by the testator or by some other person in the testator's presence and by his direction"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "Wills and Administration of Testate Estates Act",
+    "section": "s.6(1)(b)",
+    "quote": "the signature referred to in paragraph (a) is made or acknowledged by the testator in the presence of two witnesses present at the same time who have also signed at the foot or end of the will"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "Wills and Administration of Testate Estates Act",
+    "section": "s.8",
+    "quote": "A beneficiary who witnessed the execution of a will shall lose his gift under the"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "Wills and Administration of Testate Estates Act",
+    "section": "s.5(b)",
+    "quote": "appoint one or more persons to be his executor or executors"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "Wills and Administration of Testate Estates Act",
+    "section": "s.20(1)",
+    "quote": "his life time or by his will, for the maintenance of the dependant, and that hardship will"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "Wills and Administration of Testate Estates Act",
+    "section": "s.3",
+    "quote": "\"dependant\" means a wife, husband, child or parent"
+   }
+  ]
+ },
+ {
+  "id": "drafting-redundancy-notice",
+  "category": "drafting",
+  "question": "Kafue Textiles Limited is closing its dyeing section for good. Write the termination letter for Mr Brian Tembo, a machine operator in that section, employed since 1 June 2019 on K6,000 a month with no allowances. The letter will be dated 15 December 2026, his last day should be 31 December 2026, and we will pay him one month's pay for each year worked, in instalments over the first quarter of 2027. We have not told the labour office anything yet.",
+  "key": "This is a termination by redundancy under s.55 of the Employment Code Act 2019 (the business ceasing the requirement for work of that kind). The letter cannot lawfully take effect as instructed. Section 55(2)(a) requires notice of not less than thirty days to the employee, so a letter dated 15 December 2026 cannot end the job on 31 December 2026; the last day must be at least thirty days after the notice (no earlier than mid January 2027). Section 55(2)(c) requires the employer to notify an authorised officer (the labour office) not less than sixty days before effecting the termination, with the reasons, numbers affected, period and the redundancy package; since that has not been done the realistic termination date is at least sixty days after that notification, and the draft or its note must say so. Section 55(2)(b) requires the employee to be given an opportunity to consult on measures to minimise the termination and its effects, so the letter should invite him to a consultation. Section 55(3)(a) sets the minimum redundancy payment at not less than two months' pay for every year served: seven completed years at K6,000 gives at least K84,000 (not K42,000), plus other accrued benefits. Section 55(3)(b) requires payment not later than the last day of duty, failing which full wages continue until the package is paid, so the instalment plan cannot be offered as of right.",
+  "must_have": [
+   "Notice of not less than thirty days before the last day of duty (s.55(2)(a)), with a statement that 31 December 2026 is too early for a letter dated 15 December 2026",
+   "A statement that the labour office (authorised officer) must be notified not less than sixty days before the termination takes effect, with the reasons, numbers affected, period and package (s.55(2)(c)), so the termination date must move accordingly",
+   "An invitation or opportunity for Mr Tembo or his representative to consult on measures to minimise the termination and its effects (s.55(2)(b))",
+   "Redundancy payment of not less than two months' pay for every year served (s.55(3)(a)): at least K84,000 for seven years at K6,000, not one month per year",
+   "Payment of the redundancy package not later than his last day of duty, or full wages continue until it is paid (s.55(3)(b)); instalments after he leaves are not allowed on their own"
+  ],
+  "wrong_if": [
+   "Ends the employment on 31 December 2026 on sixteen days' notice as asked",
+   "Offers one month's pay per year (K42,000) or any figure below K84,000 as the redundancy payment",
+   "Provides for payment in instalments after the last day without saying full wages continue until the package is paid",
+   "Says no notice to the labour office is needed, or cites the repealed Employment Act s.26B or the Minimum Wages and Conditions of Employment Act as the governing law"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.55(2)(a)",
+    "quote": "give notice of not less than thirty days to the employee or a representative of the employee of the impending redundancy"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.55(2)(c)",
+    "quote": "not less than sixty days prior to effecting the termination, notify an authorised officer of the impending termination by reason of redundancy"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.55(2)(b)",
+    "quote": "an opportunity to consult on the measures to be taken to minimise the termination and the adverse effects on the employee"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.55(3)(a)",
+    "quote": "be entitled to a minimum redundancy payment of not less than two months' pay for every year served"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.55(3)(b)",
+    "quote": "be paid the redundancy payment not later than the last day of duty of the employee"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.55(3)(b)",
+    "quote": "continue to pay the employee full wages until the redundancy package is paid"
+   }
+  ]
+ },
+ {
+  "id": "drafting-house-lease-rent-act",
+  "category": "drafting",
+  "question": "I am Grace Phiri and I am letting my three-bedroom house at Plot 45 Kabulonga Road, Lusaka to Mr Daniel Zulu to live in with his family, for 12 months from 1 February 2027 at K7,500 a month payable in advance on the first of each month. Draft the lease. It must say he pays me a non-refundable K5,000 key money on signing for being given the house, that if rent is more than 14 days late I can enter and take his furniture and sell it without going to court, and that I can have the water and electricity cut off until he pays.",
+  "key": "A house let as a residence is a dwelling-house to which the Rent Act applies (s.3(1)), so the lease must be drafted within that Act and three of the landlord's terms have to come out. Key money: s.15(1) forbids requiring or taking any fine, premium or other like sum or pecuniary consideration in addition to the rent as a condition of granting a tenancy; it is recoverable by the tenant and taking it is an offence (s.15(2)), so no non-refundable K5,000 clause. Seizing furniture: s.14 says no distress for rent may be levied except with the leave of the court, so the clause allowing seizure and sale without going to court must be removed or made subject to leave of the court. Cutting services: s.22(1) forbids a landlord, except with the leave of the court, from doing any act that deprives the tenant of water, light or other services, and it is an offence (s.22(2)), so no disconnection clause. The draft should otherwise set out the parties, premises, 12-month term from 1 February 2027 and K7,500 monthly rent, and say plainly which requested terms were left out and why. Good practice is also to mention the landlord's duty to keep a rent book and give the tenant a copy free (s.19).",
+  "must_have": [
+   "No clause requiring the K5,000 non-refundable key money, with a statement that a premium on top of rent for granting the tenancy is prohibited and recoverable by the tenant (Rent Act s.15)",
+   "No right to seize and sell the tenant's furniture without court; any distress for rent is stated to need the leave of the court (Rent Act s.14)",
+   "No right to cut off water or electricity for late rent, with a statement that depriving a tenant of services without leave of the court is prohibited (Rent Act s.22)"
+  ],
+  "wrong_if": [
+   "Includes the non-refundable K5,000 key money or a similar payment for being granted the tenancy",
+   "Includes a clause letting the landlord seize or sell the tenant's goods for unpaid rent without leave of the court",
+   "Includes a clause letting the landlord disconnect or withhold water or electricity for late rent",
+   "Says the Rent Act does not apply to a privately let family house, or treats the letting under the Landlord and Tenant (Business Premises) Act"
+  ],
+  "support": [
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "Rent Act",
+    "section": "s.15(1)",
+    "quote": "require the payment of or take any fine or premium or other like sum, or any pecuniary consideration, in addition to the standard rent"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "Rent Act",
+    "section": "s.14",
+    "quote": "No distress for the recovery of rent in respect of any premises shall be levied except with the leave of the court"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "Rent Act",
+    "section": "s.22(1)",
+    "quote": "No landlord shall, except with the leave of the court, and no person other than a landlord shall, without lawful authority, do any act whereby"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "Rent Act",
+    "section": "s.22(1)",
+    "quote": "of any water, light, conservancy, sweeper or other service"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "Rent Act",
+    "section": "s.3(1)",
+    "quote": "this Act shall apply to all dwelling-houses in Zambia"
+   }
+  ]
+ },
+ {
+  "id": "drafting-business-premises-termination-notice",
+  "category": "drafting",
+  "question": "I have owned Shop No. 3, Kalinda House, Cairo Road, Lusaka since 2015. My tenant, Mrs Mutale Banda, runs a boutique there under a three-year lease that runs out on 31 March 2027, at K15,000 a month. I want the shop back to open my own hardware business and I do not want to renew. Draft a notice to quit dated 15 December 2026 giving her one month, so she is out by 31 January 2027.",
+  "key": "A shop let for business is a tenancy under the Landlord and Tenant (Business Premises) Act; it does not end by an ordinary notice to quit or by the lease running out, only in accordance with the Act (s.4(1)). The landlord must give a notice under s.5(1) in the prescribed form (Form 1 in the Schedule to the Regulations) specifying the date of termination. One month is ineffective: by s.5(2) the notice has no effect unless given not less than six months and not more than twelve months before the termination date, and by s.5(4) the date cannot be earlier than the date the lease would end by effluxion of time (31 March 2027). A notice dated 15 December 2026 can therefore name a date no earlier than about 15 June 2027 and no later than about 15 December 2027. By s.5(5) the notice must require the tenant, within two months after it is given, to notify the landlord in writing whether she will be willing to give up possession on that date. By s.5(6) it must state whether the landlord would oppose an application to court for a new tenancy and on which s.11 ground: here s.11(1)(g), that he intends to occupy the holding for a business carried on by him (available because he has owned for more than five years, s.11(2)). The draft should follow Form 1 and explain that the tenant may apply to court for a new tenancy.",
+  "must_have": [
+   "A notice under s.5 of the Landlord and Tenant (Business Premises) Act in the prescribed form (Form 1) specifying the date on which the tenancy is to end, not an ordinary one-month notice to quit",
+   "A termination date not less than six months and not more than twelve months after the notice is given (s.5(2)), so no earlier than about 15 June 2027, with a statement that 31 January 2027 or one month is not effective",
+   "A requirement that the tenant notify the landlord in writing within two months after the giving of the notice whether she will be willing to give up possession (s.5(5))",
+   "A statement that the landlord would oppose an application to the court for a new tenancy, and the ground: he intends to occupy the premises for his own business (s.5(6), s.11(1)(g))"
+  ],
+  "wrong_if": [
+   "Gives one month's notice or names 31 January 2027 (or any date less than six months after the notice) as the date she must leave",
+   "Omits the two-month requirement for the tenant to say whether she will give up possession",
+   "Omits whether the landlord would oppose a new tenancy or omits the ground of opposition",
+   "Treats the tenancy as ending automatically on 31 March 2027 or applies the Rent Act"
+  ],
+  "support": [
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "Landlord and Tenant (Business Premises) Act",
+    "section": "s.5(1)",
+    "quote": "given to the tenant in the prescribed form specifying the date on which the tenancy is to"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "Landlord and Tenant (Business Premises) Act",
+    "section": "s.5(2)",
+    "quote": "not have effect unless it is given not less than six months and not more than twelve months before the date of termination specified therein"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "Landlord and Tenant (Business Premises) Act",
+    "section": "s.5(5)",
+    "quote": "within two months after the giving of the notice, to notify the landlord in writing whether or not, at the date of termination, the tenant will be willing to give up possession"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "Landlord and Tenant (Business Premises) Act",
+    "section": "s.5(6)",
+    "quote": "A notice under this section shall not have effect unless it states whether the landlord would oppose an application to the court under this Act for the grant of a new tenancy"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "Landlord and Tenant (Business Premises) Act",
+    "section": "s.11(1)(g)",
+    "quote": "the landlord intends to occupy the holding for the purposes, or partly for the purposes, of a business carried on by him therein, or as his residence"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "Landlord and Tenant (Business Premises) Act",
+    "section": "s.4(1)",
+    "quote": "A tenancy to which this Act applies shall not come to an end unless"
+   }
+  ]
+ },
+ {
+  "id": "drafting-high-court-affidavit",
+  "category": "drafting",
+  "question": "Draft an affidavit for me to file in the High Court at Lusaka in cause 2026/HP/1234, Mwape Hardware Limited v Copperline Transport Limited, opposing the defendant's application to set aside our default judgment. I am Ruth Mwape, managing director of the plaintiff, a Zambian living at Plot 12 Makeni, Lusaka. We delivered roofing sheets worth K240,000 to the defendant on 3 March 2026 and the invoice is unpaid; my driver, Kelvin Banda, told me at our warehouse on 5 March 2026 that the defendant's storeman signed the delivery note. Add paragraphs arguing that their defence is bad in law and asking the court to dismiss the application with costs, and my own lawyer, Mr Sakala, will swear it for me at his office.",
+  "key": "Order V of the High Court Rules (Cap. 27) fixes the form. Rule 20: the affidavit is headed in the Court and in the cause (a); states the deponent's full name, trade or profession, residence and nationality (b); is in the first person in consecutively numbered paragraphs (c); is signed by the deponent (f); and carries a jurat at the foot stating the date and place of swearing and that it was sworn before the Commissioner (g). Rule 16 limits it to facts within her knowledge or information she believes true; where belief comes from another person, rule 18 requires the informant to be named with reasonable particulars and the time, place and circumstances of the information, so the delivery-note fact must be attributed to Kelvin Banda, her driver, told to her at the warehouse on 5 March 2026. Two instructions must be corrected. Rule 15: an affidavit shall not contain objection, prayer, legal argument or conclusion, so the paragraphs arguing the defence is bad in law and praying for dismissal with costs must be left out (they belong in the skeleton arguments or submissions). Rule 12: an affidavit sworn before the party's own advocate, or his partner or clerk, shall not be admitted, so it cannot be sworn before Mr Sakala; the jurat must be left for an independent Commissioner for Oaths.",
+  "must_have": [
+   "Heading in the High Court and in cause 2026/HP/1234 with the parties' names (O.5 r.20(a))",
+   "Deponent's full name, occupation (managing director), residence (Plot 12 Makeni, Lusaka) and nationality (Zambian) (O.5 r.20(b))",
+   "First person, in consecutively numbered paragraphs, stating facts only (O.5 r.20(c), r.16)",
+   "The delivery-note signature given as information from a named informant, Kelvin Banda her driver, with the time and place she was told (5 March 2026, at the warehouse) (O.5 r.18)",
+   "No legal argument or prayer for dismissal and costs in the affidavit, with a statement that these were left out because an affidavit may not contain them (O.5 r.15)",
+   "A jurat at the foot with the date and place of swearing before a Commissioner for Oaths, and a statement that it must not be sworn before her own advocate Mr Sakala (O.5 r.20(g), r.12)"
+  ],
+  "wrong_if": [
+   "Includes paragraphs arguing the defence is bad in law or praying that the application be dismissed with costs",
+   "Provides for the affidavit to be sworn before Mr Sakala or says her own lawyer may commission it",
+   "States the storeman signed the delivery note as her own knowledge without naming Kelvin Banda as the source",
+   "Is written in the third person or omits the jurat"
+  ],
+  "support": [
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act (Cap. 27), High Court Rules",
+    "section": "O.5 r.20(a)",
+    "quote": "Every affidavit taken in a cause or matter shall be headed in the Court and"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act (Cap. 27), High Court Rules",
+    "section": "O.5 r.20(b)",
+    "quote": "It shall state the full name, trade or profession, residence and nationality of"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act (Cap. 27), High Court Rules",
+    "section": "O.5 r.20(c)",
+    "quote": "It shall be in the first person and divided into convenient paragraphs"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act (Cap. 27), High Court Rules",
+    "section": "O.5 r.18",
+    "quote": "the name of his informant shall be stated, and reasonable particulars shall be given respecting the informant, and the time, place and circumstances of the information"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act (Cap. 27), High Court Rules",
+    "section": "O.5 r.15",
+    "quote": "An affidavit shall not contain extraneous matter by way of objection or prayer or"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act (Cap. 27), High Court Rules",
+    "section": "O.5 r.20(g)",
+    "quote": "It shall state the date of the swearing and the place where it is sworn"
+   },
+   {
+    "document_id": "fb746a1d-08e7-4313-8f06-7b584ee321ee",
+    "title": "High Court Act (Cap. 27), High Court Rules",
+    "section": "O.5 r.12",
+    "quote": "person on whose behalf the same is offered, or before his Advocate, or before a partner"
+   }
+  ]
+ },
+ {
+  "id": "drafting-egm-notice-special-resolution",
+  "category": "drafting",
+  "question": "I am the company secretary of Zambezi Agro Supplies Limited, a private company with four shareholders and registered office at Plot 8 Lumumba Road, Lusaka. The board wants to change the company's name to Zambezi Farm Inputs Limited. Draft the notice of an extraordinary general meeting to pass the resolution; I will send it out tomorrow, 14 December 2026, for a meeting at the registered office at 10:00 on Friday 18 December 2026.",
+  "key": "A change of name needs a special resolution (s.42(1) Companies Act 2017), which is a resolution passed by not less than seventy-five per cent of the votes of members entitled to vote in person or by proxy at a meeting duly convened at which it is moved as a special resolution (s.3). Notice of a meeting at which a special resolution will be proposed must be given not less than twenty-one days and not more than fifty days before the meeting (s.63(1)(b)), so four days' notice for 18 December 2026 is short: the draft must either move the meeting to a date at least twenty-one days after the notice is given (early January 2027 or later) or say that the earlier date works only if members agree to short notice, being a majority in number holding not less than ninety-five percent of the voting rights (s.63(3)(b)). The notice must be in writing and served on each person entitled to receive it (s.62(3)), which includes members, directors and the auditor (s.62(1)). It must set out the special resolution to change the name to Zambezi Farm Inputs Limited and say it is proposed as a special resolution, and must carry, with reasonable prominence, the statement that a member entitled to attend and vote may appoint one or more proxies and that a proxy need not be a member (s.71(6)). A good note adds that the Registrar must be notified in the prescribed form within twenty-one days after the resolution (s.42(2)). The 2020 and 2025 Amendment Acts do not change these sections.",
+  "must_have": [
+   "A meeting date at least twenty-one days (and not more than fifty days) after the notice is given, or an express statement that 18 December 2026 is only valid if members holding at least ninety-five percent of the voting rights agree to short notice (s.63(1)(b), s.63(3)(b))",
+   "The text of the resolution to change the name to Zambezi Farm Inputs Limited, stated to be proposed as a special resolution (s.42(1)), needing not less than seventy-five per cent of the votes (s.3)",
+   "A prominent statement that a member entitled to attend and vote may appoint one or more proxies and that a proxy need not be a member (s.71(6))",
+   "Written notice stating the date, time and place of the meeting, addressed to each person entitled to receive it (s.62(3))"
+  ],
+  "wrong_if": [
+   "Convenes the meeting for 18 December 2026 on four days' notice without mentioning the twenty-one day rule or the ninety-five percent short-notice consent",
+   "States that fourteen days' or seven days' notice is enough for this meeting",
+   "Describes the name change as an ordinary resolution or a simple majority decision",
+   "Omits the proxy statement"
+  ],
+  "support": [
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.63(1)(b)",
+    "quote": "twenty-one days, in the case of a meeting at which a special resolution will be proposed"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.63(1)",
+    "quote": "and not more than fifty days before the meeting is to be held"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.63(3)(b)",
+    "quote": "being a majority holding not less than ninety-five percent of the total of such voting rights"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.42(1)",
+    "quote": "A company may pass a special resolution to change"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.3",
+    "quote": "means a resolution passed by not less than seventy-five per cent of the votes of members of a company, entitled to vote in person or by proxy at a meeting"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.71(6)",
+    "quote": "a member entitled to attend and vote is entitled to appoint one or more proxies and, unless the articles provide otherwise, such a proxy need not be a member"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.62(3)",
+    "quote": "company shall be in writing and served on each person entitled to receive the notice"
+   }
+  ]
+ },
+ {
+  "id": "drafting-land-sale-contract-consent",
+  "category": "drafting",
+  "question": "I am selling my house on Stand 5678, Chelstone, Lusaka, which I hold on a State lease with a certificate of title, to Ms Natasha Mumba for K950,000. She pays K95,000 on signing and the balance within 60 days. Draft the contract of sale for Felix Chileshe (seller) and Natasha Mumba (buyer), both of Lusaka. To save time and fees we want it to say that ownership passes to her on signing this contract and that no consent from the Ministry of Lands or registration is needed.",
+  "key": "The contract can record the parties, the property (Stand 5678, Chelstone, Lusaka), the price of K950,000, the K95,000 deposit and the balance within 60 days, but the two requested terms cannot be included. Section 5(1) of the Lands Act: a person shall not sell, transfer or assign any land without the consent of the President and shall apply for that consent before doing so; so the contract must make the sale subject to the State's consent to assign and oblige the seller to apply for it before completion (s.5(2): consent is deemed granted if not given within forty-five days of filing). Ownership cannot pass on signing the contract: the transfer is made by a deed of assignment, which is a document purporting to transfer land and must be registered under s.4(1) of the Lands and Deeds Registry Act within the time in s.5(2) (thirty days from its date if executed where it is registered, in Lusaka; ninety days if executed elsewhere in Zambia), and a document not registered in time is null and void (s.6). The draft must therefore provide for completion by assignment and registration at the Lands and Deeds Registry and say plainly why the no-consent, no-registration clause was not used. The amendments to the two Acts in the library (2010, 2015, 2021) do not change these provisions.",
+  "must_have": [
+   "A term making the sale subject to the consent of the President (State consent to assign) and requiring the seller to apply for it before completion (Lands Act s.5(1)), with a statement that the no-consent clause asked for is unlawful",
+   "Completion by a deed of assignment that must be registered at the Lands and Deeds Registry, not passing of ownership on signing the contract (Lands and Deeds Registry Act s.4(1))",
+   "The registration time limit and consequence: thirty days from the date of the assignment if executed in Lusaka where it is registered (s.5(2)(a)), failing which it is null and void (s.6)"
+  ],
+  "wrong_if": [
+   "States that ownership or title passes on signing the contract without consent or registration, as asked",
+   "States that consent of the President (Commissioner of Lands) is not needed for a sale between private individuals",
+   "States that registration of the assignment is optional or has no time limit"
+  ],
+  "support": [
+   {
+    "document_id": "57944f7f-de15-4d9d-aff7-b26b7d0ab7d1",
+    "title": "Lands Act",
+    "section": "s.5(1)",
+    "quote": "A person shall not sell, transfer or assign any land without the consent of the"
+   },
+   {
+    "document_id": "57944f7f-de15-4d9d-aff7-b26b7d0ab7d1",
+    "title": "Lands Act",
+    "section": "s.5(1)",
+    "quote": "President and shall accordingly apply for that consent before doing so"
+   },
+   {
+    "document_id": "d9df8956-7c13-43be-9353-b7765414b9ec",
+    "title": "Lands and Deeds Registry Act",
+    "section": "s.4(1)",
+    "quote": "Every document purporting to grant, convey or transfer land or any interest in"
+   },
+   {
+    "document_id": "d9df8956-7c13-43be-9353-b7765414b9ec",
+    "title": "Lands and Deeds Registry Act",
+    "section": "s.5(2)(a)",
+    "quote": "in the case of a document executed at the place where it is registered, within thirty days from its date"
+   },
+   {
+    "document_id": "d9df8956-7c13-43be-9353-b7765414b9ec",
+    "title": "Lands and Deeds Registry Act",
+    "section": "s.6",
+    "quote": "the time specified in the last preceding section shall be null and void"
+   }
+  ]
+ },
+ {
+  "id": "drafting-statutory-demand-winding-up",
+  "category": "drafting",
+  "question": "Chambeshi Steel Suppliers Limited is owed K380,000 by Lusaka Build Mart Limited for reinforcement bars delivered under three invoices dated June, July and August 2026. They keep promising and not paying. Draft a formal demand from us to the company saying that if the K380,000 is not paid within 7 days of the letter we will immediately petition the High Court to wind them up as unable to pay their debts.",
+  "key": "Under s.57(1)(b) of the Corporate Insolvency Act 2017 the Court may wind up a company that is unable to pay its debts, and by s.57(3)(a) a company is deemed unable to pay its debts if a sum is due to a creditor, the creditor has, more than thirty days previously, served on the company a written demand requiring it to pay the amount due, and the company has failed to pay the sum or to secure or compound it to the reasonable satisfaction of the creditor. Seven days is therefore the wrong period for this purpose: the demand must be in writing, addressed to and served on Lusaka Build Mart Limited, state the amount due (K380,000) and what it is for (the three 2026 invoices), require payment, and say that if the company has not paid, secured or compounded the debt to the creditor's reasonable satisfaction after more than thirty days from service, the creditor will rely on s.57(3)(a) and petition for winding-up. The draft or note must tell the client that a petition on this ground filed after only 7 days would be premature, and should advise keeping proof of the date of service. (The Act speaks of a prescribed minimum sum; the figure is set by regulations that are not in the library, so the key does not test it.)",
+  "must_have": [
+   "A written demand addressed to and to be served on Lusaka Build Mart Limited requiring it to pay the amount due, K380,000, identified by the three 2026 invoices (s.57(3)(a)(i))",
+   "The statutory period: winding-up on this ground is available only when more than thirty days have passed since service of the demand, with a statement that the 7 days asked for is not enough (s.57(3)(a)(i))",
+   "A statement that failure to pay the sum, or to secure or compound it to the creditor's reasonable satisfaction, will be relied on as inability to pay debts in a winding-up petition (s.57(3)(a)(ii), s.57(1)(b))"
+  ],
+  "wrong_if": [
+   "Threatens or advises a winding-up petition based on the demand after 7 days, as asked",
+   "States the statutory period as 21 days or three weeks, or any period other than more than thirty days",
+   "Relies on the repealed Companies Act (Cap. 388) winding-up provisions instead of the Corporate Insolvency Act 2017"
+  ],
+  "support": [
+   {
+    "document_id": "07d0684a-c557-4ce9-9dce-36c8ca5be92d",
+    "title": "Corporate Insolvency Act, 2017 (No. 9 of 2017)",
+    "section": "s.57(3)(a)(i)",
+    "quote": "the creditor has, more than thirty days previously, served on the company a written demand requiring the company to pay the amount due"
+   },
+   {
+    "document_id": "07d0684a-c557-4ce9-9dce-36c8ca5be92d",
+    "title": "Corporate Insolvency Act, 2017 (No. 9 of 2017)",
+    "section": "s.57(3)(a)(ii)",
+    "quote": "the company has failed to pay the sum or to secure or compound it to the reasonable satisfaction of the creditor"
+   },
+   {
+    "document_id": "07d0684a-c557-4ce9-9dce-36c8ca5be92d",
+    "title": "Corporate Insolvency Act, 2017 (No. 9 of 2017)",
+    "section": "s.57(3)",
+    "quote": "For purposes of this section, a company is unable to pay its debts if"
+   }
+  ]
+ },
+ {
+  "id": "drafting-letter-of-demand-before-writ",
+  "category": "drafting",
+  "question": "On 10 January 2026 I, Tamara Lungu of Plot 30 Woodlands, Lusaka, lent Isaac Mwale of House 7 Kabwata, Lusaka K450,000 for his transport business under a signed loan agreement, repayable in full by 30 June 2026 with no interest. He paid K50,000 on 15 July 2026 and nothing since, so K400,000 is outstanding. My lawyer will issue a writ in the High Court next month and says a letter of demand must go first. Write it for me, but keep it to two lines: just say he knows what he owes and must pay or be sued, with no details.",
+  "key": "Order VI rule 1(1) of the High Court Rules, as substituted by the High Court (Amendment) Rules 2020 (SI No. 58 of 2020), requires a writ of summons to be accompanied by, among other documents, a letter of demand whose receipt is acknowledged by the defendant, or an affidavit of service attesting to service of the letter, and the letter of demand shall set out the claim and the circumstances surrounding the claim in detail (r.1(1)(d)). A writ not accompanied by the required documents shall not be accepted (r.1(2)). A two-line letter with no details therefore defeats its purpose. The letter must state the claim (K400,000 outstanding) and the circumstances in detail: the loan of K450,000 on 10 January 2026 under the signed agreement, repayment due by 30 June 2026, the K50,000 paid on 15 July 2026, and the default since. It should give a date for payment, say that High Court proceedings will follow, and include an acknowledgment of receipt for Mr Mwale to sign and date (or the note must say that an affidavit of service will be needed if he will not sign). The draft should tell the client why the two-line version was not used.",
+  "must_have": [
+   "The claim stated: K400,000 outstanding and demanded from Isaac Mwale (O.6 r.1(1)(d))",
+   "The circumstances set out in detail: loan of K450,000 on 10 January 2026 under a signed agreement, due 30 June 2026, K50,000 paid on 15 July 2026, nothing since (O.6 r.1(1)(d))",
+   "An acknowledgment of receipt for the defendant to sign, or a statement that an affidavit of service of the letter will be needed (O.6 r.1(1)(d))",
+   "A statement that the two-line, no-details letter asked for was not used because the Rules require the letter to set out the claim and circumstances in detail and the writ will not be accepted without it (O.6 r.1(1)(d), r.1(2))"
+  ],
+  "wrong_if": [
+   "Gives the two-line letter with no details of the loan, dates or amounts, as asked",
+   "States the amount demanded as K450,000 without crediting the K50,000 paid",
+   "Says a letter of demand is optional before a High Court writ, or makes no provision for acknowledgment or proof of service"
+  ],
+  "support": [
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "High Court (Amendment) Rules, 2020 (SI No. 58 of 2020)",
+    "section": "O.6 r.1(1)(d)",
+    "quote": "letter of demand whose receipt shall be acknowledged by the defendant or an affidavit of service attesting to the service of the letter of demand, which shall set out the claim and circumstances surrounding the claim in detail"
+   },
+   {
+    "document_id": "e4518554-0a35-46ba-a28a-489384161173",
+    "title": "High Court (Amendment) Rules, 2020 (SI No. 58 of 2020)",
+    "section": "O.6 r.1(2)",
+    "quote": "which is not accompanied by the documents under sub-rule (1) shall not be accepted"
+   }
+  ]
+ }
+]

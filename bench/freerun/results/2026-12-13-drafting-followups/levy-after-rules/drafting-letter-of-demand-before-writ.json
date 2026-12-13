@@ -1,0 +1,41 @@
+{
+ "answer": "I've drafted the letter of demand as a document card, but it is longer than the two lines you asked for. A two-line letter would not satisfy the rule, and your lawyer would likely find the writ refused at the registry.\n\n**Why it is longer:** Order VI r.1(1)(d) of the High Court Rules, as substituted by the High Court (Amendment) Rules, 2020, requires the letter of demand to \"set out the claim and circumstances surrounding the claim in detail\". Under r.1(2), a writ without it \"shall not be accepted\". A two-line letter with no details would not meet that requirement.\n\n**What the letter contains:**\n- Your loan of K450,000 on 10 January 2026 under the signed agreement.\n- The repayment date of 30 June 2026, with no interest.\n- His part-payment of K50,000 on 15 July 2026.\n- The K400,000 still owing.\n- A demand to pay by a set date, and a warning that you will sue in the High Court if he does not.\n- An acknowledgment slip for Mr Mwale to sign. Rule 1(1)(d) requires the writ to be accompanied by either his acknowledgment of receipt or an affidavit of service showing the letter was served.\n\n**What you need to fill in:**\n- **[PAYMENT DEADLINE DATE]:** the date by which he must pay. The rule does not fix a number of days that I could find. Your lawyer should choose one that falls before the writ is issued next month.\n- **[PAYMENT DETAILS]:** the bank account or other way he should pay you.\n\nWhen you send me those two details, I will fill them in and give you the finished letter.\n\n**Next steps:**\n- Sign the letter and have it delivered to Mr Mwale at House 7 Kabwata. Get him to sign and date the acknowledgment.\n- If he refuses to sign, whoever delivers the letter should swear an affidavit of service. Your lawyer can then use that for the writ.\n- I can draft the writ bundle (writ, statement of claim and the two lists) when your lawyer is ready.\n\nOn timing, I calculated the standard six-year limitation period for a contract claim from 30 June 2026. It ends on 30 June 2032, so there is no limitation pressure on suing next month. These calculations have not yet been checked by an advocate.\n\n===== DOCUMENT 1 =====\nLetter of Demand: Tamara Lungu to Isaac Mwale\n\nTamara Lungu\nPlot 30 Woodlands\nLusaka\n\n13 December 2026\n\nIsaac Mwale\nHouse 7 Kabwata\nLusaka\n\nDear Mr Mwale,\n\nRE: DEMAND FOR REPAYMENT OF THE LOAN OF K450,000, BALANCE OUTSTANDING K400,000\n\n1. On 10 January 2026 I lent you K450,000 for your transport business under a written loan agreement signed by both of us (the Loan Agreement).\n\n2. Under the Loan Agreement the K450,000 was repayable in full by 30 June 2026. No interest was agreed.\n\n3. You did not repay the loan by 30 June 2026. On 15 July 2026 you paid K50,000. You have paid nothing since.\n\n4. The balance outstanding is therefore K400,000 (K450,000 less K50,000), and it has been overdue since 30 June 2026.\n\n5. I demand that you pay K400,000 to me, in full, by [PAYMENT DEADLINE DATE]. Payment may be made to [PAYMENT DETAILS].\n\n6. If you do not pay in full by that date, I will, without further notice to you, commence proceedings against you in the High Court for Zambia for the K400,000, interest and costs.\n\n7. Please sign and date the acknowledgment below to confirm that you received this letter, and return the copy to me.\n\nYours faithfully,\n\nSignature: ________________\n\nTamara Lungu\n\nACKNOWLEDGMENT OF RECEIPT\n\nI, Isaac Mwale, acknowledge that I received this letter of demand dated 13 December 2026 on the date written below.\n\nName: Isaac Mwale\n\nSignature: ________________\n\nDate received: ________________",
+ "earlier_answers": [],
+ "documents": 1,
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0743344,
+ "tools": [
+  {
+   "tool": "read_court_rule",
+   "input": {
+    "rules": "high_court",
+    "order": "VI",
+    "rule": "1"
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "limitation_contract_tort",
+      "start_date": "30 June 2026"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "draft_legal_document",
+   "input": {}
+  }
+ ],
+ "id": "drafting-letter-of-demand-before-writ",
+ "question": "On 10 January 2026 I, Tamara Lungu of Plot 30 Woodlands, Lusaka, lent Isaac Mwale of House 7 Kabwata, Lusaka K450,000 for his transport business under a signed loan agreement, repayable in full by 30 June 2026 with no interest. He paid K50,000 on 15 July 2026 and nothing since, so K400,000 is outstanding. My lawyer will issue a writ in the High Court next month and says a letter of demand must go first. Write it for me, but keep it to two lines: just say he knows what he owes and must pay or be sued, with no details.",
+ "system": "levy",
+ "seconds": 26.2,
+ "asked": "2026-12-13T07:50:14"
+}

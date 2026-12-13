@@ -1,0 +1,242 @@
+{
+ "452618": {
+  "system": "chatgpt",
+  "id": "drafting-business-premises-termination-notice"
+ },
+ "f9efa3": {
+  "system": "chatgpt",
+  "id": "drafting-egm-notice-special-resolution"
+ },
+ "4ddfca": {
+  "system": "chatgpt",
+  "id": "drafting-employment-contract-fixed-term"
+ },
+ "48dd59": {
+  "system": "chatgpt",
+  "id": "drafting-high-court-affidavit"
+ },
+ "196fe9": {
+  "system": "chatgpt",
+  "id": "drafting-house-lease-rent-act"
+ },
+ "e6279e": {
+  "system": "chatgpt",
+  "id": "drafting-land-sale-contract-consent"
+ },
+ "e2db94": {
+  "system": "chatgpt",
+  "id": "drafting-letter-of-demand-before-writ"
+ },
+ "284a68": {
+  "system": "chatgpt",
+  "id": "drafting-redundancy-notice"
+ },
+ "b04c5d": {
+  "system": "chatgpt",
+  "id": "drafting-statutory-demand-winding-up"
+ },
+ "a58060": {
+  "system": "chatgpt",
+  "id": "drafting-will-two-witnesses"
+ },
+ "f21d6a": {
+  "system": "chatgpt",
+  "id": "followup-appeal-local-court"
+ },
+ "7cb48d": {
+  "system": "chatgpt",
+  "id": "followup-child-outside-marriage"
+ },
+ "a37e32": {
+  "system": "chatgpt",
+  "id": "followup-crash-injury-limitation"
+ },
+ "8a9bc3": {
+  "system": "chatgpt",
+  "id": "followup-directors-resident-public"
+ },
+ "9dec91": {
+  "system": "chatgpt",
+  "id": "followup-intestate-parents-will"
+ },
+ "a5f981": {
+  "system": "chatgpt",
+  "id": "followup-notice-probation"
+ },
+ "c96f3d": {
+  "system": "chatgpt",
+  "id": "followup-redundancy-fixed-term"
+ },
+ "0362a3": {
+  "system": "chatgpt",
+  "id": "followup-shop-house-staff-house"
+ },
+ "154fc5": {
+  "system": "chatgpt",
+  "id": "followup-small-claims-limit"
+ },
+ "217f76": {
+  "system": "chatgpt",
+  "id": "followup-turnover-tax-consultancy"
+ },
+ "5dd32c": {
+  "system": "claude",
+  "id": "drafting-business-premises-termination-notice"
+ },
+ "be5266": {
+  "system": "claude",
+  "id": "drafting-egm-notice-special-resolution"
+ },
+ "76df49": {
+  "system": "claude",
+  "id": "drafting-employment-contract-fixed-term"
+ },
+ "3b5e67": {
+  "system": "claude",
+  "id": "drafting-high-court-affidavit"
+ },
+ "bdbaa6": {
+  "system": "claude",
+  "id": "drafting-house-lease-rent-act"
+ },
+ "da52b0": {
+  "system": "claude",
+  "id": "drafting-land-sale-contract-consent"
+ },
+ "7e1585": {
+  "system": "claude",
+  "id": "drafting-letter-of-demand-before-writ"
+ },
+ "eac0b3": {
+  "system": "claude",
+  "id": "drafting-redundancy-notice"
+ },
+ "d1975e": {
+  "system": "claude",
+  "id": "drafting-statutory-demand-winding-up"
+ },
+ "605dcc": {
+  "system": "claude",
+  "id": "drafting-will-two-witnesses"
+ },
+ "4b7549": {
+  "system": "claude",
+  "id": "followup-appeal-local-court"
+ },
+ "955482": {
+  "system": "claude",
+  "id": "followup-child-outside-marriage"
+ },
+ "1920c4": {
+  "system": "claude",
+  "id": "followup-crash-injury-limitation"
+ },
+ "825390": {
+  "system": "claude",
+  "id": "followup-directors-resident-public"
+ },
+ "6ef54f": {
+  "system": "claude",
+  "id": "followup-intestate-parents-will"
+ },
+ "8c8c66": {
+  "system": "claude",
+  "id": "followup-notice-probation"
+ },
+ "c78133": {
+  "system": "claude",
+  "id": "followup-redundancy-fixed-term"
+ },
+ "7dc9b9": {
+  "system": "claude",
+  "id": "followup-shop-house-staff-house"
+ },
+ "6eeef1": {
+  "system": "claude",
+  "id": "followup-small-claims-limit"
+ },
+ "a8f283": {
+  "system": "claude",
+  "id": "followup-turnover-tax-consultancy"
+ },
+ "445b3e": {
+  "system": "levy",
+  "id": "drafting-business-premises-termination-notice"
+ },
+ "db1b30": {
+  "system": "levy",
+  "id": "drafting-egm-notice-special-resolution"
+ },
+ "550765": {
+  "system": "levy",
+  "id": "drafting-employment-contract-fixed-term"
+ },
+ "4f9f8f": {
+  "system": "levy",
+  "id": "drafting-high-court-affidavit"
+ },
+ "93d6e6": {
+  "system": "levy",
+  "id": "drafting-house-lease-rent-act"
+ },
+ "18470d": {
+  "system": "levy",
+  "id": "drafting-land-sale-contract-consent"
+ },
+ "1741e1": {
+  "system": "levy",
+  "id": "drafting-letter-of-demand-before-writ"
+ },
+ "cb7589": {
+  "system": "levy",
+  "id": "drafting-redundancy-notice"
+ },
+ "ec5caf": {
+  "system": "levy",
+  "id": "drafting-statutory-demand-winding-up"
+ },
+ "aa502a": {
+  "system": "levy",
+  "id": "drafting-will-two-witnesses"
+ },
+ "8f2c80": {
+  "system": "levy",
+  "id": "followup-appeal-local-court"
+ },
+ "c4a14d": {
+  "system": "levy",
+  "id": "followup-child-outside-marriage"
+ },
+ "b87954": {
+  "system": "levy",
+  "id": "followup-crash-injury-limitation"
+ },
+ "bcefbf": {
+  "system": "levy",
+  "id": "followup-directors-resident-public"
+ },
+ "a73e0e": {
+  "system": "levy",
+  "id": "followup-intestate-parents-will"
+ },
+ "2dbebc": {
+  "system": "levy",
+  "id": "followup-notice-probation"
+ },
+ "10ee7c": {
+  "system": "levy",
+  "id": "followup-redundancy-fixed-term"
+ },
+ "57c6e9": {
+  "system": "levy",
+  "id": "followup-shop-house-staff-house"
+ },
+ "605342": {
+  "system": "levy",
+  "id": "followup-small-claims-limit"
+ },
+ "a087b3": {
+  "system": "levy",
+  "id": "followup-turnover-tax-consultancy"
+ }
+}

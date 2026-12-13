@@ -1,0 +1,52 @@
+{
+ "answer": "You would get **no redundancy pay**. A fixed-term contract that simply runs out is not a redundancy. What you are owed instead is a **gratuity of at least 25% of your basic pay earned over the contract**. On K8,000 a month for 2 years, that is **K48,000** (25% × K8,000 × 24 months).\n\n## Why redundancy pay falls away\n\nRedundancy under s.55(1) needs the termination to be due to the employer ceasing business, reduced need for the work, or an adverse change to your conditions of service. [Employment Code Act No. 3 of 2019, s.55(1)] (pp. 36-37) A contract that ends on its agreed date is none of these, so the \"two months' pay for every year served\" minimum in s.55(3)(a) does not apply.\n\n## What you are owed\n\n- **Gratuity under s.73.** The Act says: \"An employer shall, at the end of a long-term contract period, pay an employee gratuity at a rate of not less than twenty-five percent of the employee's basic pay earned during the contract period.\" [Employment Code Act, s.73(1)] (p. 45) A Court of Appeal judgment in the library quotes the definition of \"long-term contract\" as a contract \"for a period exceeding twelve months, renewable for a further term\". [APP No. 274 of 2022] (p. 24) A 2-year contract therefore appears to qualify.\n- **Gratuity is calculated on basic pay only.** An Industrial Relations Division judgment in the library excluded allowances from the base. [2023 HPIR 0107] (p. 1) Your housing and transport allowances, if you have any, do not raise the K48,000.\n\n## Which section applies\n\nThe calculator treated this as severance under s.54(1)(b), which gives the same 25% gratuity for a fixed-duration contract, or retirement benefits from the social security scheme. It reached K48,000 either way. However, s.54(3) says severance pay is not paid to \"an employee engaged on a long-term contract\". [Employment Code Act, s.54(3)] (p. 36) Your 2-year contract looks like a long-term contract, so s.73 is the more likely basis. The amount is the same.\n\n## Other amounts\n\n- **Accrued leave pay and unpaid wages.** You are owed these on exit. I need your untaken leave days to work out the leave pay.\n- **Notice pay.** The calculator shows about K7,890.30 (30 days). It applies only if your contract required notice and the employer did not give it. A contract that ends on its stated date normally needs no notice, so check your contract.\n- **Early termination.** If your employer ended the contract before its end date, the answer changes. The gratuity is then prorated to the period you worked. [Employment Code Act, s.73(2)] (p. 45) You may also have a claim for wrongful termination.\n- **Your contract may give more.** The statutory 25% is a minimum.\n\nDid the contract run to its stated end date, or was it ended early? Do you have untaken leave? Those two answers would settle the rest.",
+ "earlier_answers": [
+  "You are owed a minimum redundancy payment of **K96,000**. That is 2 months' basic pay for each of your 6 years: 2 × K8,000 × 6.\n\n## The law\n\n- A job that is abolished or no longer needed counts as redundancy. Section 55(1) says termination is by redundancy if it is wholly or partly due to the employer ceasing business, or to the business ceasing or reducing its need for \"work of a particular kind in the place where the employees were engaged\". [Employment Code Act No. 3 of 2019, s.55(1)] (pp. 36-37)\n- The minimum payment is \"not less than two months' pay for every year served and other benefits the employee is entitled to as compensation for loss of employment\". It is a minimum. You get more if your contract or a collective agreement gives better terms. [Employment Code Act, s.55(3)(a)] (p. 37)\n- Section 54(1)(d) calls the same payment severance pay. It is \"a lumpsum of two months' basic pay for each year served under the contract of employment\". [Employment Code Act, s.54(1)(d)] (p. 36)\n- The employer must pay it no later than your last day of duty. If it cannot, it must keep paying your full wages until the redundancy package is paid. [Employment Code Act, s.55(3)(b)] (p. 37)\n\nBoth sections use basic pay, so allowances do not increase the K96,000.\n\n## Other amounts that may be owed\n\n- **Accrued leave pay.** You are owed this for any untaken leave. I need your number of untaken leave days to work it out. The calculator uses full pay (basic plus allowances) divided by 26 for each day. On basic pay alone that is K307.69 a day.\n- **Unpaid wages.** Any salary owed up to your last day.\n- **Pay in lieu of notice.** If your employer did not give you the required notice, this is about K7,890.30 (30 days × K263.01). It is uncertain whether you can claim it on top of the redundancy payment. It is also uncertain whether the notice period is 30 days for you. Check your contract.\n- **Gratuity.** Statutory gratuity does not apply to a permanent contract, unless your contract or a collective agreement provides for it.\n\n## Whether the redundancy was lawful\n\nSection 55(2) sets out steps your employer should have taken:\n- at least 30 days' notice to you or your representative;\n- consultation on how to reduce the effects of the termination;\n- notice to an authorised officer at least 60 days before the termination. [Employment Code Act, s.55(2)] (p. 36)\n\nIf your employer skipped these steps, you may have a separate complaint. I can search for case law on that if you want.\n\n## Next steps\n\nAsk your employer for the K96,000 in writing. If it refuses or delays, you can take the matter to the Industrial Relations Division of the High Court. I can look up the time limit for that and draft a demand letter.\n\nThis is an estimate of the statutory minimums. It is not legal advice, so confirm it against your contract.\n\nTo finish the calculation, please tell me your untaken leave days, your monthly allowances, and whether you were given notice."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.12452219999999999,
+ "tools": [
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 8000,
+    "years_of_service": 6,
+    "termination_reason": "redundancy",
+    "contract_type": "permanent"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "redundancy pay severance Employment Code Act termination due to redundancy",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 8000,
+    "years_of_service": 2,
+    "termination_reason": "end_of_fixed_term",
+    "contract_type": "fixed_term"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act long-term contract gratuity section 73 twenty-five percent basic pay",
+    "top_k": 4
+   }
+  }
+ ],
+ "id": "followup-redundancy-fixed-term",
+ "question": "Turn 1: My job was abolished after 6 years as a permanent worker on K8,000 basic pay. What redundancy pay am I owed?\nTurn 2: What if I was on a 2-year fixed-term contract that simply ran to its end?",
+ "system": "levy",
+ "seconds": 37.1,
+ "asked": "2026-12-13T07:40:01"
+}

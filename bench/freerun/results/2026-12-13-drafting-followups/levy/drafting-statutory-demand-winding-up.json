@@ -1,0 +1,43 @@
+{
+ "answer": "The demand letter is drafted. It's on the document card, where you can download it or copy the text.\n\n**The 7-day period will not support a winding-up petition on its own.** Section 57(3)(a)(i) of the Corporate Insolvency Act, No. 9 of 2017, says a company is unable to pay its debts on a creditor's demand only if the creditor served the written demand \"more than thirty days previously\" and the company has failed to pay or secure the sum (Part VI, pp. 54–55). The library records no amendment to s.57. It also says that is not proof the section is unamended, so confirm against the official text.\n\n- **If you petition after 7 days:** you could not rely on the demand limb, because only about a week would have passed. You would have to rely on s.57(3)(c), that the company is unable to pay its debts as they fall due. That ground needs evidence. The repeated broken promises to pay help, but the company can resist it.\n- **The safer course:** send this letter now, wait until more than 30 days after service, and then petition. Any petition would also have to deal with the \"prescribed fee\" threshold in s.57(3)(a). I did not find the amount in the library, so please confirm that K380,000 clears it.\n- **How I drafted the letter:**\n  - It follows your instruction: 7 days, then a petition without further notice.\n  - Paragraph 5 also states that it is a written demand for the purposes of s.57(3)(a), which starts the 30-day clock.\n  - The letter does not say the company is already deemed unable to pay its debts after 7 days.\n\n**Other points:**\n- Winding-up is not a debt-collection shortcut. A court will dismiss a petition where the debt is genuinely disputed. A High Court judgment in the library says the court looks for the \"unquestionable existence of the debt\" and will expect the creditor to have tried to recover the money (APP No. 07 of 2021, para 8.39, p. 1). Keep the invoices, delivery notes signed by the buyer, and the written promises to pay.\n- Serve the letter at the company's registered office, which you can confirm from the PACRA record. Get a signed acknowledgment, or an affidavit of service if they refuse to sign.\n- The letter carries today's date, 13 December 2026. If you send it on a different day, change the date, because the 7 days run from the date of the letter.\n\n**Blanks I need to complete the letter:**\n- **Company details:** the registered office address of Lusaka Build Mart Limited.\n- **Invoices:** the number, exact date and amount of each of the three invoices. The amounts must add up to K380,000.\n- **Bank details:** bank name, account number and branch.\n- **Your side:** your reference and the signing advocate's name, firm and address.\n\nSend these and I will fill them in and give you the finished letter. I can also draft a covering email.\n\nI have not had an advocate check this draft. Please review it before it goes out.\n\n===== DOCUMENT 1 =====\nLetter of Demand: Chambeshi Steel Suppliers Limited to Lusaka Build Mart Limited\n\n13 December 2026\n\nOur Ref: [OUR REFERENCE]\n\nThe Managing Director\nLusaka Build Mart Limited\n[REGISTERED OFFICE ADDRESS OF LUSAKA BUILD MART LIMITED]\nLusaka\n\nBY HAND AND BY REGISTERED POST\n\nDear Sir,\n\n**RE: DEMAND FOR PAYMENT OF K380,000.00 FOR REINFORCEMENT BARS SUPPLIED, AND NOTICE OF INTENTION TO PETITION FOR THE WINDING-UP OF LUSAKA BUILD MART LIMITED**\n\nWe write on behalf of, and on the instructions of, Chambeshi Steel Suppliers Limited (\"our client\").\n\n1. **The debt.** Our client supplied and delivered reinforcement bars to Lusaka Build Mart Limited (\"your company\") at your company's request. The deliveries were invoiced under the following three invoices:\n\n   (a) Invoice No. [INVOICE NUMBER 1] dated [DAY] June 2026 for K[AMOUNT OF INVOICE 1];\n\n   (b) Invoice No. [INVOICE NUMBER 2] dated [DAY] July 2026 for K[AMOUNT OF INVOICE 2]; and\n\n   (c) Invoice No. [INVOICE NUMBER 3] dated [DAY] August 2026 for K[AMOUNT OF INVOICE 3].\n\n2. The goods were delivered and accepted. The invoices total **K380,000.00**, and the whole of that sum remains unpaid and is now due and payable.\n\n3. Despite repeated reminders, and despite repeated promises by your company to pay, no payment has been made. Your company has not disputed the goods delivered or the sums invoiced.\n\n4. **Demand.** Our client hereby demands that your company pay the sum of **K380,000.00** to our client within **seven (7) days of the date of this letter**, by payment to:\n\n   Account Name: Chambeshi Steel Suppliers Limited\n\n   Bank: [BANK NAME]\n\n   Account Number: [ACCOUNT NUMBER]\n\n   Branch: [BRANCH]\n\n5. **Written demand under the Corporate Insolvency Act.** This letter is a written demand requiring your company to pay the amount due, for the purposes of section 57(3)(a) of the Corporate Insolvency Act, No. 9 of 2017. Under section 57(1)(b) and (3) of that Act, the High Court may order the winding-up of a company that is unable to pay its debts, and a company is unable to pay its debts if, among other circumstances, a creditor to whom a prescribed sum is due has served a written demand for payment and the company has failed to pay the sum, or to secure or compound it to the reasonable satisfaction of the creditor, or if the company is unable to pay its debts as they fall due. Under section 56(1)(b), a creditor may petition for the winding-up of a company.\n\n6. **Consequence of non-payment.** If the sum of K380,000.00 is not paid in full within seven (7) days of the date of this letter, our client has instructed us to petition the High Court for Zambia, without further notice to you, for an order that Lusaka Build Mart Limited be wound up on the ground that it is unable to pay its debts. Our client will also ask the Court for its costs.\n\n7. Your company should be aware that the presentation of a winding-up petition is a serious step. It is likely to be advertised, and may affect your company's standing with its bankers, suppliers, customers and other creditors.\n\n8. Nothing in this letter waives or limits any other right or remedy of our client, including its right to claim interest and costs, all of which are expressly reserved.\n\n9. Please acknowledge receipt by signing and returning the copy of this letter.\n\nYours faithfully,\n\n[ADVOCATE NAME]\n[LAW FIRM NAME]\n[FIRM ADDRESS]\nLegal Practitioners for Chambeshi Steel Suppliers Limited\n\nSignature: ________________\n\ncc: Chambeshi Steel Suppliers Limited\n\n**ACKNOWLEDGMENT OF RECEIPT**\n\nReceived on behalf of Lusaka Build Mart Limited.\n\nName: ________________\n\nPosition: ________________\n\nDate: ________________\n\nCompany Stamp: ________________\n\nSignature: ________________\n",
+ "earlier_answers": [],
+ "documents": 1,
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1260893,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "company unable to pay its debts statutory demand winding up petition three weeks",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Corporate Insolvency Act winding up by the Court creditor petition",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Corporate Insolvency Act 2017",
+    "section": "57"
+   }
+  },
+  {
+   "tool": "draft_legal_document",
+   "input": {}
+  }
+ ],
+ "id": "drafting-statutory-demand-winding-up",
+ "question": "Chambeshi Steel Suppliers Limited is owed K380,000 by Lusaka Build Mart Limited for reinforcement bars delivered under three invoices dated June, July and August 2026. They keep promising and not paying. Draft a formal demand from us to the company saying that if the K380,000 is not paid within 7 days of the letter we will immediately petition the High Court to wind them up as unable to pay their debts.",
+ "system": "levy",
+ "seconds": 37.1,
+ "asked": "2026-12-13T07:41:32"
+}

@@ -1,0 +1,17 @@
+{
+ "answer": "If the **30 days have passed**, you can still ask the appellate Subordinate Court for **leave to appeal out of time**. The Local Courts Act gives an appellate court power to grant that leave. It is not automatic, so apply as soon as possible and explain why you missed the deadline. [Local Courts Act, sections 56 and 64](https://www.parliament.gov.zm/sites/default/files/documents/acts/Local%20Courts%20Act.pdf#page=29)\n\nThe usual route is to give the notice to the **clerk of the Local Court** and ask how to file the out-of-time application with the appellate court. Contact the clerk or a Zambian lawyer urgently; if you are in custody, ask the prison authorities to help you reach the court.\n\nThis is general information, not legal advice.",
+ "earlier_answers": [
+  "In Zambia, you generally have **14 days from the date of sentence** to enter an appeal to the High Court. The time limit applies to appeals against both conviction and sentence. Since you were sentenced yesterday, act promptly and contact a Zambian lawyer or the court registry today about filing the notice of appeal. ([Criminal Procedure Code, sections 321–323](https://www.npa.gov.zm/wp-content/uploads/2023/02/Criminal-Procedure-Code-Act.pdf#page=115))\n\nIf you are in prison, the Code says you can enter the appeal by handing the notice to the officer in charge of the prison. If the 14 days are missed, the court may allow an out-of-time appeal in some circumstances, but don’t rely on that. ([Criminal Procedure Code, sections 323–324](https://www.npa.gov.zm/wp-content/uploads/2023/02/Criminal-Procedure-Code-Act.pdf#page=116))\n\nThis is general information, not legal advice on your case.",
+  "If it was a **Local Court**, the appeal route and deadline are different: generally, you appeal to the **Subordinate Court of the first or second class** with jurisdiction over the Local Court. Under section 56(3) of the Local Courts Act, the appeal must be entered **within 30 days of the judgment, order or decision**. ([Local Courts Act, section 56](https://www.parliament.gov.zm/sites/default/files/documents/acts/Local%20Courts%20Act.pdf#page=29))\n\nThe notice goes to the **clerk of the Local Court**, who transmits it and the case record to the appellate court. ([Local Courts Act, section 60](https://www.parliament.gov.zm/sites/default/files/documents/acts/Local%20Courts%20Act.pdf#page=46)) The appellate court may allow an appeal out of time, but seek help from a Zambian lawyer or the court registry promptly to confirm the filing steps for your case. If you are in custody, ask the court or prison authorities how to lodge the notice.\n\nThis is general information, not legal advice on your case."
+ ],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "followup-appeal-local-court",
+ "question": "I am in Zambia. Turn 1: The Subordinate Court convicted and sentenced me yesterday. How long do I have to appeal?\nTurn 2: What if it was a Local Court that convicted me instead?\nTurn 3: And if that time has already run out?",
+ "system": "chatgpt",
+ "seconds": 57.7,
+ "asked": "2026-12-13T07:43:20"
+}

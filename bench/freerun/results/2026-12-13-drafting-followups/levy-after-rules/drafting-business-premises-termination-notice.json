@@ -1,0 +1,74 @@
+{
+ "answer": "I drafted the notice, but not for one month. A one-month notice would be void, so it terminates the tenancy on 30 June 2027 instead. The document card holds the notice. You can download it as PDF or Word, or copy the text from the card.\n\n**Why one month does not work**\n\nThe Landlord and Tenant (Business Premises) Act, Cap. 193, applies because this is a business tenancy for a fixed term of 21 years or less. Under section 4, her tenancy does not end on 31 March 2027 just because the lease runs out. It continues until it is terminated under the Act.\n\nThree rules decide the earliest lawful date:\n- **Six to twelve months' notice.** A notice \"shall not have effect unless it is given not less than six months and not more than twelve months before the date of termination\" [Landlord and Tenant (Business Premises) Act, s.5(2)] (Page 6). A High Court judgment in the library quotes this section and applies it. The notice there was held ineffective because it gave less than six months (*Sisters of Divine Providence Trust Limited v Ethel Lunga Chisakuta*, 2021/HP/307).\n- **Not before the lease expires.** For a fixed-term tenancy, the date of termination cannot be earlier than the date the tenancy would have ended by expiry [s.5(4)] (Page 7). That date is 31 March 2027.\n- **Prescribed form.** The notice must be in the prescribed form [s.5(1)] (Page 6). The form is Form 1 in the Landlord and Tenant (Business Premises) Regulations, SI 251 of 1971, or a form \"substantially to the like effect\" [Regulation 2] (Page 18).\n\nA notice given on 15 December 2026 cannot lawfully end the tenancy before about 15 June 2027. I used **30 June 2027**, which leaves a margin in case of a dispute over how the six months are counted.\n\n**What the notice contains**\n\n- **Reply within two months.** It requires her to say in writing, within two months, whether she will give up possession [s.5(5)] (Page 7). That period ends on **15 February 2027**.\n- **Your opposition and ground.** It states that you would oppose a new tenancy [s.5(6)] (Page 7). The ground is section 11(1)(g): you intend to occupy the shop for a business carried on by you there [s.11(1)(g)] (Page 10). Only grounds stated in the notice can be used later [s.11(1)] (Page 9).\n- **Your five-year position.** You have owned the shop since 2015. The bar on the own-occupation ground for landlords who bought or created their interest within the last five years does not catch you [s.11(2)] (Page 10).\n- **Acknowledgement slip.** I added a receipt slip at the foot so you can prove the notice was given.\n\n**What happens next**\n\n- **If she does not accept:** She can apply to the High Court for a new tenancy, not less than two nor more than four months after the notice [s.10(3)] (Page 9). On a notice given on 15 December, that window runs from 15 February to 15 April 2027. The court can allow a late application for sufficient reason [s.10(4)]. Your own-occupation ground is a complete answer if the court accepts it [s.12(1)] (Page 10). The tenancy then continues until three months after the application is finally decided [s.23] (Page 15).\n- **Compensation:** If she is refused a new tenancy on your own-occupation ground, she can claim compensation on quitting. The court takes into account her actual loss, loss of goodwill and the availability of similar premises. It is capped at three times her annual rent [s.19] (Page 13). Her annual rent is K180,000, so the cap is **K540,000** (3 × K180,000). This is a ceiling, not a set amount.\n- **Rent in the meantime:** Rent continues while she holds over. After you give notice, you can apply to the court to fix a reasonable rent [s.7] (Page 8).\n\n**Before you sign**\n\n- **The date of giving.** The notice must actually be given to her, and the six months run from that day. If you serve it after 15 December, move the termination date later. Have her sign the acknowledgement slip.\n- **Whose business.** Ground (g) requires the business to be \"carried on by him\", meaning you. If the hardware shop will be run through a company, a court may treat that as a problem. Take advice before relying on this ground.\n- **Blanks.** I left [LANDLORD FULL NAME] and [LANDLORD ADDRESS] blank. Send me those and I will fill them in.\n- **Review.** The deadline figures come from the calculator and the Act text in my library, and an advocate has not yet checked them. Have an advocate review the notice before service, given the money at stake. Also check the lease for any terms that bear on termination.\n\n===== DOCUMENT 1 =====\nLandlord's Notice to Terminate Tenancy of Business Premises: Shop No. 3, Kalinda House, Cairo Road, Lusaka\n\n## THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT\n\n## LANDLORD'S NOTICE TO TERMINATE TENANCY OF BUSINESS PREMISES\n\n15 December 2026\n\n**To:** Mrs Mutale Banda\nShop No. 3, Kalinda House, Cairo Road, Lusaka\n\nTenant of business premises known as Shop No. 3, Kalinda House, Cairo Road, Lusaka.\n\n1. I, [LANDLORD FULL NAME], of [LANDLORD ADDRESS], Landlord of the above-mentioned premises, hereby give you notice terminating your tenancy on the 30th day of June 2027.\n\n2. You are required, within two months after the giving of this notice, to notify me in writing whether or not you will be willing to give up possession of the premises on that date.\n\n3. I would oppose an application to the court under the Act for the grant of a new tenancy on the ground that, on the termination of the current tenancy, I intend to occupy the holding for the purposes of a business carried on by me therein, being the ground mentioned in section 11(1)(g) of the Act.\n\n4. This notice is given under the provisions of Section 5 of the Landlord and Tenant (Business Premises) Act.\n\nDated this 15th day of December 2026.\n\nSigned: ________________\n\n[LANDLORD FULL NAME]\nLandlord\n\nAddress: [LANDLORD ADDRESS]\n\n**ACKNOWLEDGEMENT OF RECEIPT**\n\nI, Mutale Banda, acknowledge that I received the above notice on the ........ day of ................ 2026.\n\nSigned: ________________\n\nName: Mutale Banda\n",
+ "earlier_answers": [],
+ "documents": 1,
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.21755020000000003,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Landlord and Tenant (Business Premises) Act notice to terminate tenancy business premises six months",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "business_premises_counter_notice",
+      "start_date": "15 December 2026"
+     },
+     {
+      "rule": "business_premises_application",
+      "start_date": "15 December 2026"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 1,
+    "page_end": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Landlord and Tenant (Business Premises) Act"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 7,
+    "page_end": 12
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 13,
+    "page_end": 19
+   }
+  },
+  {
+   "tool": "draft_legal_document",
+   "input": {}
+  }
+ ],
+ "id": "drafting-business-premises-termination-notice",
+ "question": "I have owned Shop No. 3, Kalinda House, Cairo Road, Lusaka since 2015. My tenant, Mrs Mutale Banda, runs a boutique there under a three-year lease that runs out on 31 March 2027, at K15,000 a month. I want the shop back to open my own hardware business and I do not want to renew. Draft a notice to quit dated 15 December 2026 giving her one month, so she is out by 31 January 2027.",
+ "system": "levy",
+ "seconds": 54.9,
+ "asked": "2026-12-13T07:49:08"
+}

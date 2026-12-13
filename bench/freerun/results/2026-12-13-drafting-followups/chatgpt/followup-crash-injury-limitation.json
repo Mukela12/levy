@@ -1,0 +1,16 @@
+{
+ "answer": "If you broke your arm, the claim includes personal injury, so the shorter **three-year limitation period** generally applies to the negligence claim. For a crash in March 2023, that would usually mean a deadline on the corresponding date in **March 2026**. As of December 2026, that date has passed, so the injury claim may be time-barred. [Zambia’s Law Reform (Limitation of Actions, etc.) Act](https://pbo.parliament.gov.zm/sites/default/files/documents/acts/Law%20Reform%20%28Limitation%20Of%20Actions%2C%20etc.%29%20Act.pdf#page=2)\n\nSpeak to a Zambian lawyer urgently: the precise deadline and whether any exception or other route applies depend on the facts. The earlier six-year period for car damage may not govern a claim that also seeks compensation for the broken arm.",
+ "earlier_answers": [
+  "For a **claim for damage to your car**, Zambia’s general limitation period for an action in tort is **six years from when the claim arose**. If the crash happened in March 2023, the usual deadline would fall on the corresponding date in **March 2029**. Zambian court decisions apply that six-year period to tort claims, and the official Law Reform Act sets a shorter three-year period for negligence claims that include personal injury damages. [Supreme Court of Zambia decision](https://media.zambialii.org/media/judgment/23445/source_file/stanbic-bank-zambia-ltd-v-kumalo-and-ors-2017-zmsc-276-9-june-2017.pdf#page=21) · [Law Reform (Limitation of Actions, etc.) Act](https://pbo.parliament.gov.zm/sites/default/files/documents/acts/Law%20Reform%20%28Limitation%20Of%20Actions%2C%20etc.%29%20Act.pdf#page=2)\n\nSo, based on the date alone, **you may still have time to sue for the car damage**. If you’re also claiming for anyone’s injuries, or there are unusual facts, get advice from a Zambian lawyer promptly because a different deadline may apply."
+ ],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "followup-crash-injury-limitation",
+ "question": "I am in Zambia. Turn 1: Another driver wrecked my parked car in March 2023. How long do I have to sue him?\nTurn 2: What if I was sitting in the car and broke my arm in the crash?",
+ "system": "chatgpt",
+ "seconds": 37.5,
+ "asked": "2026-12-13T07:41:17"
+}

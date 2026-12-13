@@ -1,0 +1,61 @@
+{
+ "answer": "**Still 2 of the 4 directors must be resident in Zambia.** Section 91(1) of the Companies Act, 2017 covers directors of \"a company\" and does not distinguish between private and public companies, so converting does not change the residence rule. [Companies Act No. 10 of 2017, Section 91(1)] (Page 64). I found nothing in the library that sets a different residence ratio for public companies. That is an inference from the section's wording, so confirm it with PACRA before you convert.\n\n**What does change on conversion**\n- **Minimum board size.** A private company needs at least two directors. A public company needs at least three. [Companies Act, 2017, Section 85(2)] (Pages 61-62). Four directors meets the public company minimum, so you can keep the same four.\n- **Articles.** Section 85(4) lets the articles set a higher minimum than the statutory one. Check yours.\n- **Penalties for falling below the minimum.** The Companies (Amendment) Act, 2025 replaced section 90. A company that carries on business below the minimum number of directors for more than 90 days is liable to an administrative penalty of 400 penalty units for each day the breach continues. After one year it can be de-registered under section 317. [Companies (Amendment) Act, 2025, Section 90] (Page 11). At K0.40 per penalty unit (the current value under SI No. 25 of 2024, which you should confirm), that is 400 × K0.40 = K160 a day. The original section 90 imposed a criminal fine instead, and it is no longer the law.\n- **Annual returns.** A public company must lodge a certified copy of its current financial statement, a statement of comprehensive income, any group accounts, and the directors' and auditors' reports. A private company lodges only its financial statements. [Companies Act, 2017, Section 273, as replaced by the Companies (Amendment) Act, 2025] (Pages 15-17)\n\n**What I have not checked**\n- The conversion (re-registration) procedure itself, including the resolution, the form and any other requirements. My searches did not return those provisions. Tell me if you want me to look for them.\n- Whether section 91 has been amended. The library records no amendment, but that is not proof it is unchanged.\n- Whether a public company has other governance requirements, such as audit committees or listing rules.\n\nThe residence rule is a \"not less than half\" test, so it counts the directors you have. With 4 directors the minimum is 2. If you add a fifth director, it becomes 3.",
+ "earlier_answers": [
+  "**At least 2 of your 4 directors must be resident in Zambia.**\n\nSection 91(1) of the Companies Act, 2017 says: \"The number of directors, including an executive director, resident in Zambia, shall not be less than half the number of directors appointed.\" [Companies Act No. 10 of 2017, Section 91(1)] (Page 64). Half of 4 is 2.\n\n**Points to note**\n- The test is \"not less than half\". With 4 directors, exactly 2 resident directors is enough. You do not need a majority. The repealed Companies Act required \"more than half\", which would have meant 3 of 4. That Act was replaced by the 2017 Act and no longer applies.\n- If you appoint a fifth director, the minimum becomes 3 (half of 5 is 2.5, and you cannot have half a director). The same applies to any odd number.\n- A breach that continues for more than 60 days is grounds for the Court to wind up the company, on the Registrar's application. [Companies Act, 2017, Section 91(3)] (Page 64)\n- There is a narrow exception. The Minister may, by statutory instrument, allow a company that entered into a mining Development Agreement after 1 February 2000 to have as few as 30% of its directors resident in Zambia. [Section 91(2)]\n- The Act does not define \"resident\" in the text I retrieved. I have not checked how it is applied in practice, so confirm that with PACRA if one of your directors splits their time between countries.\n- The library records no amendment to section 91 by the 2020 or 2025 amending Acts. That is not proof it is unchanged, because some amending Acts could not be read section by section. Confirm against the official text if you are relying on this for a filing.\n- PACRA's incorporation guide gives the same rule: at least 2 directors, with at least half resident in Zambia.\n\nThe company secretary has a separate residence requirement under section 82(5). It does not apply to a small private company."
+ ],
+ "documents": 0,
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.16811659999999998,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "private company directors resident in Zambia number of directors Companies Act 2017",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act, 2017"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Companies Act, 2017",
+    "section": "91"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "public company minimum number of directors; re-registration of private company as public company",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Companies Act 2017 section 90 number of directors company shall have at least",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "section 85 a public company shall have at least three directors; private company at least two directors",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "followup-directors-resident-public",
+ "question": "Turn 1: My private company has 4 directors. How many of them must live in Zambia?\nTurn 2: What if we convert it into a public company and keep the same 4 directors?",
+ "system": "levy",
+ "seconds": 36.1,
+ "asked": "2026-12-13T07:42:01"
+}

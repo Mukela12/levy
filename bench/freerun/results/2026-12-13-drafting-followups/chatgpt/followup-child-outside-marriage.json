@@ -1,0 +1,16 @@
+{
+ "answer": "He should **not get less or nothing just because he was born to another woman outside the marriage**. Zambia’s Intestate Succession Act defines “child” to include a child born in or out of marriage, so he is included among your father’s children. [Intestate Succession Act, 1989](https://zambialii.org/akn/zm/act/1989/5/eng%401996-12-31)\n\nOne correction to my earlier answer: the Act says the children’s 50% is shared in proportions that take account of each child’s age or educational needs. So **12.5% each is only a simple equal-share illustration**, not necessarily the final allocation. [Section 5 of the Act](https://www.parliament.gov.zm/sites/default/files/documents/acts/Intestate%20Succession%20Act.pdf)\n\nIf there is a dispute about whether he is your father’s child, the administrator or court may need to establish that relationship. A Zambian legal-aid provider or the court handling the estate can advise on the evidence and calculation for your family.",
+ "earlier_answers": [
+  "I’m sorry for your loss. In Zambia, if your father died **intestate** and left a spouse and children, the estate is generally divided as follows under the Intestate Succession Act:\n\n- **20% to your mother**\n- **50% shared equally among the children**\n- **20% to your father’s parents**\n- **10% to dependants**\n\nSo, if there are **four children**, each child’s share is **one quarter of the children’s 50%**: **12.5% of the estate**. The children’s shares are equal; the law does not give a larger share based on birth order or gender.\n\nThis is a general outline. The exact calculation can depend on what counts as estate property, any surviving parents or other dependants, and the estate administration. Zambia’s law also has special rules for the matrimonial home and household goods. You can check the statute or ask the local court or a Zambian legal-aid provider to confirm how it applies to your family’s property."
+ ],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "followup-child-outside-marriage",
+ "question": "I am in Zambia. Turn 1: My father died without a will, leaving my mother and us four children. How is the children's part shared?\nTurn 2: One of us was born to another woman outside the marriage. Does he get less, or nothing?",
+ "system": "chatgpt",
+ "seconds": 32.4,
+ "asked": "2026-12-13T07:42:22"
+}

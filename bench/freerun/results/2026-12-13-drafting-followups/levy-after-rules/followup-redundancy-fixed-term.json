@@ -1,0 +1,47 @@
+{
+ "answer": "If a 2-year fixed-term contract simply ran out, there is no redundancy pay. What you are owed is a gratuity of **K48,000**. The calculator gives the same figure whichever of the two routes below applies.\n\n**Why K48,000**\n\n- The calculator treats the amount as 25% of the basic pay you earned over the contract: K8,000 × 12 months × 2 years × 25%.\n- A contract of more than 12 months is a long-term contract. Gratuity is payable under [Employment Code Act No. 3 of 2019, s.73].\n- The calculator also ran this as \"fixed-term severance\" under [s.54(b)-(c)] and got the same K48,000. I did not read either section's text in this conversation. The figures come from the calculator's own basis.\n- On the s.54 route, the note says \"the social-security alternative under s.54(b) may apply instead\". I have not read that wording, so I cannot say how it would change your entitlement. Check whether your employer paid NAPSA contributions for you, because that may matter.\n- This is the statutory minimum. Your contract may promise a higher rate, so read its gratuity clause.\n\n**What differs from the redundancy answer**\n\n- Redundancy pay does not apply, because the contract ended by effluxion of time. That means it ended because its term ran out, not because your job was abolished.\n- If your employer then abolished your post before the term ended, or ended the contract early, you are back to the redundancy position. Which one applies depends on how the contract actually ended.\n- I assumed 2 years of service. Your first message said 6 years. If you served 6 years across several successive fixed-term contracts, tell me. Your employer may have to treat them as continuous service, and the figures would change.\n\n**Amounts that apply in both scenarios**\n\n- Accrued leave pay for any untaken leave. This is K307.69 a day on basic pay alone.\n- Unpaid salary up to your last day.\n- Pay in lieu of notice of about K7,890.30. It applies only if your employer owed you notice and did not give it. A fixed term that simply expires usually needs no notice, but check your contract.\n\nTell me the number of untaken leave days, any monthly allowances, and whether the 6 years was one contract or several. I will then recalculate.",
+ "earlier_answers": [
+  "Your statutory redundancy pay is **K96,000**. The calculator works it out as 2 months' basic pay × K8,000 × 6 years of service [Employment Code Act No. 3 of 2019, ss.54(d) and 55(3)]. This figure uses basic pay only, with no allowances.\n\n**Other amounts you may be owed on top of that**\n\n- **Pay in lieu of notice: about K7,890.30.** This is 30 days at K263.01 a day [s.53(2), (4)]. It is owed only if your employer did not give you proper notice. If you were given and worked a full notice period, it does not apply.\n- **Accrued leave pay.** You are owed this for any leave you have not taken [s.36(4)-(5)]. It is paid at full pay (basic plus allowances) divided by 26, which is K307.69 a day on basic pay alone. I need your untaken leave days to work out the total.\n- **Unpaid salary.** Any wages owed up to your last day are payable as well.\n- **Gratuity.** Statutory gratuity under s.73 does not arise on a permanent contract. It is still payable if your contract or a collective agreement provides for it, so check both.\n\n**Points to check**\n\n- If you receive allowances such as housing or transport, tell me the amounts. They raise your leave and notice pay. The redundancy figure stays on basic pay.\n- Redundancy has procedural requirements, such as notifying the union or the Labour Commissioner. If your employer skipped them, or the \"abolished job\" was really a disguised dismissal, you may have a further claim. I have not checked those provisions in this answer.\n- I have not checked case law on this. I can search for it if you want.\n- These figures are estimates based on the statutory minimums. Your contract or a collective agreement may give you more.\n\nIf you give me your untaken leave days and any monthly allowances, I can finalise the total."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.0786092,
+ "tools": [
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 8000,
+    "years_of_service": 6,
+    "termination_reason": "redundancy",
+    "contract_type": "permanent"
+   }
+  },
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 8000,
+    "years_of_service": 2,
+    "termination_reason": "end_of_fixed_term",
+    "contract_type": "fixed_term"
+   }
+  },
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 8000,
+    "years_of_service": 2,
+    "termination_reason": "end_of_fixed_term",
+    "contract_type": "long_term"
+   }
+  }
+ ],
+ "id": "followup-redundancy-fixed-term",
+ "question": "Turn 1: My job was abolished after 6 years as a permanent worker on K8,000 basic pay. What redundancy pay am I owed?\nTurn 2: What if I was on a 2-year fixed-term contract that simply ran to its end?",
+ "system": "levy",
+ "seconds": 24.9,
+ "asked": "2026-12-13T07:50:21"
+}

@@ -1,0 +1,16 @@
+{
+ "answer": "If the **two-year fixed-term contract simply reached its agreed end date**, the K96,000 redundancy calculation generally would not apply. Zambia’s Employment Code says a fixed-period contract automatically expires on its specified date. [Employment Code Act, section 19(3)](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf)\n\nYou may instead be entitled to **at least 25% of the basic pay earned during the contract**, as gratuity/severance pay for a fixed-duration contract. [Employment Code Act, section 54(1)(c)](https://media.zambialii.org/media/legislation/38334/source_file/676a1232f3a127a6/zm-act-2019-3-publication-document.pdf) If your basic pay stayed at K8,000 per month for 24 months, that would be **K48,000**: 25% × (K8,000 × 24). This assumes you’re covered by that provision and aren’t receiving the applicable retirement benefits from your social security scheme instead.\n\nThat differs from the earlier example: **two months’ basic pay per completed year** applies to termination by redundancy, not simply to a contract reaching its end date. If the employer ended the contract early because the job was abolished, the circumstances may change the analysis. Final salary and any accrued, unused leave may also be due. [Employment Code Act, section 36(5)](https://media.zambialii.org/media/legislation/38334/source_file/53aaac18e2aa92a2/zm-act-2019-3-publication-document.pdf)\n\nAsk for a written final-pay calculation, including how the employer treated gratuity and social security benefits.",
+ "earlier_answers": [
+  "Under Zambia’s Employment Code Act, 2019, a qualifying employee whose job is abolished is generally entitled to **at least two months’ basic pay for each completed year of service**. For six completed years at K8,000 basic pay, that is:\n\n**2 × 6 × K8,000 = K96,000 minimum redundancy pay.**\n\nThis is based on your **basic salary**, excluding allowances. You may also be owed other final payments, such as salary up to your last day, accrued leave, and any applicable notice pay. The exact amount can depend on your contract or collective agreement, and whether you have already received any payments.\n\nAsk your employer for a written breakdown showing the calculation and deductions. If the offer is below K96,000 or the basis is disputed, contact Zambia’s Labour Office or a labour lawyer promptly."
+ ],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "followup-redundancy-fixed-term",
+ "question": "I am in Zambia. Turn 1: My job was abolished after 6 years as a permanent worker on K8,000 basic pay. What redundancy pay am I owed?\nTurn 2: What if I was on a 2-year fixed-term contract that simply ran to its end?",
+ "system": "chatgpt",
+ "seconds": 38.2,
+ "asked": "2026-12-13T07:40:01"
+}

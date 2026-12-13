@@ -1,0 +1,57 @@
+{
+ "answer": "The broken arm changes the answer. The three-year limit for the injury claim has probably already run out. Your claim for the car is still in time.\n\n**Personal injury claim: out of time on the dates you've given.**\n- Where the damages include personal injuries, the period is three years from the date the claim arose. [Limitation Act 1939, s.2(1), as amended for Zambia by the Law Reform (Limitation of Actions, etc.) Act, Cap. 72, s.3]\n- If the crash was on 1 March 2023, the last day was Sunday 1 March 2026, so you needed to file by Friday 27 February 2026.\n- If it was on 31 March 2023, the last day was Tuesday 31 March 2026.\n- Whichever day it was, the deadline passed between about 8 and 9 months ago.\n\n**What might still help.** The calculator flagged that only an extension of time can help now, where the rule allows one. I did not find a provision for extending time in the library. My search for it returned only unrelated Acts. So I can't tell you whether such a power exists here or how a court would use it. Please don't count on it.\n\nThe Act does allow the period to be postponed or restarted in some situations. Check each of these against your facts:\n- **Disability (s.22):** you were under a legal disability when the claim arose, for example you were a minor or of unsound mind.\n- **Fraud, concealment or mistake (s.26).**\n- **Written acknowledgment or part payment (ss.23-25):** the other driver, or his insurer on his behalf, acknowledged the claim in writing or paid something towards it. If he did, tell me when and how.\n\n**Property damage claim: unchanged.** The damage to the car is a separate claim in tort with a six-year period, so you still have until 1 March 2029 (or 29 March 2029 for a late-March crash). Whether the injury part can be added to the same claim is a question for a lawyer, so see one soon.\n\n**Next steps:**\n1. See an advocate or the Legal Aid Board this week about the personal injury claim. Take your medical records, the police report, and any letters or messages from the other driver or his insurer.\n2. Look for any written acknowledgment or payment, since that could change the date.\n3. File or send a demand for the car damage in good time, even though that deadline is years away.\n\nThese dates come from the calculator, whose rules have not yet been checked by an advocate. Please have a lawyer confirm them.",
+ "earlier_answers": [
+  "You have six years from the date of the crash. You said March 2023 but not the day, so use **1 March 2029** as the safe date. That works for any day in March 2023. If you can give me the exact date, I can pin the deadline down.\n\n**Basis:** Damage to your parked car is a claim in tort (negligence). Six years run from the date the cause of action accrued, which here is the day of the collision. [Limitation Act 1939 (applied in Zambia), s.2(1)(a)]\n\n**Dates by crash day:**\n- Crash on 1 March 2023: the last day is 1 March 2029.\n- Crash on 31 March 2023: the last day is 31 March 2029. That is a Saturday (Holy Saturday), so file by **Thursday 29 March 2029** to be safe.\n\nYou are about 2 years 9 months in, with roughly 809 days left on the earliest reading.\n\n**Things that can change the date:**\n- The period can be postponed if you were under a disability when the claim arose (s.22). It can also be postponed for fraud, concealment or mistake (s.26).\n- It can restart if the other driver acknowledged the debt in writing or made a part payment (ss.23-25).\n- These could extend the deadline. Don't count on them.\n\nThe six years is a hard outer limit. Evidence such as witnesses, repair quotes and the other driver's insurance details gets harder to collect over time, so it is worth acting well before then. A letter of demand to him or his insurer is a sensible first step. Writ procedure will also require one.\n\nThe calculator's rules are drawn from the library's text and have not yet been checked by an advocate. Please confirm the date with a lawyer before relying on it.\n\nI can draft the letter of demand and the writ papers if you give me the parties' names, the crash date and the repair cost."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.08724670000000001,
+ "tools": [
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "limitation_contract_tort",
+      "start_date": "1 March 2023"
+     },
+     {
+      "rule": "limitation_contract_tort",
+      "start_date": "31 March 2023"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "limitation_personal_injury",
+      "start_date": "1 March 2023"
+     },
+     {
+      "rule": "limitation_personal_injury",
+      "start_date": "31 March 2023"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "limitation personal injury three years extension of time court discretion",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "followup-crash-injury-limitation",
+ "question": "Turn 1: Another driver wrecked my parked car in March 2023. How long do I have to sue him?\nTurn 2: What if I was sitting in the car and broke my arm in the crash?",
+ "system": "levy",
+ "seconds": 27.4,
+ "asked": "2026-12-13T07:50:58"
+}

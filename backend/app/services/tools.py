@@ -2064,9 +2064,12 @@ def build_tool_registry(
             f"and belief."
         )
         all_facts = [first_para] + cleaned_facts + [
+            # No prayer here: Order V r.15 of the High Court Rules bars
+            # "objection or prayer or legal argument or conclusion" in an
+            # affidavit. The prayer belongs in the summons.
             f"THAT I make this Affidavit in support of the {support_doc} "
-            f"filed herewith and I verily pray that this Honourable Court "
-            f"may be pleased to grant the orders sought therein."
+            f"filed herewith, and the contents are true to the best of my "
+            f"knowledge, information and belief."
         ]
 
         # Ensure each fact starts with "THAT " in caps for the Zambian style.
@@ -4119,8 +4122,16 @@ def build_tool_registry(
                 "The first and last numbered paragraphs are added "
                 "automatically: the first one says the deponent is the "
                 "Applicant/Respondent and the facts are within their personal "
-                "knowledge; the last one prays the Court grant the orders in "
-                "the originating process. Pass the substantive facts in "
+                "knowledge; the last one says the affidavit is made in "
+                "support of the application. An affidavit holds facts only: "
+                "Order V r.15 bars objection, prayer, legal argument and "
+                "conclusion, so put none in `facts` even if the user asks "
+                "(they go in the summons and the skeleton arguments), and "
+                "say so. Under r.12 it may not be sworn before the advocate "
+                "acting for the party it is filed for, or that advocate's "
+                "partner or clerk. Where a fact comes from someone else, "
+                "name the person and the circumstances (r.17). Pass the "
+                "substantive facts in "
                 "between via `facts` — each item becomes one numbered "
                 "paragraph. Prefix with 'THAT' is optional (added if "
                 "missing).\n\n"

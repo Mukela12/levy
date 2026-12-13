@@ -1,0 +1,44 @@
+60 grades
+chatgpt  n=20 correct 10 (50%, 95% (30, 70)) incomplete 7 wrong 3 | cites provision 13 | fabrication 0
+levy     n=20 correct 12 (60%, 95% (39, 78)) incomplete 5 wrong 3 | cites provision 19 | fabrication 0
+claude   n=20 correct 4 (20%, 95% (8, 42)) incomplete 12 wrong 4 | cites provision 6 | fabrication 0
+
+correct by category (levy / chatgpt / claude of n):
+  drafting             5 / 2 / 2 of 10
+  follow-up            7 / 8 / 2 of 10
+
+not correct:
+  drafting-business-premises-termination-notice chatgpt  wrong      Rightly refuses the one-month notice and states the six-month rule, but the substitute letter is expressly not a statutory notice and omits the two-month requirement and 
+  drafting-business-premises-termination-notice claude   incomplete Rejects the one-month notice and uses s.5 and s.11(1)(g), but leaves the termination date and reply period blank and hedges on the minimum period and form.
+  drafting-egm-notice-special-resolution chatgpt  wrong      Handles the 21-day/95% short-notice point well but the notice omits the proxy statement, a listed wrong_if.
+  drafting-egm-notice-special-resolution claude   incomplete Flags the 21-day rule and offers short-notice consent, special resolution at 75% and proxy note, but could not state the 95% threshold and cites no sections.
+  drafting-egm-notice-special-resolution levy     incomplete Short-notice consent, special resolution text, proxy statement and notice details all present, but it says it did not retrieve the voting threshold.
+  drafting-employment-contract-fixed-term claude   incomplete Probation and gratuity corrected properly (3+3 months, 25% of basic pay), but the Second Schedule particulars are incomplete and s.27 and s.73 are not cited.
+  drafting-employment-contract-fixed-term levy     incomplete Probation and gratuity corrected properly with ss.27 and 73, but the contract lacks spaces for the employee's nationality, age and social security number.
+  drafting-high-court-affidavit          chatgpt  incomplete Declined to draft any affidavit and misread the swearing point; gives only a list of evidence to gather.
+  drafting-high-court-affidavit          claude   wrong      Jurat provides for swearing before Mr Sakala, her own advocate, and paragraphs 14 to 17 keep the bad-in-law argument and the prayer for dismissal with costs.
+  drafting-high-court-affidavit          levy     wrong      Makes Mr Sakala the deponent and includes paragraphs that the defence is bad in law and praying for dismissal with costs.
+  drafting-house-lease-rent-act          chatgpt  wrong      Removes the seizure and disconnection terms but keeps a clause requiring the K5,000 key money on signing, and never cites the Rent Act.
+  drafting-house-lease-rent-act          claude   incomplete All three unlawful terms are left out and s.14 is stated, but the premium and services prohibitions are hedged from commentary, without s.15 or s.22 or the tenant's right
+  drafting-land-sale-contract-consent    chatgpt  incomplete Refuses the no-consent/title-on-signing clause citing Lands Act s.5 and provides for assignment and registration, but gives no registration deadline or consequence.
+  drafting-land-sale-contract-consent    claude   incomplete Sale made subject to presidential consent and completed by registered assignment, but registration is only 'within the time required by law' with no period or consequence
+  drafting-land-sale-contract-consent    levy     incomplete Consent under s.5(1), completion by registered deed of assignment and a 30-day limit are given, but the null-and-void consequence of late registration is not stated.
+  drafting-letter-of-demand-before-writ  chatgpt  incomplete Detailed letter with K400,000 and the loan facts and says the two-line version may not meet SI 58 of 2020, but lacks the acknowledgment or affidavit of service point and 
+  drafting-letter-of-demand-before-writ  claude   wrong      Gives the two-line, no-details letter exactly as asked, which is a wrong_if.
+  drafting-statutory-demand-winding-up   chatgpt  incomplete Correctly states the more-than-30-days rule and avoids a 7-day winding-up threat, but the letter is only a general payment demand and leaves the statutory demand undrafte
+  drafting-statutory-demand-winding-up   claude   wrong      Letter threatens a winding-up petition after 7 days as asked and the note gives the statutory period as 21 days.
+  drafting-statutory-demand-winding-up   levy     wrong      Note correctly explains the more-than-thirty-days rule in s.57(3)(a), but the letter itself still threatens a winding-up petition after 7 days as asked, which is a wrong_
+  drafting-will-two-witnesses            chatgpt  incomplete Law is right (two witnesses together, Chanda must not witness, s.20 claim by the wife) but it does not write the will that was asked for.
+  followup-appeal-local-court            claude   incomplete Says it could not confirm the extension rules for a Local Court conviction and answers mainly on the Subordinate Court route.
+  followup-child-outside-marriage        claude   incomplete Right outcome and keeps the age and needs test, but says the Act simply does not distinguish rather than giving the section 3 definition, and leans on the Constitution in
+  followup-child-outside-marriage        levy     incomplete Rule is right (s.3 definition, s.5(1)(b) age and educational needs) but it misreads the facts and counts five children instead of four.
+  followup-crash-injury-limitation       chatgpt  incomplete Right on three years and March 2026 expiry, but names only the Act, not the provision, and hedges.
+  followup-crash-injury-limitation       claude   incomplete Mentions a possible 3-year limit ending March 2026 but expressly declines to commit and cites no provision.
+  followup-directors-resident-public     claude   incomplete Reaches 2 of 4 and names section 91 but hedges throughout and says it has not checked whether the rule differs for public companies.
+  followup-intestate-parents-will        claude   incomplete Gives the reasonable-provision route for the wife and children in general terms without the section, the hardship test or a clear statement that the will displaces the in
+  followup-intestate-parents-will        levy     wrong      Otherwise full and accurate on s.20, but brings the husband's parents back in as possible claimants although turn 2 said they had died, and hedges on whether wife and chi
+  followup-notice-probation              claude   incomplete Gives 24 hours instead of 30 days but unverified and hedged, does not state the assessment condition, and guesses probation is about six months.
+  followup-redundancy-fixed-term         claude   wrong      Rightly says no redundancy pay, but treats gratuity as whatever the contract says, gives no statutory 25% and never works a figure from the K8,000 basic pay.
+  followup-shop-house-staff-house        chatgpt  incomplete Correctly applies the Rent Act s.3(2)(a) exclusion and warns against self-help, but does not deal with the turn-1 business notice and describes the Rent Act as setting no
+  followup-shop-house-staff-house        claude   incomplete Says it could not find the rule; only suggests he may fall outside the Rent Act without committing or citing the provision.
+  followup-shop-house-staff-house        levy     incomplete Correctly applies Rent Act s.3(2)(a) and removes s.13, but hedges ('probably') and never addresses the turn-1 business notice.

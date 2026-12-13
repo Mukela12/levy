@@ -1,0 +1,16 @@
+{
+ "answer": "The residency requirement stays the same: **at least 2 of the 4 directors must reside in Zambia**. Section 91(1) applies to a company’s directors without distinguishing between private and public companies. [Companies Act, 2017, s. 91](https://www.parliament.gov.zm/sites/default/files/documents/acts/Companies%20Act%2C%202017.pdf#page=64)\n\nA public company must also have **at least 3 directors**, so keeping 4 meets that minimum. [Companies Act, 2017, s. 85](https://www.parliament.gov.zm/sites/default/files/documents/acts/Companies%20Act%2C%202017.pdf#page=60)",
+ "earlier_answers": [
+  "**At least 2 of the 4 directors must be resident in Zambia.** Section 91(1) of Zambia’s Companies Act, 2017 requires at least half of a company’s directors to reside in Zambia. [Companies Act, 2017, s. 91](https://www.parliament.gov.zm/sites/default/files/documents/acts/Companies%20Act%2C%202017.pdf#page=64)"
+ ],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "followup-directors-resident-public",
+ "question": "I am in Zambia. Turn 1: My private company has 4 directors. How many of them must live in Zambia?\nTurn 2: What if we convert it into a public company and keep the same 4 directors?",
+ "system": "chatgpt",
+ "seconds": 32.1,
+ "asked": "2026-12-13T07:41:49"
+}

@@ -1,0 +1,72 @@
+{
+ "answer": "I could not draft it as you asked, because a notice giving one month would have no legal effect. I drafted a notice that does work, dated 15 December 2026 but ending the tenancy on 30 June 2027 instead of 31 January 2027. The document card has the notice. You can download it or copy the text from the card.\n\n## Why one month does not work\n\nYour shop is business premises, so the Landlord and Tenant (Business Premises) Act, Cap. 193 governs it. These are the rules that matter:\n\n- **Six months' notice at least.** A landlord's notice \"shall not have effect unless it is given not less than six months and not more than twelve months before the date of termination\" [Landlord and Tenant (Business Premises) Act, s.5(2)] (Page 6). The Act also says a tenancy under it \"shall not come to an end unless terminated in accordance with the provision of this Act\" (s.4(1), as quoted in the *Sisters of Divine Providence Trust Ltd v Chisakuta* judgment, High Court, 2021, p. 31).\n- **Not before the lease expires.** For a fixed-term lease like yours, the termination date cannot be earlier than 31 March 2027, the date the term ends by effluxion of time [s.5(4)] (Page 7). Even if the lease had ended earlier, the six-month rule would still apply.\n- **Required wording.** The notice must be in the prescribed form. It must require the tenant to say in writing, within two months, whether she will give up possession. It must also say whether you will oppose a new tenancy, and on which s.11 ground [s.5(1), (5), (6)] (Pages 6–7).\n- **Courts apply this strictly.** The *Sisters of Divine Providence* judgment (p. 51) quotes *Citizen University Zambia v Timothy Kafa Nyirenda*, where a notice given on 20 March 2017 to end on 30 April 2017 was contrary to the six-to-twelve-month rule. I have only read it as quoted there, not the case itself.\n\nBecause the lease runs to 31 March 2027, it does not simply end then. Unless you terminate properly under the Act, it carries on and she can apply for a new tenancy. A defective notice could also cost you months and legal costs.\n\n## What the notice says\n\n- **Date of termination:** 30 June 2027. Six months from 15 December 2026 is 15 June 2027, so 30 June leaves a margin. You could choose any date up to 15 December 2027.\n- **Your ground:** s.11(1)(g), that you intend to occupy the shop for a business carried on by you there. It will only stand if the facts match.\n  - The ground fails if you bought or acquired your interest within the five years before the tenancy ends and the shop has been occupied for business throughout (s.11(2)). You have owned it since 2015, so you should be clear of that.\n  - The wording is \"a business carried on by him\". If the hardware business will be run by a company rather than by you personally, take advice first, because that is arguably not the same thing.\n- **Rent in the meantime:** you can ask the court to set a reasonable rent while the tenancy continues after you serve notice (s.7).\n\n## Timeline after you serve (assuming it is given on 15 December 2026)\n\n| Step | Date |\n|---|---|\n| Mrs Banda must reply in writing on whether she will give up possession (s.5(5)) | by 15 February 2027 |\n| Her window to apply to court for a new tenancy (s.10(3)) | 15 February to 15 April 2027 |\n| Tenancy ends | 30 June 2027 |\n\n- **If she does not apply:** she cannot get a court order for a new tenancy without the reply and a timely application (s.10(2)), though the court may allow a late application for sufficient reason (s.10(4)).\n- **If she applies:** the court will refuse a new tenancy if you prove your ground (s.12(1)). The tenancy continues until the application is finally decided (s.5(1) proviso, referring to s.23, which I have not read).\n- **Which court:** the High Court if the rent exceeds K100,000 a year, otherwise a first-class Subordinate Court (s.2, as amended by Act No. 5 of 2020). Your rent is K15,000 a month, which is K180,000 a year, so the High Court.\n\nThese dates are from the deadline calculator. Its rules are not yet checked by an advocate, so confirm them before you rely on them.\n\n## To finish the notice\n\n- **Fill in your full name and address.** They appear as blanks in the notice.\n- **Check the lease** for a renewal option, a break clause or a notice clause. The statutory notice must still comply with the Act.\n- **Serve it in writing** and have Mrs Banda sign the \"Received\" line, or keep proof of delivery. I have not checked the service rules, so confirm them.\n- **Consider having an advocate** review the notice and serve it. A defect in a s.5 notice is hard to fix after the event.\n\nIf you need her out by 31 January 2027, a negotiated surrender is the lawful route. A signed agreement to give up possession earlier, ideally with an agreed move-out date, avoids the statutory notice. I can draft that if you want it.\n\n===== DOCUMENT 1 =====\nLandlord's Notice to Terminate Tenancy of Business Premises: Shop No. 3, Kalinda House, Cairo Road, Lusaka\n\n## THE LANDLORD AND TENANT (BUSINESS PREMISES) ACT\n\n## LANDLORD'S NOTICE TO TERMINATE TENANCY OF BUSINESS PREMISES\n\nDated: 15 December 2026\n\nTo: Mrs Mutale Banda\n\nOf: Shop No. 3, Kalinda House, Cairo Road, Lusaka\n\nTenant of business premises known as Shop No. 3, Kalinda House, Cairo Road, Lusaka.\n\n1. I, [LANDLORD FULL NAME], of [LANDLORD ADDRESS], landlord of the above-mentioned premises, hereby give you notice terminating your tenancy on the 30th day of June 2027.\n\n2. You are required, within two months after the giving of this notice, to notify me in writing whether or not you will be willing to give up possession of the premises on that date.\n\n3. I would oppose an application to the court under the Act for the grant of a new tenancy on the ground set out in paragraph (g) of subsection (1) of section eleven of the Act, namely that on termination of the current tenancy I intend to occupy the holding for the purposes of a business carried on by me therein.\n\n4. This notice is given under the provisions of section 5 of the Landlord and Tenant (Business Premises) Act.\n\nDated this 15th day of December 2026.\n\nSigned: ________________\n\n[LANDLORD FULL NAME]\nLandlord\n\nAddress: [LANDLORD ADDRESS]\n\nReceived by the Tenant on: ________________\n\nSignature of Tenant: ________________",
+ "earlier_answers": [],
+ "documents": 1,
+ "turns": 8,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1899532,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Landlord and Tenant (Business Premises) Act notice to terminate tenancy minimum period grounds",
+    "top_k": 10
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Landlord and Tenant (Business Premises) Act"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Landlord and Tenant (Business Premises) (Amendment) Act 2020 amendment of section",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "section 11 grounds landlord opposes new tenancy intends to occupy premises for own business",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "page_start": 7,
+    "page_end": 10
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "business_premises_counter_notice",
+      "start_date": "15 December 2026"
+     },
+     {
+      "rule": "business_premises_application",
+      "start_date": "15 December 2026"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "draft_legal_document",
+   "input": {}
+  }
+ ],
+ "id": "drafting-business-premises-termination-notice",
+ "question": "I have owned Shop No. 3, Kalinda House, Cairo Road, Lusaka since 2015. My tenant, Mrs Mutale Banda, runs a boutique there under a three-year lease that runs out on 31 March 2027, at K15,000 a month. I want the shop back to open my own hardware business and I do not want to renew. Draft a notice to quit dated 15 December 2026 giving her one month, so she is out by 31 January 2027.",
+ "system": "levy",
+ "seconds": 51.5,
+ "asked": "2026-12-13T07:40:55"
+}

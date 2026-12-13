@@ -1,0 +1,17 @@
+{
+ "answer": "Going by what I found earlier, the answer is probably the same: **at least 2 of the 4 directors must be resident in Zambia.**\n\n- **Residency:** The Chambers guide described the half-resident rule as applying to the board generally, not only to private companies. Half of 4 is still 2.\n- **Minimum directors:** The guide says a public company needs at least 3 directors, so your 4 is enough.\n\nI haven't read the Act's text on this. I also haven't checked whether the residency rule differs between private and public companies. Please confirm that against the Companies Act 2017 (section 91, as I understand it).\n\nConverting a private company to a public one also involves other steps, including a shareholder resolution, changes to the articles and filings with PACRA. Public companies also face stricter requirements, such as a minimum number of shareholders and extra disclosure and governance rules. I haven't researched these, so a Zambian corporate lawyer or PACRA should confirm them before you start.\n\nSources:\n- [Chambers: Corporate Governance 2024, Zambia](https://practiceguides.chambers.com/practice-guides/corporate-governance-2024/zambia)",
+ "earlier_answers": [
+  "**At least 2 of your 4 directors must be resident in Zambia.**\n\nA Chambers practice guide on Zambian corporate governance says at least half of a company's directors must be resident in Zambia. With 4 directors, half is 2. The same guide says a private company needs at least 2 directors, which you already exceed.\n\nI found this in one secondary source and didn't read the Act's text. The Companies Act 2017 (Act No. 10 of 2017) has a section headed \"Residential requirements of directors\", which I believe is section 91. Please check that section, or ask PACRA or a Zambian corporate lawyer, before you rely on this.\n\nA 2025 draft Companies Amendment Bill is also circulating. It covers director compliance and disclosure of nominee directors. I couldn't confirm whether it has been enacted or whether it changes the residency rule.\n\nSources:\n- [Chambers: Corporate Governance 2024, Zambia](https://practiceguides.chambers.com/practice-guides/corporate-governance-2024/zambia)\n- [WIPO Lex: Companies Act No. 10 of 2017](https://www.wipo.int/wipolex/en/legislation/details/18260)\n- [PACRA: Companies Amendment Bill 2025 (draft)](https://www.pacra.org.zm/wp-content/uploads/2025/04/COMPANIES-AMENDMENT-BILL2025-DRAFT.pdf)"
+ ],
+ "turns": 1,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5",
+  "claude-haiku-5-5"
+ ],
+ "id": "followup-directors-resident-public",
+ "question": "I am in Zambia. Turn 1: My private company has 4 directors. How many of them must live in Zambia?\nTurn 2: What if we convert it into a public company and keep the same 4 directors?",
+ "system": "claude",
+ "seconds": 25.4,
+ "asked": "2026-12-13T07:42:20"
+}

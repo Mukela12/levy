@@ -1,0 +1,67 @@
+{
+ "answer": "**No. At K90,000 the claim is probably too big for the Small Claims Court.** The limit I found is K75,000, and K90,000 is K15,000 over it.\n\n**Why**\n- Jurisdiction is limited to a \"small claim\", defined as a liquidated claim that \"does not exceed the sum that the Chief Justice may, by statutory instrument, prescribe\" [Small Claims Court (Amendment) Act, 2025, ss.2 and 3] (pp. 1-2).\n- The only prescribed sum I found is K75,000 [S.I. No. 20 of 2023, rule 2]. I found no newer instrument. Confirm the figure with the registry.\n- The list of causes of action in the amended s.5(2) does not lift the cap. Debts, cheques and signed acknowledgments of debt are covered only as \"a small claim\" [Act No. 15 of 2025, s.3] (p. 2). A signed acknowledgment from your customer would not bring a K90,000 claim within the court.\n- The Judiciary's Service Charter lists as outside the court's jurisdiction an action \"beyond the jurisdiction of the Court, notwithstanding any agreement of the parties\". The customer cannot consent to the court hearing it.\n\n**Your options**\n1. **Sue for the full K90,000 in a higher court.** That is the Subordinate Court or the High Court, which has unlimited civil jurisdiction. I have not retrieved the Subordinate Court's current monetary limit, so check it before choosing. For the High Court, use a writ with a statement of claim. Under Order VI r.1(1) the writ must come with a letter of demand, so send that first. I can draft the whole set.\n2. **Claim only K75,000 in the Small Claims Court.** The Act I read (the original Act as it stood before the 2025 amendment) has no express provision on abandoning the excess, and I did not find one in the amending Act. Whether a claimant can give up the balance is therefore unconfirmed. If the court allows it, the abandoned K15,000 is probably gone for good. Ask the registry before relying on this.\n3. **Do not split the debt into two claims** to fit under the cap. I have not found authority on how the court treats that, and a single debt split to avoid the limit risks being rejected.\n\n**Differences to weigh**\n- The Small Claims Court does not award costs [Small Claims Courts Act, s.23, original text] (p. 7). Check that this survives the 2025 amendment. In the High Court, costs normally follow the event, and legal fees are higher.\n- Parties cannot be represented by legal practitioners in the Small Claims Court [s.13(1)]. In a higher court you can instruct an advocate.\n- Awards of the Small Claims Court are final, with an appeal to the High Court on points of law only [s.22, original text]. The 2025 amendments add a review by a panel of commissioners. I did not verify how the two interact.\n- It is faster and cheaper, but you may recover less.\n\nI have not had an advocate check these rules. If you give me the customer's name, the invoice dates and the amount, I can draft the letter of demand or the writ bundle.",
+ "earlier_answers": [
+  "Yes, a K60,000 debt for goods supplied is within the Small Claims Court's limit, as far as I can confirm. The one thing I could not confirm is whether a new limit has been set since the 2025 amendment, so check the current figure with the registry before you file.\n\n**The limit**\n- The Small Claims Court (Limit of Jurisdiction) (Liquidated Claims) Rules, 2023 (S.I. No. 20 of 2023) set the limit at K75,000. A small claims court has jurisdiction in an action \"whether arising from contract or tort, or from both, where the value of the property, debt or damages claimed as a balance of accounts or otherwise is not more than seventy-five thousand Kwacha\" [S.I. No. 20 of 2023, rule 2] (p. 1).\n- The Small Claims Court (Amendment) Act, 2025 (Act No. 15 of 2025, assented 23 December 2025) changed how the limit works. A \"small claim\" is now \"a liquidated claim or counter claim that does not exceed the sum that the Chief Justice may, by statutory instrument, prescribe\" [Small Claims Court (Amendment) Act, 2025, s.2] (p. 1). Jurisdiction is limited to a small claim, and \"proceedings for debts that are due and payable\" are expressly covered [Act No. 15 of 2025, s.3, new s.5(2)(b)] (p. 2).\n- The 2025 Act does not state a figure, and I did not find a newer statutory instrument. The K75,000 limit therefore appears to still apply, but confirm it. I also did not find whether the 2025 Act has commenced.\n\n**What you need to meet**\n1. **The claim must be liquidated.** That means a fixed, ascertained sum. Unpaid goods at an agreed price qualify. A claim for damages to be assessed does not.\n2. **The debt must be due and payable.** Check the invoice or agreed payment date has passed.\n3. **Nothing else may take it out of the court.** The Judiciary's Service Charter lists exclusions such as injunctions, defamation and customary-law claims. A goods debt is not among them. The charter lists \"claims for debts that are due and payable\" as a case the court can hear. It is an official source, but it is a service charter, not the Act.\n\n**Practical points**\n- The Judiciary's Service Charter says registries operate at Lusaka, Ndola and Kitwe, and a claimant from anywhere can start a case at any of them. That charter dates from 2023, so confirm it is still current.\n- A company can appear through an officer, an employee or an authorised agent, but not through a legal practitioner acting as agent [Act No. 15 of 2025, s.7, new s.13(3), and the definition of \"agent\" in s.2] (pp. 2, 4).\n- Judgments are enforced under the High Court Act, the Subordinate Court Act and the Debtors Act, applied with necessary modifications [Act No. 15 of 2025, s.10, new s.21] (p. 4).\n- The court sits as an arbitration, so keep your papers simple: invoice, delivery note, order or contract, statement of account, and any message from the customer admitting the debt.\n- A written acknowledgment of the debt signed by the customer, or a dishonoured cheque, is also expressly within the court's jurisdiction [Act No. 15 of 2025, s.3, new s.5(2)(e)] (p. 2). It makes the claim easier to prove.\n\n**Before you file**\n- Send a written demand with a short deadline. It is not a precondition in the Small Claims Court, but it helps your claim and may settle it.\n- Check the time limit. A simple contract debt normally runs for six years, but I have not verified the exact rule here. Use the deadline calculator with the date the debt fell due if you want it checked.\n\n**Court fees:** The 2025 Act requires \"a prescribed fee\" on lodging a document, and the Judiciary website lists Small Claims Court fees. I did not retrieve the amount, so ask the registry.\n\nI can draft the demand letter, or help you pull together the claim documents. If you tell me the customer's name, the invoice dates and the amount, I'll use them.\n\nNote: I haven't had an advocate check these rules."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2124236,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Small Claims Court monetary limit jurisdiction",
+    "top_k": 8,
+    "threshold": 0.4
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Zambia Small Claims Court Act jurisdiction limit claims"
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2015%20The%20Small%20Claims%20Court%20%20%28Amendment%29%20Act.pdf"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Small Claims Courts Act",
+    "section": "5"
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Small Claims Court (Limit of Jurisdiction) Rules 2026 statutory instrument prescribed sum"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "small claims court abandon excess of claim split claim beyond jurisdiction",
+    "top_k": 6,
+    "threshold": 0.4
+   }
+  },
+  {
+   "tool": "web_fetch",
+   "input": {
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Small%20Claims%20Courts%20Act.pdf"
+   }
+  }
+ ],
+ "id": "followup-small-claims-limit",
+ "question": "Turn 1: A customer owes me K60,000 for goods and will not pay. Can I sue in the Small Claims Court?\nTurn 2: What if the amount he owes is K90,000?",
+ "system": "levy",
+ "seconds": 59.6,
+ "asked": "2026-12-13T07:51:20"
+}

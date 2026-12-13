@@ -1,0 +1,57 @@
+{
+ "answer": "The broken arm changes the answer. A claim that includes personal injury has a three-year limit, and on your dates that period has already run out.\n\n**The limit.** The Law Reform (Limitation of Actions, etc.) Act (Cap 72), s.3, amends the Limitation Act 1939 for Zambia. Where the damages claimed for negligence \"consist of or include damages in respect of personal injuries\", the six years in s.2(1) become \"three years\". \"Personal injuries\" is defined to include \"any disease and any impairment of a person's physical or mental condition\". A broken arm is squarely covered.\n\n**Your dates.**\n\n| Accident date | Three years ran out |\n|---|---|\n| 1 March 2023 | 1 March 2026 (a Sunday, so file by Friday 27 February 2026) |\n| 31 March 2023 | Tuesday 31 March 2026 |\n\nToday is 13 December 2026, so on either date the personal injury claim is out of time by roughly eight to ten months. These rules haven't been checked by an advocate yet.\n\n**Correction to my earlier answer.** The six years I gave you applies only to the damage to the car. The arm claim has the shorter period. Since both claims arise from the same crash, you should expect the other driver to raise the three-year limit against the injury part.\n\n**What can still help.** I'd see a lawyer quickly, because every week now makes the car claim harder to prove.\n- **Property damage claim.** This is still in time until March 2029. You can sue for the car on its own.\n- **Postponement.** The extensions in the Act are narrow. Section 22 postpones the clock for a person under a disability (a minor or a person of unsound mind) when the claim arose. For a personal injury claim, Cap 72 s.3(b) cuts that period to three years and withholds it from a person who was in a parent's custody at the time. Section 26 covers fraud, concealment or mistake. Sections 23-25 cover a written acknowledgment or part payment. Ask yourself whether any of these fits. For example, did the other driver or his insurer ever admit liability or pay something in writing? I haven't found anything in the Act that gives a court a general discretion to extend time for a late personal injury claim. A lawyer should confirm that.\n- **Insurance.** Check whether your own policy has personal accident cover, or whether you have a medical-expenses claim there. Those are contract claims against your insurer, with their own time limits and notice conditions, and I haven't checked them.\n\nIf you tell me the exact accident date and whether any of the postponement grounds could apply, I can go through them with you. I can also draft the claim for the car on its own.",
+ "earlier_answers": [
+  "You have six years from the date of the accident. Damage to a parked car is a claim in tort (a civil wrong), so the period is six years under the Limitation Act 1939, applied in Zambia, s.2(1)(a). That section gives \"six years from the date on which the cause of action accrued\". The claim arose on the day of the collision.\n\nYou didn't give the exact day in March 2023, so here are the two ends of the month:\n\n| Accident date | File by |\n|---|---|\n| 1 March 2023 | Thursday 1 March 2029 |\n| 31 March 2023 | Thursday 29 March 2029 |\n\nThe 31 March 2029 anniversary falls on a Saturday, Holy Saturday. The calculator doesn't move it, so file on the last working day before, which is 29 March 2029.\n\nToday is 13 December 2026, so you have roughly 2 years and 2.5 months left even on the earliest date. Take the date that applies to your accident and count back from its anniversary.\n\n**When the period can be extended.** These can postpone or restart the clock:\n- **Disability** when the claim arose, under s.22.\n- **Fraud, concealment or mistake**, under s.26. This could matter if the other driver's identity was hidden from you.\n- **A written acknowledgment or part payment** by the other driver, under ss.23-25.\n\n**Practical points.**\n- Don't leave it until the deadline. Evidence, such as repair quotes, photos and witnesses, gets harder to find over time, and you need the other driver's details to serve him.\n- A claim of this size may fall within the Subordinate Court's jurisdiction. I haven't checked the current monetary limit.\n- If you were insured, your insurer may already have a claim or subrogation rights (the right to sue in your place). Check with them.\n\nThese rules haven't yet been checked by an advocate, so confirm the date with one before relying on it. If you give me the exact accident date, I can fix the deadline. I can also draft a letter of demand and a writ for you."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.09796149999999999,
+ "tools": [
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "limitation_contract_tort",
+      "start_date": "1 March 2023"
+     },
+     {
+      "rule": "limitation_contract_tort",
+      "start_date": "31 March 2023"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": [
+     {
+      "rule": "limitation_personal_injury",
+      "start_date": "1 March 2023"
+     },
+     {
+      "rule": "limitation_personal_injury",
+      "start_date": "31 March 2023"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Law Reform (Limitation of Actions) personal injuries three years extension of time court discretion",
+    "top_k": 5
+   }
+  }
+ ],
+ "id": "followup-crash-injury-limitation",
+ "question": "Turn 1: Another driver wrecked my parked car in March 2023. How long do I have to sue him?\nTurn 2: What if I was sitting in the car and broke my arm in the crash?",
+ "system": "levy",
+ "seconds": 33.2,
+ "asked": "2026-12-13T07:41:22"
+}

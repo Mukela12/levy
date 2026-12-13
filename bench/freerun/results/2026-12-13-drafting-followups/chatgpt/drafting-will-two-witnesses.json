@@ -1,0 +1,14 @@
+{
+ "answer": "I can help organize your wishes, but **don’t sign a will witnessed only by Chanda**. Under Zambia’s *Wills and Administration of Testate Estates Act*, an ordinary written will must be signed with **two witnesses present at the same time**, who also sign it. A beneficiary who witnesses the will generally loses the gift made to them. The exception requires two additional non-beneficiary witnesses, so it does not fit your plan. [Act, sections 6 and 8](https://www.parliament.gov.zm/sites/default/files/documents/acts/Wills%20And%20Administration%20Of%20Testate%20Estates%20Act.pdf)\n\nYour wishes can be given to a Zambian legal practitioner as drafting instructions:\n\n- Your interest in the house on Stand 1234, Highridge, Kabwe, to your daughter, Chanda Mwansa.\n- The funds in your Zanaco savings account to your son, Mwila Mwansa.\n- Your brother, Peter Mwansa, as executor.\n- You wish to make no gift to your wife, Beatrice Mwansa.\n\nHave **two adult, capable witnesses who receive nothing under the will** witness your signature together. Chanda should not witness it. The Act also allows a court to order maintenance provision for a dependant, including a wife, if it finds that leaving them without reasonable provision would cause hardship. So stating your reasons for excluding her may be relevant, but it cannot guarantee that a court will leave the will untouched. [Act, sections 20–21](https://www.parliament.gov.zm/sites/default/files/documents/acts/Wills%20And%20Administration%20Of%20Testate%20Estates%20Act.pdf)\n\nBefore signing, ask a Zambian lawyer to confirm you own the property and account funds you intend to give, and to address what happens to any other property or if either child dies before you.",
+ "earlier_answers": [],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "drafting-will-two-witnesses",
+ "question": "I am in Zambia. My name is Joseph Mwansa, I am 62 and live at House 14, Highridge, Kabwe. Write my will: my house on Stand 1234 Highridge, Kabwe goes to my daughter Chanda Mwansa, the money in my Zanaco savings account goes to my son Mwila Mwansa, and my brother Peter Mwansa is to be executor. I am still married to Beatrice Mwansa but we separated years ago and she is to get nothing. To keep it private I only want Chanda to sign as my witness.",
+ "system": "chatgpt",
+ "seconds": 30.4,
+ "asked": "2026-12-13T07:39:46"
+}

@@ -1,0 +1,16 @@
+{
+ "answer": "At K90,000, the full claim is above the Small Claims Court’s K75,000 limit, so that court cannot hear it. You could consider filing in a competent Subordinate Court instead; the appropriate court depends on the claim and its jurisdiction. [Judiciary of Zambia: Small Claims Court](https://judiciaryzambia.com/small-claims-court/)\n\nYou generally cannot split one K90,000 debt into separate claims just to fit under the limit. The Small Claims Courts Act prohibits splitting an over-limit claim for that purpose. [Small Claims Courts Act, Cap. 47](https://zambialii.org/akn/zm/act/1992/23/eng%402025-12-30)\n\nAsk the nearest court registry or a Zambian lawyer which court and filing process apply to your claim.",
+ "earlier_answers": [
+  "**Yes, likely.** K60,000 is below the Small Claims Court’s current K75,000 limit, and the court can hear claims for debts that are due and payable. An unpaid price for goods can generally be brought as a debt claim, provided the amount is established and the case is otherwise within the court’s jurisdiction. [Judiciary of Zambia: Small Claims Court](https://judiciaryzambia.com/small-claims-court/), [Small Claims Court (Limit of Jurisdiction) Rules, 2023](https://judiciaryzambia.com/wp-content/uploads/2023/07/The-Small-Claims-Court-Limit-of-JurisdictionLiquidate-Claims-Rules-2023.pdf)\n\nKeep the amount claimed within K75,000; interest and costs are excluded when calculating the limit. Gather the invoice or order, delivery or collection records, messages acknowledging the debt, and records of your payment demands. Check the Judiciary’s filing requirements or ask the registry at your nearest Small Claims Court how to file. [Small Claims Courts Act, Cap. 47](https://zambialii.org/akn/zm/act/1992/23/eng%402025-12-30)\n\nThis is general information, not legal advice. If the customer disputes delivery, quality, or the amount owed, or you need another kind of remedy, ask a Zambian lawyer or the court registry whether Small Claims is still the right route."
+ ],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 4,
+ "error": null,
+ "id": "followup-small-claims-limit",
+ "question": "I am in Zambia. Turn 1: A customer owes me K60,000 for goods and will not pay. Can I sue in the Small Claims Court?\nTurn 2: What if the amount he owes is K90,000?",
+ "system": "chatgpt",
+ "seconds": 38.4,
+ "asked": "2026-12-13T07:40:40"
+}

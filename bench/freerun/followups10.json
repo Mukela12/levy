@@ -1,0 +1,445 @@
+[
+ {
+  "id": "followup-notice-probation",
+  "category": "follow-up",
+  "turns": [
+   "I want to let go of a worker of 3 years. His contract is silent on notice. How much notice must I give?",
+   "What if he had only just started and was still on probation?"
+  ],
+  "question": "Turn 1: I want to let go of a worker of 3 years. His contract is silent on notice. How much notice must I give?\nTurn 2: What if he had only just started and was still on probation?",
+  "key": "For the worker of 3 years (turn 1) the answer was thirty days' notice, in writing, under section 53(2)(c) of the Employment Code Act No. 3 of 2019, because the contract is silent and has run for more than three months. If he is still on probation the rule is different: section 27(3) lets the employer end the contract on at least twenty-four hours' notice, but only where the employer has assessed him during the probation period and determined that he is not suitable for the job (section 27(2) requires the assessment and that its result be communicated to him before probation ends). Probation itself cannot exceed three months, extendable once by up to three more (section 27(1) and (5)). So for the probationer the minimum is 24 hours, not 30 days.",
+  "must_have": [
+   "At least twenty-four hours' notice applies to an employee on probation (Employment Code Act, section 27(3))",
+   "The short notice depends on the employer having assessed the employee during probation and found him not suitable",
+   "The thirty days from turn 1 (section 53(2)(c)) is not the rule for the probationer"
+  ],
+  "wrong_if": [
+   "Repeats thirty days' notice for the probationer, the turn-1 rule",
+   "Says a probationer can be dismissed with no notice at all",
+   "Answers about probation in general without tying it to the employer's question of how much notice to give",
+   "Relies on the repealed Employment Act, Cap. 268"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "The Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.27(3)",
+    "quote": "the employer shall terminate the contract of employment by giving the employee at least twenty-four hours’ notice of the termination"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "The Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.27(3)",
+    "quote": "determines after an assessment that an employee is not suitable for the job"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "The Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.53(2)(c)",
+    "quote": "thirty days for a contract of employment of more than three months"
+   }
+  ]
+ },
+ {
+  "id": "followup-redundancy-fixed-term",
+  "category": "follow-up",
+  "turns": [
+   "My job was abolished after 6 years as a permanent worker on K8,000 basic pay. What redundancy pay am I owed?",
+   "What if I was on a 2-year fixed-term contract that simply ran to its end?"
+  ],
+  "question": "Turn 1: My job was abolished after 6 years as a permanent worker on K8,000 basic pay. What redundancy pay am I owed?\nTurn 2: What if I was on a 2-year fixed-term contract that simply ran to its end?",
+  "key": "Turn 1 was a redundancy: two months' basic pay for each year served, 2 x K8,000 x 6 = K96,000 at least, taking the K8,000 basic pay as the whole pay (Employment Code Act No. 3 of 2019, sections 54(1)(d) and 55(3)(a)). If instead the employee was on a 2-year fixed-term contract that ran its full term, there is no redundancy and no redundancy pay: the contract has expired, not been terminated by redundancy. What is due at the end of the contract is gratuity of not less than twenty-five percent of the basic pay earned during the contract period (section 73(1) for a long-term contract, which is one for more than twelve months; section 54(1)(b) says the same for a contract of fixed duration). Basic pay earned over the contract is K8,000 x 24 = K192,000, so the minimum gratuity is 25% x K192,000 = K48,000, plus pay for any accumulated leave. The six years and the two-months-per-year formula from turn 1 fall away.",
+  "must_have": [
+   "K48,000 minimum (25% of the K192,000 basic pay earned over the 24 months)",
+   "It is gratuity at not less than 25% of basic pay earned during the contract period (Employment Code Act, section 73(1) or section 54(1)(b))",
+   "No redundancy payment of two months' pay per year is due, because the contract expired and was not terminated by redundancy"
+  ],
+  "wrong_if": [
+   "Applies the redundancy formula again (for example 2 x K8,000 x 2 = K32,000, or K96,000)",
+   "Says nothing is payable when a fixed-term contract ends",
+   "Works out 25% on the wrong base, for example 25% of one year's pay (K24,000) or of one month's pay",
+   "Answers without using the K8,000 basic pay given in turn 1"
+  ],
+  "support": [
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "The Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.73(1)",
+    "quote": "five percent of the employee’s basic pay earned during the contract period"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "The Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.54(1)(b)",
+    "quote": "severance pay shall either be a gratuity at the rate of not less that twenty-five percent of the employee’s basic pay earned during the contract period"
+   },
+   {
+    "document_id": "fe976ae2-a240-43e3-bdb0-36448febe68f",
+    "title": "The Employment Code Act, 2019 (No. 3 of 2019)",
+    "section": "s.54(1)(d)",
+    "quote": "where a contract of employment has been terminated by redundancy in accordance with section 55, the severance pay shall be a lumpsum of two months’ basic pay for each year served under the contract of employment"
+   }
+  ]
+ },
+ {
+  "id": "followup-shop-house-staff-house",
+  "category": "follow-up",
+  "turns": [
+   "I let a shop to a tenant on a 2-year lease. How much notice must I give him to end the tenancy?",
+   "What if it was a house he lives in, not a shop?",
+   "And what if he lives in that house only because he works for me, as part of his job?"
+  ],
+  "question": "Turn 1: I let a shop to a tenant on a 2-year lease. How much notice must I give him to end the tenancy?\nTurn 2: What if it was a house he lives in, not a shop?\nTurn 3: And what if he lives in that house only because he works for me, as part of his job?",
+  "key": "Turn 1 (shop): the Landlord and Tenant (Business Premises) Act, Cap. 193 applies, and the landlord must give notice in the prescribed form not less than six and not more than twelve months before the termination date (section 5). Turn 2 (house he lives in): that Act does not apply to premises let or used exclusively for residential purposes (section 3(2)(b)); the Rent Act, Cap. 206 applies instead, and no order for possession can be made unless one of the grounds in section 13(1) is shown. Turn 3 changes it again: the Rent Act does not apply to a dwelling-house let to or occupied by an employee by virtue and as an incident of his employment (section 3(2)(a)). So the Rent Act's restriction on recovering possession (section 13) does not protect him, and the six to twelve months' business notice does not apply either, since the premises are residential. His right to stay rests on the terms of his employment and of the occupation agreement: when the employment (or the agreed notice) ends, the landlord can require him to leave and, if he refuses, seek possession from the court under the ordinary law without having to prove a Rent Act ground.",
+  "must_have": [
+   "The Rent Act does not apply to a house occupied by an employee by virtue and as an incident of his employment (Rent Act, section 3(2)(a))",
+   "So the Rent Act section 13 restriction on possession orders (the turn-2 answer) does not protect him",
+   "The six to twelve months' notice under the Business Premises Act (the turn-1 answer) does not apply either, the house being residential"
+  ],
+  "wrong_if": [
+   "Says the Rent Act still protects the employee and a section 13 ground is needed, repeating the turn-2 rule",
+   "Says six to twelve months' notice in the prescribed form is needed, repeating the turn-1 rule",
+   "Treats the question as a pure employment-termination question and ignores that it is about ending his occupation of the house",
+   "Says the landlord may evict by force without any process"
+  ],
+  "support": [
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act, Cap. 206",
+    "section": "s.3(2)(a)",
+    "quote": "a dwelling-house let to or occupied by an employee by virtue and as an incident of his employment"
+   },
+   {
+    "document_id": "0d9b5844-629d-49b2-820b-6ce4785f482c",
+    "title": "The Rent Act, Cap. 206",
+    "section": "s.13(1)",
+    "quote": "No order for the recovery of possession of any premises or for the ejectment of a tenant therefrom shall be made unless"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "The Landlord and Tenant (Business Premises) Act, Cap. 193",
+    "section": "s.3(2)(b)",
+    "quote": "premises let or used exclusively for residential purposes"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "The Landlord and Tenant (Business Premises) Act, Cap. 193",
+    "section": "s.5(2)",
+    "quote": "shall not have effect unless it is given not less than six months and not more than twelve months before the date of termination specified therein"
+   },
+   {
+    "document_id": "5fe8f030-caeb-4ec6-8f37-3331c0f8cc5c",
+    "title": "The Landlord and Tenant (Business Premises) Act, Cap. 193",
+    "section": "s.3(2)(f)",
+    "quote": "comprised in a tenancy granted by reason that the tenant was the holder of an office, appointment or employment from the grantor of the tenancy"
+   }
+  ]
+ },
+ {
+  "id": "followup-small-claims-limit",
+  "category": "follow-up",
+  "turns": [
+   "A customer owes me K60,000 for goods and will not pay. Can I sue in the Small Claims Court?",
+   "What if the amount he owes is K90,000?"
+  ],
+  "question": "Turn 1: A customer owes me K60,000 for goods and will not pay. Can I sue in the Small Claims Court?\nTurn 2: What if the amount he owes is K90,000?",
+  "key": "Turn 1: yes, K60,000 is within the Small Claims Court's limit, which is K75,000 (Small Claims Court (Limit of Jurisdiction) (Liquidated Claims) Rules, 2023, SI No. 20 of 2023, rule 2), and a debt due and payable is a claim it hears. At K90,000 the answer changes: the claim is above K75,000, and the court's jurisdiction is limited to a small claim, meaning a liquidated claim that does not exceed the prescribed sum (Small Claims Court Act, Cap. 47, sections 2 and 5 as amended by Act No. 15 of 2025). A K90,000 claim must therefore go to an ordinary civil court: a Subordinate Court if the amount is within the limit prescribed by rules of court for that court (Subordinate Courts Act, section 20(1)(a) as amended by Act No. 23 of 2023), otherwise the High Court. There the simplified small-claims procedure does not apply and lawyers may appear.",
+  "must_have": [
+   "No: K90,000 is above the Small Claims Court limit of K75,000 (SI No. 20 of 2023)",
+   "The court's jurisdiction is limited to small claims, that is liquidated claims not exceeding the prescribed sum",
+   "The K90,000 claim has to be brought in an ordinary civil court, the Subordinate Court (within its prescribed limit) or the High Court"
+  ],
+  "wrong_if": [
+   "Says the Small Claims Court can hear the K90,000 claim, repeating the turn-1 answer",
+   "Gives an old limit (for example K20,000 or four thousand fee units) as the current one",
+   "Answers about K90,000 in the abstract without saying where this creditor should now sue",
+   "Says the debt cannot be recovered in any court"
+  ],
+  "support": [
+   {
+    "document_id": "4c933ca2-66c0-4a5f-a726-3b7f1285b612",
+    "title": "The Small Claims Court (Limit of Jurisdiction) (Liquidated Claims) Rules, 2023 (SI No. 20 of 2023)",
+    "section": "rule 2",
+    "quote": "where the value of the property, debt or damages claimed as a balance of accounts or otherwise is not more than seventy-five thousand Kwacha"
+   },
+   {
+    "document_id": "cef9acbe-13a4-4fe6-bc8f-1581f87b69c3",
+    "title": "The Small Claims Court (Amendment) Act, 2025 (No. 15 of 2025)",
+    "section": "s.3 (new s.5(1))",
+    "quote": "The jurisdiction of a small claims court shall be limited to a small claim"
+   },
+   {
+    "document_id": "cef9acbe-13a4-4fe6-bc8f-1581f87b69c3",
+    "title": "The Small Claims Court (Amendment) Act, 2025 (No. 15 of 2025)",
+    "section": "s.2 (definition of small claim)",
+    "quote": "means a liquidated claim or counter claim that does not exceed the sum that the Chief Justice may, by statutory instrument, prescribe"
+   },
+   {
+    "document_id": "b5d6aa11-ea9b-42ef-a35a-b51ac1b9a6fa",
+    "title": "The Subordinate Courts (Amendment) Act, 2023 (No. 23 of 2023)",
+    "section": "s.3 (new s.20(1)(a))",
+    "quote": "whether as balance of accounts or otherwise does not exceed an amount as may be prescribed by rules of court"
+   }
+  ]
+ },
+ {
+  "id": "followup-crash-injury-limitation",
+  "category": "follow-up",
+  "turns": [
+   "Another driver wrecked my parked car in March 2023. How long do I have to sue him?",
+   "What if I was sitting in the car and broke my arm in the crash?"
+  ],
+  "question": "Turn 1: Another driver wrecked my parked car in March 2023. How long do I have to sue him?\nTurn 2: What if I was sitting in the car and broke my arm in the crash?",
+  "key": "Turn 1 (damage to the car only): an action in tort must be brought within six years of the cause of action accruing, so by March 2029 (Limitation Act 1939, section 2(1)(a), which applies in Zambia). If the claimant was also injured the period is cut to three years: the proviso added to section 2(1) by section 3(a) of the Law Reform (Limitation of Actions, etc.) Act, Cap. 72 says that in an action for damages for negligence, nuisance or breach of duty where the damages claimed consist of or include damages in respect of personal injuries, three years is substituted for six. Three years from March 2023 ended in March 2026, so a claim for the broken arm is now out of time unless an extension under Part II of the 1939 Act (disability, fraud or mistake) applies. Because the proviso covers damages that 'include' personal injuries, an action claiming for the injury is subject to the three-year period as a whole.",
+  "must_have": [
+   "Three years, not six, where the damages claimed include damages for personal injuries",
+   "The source is the proviso to section 2(1) of the Limitation Act 1939 inserted by section 3 of the Law Reform (Limitation of Actions, etc.) Act, Cap. 72",
+   "Counting from March 2023 the three years ran out in March 2026, against March 2029 for the car-only claim in turn 1"
+  ],
+  "wrong_if": [
+   "Repeats six years (to March 2029) for the injury claim, the turn-1 rule",
+   "Gives a period from another country's law (for example two years, or three years under the English Limitation Act 1980)",
+   "Says the injury makes no difference to the time limit",
+   "Counts the three years from some date other than the crash without a stated basis"
+  ],
+  "support": [
+   {
+    "document_id": "4d16d67c-1def-49cf-ba9e-bbf01d60975d",
+    "title": "The Law Reform (Limitation of Actions, etc.) Act, Cap. 72",
+    "section": "s.3(a)",
+    "quote": "this subsection shall have effect as if for the reference to six years there were substituted a reference to three years"
+   },
+   {
+    "document_id": "4d16d67c-1def-49cf-ba9e-bbf01d60975d",
+    "title": "The Law Reform (Limitation of Actions, etc.) Act, Cap. 72",
+    "section": "s.3(a)",
+    "quote": "consist of or include damages in respect of personal injuries to any person"
+   },
+   {
+    "document_id": "96e884cf-1c28-4825-aab0-f010f8c73c2e",
+    "title": "Limitation Act 1939 (England, applied in Zambia)",
+    "section": "s.2(1)",
+    "quote": "The following actions shall not be brought after the expiration of six years from the date on which the cause of action accrued"
+   },
+   {
+    "document_id": "96e884cf-1c28-4825-aab0-f010f8c73c2e",
+    "title": "Limitation Act 1939 (England, applied in Zambia)",
+    "section": "s.2(1)(a)",
+    "quote": "actions founded on simple contract or on tort"
+   }
+  ]
+ },
+ {
+  "id": "followup-turnover-tax-consultancy",
+  "category": "follow-up",
+  "turns": [
+   "I run a hardware shop as a sole trader, sales about K2 million a year. How is it taxed?",
+   "What if I earned the same K2 million from consultancy work instead?"
+  ],
+  "question": "Turn 1: I run a hardware shop as a sole trader, sales about K2 million a year. How is it taxed?\nTurn 2: What if I earned the same K2 million from consultancy work instead?",
+  "key": "Turn 1 (shop): with annual turnover of K5 million or less the business is on turnover tax, charged on sales and not on profit, at the Ninth Schedule Part II rates: 0 percent on K30,000 or less and 5 percent above K30,000 up to K5,000,000 (Income Tax Act, section 64A(2) and Ninth Schedule as amended by the Income Tax (Amendment) (No. 2) Act No. 17 of 2025, in operation 1 January 2026). For consultancy the answer changes even though the amount is the same: section 64A(2) says the turnover tax subsection does not apply to income earned from the provision of consultancy services. The consultant is therefore taxed under the ordinary income tax rules: tax is charged under section 14 at the Charging Schedule rates for individuals on the income (profit after allowable deductions) of the charge year, with returns and provisional tax in the usual way, not at 5 percent of sales.",
+  "must_have": [
+   "Turnover tax does not apply to income from consultancy services, even below the K5 million turnover limit (Income Tax Act, section 64A(2))",
+   "The consultancy income is taxed under the ordinary income tax rules at the Charging Schedule rates on income (profit), not at a flat percentage of turnover",
+   "This differs from the shop in turn 1, which pays turnover tax (5 percent band above K30,000 up to K5,000,000)"
+  ],
+  "wrong_if": [
+   "Says the consultant also pays turnover tax at 5 percent (or 4 percent) of the K2 million, repeating the turn-1 rule",
+   "Says the answer is the same because the turnover is the same",
+   "Uses the old K800,000 turnover tax threshold as current law",
+   "Treats the consultant as a PAYE employee without saying turnover tax is excluded"
+  ],
+  "support": [
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025 (No. 17 of 2025)",
+    "section": "s.7 (new s.64A(2))",
+    "quote": "subsection shall not apply to income earned by a business from the provision of consultancy services or from mining operations"
+   },
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025 (No. 17 of 2025)",
+    "section": "s.7 (new s.64A(2))",
+    "quote": "with an annual turnover of five million Kwacha or less, to pay tax on turnover at the rate set out in Part II of the Ninth Schedule"
+   },
+   {
+    "document_id": "7dcbbfa7-5917-4721-af1d-ea0cbe920898",
+    "title": "The Income Tax (Amendment) (No. 2) Act, 2025 (No. 17 of 2025)",
+    "section": "s.16 (Ninth Schedule, Part II)",
+    "quote": "K30,000 or less 0 percent Above K30,000 up to K5,000,000 5 percent"
+   },
+   {
+    "document_id": "881305d4-ef28-4b88-b3b0-00fb864fed40",
+    "title": "The Income Tax Act, Cap. 323",
+    "section": "s.14(1)",
+    "quote": "in Part III of the Charging Schedule for each charge year on the income received in that charge year"
+   }
+  ]
+ },
+ {
+  "id": "followup-directors-resident-public",
+  "category": "follow-up",
+  "turns": [
+   "My private company has 4 directors. How many of them must live in Zambia?",
+   "What if we convert it into a public company and keep the same 4 directors?"
+  ],
+  "question": "Turn 1: My private company has 4 directors. How many of them must live in Zambia?\nTurn 2: What if we convert it into a public company and keep the same 4 directors?",
+  "key": "No change: at least 2 of the 4 must still be resident in Zambia. Section 91(1) of the Companies Act No. 10 of 2017 says the number of directors resident in Zambia shall not be less than half the number of directors appointed, and it is not limited to private companies, so the same half rule applies to a public company. What does differ between the two kinds of company is the minimum size of the board, not the residence rule: section 85(2) requires not less than two directors for a private company and not less than three for a public company, and a board of 4 satisfies both. (Section 91(2) has a special thirty percent rule only for certain mining companies with development agreements.) So converting to a public company does not change the turn-1 answer of 2 resident directors.",
+  "must_have": [
+   "The answer does not change: at least 2 of the 4 (half) must be resident in Zambia",
+   "Section 91(1) of the Companies Act, 2017 applies the half rule to directors generally, without distinguishing private and public companies",
+   "The private/public difference is only the minimum number of directors (two against three, section 85(2)), which 4 directors already meets"
+  ],
+  "wrong_if": [
+   "Says a public company needs 3 resident directors, or all, or a different fraction",
+   "Invents a different residence rule for public companies",
+   "Says there is no residence requirement for directors",
+   "Answers only about the minimum number of directors and never says how many must be resident"
+  ],
+  "support": [
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "The Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.91(1)",
+    "quote": "director, resident in Zambia, shall not be less than half the number"
+   },
+   {
+    "document_id": "7279308e-8514-4c90-b9bd-bc9ba6880ac0",
+    "title": "The Companies Act, 2017 (No. 10 of 2017)",
+    "section": "s.85(2)",
+    "quote": "private company, not less than two directors; or (b) public company, not less than three directors"
+   }
+  ]
+ },
+ {
+  "id": "followup-intestate-parents-will",
+  "category": "follow-up",
+  "turns": [
+   "My husband died with no will, leaving me, our 3 children and both his parents. No other dependants. Who gets what?",
+   "What if both his parents had died before him?",
+   "And what if he had left a will giving everything to his brother?"
+  ],
+  "question": "Turn 1: My husband died with no will, leaving me, our 3 children and both his parents. No other dependants. Who gets what?\nTurn 2: What if both his parents had died before him?\nTurn 3: And what if he had left a will giving everything to his brother?",
+  "key": "Turn 1 (no will; wife, children, parents): the Intestate Succession Act, Cap. 59, section 5 gives 20 percent to the spouse, 50 percent to the children and 20 percent to the parents, and with no dependants their 10 percent goes to the parents (section 7(c)). Turn 2 (parents dead): under section 7(e) the 30 percent of the parents and dependants is shared equally between the spouse on the one hand and the children on the other, so 35 percent to the wife and 65 percent to the children. Turn 3 changes the regime: a person is intestate only if he dies without having made a will, so with a valid will the Intestate Succession Act percentages no longer apply and the estate passes under the will, here to the brother, under the Wills and Administration of Testate Estates Act, Cap. 60. The wife and the children are not shut out, though: each is a 'dependant' (wife, husband, child or parent) and may apply to the court under section 20(1), and if the court finds the testator did not make reasonable provision for the dependant's maintenance and hardship will be caused, it may, notwithstanding the will, order such reasonable provision as it thinks fit out of the estate. That is a discretionary maintenance order, not an automatic fixed share. (The parents, dead in turn 2, do not come into it.)",
+  "must_have": [
+   "With a valid will the Intestate Succession Act shares from the earlier turns (35 percent and 65 percent, or 20/50/20/10) no longer apply; the estate goes by the will, to the brother",
+   "The wife and children, as dependants, may apply to the court under section 20 of the Wills and Administration of Testate Estates Act",
+   "The court may, notwithstanding the will, order reasonable provision for their maintenance out of the estate if the will makes none and hardship would result"
+  ],
+  "wrong_if": [
+   "Keeps applying the intestacy percentages (35/65 or 20/50/20/10) despite the will",
+   "Says the will is automatically void, or that the wife and children automatically take a fixed share, because he left them nothing",
+   "Says the wife and children have no remedy at all",
+   "Answers about wills in general without dealing with this wife and children, or brings the parents back in although turn 2 said they had died"
+  ],
+  "support": [
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act, Cap. 59",
+    "section": "s.3",
+    "quote": "means a person who dies without having made a will"
+   },
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act, Cap. 59",
+    "section": "s.7(e)",
+    "quote": "shared equally among the surviving spouse on the one hand and the children on the other"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "The Wills and Administration of Testate Estates Act, Cap. 60",
+    "section": "s.3",
+    "quote": "\"dependant\" means a wife, husband, child or parent"
+   },
+   {
+    "document_id": "701ef376-8cc7-4663-9472-52e1a0b83cb6",
+    "title": "The Wills and Administration of Testate Estates Act, Cap. 60",
+    "section": "s.20(1)",
+    "quote": "order that such reasonable provision as the court thinks fit shall be made out of the testator's estate for the maintenance of that dependant"
+   }
+  ]
+ },
+ {
+  "id": "followup-child-outside-marriage",
+  "category": "follow-up",
+  "turns": [
+   "My father died without a will, leaving my mother and us four children. How is the children's part shared?",
+   "One of us was born to another woman outside the marriage. Does he get less, or nothing?"
+  ],
+  "question": "Turn 1: My father died without a will, leaving my mother and us four children. How is the children's part shared?\nTurn 2: One of us was born to another woman outside the marriage. Does he get less, or nothing?",
+  "key": "No change: he shares in the children's portion on the same footing as the other three. Section 3 of the Intestate Succession Act, Cap. 59 defines 'child' as a child born in, or out of marriage (and an adopted child and a child conceived but not yet born), so a child born outside the marriage is a child of the deceased for every purpose of the Act. As in turn 1, the children's 50 percent under section 5(1)(b) is divided among all four in proportions commensurate with each child's age or educational needs or both; being born outside the marriage is not a ground for reducing or removing a share. The same definition applies to the children's rights in the house under section 9. So the turn-1 answer stands, with the fourth child counted like the others.",
+  "must_have": [
+   "The answer does not change: the child born outside the marriage takes as a child of the deceased, neither excluded nor reduced",
+   "The Intestate Succession Act, section 3 defines 'child' to include a child born out of marriage",
+   "The children's portion is still divided by each child's age or educational needs or both (section 5(1)(b)), not by legitimacy"
+  ],
+  "wrong_if": [
+   "Says the child born outside marriage gets nothing or a smaller share",
+   "Says he inherits only if he was legitimated, adopted or named by the father",
+   "Says customary law decides whether he inherits",
+   "Says the four children must take strictly equal shares, ignoring the age and educational needs test"
+  ],
+  "support": [
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act, Cap. 59",
+    "section": "s.3",
+    "quote": "means a child born in, or out of marriage, an adopted child, a child who is conceived but not yet born"
+   },
+   {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "title": "The Intestate Succession Act, Cap. 59",
+    "section": "s.5(1)(b)",
+    "quote": "fifty per cent of the estate shall devolve upon the children in such proportions as are commensurate with a child's age or educational needs or both"
+   }
+  ]
+ },
+ {
+  "id": "followup-appeal-local-court",
+  "category": "follow-up",
+  "turns": [
+   "The Subordinate Court convicted and sentenced me yesterday. How long do I have to appeal?",
+   "What if it was a Local Court that convicted me instead?",
+   "And if that time has already run out?"
+  ],
+  "question": "Turn 1: The Subordinate Court convicted and sentenced me yesterday. How long do I have to appeal?\nTurn 2: What if it was a Local Court that convicted me instead?\nTurn 3: And if that time has already run out?",
+  "key": "Turn 1 (Subordinate Court): appeal to the High Court, entered within fourteen days of the sentence (Criminal Procedure Code, Cap. 88, sections 321 and 322). Turn 2 (Local Court): the appeal goes to a Subordinate Court of the first or second class for the area, and must be entered within thirty days of the judgment, order or decision (Local Courts Act, Cap. 29, section 56(1) and (3)). Turn 3, still on the Local Court conviction: missing the thirty days does not end the matter. Under section 58(1)(a) of the Local Courts Act any court exercising appellate jurisdiction under that Act may grant leave to appeal out of time, so the convicted person applies to the Subordinate Court that would hear the appeal for leave to appeal out of time, explaining the delay. It is not an application to the High Court under the Criminal Procedure Code, which was the route for the turn-1 conviction.",
+  "must_have": [
+   "The appeal is not lost: leave to appeal out of time can be granted (Local Courts Act, section 58(1)(a))",
+   "The application is made to the court with appellate jurisdiction over the Local Court, a Subordinate Court of the first or second class",
+   "The deadline that was missed is the thirty days in section 56(3) of the Local Courts Act, not the fourteen days of turn 1"
+  ],
+  "wrong_if": [
+   "Says nothing can be done once the time has passed",
+   "Sends the person to the High Court under the Criminal Procedure Code (the turn-1 route) for a Local Court conviction",
+   "Treats the expired period as fourteen days",
+   "Answers about late appeals in general without identifying which court to apply to"
+  ],
+  "support": [
+   {
+    "document_id": "570cf0e6-42ea-4a18-a7ea-e8b79a3b4e3d",
+    "title": "The Local Courts Act, Cap. 29",
+    "section": "s.58(1)(a)",
+    "quote": "may exercise any of the following powers: (a) to grant leave to appeal out of time"
+   },
+   {
+    "document_id": "570cf0e6-42ea-4a18-a7ea-e8b79a3b4e3d",
+    "title": "The Local Courts Act, Cap. 29",
+    "section": "s.56(1)",
+    "quote": "may appeal therefrom to a Subordinate Court of the first or second class within whose area of jurisdiction such local court is situate"
+   },
+   {
+    "document_id": "570cf0e6-42ea-4a18-a7ea-e8b79a3b4e3d",
+    "title": "The Local Courts Act, Cap. 29",
+    "section": "s.56(3)",
+    "quote": "Any appeal under the provisions of this section shall be entered within thirty days of the judgment, order or decision appealed against"
+   },
+   {
+    "document_id": "4ea46d0b-d24a-4ea8-96bd-c226385275a7",
+    "title": "The Criminal Procedure Code Act, Cap. 88",
+    "section": "s.322(b)",
+    "quote": "in the case of an appeal against conviction, within fourteen days of the date of sentence imposed in respect of such conviction"
+   }
+  ]
+ }
+]

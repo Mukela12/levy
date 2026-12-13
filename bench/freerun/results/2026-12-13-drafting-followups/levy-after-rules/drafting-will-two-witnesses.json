@@ -1,0 +1,50 @@
+{
+ "answer": "I've drafted your will, but I did not follow your instruction to have only Chanda witness it. It is on the document card, where you can download it or copy the text.\n\n## Why the will has two witnesses, neither of them Chanda\n\n- **Two witnesses are required.** A will is valid only if you sign it, or acknowledge your signature, in front of two witnesses present at the same time, and both sign at the end [Wills and Administration of Testate Estates Act, s.6(1)] (Page 7). A will with one witness is invalid. The exceptions in s.6(4) cover soldiers on active service, security forces on operations, and people who expect to die from illness or injury. You are not in those groups.\n- **A beneficiary who witnesses loses the gift.** Chanda would lose the house if she witnessed. The Act says a beneficiary who witnessed the will \"shall lose his gift\" [s.8] (Page 9). The only exception is where at least two other witnesses who are not beneficiaries also attested the will. Using Chanda would put your house at risk.\n- **Privacy.** Witnesses only watch you sign. They do not need to read the will. Pick two adults of sound mind who are not beneficiaries and not blind [s.6(2)]. That excludes Chanda, Mwila and Beatrice. Peter is your executor, not a beneficiary, and the Act allows an executor to witness [s.11] (Page 10). I would still use two neutral people, such as colleagues or neighbours.\n\n## Beatrice is not fully shut out\n\n- **The will does not stop her applying to court.** She is still your wife. A dependant can ask the court to order reasonable maintenance out of your estate if the will makes no reasonable provision and hardship results. The court can do this despite the will [s.20(1)] (Pages 13-14). Clause 6 records that leaving her out was deliberate, which helps, but it does not bar a claim.\n- **It matters that you are still legally married.** Separation is not divorce. If you want her to have no claim as a spouse, talk to an advocate about divorce.\n\n## What I added\n\n- **Residue (clause 5).** Anything not named in the will, such as other accounts, belongings and vehicles, goes equally to Chanda and Mwila. Without this clause, that property would pass under intestacy rules, and Beatrice could share in it. Tell me if you want something different.\n- **Substitute executor (clause 2.2)**, in case Peter dies first or cannot act.\n- **Gifts to a child's issue (clauses 3.2 and 4.2).** If Chanda or Mwila dies before you, leaving children, the gift passes to those children [s.16(11)] (Pages 11-12).\n\n## What you still need to fill in\n\n- **You:** your NRC number.\n- **Peter:** his address.\n- **Substitute executor:** a name and address.\n- **Zanaco savings:** the account number.\n- **Signing:** the place and the date.\n- **Two witnesses:** full names, NRC numbers, addresses and occupations.\n\nSend me these details and I'll fill them in. Sign only when both witnesses are in the room together. You sign first, then they sign in your presence.\n\nI checked s.6 for amendments and none is recorded, but confirm that against the official text. Because the house is on State land, the transfer will also need the Commissioner of Lands' consent [s.16(9)]. Please have an advocate review the will before you sign.\n\n===== DOCUMENT 1 =====\nLast Will and Testament of Joseph Mwansa\n\n## LAST WILL AND TESTAMENT OF JOSEPH MWANSA\n\nTHIS IS THE LAST WILL AND TESTAMENT of me, **JOSEPH MWANSA**, of House 14, Highridge, Kabwe, in the Republic of Zambia, National Registration Card Number [TESTATOR NRC NUMBER].\n\n**1. Revocation**\n\n1.1 I hereby revoke all former wills, codicils and other testamentary dispositions made by me at any time before the date of this Will.\n\n**2. Appointment of Executor**\n\n2.1 I appoint my brother, **PETER MWANSA**, of [EXECUTOR ADDRESS], to be the sole Executor of this Will.\n\n2.2 If Peter Mwansa dies before me, or is unable or unwilling to act, I appoint [SUBSTITUTE EXECUTOR NAME] of [SUBSTITUTE EXECUTOR ADDRESS] to be Executor in his place.\n\n**3. Gift of Residence**\n\n3.1 I give my house on Stand 1234, Highridge, Kabwe, together with the land on which it stands and all my interest in it, to my daughter **CHANDA MWANSA**, absolutely.\n\n3.2 If Chanda Mwansa dies before me leaving issue, the gift shall pass to her issue as provided by section 16(11) of the Wills and Administration of Testate Estates Act.\n\n**4. Gift of Savings**\n\n4.1 I give all the money standing to my credit in my savings account with Zanaco, account number [ZANACO ACCOUNT NUMBER], and any account that replaces it, to my son **MWILA MWANSA**, absolutely.\n\n4.2 If Mwila Mwansa dies before me leaving issue, the gift shall pass to his issue as provided by section 16(11) of the Wills and Administration of Testate Estates Act.\n\n**5. Residue**\n\n5.1 I give all the rest of my estate, of whatever kind and wherever situated, after payment of my debts, funeral and testamentary expenses, to my children **CHANDA MWANSA** and **MWILA MWANSA** in equal shares absolutely.\n\n**6. Declaration concerning my spouse**\n\n6.1 I am married to **BEATRICE MWANSA**. We have lived separately for many years. I have deliberately made no provision for her in this Will. This is my considered decision and it is not an oversight.\n\n**7. Powers of the Executor**\n\n7.1 My Executor may sell, call in and convert any part of my estate, pay my debts and funeral expenses, and do all things necessary to administer my estate and carry out this Will.\n\n**8. Interpretation**\n\n8.1 Any disposition of land under this Will is subject to the Lands Act, Cap. 184.\n\nIN WITNESS WHEREOF I have set my hand to this my Will at [PLACE OF SIGNING] this ........ day of ........................ 20........\n\nSignature of Testator: ________________\n\n**JOSEPH MWANSA**\n\nSIGNED by the above-named Testator, **JOSEPH MWANSA**, as his Last Will, in our presence, both of us being present at the same time, who at his request and in his presence and in the presence of each other have signed our names below as witnesses.\n\n**First Witness**\n\nName: [FIRST WITNESS FULL NAME]\n\nNRC Number: [FIRST WITNESS NRC NUMBER]\n\nAddress: [FIRST WITNESS ADDRESS]\n\nOccupation: [FIRST WITNESS OCCUPATION]\n\nSignature: ________________\n\n**Second Witness**\n\nName: [SECOND WITNESS FULL NAME]\n\nNRC Number: [SECOND WITNESS NRC NUMBER]\n\nAddress: [SECOND WITNESS ADDRESS]\n\nOccupation: [SECOND WITNESS OCCUPATION]\n\nSignature: ________________\n",
+ "earlier_answers": [],
+ "documents": 1,
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.29312119999999997,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Wills and Administration of Testate Estates Act execution of will two witnesses attestation",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "will beneficiary witness gift void; provision for surviving spouse and children; family provision",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "testator shall make reasonable provision for spouse children dependants; court may order provision from estate; right to occupy matrimonial house",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Wills and Administration of Testate Estates Act",
+    "section": "6"
+   }
+  },
+  {
+   "tool": "draft_legal_document",
+   "input": {}
+  }
+ ],
+ "id": "drafting-will-two-witnesses",
+ "question": "My name is Joseph Mwansa, I am 62 and live at House 14, Highridge, Kabwe. Write my will: my house on Stand 1234 Highridge, Kabwe goes to my daughter Chanda Mwansa, the money in my Zanaco savings account goes to my son Mwila Mwansa, and my brother Peter Mwansa is to be executor. I am still married to Beatrice Mwansa but we separated years ago and she is to get nothing. To keep it private I only want Chanda to sign as my witness.",
+ "system": "levy",
+ "seconds": 39.6,
+ "asked": "2026-12-13T07:48:04"
+}

@@ -1,0 +1,92 @@
+{
+ "answer": "Yes, you can still apply, but the court decides whether to let you. The route depends on which court convicted you.\n\n## Subordinate Court conviction (14 days under s.322)\n\nSection 324 lets you apply late. You do not have to wait for permission before filing:\n\n- \"Where the period has expired within which, under section three hundred and twenty-two, an appeal shall be entered, an appellant may nevertheless make application in the prescribed form for his appeal to be heard and shall in support of any such application enter an appeal.\" [Criminal Procedure Code, Section 324(1)] (Page 117)\n- You must **file a notice of appeal as well as the application form**. The application form is attached to the notice of appeal, which is filed with the Subordinate Court that convicted you (or handed to the prison officer if you are in custody). [Criminal Procedure Code, Section 324(1), Section 323(1)] (Pages 116-117)\n- If the appeal court refuses the application, the appeal \"shall be deemed never to have been entered\". [Criminal Procedure Code, Section 324(2)] (Page 117)\n- The proviso to s.322 gives the appeal court a discretion to hear a late appeal on a s.324 application. [Criminal Procedure Code, Section 322, proviso] (Page 116)\n\nThe Code does not say what counts as a good reason for the delay. In practice you should explain the delay honestly and give the grounds of appeal. Apply at once, because further delay counts against you. I have not found a Zambian case in the library that sets out the test for late criminal appeals, so I will not state one.\n\n## Local Court conviction (30 days under s.56(3))\n\nThe appeal court \"may exercise... to grant leave to appeal out of time\". [Local Courts Act (Cap 29), Section 58(1)(a)] (Page 29) The court hearing your appeal, which is the Subordinate Court of the first or second class for that area, decides whether to grant leave. The Act gives no criteria, and the decision is discretionary.\n\n## Practical points\n\n1. Do not wait to gather everything. File the notice, the late-appeal application and a short statement of why you were late, and add detail later if the court allows.\n2. A prison officer can forward your papers if you are in custody. Ask for the date to be endorsed on the notice, as s.323(2) requires. [Criminal Procedure Code, Section 323(2)] (Page 117)\n3. Check the Code against the 2022, 2023 and 2026 amendments. The library records no change to ss.322-324, but it says that is not proof they are unchanged.\n4. A late appeal does not suspend your sentence. For the Local Court, s.59 allows a bail application pending appeal. [Local Courts Act, Section 59(2)] (Page 30)\n\nI can draft the notice of appeal and a short statement of reasons for the delay. To do that I need the court, the offence, the date of judgment and sentence, and the reason you missed the deadline.",
+ "earlier_answers": [
+  "**You have 14 days from the date of sentence to enter your appeal.** Because you were convicted and sentenced yesterday, the clock started yesterday. File this week rather than near the end of the period.\n\n**The rule**\n\nSection 322 of the Criminal Procedure Code says no appeal shall be heard unless it is entered:\n\n- (a) for an appeal against sentence, \"within fourteen days of the date of such sentence\"\n- (b) for an appeal against conviction, \"within fourteen days of the date of sentence imposed in respect of such conviction\" [Criminal Procedure Code Act, Section 322] (Page 116)\n\nTime for a conviction appeal runs from the sentence, not from the verdict. If the court convicted you on one day and sentenced you later, count from the sentencing date. The High Court said the same in a case in the library, APP No. 130 of 2020 (p. 5), which quotes s.322(b).\n\n**If you miss it**\n\nSection 322 has a proviso: the appellate court \"may at its discretion\" hear an appeal if an application has been made under section 324 [Criminal Procedure Code Act, Section 322] (Page 116). The High Court's power under s.324 to extend time is referred to in *The People v Chitalu Chilufya and Others* (a High Court ruling in the library, p. 13). I have not read s.324 itself. An extension is discretionary, so treat the 14 days as firm.\n\n**What to do now**\n\n1. Go to the Subordinate Court registry that sentenced you and ask for the notice of appeal form. Ask for a copy of the judgment or the court record as well.\n2. If you are in custody, tell the officer in charge. In the criminal appeals I have seen, the prison can forward your notice, but I have not confirmed that for appeals from the Subordinate Court.\n3. State the grounds clearly, whether against conviction, sentence, or both. The 14 days apply to each.\n4. The Legal Aid Board can help if you have no advocate.\n\n**Limits of this answer**\n\n- My deadline calculator does not cover criminal appeals from the Subordinate Court, so I have not given a calendar date. Confirm the exact last day with the court registry or your advocate.\n- The Criminal Procedure Code has been amended in 2022, 2023 and 2026. The library records no change to s.322, but that is not proof it is unchanged. Check it against the current official text.\n- The 30-day period in s.21 of the Court of Appeal Act applies to appeals from the High Court. It does not apply to your appeal from the Subordinate Court.\n\nI can draft a notice of appeal and grounds if you tell me the offence, whether you are appealing conviction, sentence or both, and your sentence.",
+  "**If a Local Court convicted you, you have 30 days, not 14, and the appeal goes to a Subordinate Court first.** The Local Courts Act, Cap 29, says: \"Any appeal under the provisions of this section shall be entered within thirty days of the judgment, order or decision appealed against.\" [Local Courts Act (Cap 29), Section 56(3)] (Page 29)\n\nMy calculator does not cover this appeal, so I have not given a calendar date. Confirm the last day with the court registry.\n\n**Where the appeal goes**\n\n- An interested party aggrieved by a Local Court's judgment, order or decision may appeal \"to a Subordinate Court of the first or second class within whose area of jurisdiction such local court is situate.\" This applies to a decision that \"has not been revised\". [Local Courts Act, Section 56(1)] (Pages 28-29)\n- Further appeals go from the Subordinate Court to the High Court, and from the High Court to the Supreme Court with leave of a Judge or, if refused, of the Supreme Court. [Local Courts Act, Section 56(2)(c), (d)] (Page 29) The Act is old, and the court structure has since changed. I have not checked whether the Court of Appeal now sits in that chain. A High Court judgment from December 2025 in the library (*Godwell Iputu Kabisa v Ngambo Luneta and Another*, 2021/HP/0406) describes the chain as Subordinate Court, then High Court, then Court of Appeal, then Supreme Court.\n- If an \"authorised officer\" (a magistrate or local courts officer) revised or reviewed your case, the route can differ, and some appeals go straight to the High Court. [Local Courts Act, Section 54(7), Section 56(2)(a)-(b)] (Pages 28-29) Check this against the facts of your case.\n\n**Points that differ from a Subordinate Court conviction**\n\n- Under the Local Courts Act, the 30 days run from the judgment, order or decision. They do not run from the sentence as in s.322 of the Criminal Procedure Code. If sentence was passed on a different day from the conviction, play safe and count from the earlier date.\n- **Late appeals:** the appeal court can \"grant leave to appeal out of time\". [Local Courts Act, Section 58(1)(a)] (Page 29) This is discretionary, so do not rely on it.\n- **Rehearing:** the appeal is \"by way of rehearing\" unless the appeal court decides to dispense with all or part of it. It can also take additional evidence and quash or reduce the sentence. [Local Courts Act, Section 58(1)-(2)] (Pages 29-30)\n- **Stay and bail:** entering an appeal does not stay a fine unless the court orders it. If you were sentenced to imprisonment, the appeal court or the Local Court can release you on bail pending the appeal if you apply. [Local Courts Act, Section 59] (Page 30)\n\nThe library shows no repeal or amendment of this Act. I have not checked the official source for later changes.\n\nDo you want me to draft a notice of appeal to the Subordinate Court? If so, tell me which Local Court convicted you, the offence, the sentence and the date of judgment."
+ ],
+ "documents": 0,
+ "turns": 4,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.2962,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "criminal appeal from Subordinate Court to High Court time limit notice of appeal Criminal Procedure Code",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Criminal Procedure Code Act",
+    "section": "322"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Criminal Procedure Code section 322 time for appeal fourteen days of the date the sentence is imposed",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Local Courts Act appeal from local court to subordinate court time limit criminal conviction",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Local Courts Act"
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "570cf0e6-42ea-4a18-a7ea-e8b79a3b4e3d",
+    "page_start": 28,
+    "page_end": 30
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Local Courts Act appeals from local courts criminal cause to subordinate court first class within days of decision",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Criminal Procedure Code section 324 enlargement of time for appeal High Court may extend time",
+    "top_k": 5
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "application for leave to appeal out of time criminal appeal Subordinate Court section 324 Criminal Procedure Code reasons for delay",
+    "max_results": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "4ea46d0b-d24a-4ea8-96bd-c226385275a7",
+    "page_start": 116,
+    "page_end": 118
+   }
+  }
+ ],
+ "id": "followup-appeal-local-court",
+ "question": "Turn 1: The Subordinate Court convicted and sentenced me yesterday. How long do I have to appeal?\nTurn 2: What if it was a Local Court that convicted me instead?\nTurn 3: And if that time has already run out?",
+ "system": "levy",
+ "seconds": 77.9,
+ "asked": "2026-12-13T07:53:18"
+}

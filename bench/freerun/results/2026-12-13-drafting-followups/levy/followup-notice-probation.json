@@ -1,0 +1,41 @@
+{
+ "answer": "On probation, the notice drops to **24 hours**, but only if you follow the s.27 steps below.\n\n**The rule.** Where, during probation, the employer \"determines after an assessment that an employee is not suitable for the job, the employer shall terminate the contract of employment by giving the employee at least twenty-four hours' notice of the termination.\" [Employment Code Act No. 3 of 2019, s.27(3)] (Page 24). This replaces the 30 days in s.53(2) for a probationer. The employee can leave on the same 24 hours' notice. [s.27(7)] (Page 24).\n\n**Conditions and traps**\n- **Maximum length.** Probation cannot exceed three months. [s.27(1)] (Page 23). It can be extended once, by a further period of up to three months. [s.27(5)] (Page 24). Once probation has ended, the 30-day rule in s.53 applies instead.\n- **Assessment first.** You must assess him during probation and tell him the result before probation ends. [s.27(2)] (Page 23). The 24-hour notice depends on that assessment finding him unsuitable. It is not a right to dismiss for any reason or none.\n- **Silence confirms him.** If you don't notify him in writing that he is confirmed, he is confirmed in the position from the day probation expires. [s.27(4)] (Page 24). A worker who stays on after probation without any word from you is therefore a confirmed employee.\n- **Same rights.** Unless the contract or a collective agreement says otherwise, a probationer has the same rights and obligations as a confirmed employee. [s.27(6)] (Page 24). I have not read s.52 in this conversation. The earlier judgment I cited suggests a valid, substantiated reason is needed, so check it before you dismiss.\n- **Pay in lieu.** I have not read anything that exempts you from s.53(4) pay in lieu of notice, so if you don't give the notice, assume you owe those wages. Confirm this.\n- **Court of Appeal.** The library holds a Court of Appeal appeal (APP No. 154 of 2020) on an employee dismissed for poor performance after the three-month probation had passed with no communication. The excerpt I have shows the lower court held he was confirmed. It also held he was not given a hearing. The excerpt does not show how the Court of Appeal decided the appeal, so I won't state its outcome.\n\nYour earlier question described a worker of three years, so he would not be on probation unless this is a new engagement. If the probation has in fact lapsed or been extended, tell me the dates and I can work out where he stands.",
+ "earlier_answers": [
+  "You must give 30 days' notice, and it must be in writing.\n\n**The rule.** Where the contract does not provide for a period of notice, the employer must give \"thirty days for a contract of employment of more than three months, except that notice to terminate a contract of employment of more than six months shall be in writing.\" [Employment Code Act No. 3 of 2019, s.53(2)(c)] (Page 35). The section is in force, with no amendment recorded in the library. Your worker has three years' service, so this bracket applies, and the written-notice requirement applies too.\n\n**Points to watch**\n- **Pay in lieu.** If you don't give notice, or don't let him work it, you must pay the wages he would have received over the notice period. [s.53(4)] (Page 35). Under s.53(1) he is entitled to notice or compensation in lieu of it, unless he is guilty of misconduct serious enough that it would be unreasonable to expect you to keep him on.\n- **No notice during leave.** You cannot give notice while he is on leave under the Act, or let notice run concurrently with his leave. [s.53(3)] (Page 35).\n- **Gratuity.** If his contract is a long-term one, ending it under s.53 means you must pay gratuity prorated to the period worked. [s.53(6)] (Page 35).\n- **A valid reason is separate from notice.** Notice does not cure a termination that has no valid reason. A High Court judgment in the library, *Connie Maiwase Zulu Osborne v National HIV/AIDS/STI/TB Council* (2023/HP/354, 2024), says the need for notice under s.53 is \"independent of the requirement of a valid reason.\" The High Court does not bind other courts. I have not opened s.52 itself in this conversation, so check it before you act. The judgment also says the reason must be substantiated.\n- **Cost of getting it wrong.** A Court of Appeal passage in the library (APP No. 0024 of 2024, para 9.53 to 9.55) says the normal measure of damages for wrongful termination is the wages for the notice period. It notes that s.53(2) puts the common-law \"reasonable notice\" principle into statute. The Supreme Court is quoted to similar effect in a High Court judgment (*Swap Spinning Mills Plc v Sebastian Chileshe and Others*), which I have only seen as a quotation. Courts can award more if the termination was done in a traumatic way.\n\nIf you want, I can calculate his full exit package (notice pay, accrued leave and any gratuity or redundancy pay). I would need his monthly basic pay, his start date, his accrued leave days, and whether this is a redundancy or a dismissal for a reason related to conduct or performance. I can also draft the written notice."
+ ],
+ "documents": 0,
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1099559,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act notice of termination where contract silent on notice period",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act No. 3 of 2019",
+    "section": "53"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act probationary period termination notice probation",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "followup-notice-probation",
+ "question": "Turn 1: I want to let go of a worker of 3 years. His contract is silent on notice. How much notice must I give?\nTurn 2: What if he had only just started and was still on probation?",
+ "system": "levy",
+ "seconds": 37.5,
+ "asked": "2026-12-13T07:40:02"
+}

@@ -1,0 +1,60 @@
+{
+ "answer": "No. A K90,000 claim is K15,000 over the Small Claims Court's ceiling, so the court could not hear it as it stands. The limit under the Small Claims Court (Limit of Jurisdiction) (Liquidated Claims) Rules, 2023 (SI No. 20 of 2023), r.2, is \"not more than seventy-five thousand Kwacha\" (Page 1). The Small Claims Courts Act, s.5, also confines the court to liquidated claims (Page 4). Your claim is already over the limit before you add interest or costs.\n\n**Your options**\n\n1. **Sue in a higher court for the full K90,000.** The next courts are the Subordinate Court (first class) and the High Court. I have not read the current monetary limits of those courts. The only figure I retrieved is for a second-class Subordinate Court. It is K25,000 under the Subordinate Courts (Amendment) Act No. 4 of 2018, s.4, which substituted a new s.21, and the library notes a further 2023 amendment I have not read. A second-class court is therefore too low for you. Confirm the first-class and High Court limits at the registry or from a lawyer before choosing. A commercial debt of this size is more often a High Court matter, and an action by writ must be accompanied by a letter of demand under Order VI r.1(1) of the High Court Rules.\n\n2. **Abandon the excess and sue for K75,000 in the Small Claims Court.** You would give up K15,000 permanently. The Subordinate Court Rules, which I read in the Subordinate Courts Act document (Page 41), contain a rule on division of causes of action:\n   > \"It shall not be lawful for any plaintiff to divide any cause of action for the purpose of bringing two or more actions, but any plaintiff having a cause of action in excess of the amount for which an action might be brought in any court may abandon the excess and, on proving his case, recover such amount; and the judgment of the court in respect of that amount shall be in full discharge of all demands in respect of such cause of action.\"\n\n   That passage sits in the Subordinate Court Rules, immediately before Order VII. I could not confirm the rule number. I also have not confirmed that it applies in a small claims court, because I have not read that Act's procedural sections.\n\n   If it does apply, you cannot recover the K15,000 later. The judgment would be \"in full discharge of all demands\", so you would be writing it off.\n\n3. **Do not split the debt into two claims of K45,000.** The same rule says \"It shall not be lawful for any plaintiff to divide any cause of action\" to bring two or more actions. That wording is from the Subordinate Court Rules. Courts also treat piecemeal litigation as an abuse of process, so splitting a single debt this way risks having both claims thrown out.\n\n**Which to choose**\n- If the K15,000 matters to you, or the customer may dispute the debt, use the higher court. It costs more and takes longer.\n- If the debt is clearly liquidated and undisputed, the simpler route may be worth the K15,000. That is a commercial decision for you.\n- If the K90,000 is made up of several separate invoices, a lawyer should check whether each is a separate cause of action. I have not read the authority on that.\n\nSend a written demand first in either case. If you tell me the date the debt fell due, I can check your limitation deadline. I can also draft the demand letter or the writ bundle. Levy's rules are not yet checked by an advocate.",
+ "earlier_answers": [
+  "Yes, K60,000 is within the Small Claims Court's limit, as long as the debt is a fixed (liquidated) sum.\n\n**The limit**\n- Under the Small Claims Court (Limit of Jurisdiction) (Liquidated Claims) Rules, 2023 (SI No. 20 of 2023), r.2, a small claims court has jurisdiction in an action arising from contract or tort, or both, \"where the value of the property, debt or damages claimed as a balance of accounts or otherwise is not more than seventy-five thousand Kwacha.\" The Rules revoke the 2009 Rules (SI No. 30 of 2009) (Page 1).\n- K60,000 is K15,000 under that ceiling.\n- The Small Claims Courts Act (Cap. 47), s.5, limits the court to \"liquidated claims\" and says its jurisdiction \"shall be exercised by way of arbitration\" (Page 4). The Act's own figure is \"four thousand fee units\". That is the old statutory ceiling, and the 2023 Rules now set the limit in kwacha under the same section. The library shows no recorded change to s.5, but I could not read the official gazette online to confirm. Check the current limit with the court registry before filing.\n\n**What this means for you**\n1. **The claim must be liquidated.** That means a specific, ascertainable sum, such as the price of goods delivered at an agreed price. Your claim for unpaid goods should qualify. If you also want unquantified damages, such as loss of profit, those would not be liquidated.\n2. **Stay under K75,000 in total.** Do not claim more than the limit. If you add interest, costs or other amounts and push the claim over K75,000, the court may lack jurisdiction. I have not read the Act's provisions on interest or on abandoning the excess, so I can't say how they would apply to you.\n3. **It is arbitration, not a full trial.** The court acts as an arbitrator, so the process is simpler and quicker than the High Court or Subordinate Court. I have not read the Act's procedural sections on filing, fees, representation and appeals. Ask the registry for the current procedure.\n\n**Before you file**\n- Gather the invoice, delivery note or signed order, any written acknowledgment of the debt, and any messages in which the customer admits owing.\n- Send a written demand giving a deadline. It is not a prerequisite here as far as I have read, but it is good evidence and often prompts payment.\n- Confirm the customer's correct name and address, so the court can notify them.\n- The limitation period for a simple contract debt is generally six years. Confirm the date the debt fell due if the invoice is old, and I can run the exact deadline for you.\n\nLevy's rules are not yet checked by an advocate. Confirm the point with the registry or a lawyer if the amount matters."
+ ],
+ "documents": 0,
+ "turns": 3,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1413705,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Small Claims Court monetary jurisdiction limit claim",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "gov_search",
+   "input": {
+    "query": "Small Claims Court Zambia Act jurisdiction maximum amount claim"
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Small Claims Courts Act",
+    "section": "5"
+   }
+  },
+  {
+   "tool": "calculate_deadline",
+   "input": {
+    "items": []
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Small Claims Courts Act abandon excess claim splitting cause of action jurisdiction",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Subordinate Court jurisdiction civil claims limit contract debt",
+    "top_k": 6
+   }
+  }
+ ],
+ "id": "followup-small-claims-limit",
+ "question": "Turn 1: A customer owes me K60,000 for goods and will not pay. Can I sue in the Small Claims Court?\nTurn 2: What if the amount he owes is K90,000?",
+ "system": "levy",
+ "seconds": 46.8,
+ "asked": "2026-12-13T07:40:49"
+}

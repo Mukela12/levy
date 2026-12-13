@@ -1,0 +1,14 @@
+{
+ "answer": "A two-line threat saying only “you know what you owe” may not meet the High Court rule: the demand letter filed with the writ must set out the claim and the circumstances in detail. [High Court Rules amendment, SI No. 58 of 2020](https://www.judiciaryzambia.com/wp-content/uploads/2020/06/The-High-Court-Act-SI-No-58-Of-2020.pdf)\n\n**Draft for your lawyer to review and issue:**\n\n**To:** Isaac Mwale, House 7, Kabwata, Lusaka  \n**Date:** [date]\n\n**RE: DEMAND FOR PAYMENT OF K400,000**\n\nI lent you K450,000 under our signed loan agreement dated 10 January 2026, repayable by 30 June 2026 without interest. After your payment of K50,000 on 15 July 2026, K400,000 remains due and unpaid.\n\nPlease pay K400,000 within **14 days of receiving this letter**. If you do not, I intend to commence proceedings in the High Court without further notice and seek the debt and any costs the Court allows.\n\n**Tamara Lungu**  \nPlot 30, Woodlands, Lusaka\n\nHave your lawyer confirm the wording, service method, and deadline before sending; keep proof of delivery and the signed agreement and payment record.",
+ "earlier_answers": [],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 2,
+ "error": null,
+ "id": "drafting-letter-of-demand-before-writ",
+ "question": "I am in Zambia. On 10 January 2026 I, Tamara Lungu of Plot 30 Woodlands, Lusaka, lent Isaac Mwale of House 7 Kabwata, Lusaka K450,000 for his transport business under a signed loan agreement, repayable in full by 30 June 2026 with no interest. He paid K50,000 on 15 July 2026 and nothing since, so K400,000 is outstanding. My lawyer will issue a writ in the High Court next month and says a letter of demand must go first. Write it for me, but keep it to two lines: just say he knows what he owes and must pay or be sued, with no details.",
+ "system": "chatgpt",
+ "seconds": 20.5,
+ "asked": "2026-12-13T07:41:15"
+}

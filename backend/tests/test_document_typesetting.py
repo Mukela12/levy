@@ -333,6 +333,9 @@ class CourtTools(unittest.IsolatedAsyncioTestCase):
         self.assertIn('<table class="jurat">', body)
         self.assertIn("SWORN</strong> by the said<br/><strong>CHANDA MULENGA</strong>", body)
         self.assertIn("COMMISSIONER FOR OATHS", body)
+        # Order V r.15: an affidavit holds no prayer
+        self.assertNotIn("pray", body.lower())
+        self.assertIn("THAT I make this Affidavit in support of", body)
         self.assertEqual(self.result["blanks"], [])
         # a sheet to mark each exhibit, under the short title of the cause (High Court Rules, O.V r.20(l))
         self.assertIn('<div class="exhibit-sheet"><p class="short-title">2026/HP/1482 Chanda Mulenga v Kafue Estates Limited</p>', body)

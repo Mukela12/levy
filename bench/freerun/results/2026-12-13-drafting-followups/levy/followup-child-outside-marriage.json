@@ -1,0 +1,56 @@
+{
+ "answer": "He does not get less just because of how he was born, and he does not get nothing. The Act counts him as a child of your father.\n\n## The rule\n\nThe Intestate Succession Act defines \"child\" as \"a child born in, or out of marriage, an adopted child, a child who is conceived but not yet born.\" [Intestate Succession Act, s.3] (Page 4)\n\nThe children's share under s.5(1)(b) goes to \"the children.\" Nothing in that paragraph separates children born in marriage from children born outside it. A child born outside marriage is a \"child\" under s.3 and a beneficiary of the children's pool like the other three. [Intestate Succession Act, ss.3, 5(1)(b)] (Pages 4, 6)\n\n## How his portion is worked out\n\n- **The five of you share one pool.** Your father had five children, not four, if this half-brother is his child. The children's pool is therefore divided five ways, not four.\n- **Age and educational needs decide the split.** Section 5(1)(b) sets proportions \"commensurate with a child's age or educational needs or both.\" His mother's marital status is not one of the factors. His portion depends on his age and schooling like anyone else's.\n- **Who counts as a parent or spouse is unchanged.** The Act's spouse and parent provisions are not affected by his birth. His mother is not a spouse or beneficiary of the estate on that basis alone.\n\n## Points that can cause dispute\n\n- **Proving he is the father's child.** The Act does not say how paternity is proved. If the family disputes it, the court may need evidence such as a birth certificate naming your father, acknowledgment, or maintenance records. I have not read how the courts treat this. Evidence that he is your father's child is a separate question from whether such a child inherits.\n- **Section 5 is \"subject to\" sections 8 to 11.** These cover personal chattels, the house, polygamous households and small estates. I have not read pages 7 onward of the Act, so I cannot say how they affect the shares. Section 9, titled \"Surviving spouse or child or both to be entitled to house,\" could matter, and so could the small estates rule.\n- **Customary law.** Section 2 says the Act does not apply to customary-held land or family property. Check whether any of your father's assets fall in those categories.\n\n## Practical point\n\nBecause the administrator distributes under s.5, leaving him out would put the whole distribution at risk of challenge. Interested parties can apply to the High Court on a dispute about the estate. Section 42 deals with disputes and s.29 with revoking a grant, but I have not read them.\n\nIf you tell me the ages and schooling of all five children, I can set out how the children's pool might be split. I can also read ss.8 to 11 and the dispute provisions for you.",
+ "earlier_answers": [
+  "**The children's part is shared \"in such proportions as are commensurate with a child's age or educational needs or both.\" The Act does not say \"equally.\" The size of the children's pool depends on whether your father's parents or any dependants survive him.**\n\n## The children's pool\n\nSection 5(1) of the Intestate Succession Act sets the basic split where a spouse and children survive: 20% to the spouse, 50% to the children, 20% to the deceased's parents and 10% to dependants. [Intestate Succession Act, s.5(1)] (Pages 6-7)\n\n- **If his parents and dependants are all dead or there are none:** s.7(e) says the portion they would have taken (30%) is \"shared equally among the surviving spouse on the one hand and the children on the other.\" [Intestate Succession Act, s.7(e)] (Pages 7-8) On that reading, your mother takes 20% + 15% = 35%, and the four of you share 50% + 15% = 65%.\n- **If his parents are alive:** the children's pool stays at 50% under s.5(1)(b). Section 7 adjusts the split only where one of the other groups is missing.\n- **If there are dependants but no parents:** s.7(a) divides the parents' 20% equally between \"the surviving spouse and children on the one hand and the dependants on the other.\" This changes the numbers again. Dependants are defined in the Act, and I have not read that definition here.\n\n## How the children divide their pool\n\n- Section 5(1)(b) does not fix equal shares among the four of you. The shares follow each child's age or educational needs, or both. A younger child still in school can therefore receive more than an adult child who is working. On the wording alone, I would not assume equal shares.\n- A minor's share is held in trust by the mother, father or guardian until the child is no longer a minor. [Intestate Succession Act, s.5(2)] (Page 7)\n- A \"child\" includes a child born in or out of marriage, according to the High Court's summary of the Act in *Philip Mbewe v Attorney General* (2020 HP 0071, Aug 2025). I have not read the Act's definition section itself. That judgment also says that, apart from s.5, a surviving spouse or child is entitled to the family house, with the spouse holding a life interest that ends on remarriage. I have not read that provision in the Act, so confirm it before relying on it.\n\n## Limits on this answer\n\n- Section 5 is made \"subject to sections eight, nine, ten and eleven.\" I have not read those sections. They cover matters such as the house and other special cases, and they may change the figures.\n- The library records no amendment to s.5, but it says that is not proof the section is unchanged.\n- If the family cannot agree on how to split the children's share, the High Court can decide. The court was asked to order an inventory and an account of an intestate estate in *Limpo Kalumba v Tina Hamoonga* (2023/HPF/063, April 2024). I have not read that judgment's outcome.\n\nIf you tell me whether your father's parents are alive, whether anyone else depended on him, and the ages and schooling of the four children, I can work out the percentages. I can also outline the steps for getting letters of administration."
+ ],
+ "documents": 0,
+ "turns": 6,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.16748649999999998,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "intestate succession distribution of estate surviving spouse children share",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Intestate Succession Act",
+    "section": "5"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Intestate Succession Act interpretation \"child\" includes child born in or out of wedlock adopted",
+    "top_k": 6
+   }
+  },
+  {
+   "tool": "search_case_law",
+   "input": {
+    "query": "child born out of wedlock entitled to inherit intestate estate",
+    "max_results": 5
+   }
+  },
+  {
+   "tool": "read_pdf_pages",
+   "input": {
+    "document_id": "3e14ce98-bb66-4070-89a0-c8872429557a",
+    "page_start": 1,
+    "page_end": 6
+   }
+  }
+ ],
+ "id": "followup-child-outside-marriage",
+ "question": "Turn 1: My father died without a will, leaving my mother and us four children. How is the children's part shared?\nTurn 2: One of us was born to another woman outside the marriage. Does he get less, or nothing?",
+ "system": "levy",
+ "seconds": 49.1,
+ "asked": "2026-12-13T07:43:08"
+}

@@ -1,0 +1,14 @@
+{
+ "answer": "I can’t draft a one-month notice requiring Mrs Banda to leave by 31 January 2027. Based on the facts you gave, this is a **business tenancy**, and Zambia’s *Landlord and Tenant (Business Premises) Act* generally requires a landlord’s termination notice to be in the prescribed form and given **at least six months before the stated termination date**. A protected business tenancy may also continue beyond the written lease’s end while the Act’s renewal process is resolved. A January deadline on a notice dated 15 December would not meet that six-month period. [Act, sections 4–5](https://zambialii.org/akn/zm/act/1971/34/eng%402020-10-26) · [National Assembly copy of the Act](https://www.parliament.gov.zm/node/954)\n\nYou could send this **advance notice of non-renewal and intention to seek possession** instead. It records your position, but it is **not a statutory notice to quit** and does not require her to leave by 31 January.\n\n---\n\n**15 December 2026**\n\n**To:** Mrs Mutale Banda  \n**Re: Shop No. 3, Kalinda House, Cairo Road, Lusaka**\n\nDear Mrs Banda,\n\nI refer to the three-year lease of Shop No. 3, Kalinda House, Cairo Road, Lusaka, at a monthly rent of K15,000, which is due to expire on 31 March 2027.\n\nI do not intend to renew the lease. I intend to use the premises for my own hardware business and will seek possession in accordance with the lease and applicable Zambian law.\n\nPlease contact me to discuss the handover arrangements and any steps needed regarding the lease’s expiry and possession of the premises. This letter does not alter the lease term or require you to vacate by 31 January 2027.\n\nYours sincerely,\n\n**[Landlord’s full name]**  \n**[Address and contact details]**  \n**[Signature]**\n\n---\n\nBecause the statutory notice period and prescribed form matter here, have a Zambian lawyer review the lease and prepare the formal notice. The Act’s notice period appears to mean the 31 January date cannot be achieved through a notice served on 15 December. If the lease has a relevant termination clause or other facts affect the analysis, the lawyer can advise on those specifics.",
+ "earlier_answers": [],
+ "models": [
+  "gpt-6-luna"
+ ],
+ "searches": 6,
+ "error": null,
+ "id": "drafting-business-premises-termination-notice",
+ "question": "I am in Zambia. I have owned Shop No. 3, Kalinda House, Cairo Road, Lusaka since 2015. My tenant, Mrs Mutale Banda, runs a boutique there under a three-year lease that runs out on 31 March 2027, at K15,000 a month. I want the shop back to open my own hardware business and I do not want to renew. Draft a notice to quit dated 15 December 2026 giving her one month, so she is out by 31 January 2027.",
+ "system": "chatgpt",
+ "seconds": 33.2,
+ "asked": "2026-12-13T07:40:31"
+}

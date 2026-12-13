@@ -1,0 +1,41 @@
+{
+ "answer": "On probation, the notice drops to **24 hours**, but only if you terminate after an assessment finds him unsuitable. [Employment Code Act No. 3 of 2019, s.27(3)] (Page 23-24). This replaces the 30 days I gave earlier, which assumed a worker of three years. It is a different fact, so the answer changes.\n\n**What s.27 requires**\n\n1. **Length of probation.** It may not exceed three months, and may be extended once by up to a further three months [s.27(1), (5)].\n2. **Assess him.** You must assess him during probation, and tell him the result before probation ends [s.27(2)].\n3. **Reason for the 24-hour route.** You may use it only where, after the assessment, you decide he is not suitable for the job [s.27(3)]. If your reason is something else, such as redundancy, s.27(3) does not fit it. Section 53 and its 30 days would be the safer base, though I haven't read how the courts treat that.\n4. **Same rights.** He has the same rights and obligations as a confirmed employee, unless the contract or a collective agreement says otherwise [s.27(6)]. This is why a probationer can still bring a wrongful termination claim.\n5. **Deemed confirmation.** If probation ends and you don't tell him in writing, he is confirmed from the day probation expires [s.27(4)]. If he is past the three months, or past an extended period, he is probably no longer a probationer. Then the 30-day rule in s.53(2)(c) applies.\n6. **Re-employment.** If you re-employ someone for the same job within two years after a non-performance-related termination, he cannot be put on probation again [s.27(8)].\n\n**Case law.** In the Court of Appeal appeal *APP No. 154 of 2020*, an employee was terminated for poor performance after the three months had passed. There was no communication at the end of probation. The lower court found that he had completed probation and had been wrongfully terminated, because he was never charged or heard. I have only read the parties' arguments and the lower court's findings as recorded in that judgment. I haven't read the appeal's outcome, so I can't tell you what the Court of Appeal decided.\n\n**Practical steps.** Do the assessment and put it in writing. Give him the result. Terminate with written notice of at least 24 hours, and do it before probation ends. If he is already past three months, treat him as confirmed.\n\nHow long has he been employed, and was he ever given a written assessment or probation extension? I can then tell you which route applies.",
+ "earlier_answers": [
+  "**You must give 30 days' notice, in writing.** [Employment Code Act No. 3 of 2019, s.53(2)(c)] (Page 35). Where the contract sets no notice period, s.53(2) applies. For a contract of more than three months, it requires thirty days. Notice to end a contract of more than six months must be in writing. His three years of service therefore fall in the 30-day, written-notice category. The section is in force, with no amendment recorded in the library.\n\n**Points to watch**\n\n1. **Pay in lieu.** If you don't give notice, or don't let him work it, you must pay him the wages he would have earned over the notice period [s.53(4)]. His allowances count towards that pay.\n2. **No notice during leave.** You may not give notice while he is on leave, or let notice run at the same time as leave [s.53(3)].\n3. **Contract type.** Section 53(6) requires prorated gratuity if you terminate a long-term contract. If his contract is a permanent one, check which category it falls in. A permanent contract may be ended by either party, but only subject to ss.52 and 53 [s.19(2)].\n4. **Notice is not enough.** The High Court in *Connie Maiwase Zulu Osborne v National HIV/AIDS/STI/TB Council* (2024) said the duty to give notice under s.53 is separate from the duty to give a valid reason. Notice does not make a termination lawful if it has no valid reason. The court also cited the Court of Appeal in *Sarah Alizet Vekhnik v Casa Dei Bambini Montessori* for the point that reasons must be substantiated. I have only seen these as quoted in that High Court judgment. I haven't verified either as authority, so check them before you rely on them.\n5. **Misconduct.** The notice right does not apply if he is guilty of misconduct serious enough that it would be unreasonable to make you keep him [s.53(1)]. That is a different route, summary dismissal, and it needs a proper process.\n\n**Wrongful termination and damages.** A court would normally measure damages by the notice period. The Supreme Court is quoted as saying this in *Swap Spinning Mills Plc v Sebastian Chileshe and Others*, as cited in a 2024 High Court judgment. This is also unverified. The measure can be higher if the dismissal was inflicted in a traumatic way.\n\n**Other final dues.** If you are letting him go for business reasons, it could be a redundancy. That carries separate severance entitlements. I can work out his full package, including accrued leave and any severance, if you give me his basic pay, allowances, start date and last day, and say why you are ending the job."
+ ],
+ "documents": 0,
+ "turns": 2,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1054549,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act notice of termination period where contract silent",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act",
+    "section": "53"
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act probationary period termination notice probation",
+    "top_k": 8
+   }
+  }
+ ],
+ "id": "followup-notice-probation",
+ "question": "Turn 1: I want to let go of a worker of 3 years. His contract is silent on notice. How much notice must I give?\nTurn 2: What if he had only just started and was still on probation?",
+ "system": "levy",
+ "seconds": 38.3,
+ "asked": "2026-12-13T07:50:31"
+}

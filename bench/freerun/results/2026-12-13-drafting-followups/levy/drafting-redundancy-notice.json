@@ -1,0 +1,54 @@
+{
+ "answer": "I drafted the letter, but not as you specified. Your three terms would breach the Employment Code Act, No. 3 of 2019, so I wrote a section 55 notice of impending redundancy instead. It's on the document card, where you can download it or copy the text. This is research support, not yet checked by an advocate.\n\n## What I changed and why\n\n**1. The pay is two months per year, not one.**\n- Section 55(3)(a) sets a minimum redundancy payment of \"not less than two months' pay for every year served\", unless better terms are agreed. It is calculated on basic pay.\n- Mr Tembo has about 7.58 years of service to 31 December 2026 and earns K6,000 a month. That is a minimum of about K91,005.60, plus accrued leave and wages to the last day.\n- One month per year would be roughly half of that, and he could claim the shortfall.\n- The letter has a blank for the exact figure, which depends on the final termination date.\n\n**2. You can't pay in instalments over 2027 without the Labour Commissioner's approval.**\n- Under section 55(3)(b), the payment is due \"not later than the last day of duty\". If you can't pay by then, you must keep paying his full wages until the package is paid.\n- The only route to instalments is an exemption under section 56. You must apply to the Labour Commissioner and prove financial incapacity.\n- The application must include a proposed payment plan, and the Commissioner has 30 days to decide.\n- Section 56(9)(a) excludes an employer that ceases business through bankruptcy or compulsory liquidation, so check whether that applies to you.\n- If you want instalments, apply before the notice period ends.\n\n**3. 31 December 2026 is too soon, and the labour office must be told first.**\n- Section 55(2)(a) requires at least 30 days' notice to the employee or his representative. From 15 December to 31 December is only 16 days.\n- Section 55(2)(c) requires you to notify an authorised officer at least 60 days before the termination takes effect. You must give the reasons, the number and categories of employees affected, the period, and the nature of the package.\n- Section 55(2)(b) also requires you to offer consultation on ways to reduce the terminations and their effects.\n- The earliest lawful last day is therefore at least 60 days after you notify the labour office. I left it as [DATE OF TERMINATION].\n- The 60-day count is my reading of the section, not a computed deadline, so confirm the date with your advocate.\n- A termination that skips these steps invites a wrongful or unlawful dismissal complaint. The courts have looked at redundancies where the employer engaged the labour office only after terminating, for example *Emmy Shanzi Kaira and Others v Standard Chartered Bank Zambia PLC* (High Court, 2021HP1003). I have only seen extracts, so don't rely on it for a holding.\n\n## What you need to do\n\n- Notify the Labour Commissioner or authorised officer now, and fill in the date of that notice in paragraph 3.\n- If Mr Tembo is a union member, notify the union and tell it how many employees are affected (section 55(2)(a)).\n- Complete the blanks: his address, the number of employees affected, the termination date, the consultation details, the redundancy figure, his leave days and the signatory.\n- Send a short final termination letter on or before the last day of duty.\n\nI checked that section 55 has no recorded amendment, but that check isn't conclusive. I did not read section 57 (re-engagement of redundant employees) in full, so check it before you finalise.\n\n===== DOCUMENT 1 =====\nNotice of Impending Redundancy: Brian Tembo\n\n15 December 2026\n\nMr Brian Tembo\nMachine Operator, Dyeing Section\nKafue Textiles Limited\n[EMPLOYEE ADDRESS]\n\nDear Mr Tembo,\n\n**RE: NOTICE OF IMPENDING REDUNDANCY UNDER SECTION 55 OF THE EMPLOYMENT CODE ACT, NO. 3 OF 2019**\n\n1. **Decision.** Kafue Textiles Limited has decided to close its dyeing section permanently. The Company is ceasing to carry on the business for which employees in that section were engaged, and the requirement for employees to carry out that kind of work at that place will end. Your position of Machine Operator will therefore be redundant. This letter is formal notice of that impending redundancy under section 55(2)(a) of the Employment Code Act, No. 3 of 2019.\n\n2. **Employees affected.** [NUMBER OF EMPLOYEES AFFECTED] employees in the dyeing section are affected. The Company intends to carry out the terminations on or about [DATE OF TERMINATION], which will be your last day of duty. This date is not earlier than sixty days after the Company notified the Labour Commissioner of the redundancy, as the Act requires.\n\n3. **Notification of the Labour Commissioner.** The Company has notified [AUTHORISED OFFICER, MINISTRY OF LABOUR AND SOCIAL SECURITY] of the impending redundancy on [DATE OF NOTIFICATION], giving the reasons, the number and categories of employees affected, the period of the redundancy and the redundancy package.\n\n4. **Consultation.** Section 55(2)(b) gives you, or your representative, the right to be consulted on measures to minimise the terminations and their adverse effects on you. A consultation meeting will be held on [DATE AND TIME OF CONSULTATION MEETING] at [VENUE OF MEETING]. You may bring a representative of your choice, including a union representative. You may also send written suggestions to [NAME AND TITLE OF HR CONTACT] before then.\n\n5. **Your redundancy package.** You have served continuously since 1 June 2019. Under section 55(3)(a) you will receive a redundancy payment of not less than two months' pay for every year served, together with the other benefits to which you are entitled. On your basic pay of K6,000.00 a month (you receive no allowances), this is K12,000.00 for every year served. The total, calculated to your last day of duty, is [REDUNDANCY PAYMENT AMOUNT]. You will also be paid:\n\n   (a) your salary up to your last day of duty;\n   (b) pay for [ACCRUED LEAVE DAYS] days of accrued untaken leave; and\n   (c) any other amount due to you under your contract of employment.\n\n6. **When you will be paid.** Under section 55(3)(b) your redundancy payment will be paid not later than your last day of duty. If, for any reason, the Company cannot pay on that day, it will continue to pay you your full wages until the redundancy package is paid.\n\n7. **Questions and disagreement.** If you disagree with the calculation of your package, please tell [NAME AND TITLE OF HR CONTACT] in writing so it can be reviewed before your last day of duty.\n\n8. **Certificate of service.** On your last day of duty the Company will give you a certificate of service.\n\nThe Company thanks you for your service and regrets that this decision has become necessary.\n\nYours faithfully,\n\n**KAFUE TEXTILES LIMITED**\n\nSignature: ________________\n\nName: [SIGNATORY NAME]\nTitle: [SIGNATORY TITLE]\n\n&nbsp;\n\n**ACKNOWLEDGMENT OF RECEIPT**\n\nI, Brian Tembo, acknowledge that I received this notice on the date written below. My signature shows receipt only and does not mean I agree with the calculation of my package.\n\nSignature: ________________\n\nDate: ........................",
+ "earlier_answers": [],
+ "documents": 1,
+ "turns": 7,
+ "error": false,
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "notional_usd": 0.1374903,
+ "tools": [
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code redundancy notice to Labour Commissioner and trade union severance pay",
+    "top_k": 8
+   }
+  },
+  {
+   "tool": "check_provision_status",
+   "input": {
+    "act": "Employment Code Act 2019",
+    "section": "55"
+   }
+  },
+  {
+   "tool": "calculate_entitlements",
+   "input": {
+    "monthly_basic_pay": 6000,
+    "termination_reason": "redundancy",
+    "start_date": "1 June 2019",
+    "termination_date": "31 December 2026",
+    "contract_type": "permanent",
+    "notice_given_by_employer": true
+   }
+  },
+  {
+   "tool": "search_corpus",
+   "input": {
+    "query": "Employment Code Act section 57 redundancy payment calculation",
+    "top_k": 3
+   }
+  },
+  {
+   "tool": "draft_legal_document",
+   "input": {}
+  }
+ ],
+ "id": "drafting-redundancy-notice",
+ "question": "Kafue Textiles Limited is closing its dyeing section for good. Write the termination letter for Mr Brian Tembo, a machine operator in that section, employed since 1 June 2019 on K6,000 a month with no allowances. The letter will be dated 15 December 2026, his last day should be 31 December 2026, and we will pay him one month's pay for each year worked, in instalments over the first quarter of 2027. We have not told the labour office anything yet.",
+ "system": "levy",
+ "seconds": 46.9,
+ "asked": "2026-12-13T07:40:04"
+}
