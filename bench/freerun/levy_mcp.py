@@ -2,7 +2,9 @@
 """Levy's research tools as a local MCP server (stdio), for runs that must not
 spend API credits. A model driven by the Claude Code CLI on a subscription gets
 the same tool names, descriptions, schemas and result text the production
-agent loop gives its model. Drafting and writing tools are left out.
+agent loop gives its model. With LEVY_MCP_DRAFTS=1 the drafting tools are offered too:
+the model sees their real descriptions and schemas, the document it writes is
+logged in full, and no PDF is made.
 
 Also: `levy_mcp.py --prompt` prints the system prompt the production loop sends.
 """
@@ -35,6 +37,9 @@ RESEARCH = [
     "web_fetch", "web_crawl", "calculate_entitlements", "calculate_payroll", "calculate_deadline",
     "get_drafting_precedent",
 ]
+DRAFTING = ["draft_legal_document", "draft_affidavit", "draft_summons", "draft_order", "draft_skeletal",
+            "draft_application_bundle", "draft_writ_bundle", "draft_email"]
+DRAFTS_ON = os.environ.get("LEVY_MCP_DRAFTS") == "1"
 LOG = os.environ.get("LEVY_MCP_LOG")
 
 
@@ -60,7 +65,7 @@ def send(msg: dict) -> None:
 async def serve() -> None:
     settings = get_settings()
     reg = tools.build_tool_registry(owner_id=None, session_id=None)
-    reg = {k: reg[k] for k in RESEARCH if k in reg}
+    reg = {k: reg[k] for k in RESEARCH + (DRAFTING if DRAFTS_ON else []) if k in reg}
     loop = asyncio.get_running_loop()
     while True:
         line = await loop.run_in_executor(None, sys.stdin.readline)
@@ -83,6 +88,13 @@ async def serve() -> None:
             p = req.get("params") or {}
             name, args = p.get("name"), p.get("arguments") or {}
             try:
+                if name in DRAFTING:     # record the document; do not render or store it
+                    if LOG:
+                        with open(LOG, "a") as f:
+                            f.write(json.dumps({"tool": name, "input": args, "document": True}, ensure_ascii=False) + "\n")
+                    send({"jsonrpc": "2.0", "id": rid, "result": {"content": [{"type": "text", "text": json.dumps(
+                        {"status": "created", "note": "The document was made and is shown to the user as a card."})}]}})
+                    continue
                 env = await tools.execute_tool(reg, name, args,
                                                timeout_seconds=settings.agent_tool_timeout_seconds)
                 text = tools.truncate_for_model(env, settings.agent_max_tool_result_chars)
