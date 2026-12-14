@@ -83,10 +83,9 @@ test('no em dashes, and the one picture is a kind Gmail will show', () => {
   assert.ok(fs.existsSync(new URL('../public/levy-eagle-email.png', import.meta.url)))
 })
 
-test('the send route sends this edition unless told otherwise, and the test editions are gone', () => {
+test('the send route still holds this edition, and the test editions are gone', () => {
   const route = read('../src/app/api/email/product-update/route.web.ts')
   assert.match(route, /'november-2026': renderNovemberUpdateEmail,/)
-  assert.match(route, /const LATEST_EDITION: keyof typeof EDITIONS = 'november-2026'/)
   assert.ok(!/november-2026-(plain|personal)/.test(route))
   assert.match(route, /'october-2026': renderOctoberUpdateEmail,/)      // earlier editions can still be re-rendered
 })

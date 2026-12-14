@@ -55,6 +55,116 @@ export type Update = {
 
 export const updates: Update[] = [
   {
+    slug: 'december-2026',
+    month: 'December 2026',
+    date: '2026-12-14',
+    title: 'Levy tested against ChatGPT and Claude, your own drafts checked, and court work',
+    summary:
+      'We tested Levy against ChatGPT and Claude on 119 questions of Zambian law. Levy also checks the authorities in your draft, marks up your Word file and counts court deadlines.',
+    intro:
+      'This month we put Levy, ChatGPT and Claude through the same 119 questions on Zambian law and published every answer. Levy also learned to work on your own documents: it checks the authorities in a draft, marks up a Word file and compares documents side by side.',
+    sections: [
+      {
+        id: 'tested',
+        title: 'Levy tested against ChatGPT and Claude',
+        body: [
+          'We asked Levy, ChatGPT and Claude the same 119 questions on Zambian law. Graders who could not see which system wrote an answer marked each one against the text of the law. Levy answered 101 correctly, ChatGPT 74 and Claude 55.',
+          'Levy runs on the same model as Claude, so the model is not the difference. Levy reads the Acts, rules and judgments in its own library before it answers. It checks whether a law is still in force, and it cites only cases it holds.',
+          'Levy also got 7 answers wrong. [The test page](/benchmark) lists each one and what we changed. It has every question, the answer the law supports, and what each system wrote.',
+        ],
+        how: ['Open [How Levy is tested](/benchmark) and pick any question to read all three answers.'],
+        note: 'I wrote and ran this test, and the graders were AI models. No advocate has reviewed the answer keys yet. Read the answers yourself before you trust the score.',
+      },
+      {
+        id: 'check-authorities',
+        title: 'Check the authorities in your own draft',
+        body: [
+          'Give Levy a draft you wrote, and it lists every case and Act the draft cites. For each one it tells you whether the library holds it, whether the Act is repealed, and whether a later court has treated the case differently.',
+          'Nothing is stored, and Levy does not rewrite your draft. You get a sheet you can print and work through.',
+        ],
+        how: [
+          'Sign in and open **Check authorities** in the menu.',
+          'Paste your text, or upload a Word or PDF file.',
+          'Open any line to see where your draft cites it.',
+        ],
+        note: 'The check tells you an authority exists and what its status is. It does not tell you the authority supports your point, so open the source.',
+      },
+      {
+        id: 'citations-open',
+        title: 'Citations that open at the section',
+        body: [
+          'Tap a citation under an answer and the Act now opens at the section cited, not at page one. In our check, 98 in 100 citations linked to their document and 76 in 100 opened on the exact page.',
+          'Levy also marks a citation **Check this source** when the passage it read does not clearly support the sentence. If a section was amended after the Act was passed, the answer says so.',
+          'Each answer now ends with a short note on what Levy searched. If the library lacks a law the question needs, the note names it.',
+        ],
+      },
+      {
+        id: 'tracked-changes',
+        title: 'Tracked changes on your own Word draft',
+        body: [
+          'Upload a contract or letter as a Word file and ask Levy to review it. You get your own file back with tracked changes and comments, the way a colleague would mark it up.',
+          'Your styles, numbering and headers stay as they were. Levy explains its changes in comments, and you accept or reject each one in Word.',
+        ],
+        how: [
+          'Attach the .docx file beside the message box.',
+          'Ask, for example: “Review this employment contract against the Employment Code Act.”',
+          'Download the Word file from the card and open it in Word.',
+        ],
+        note: 'Levy changes only text it can find exactly once in your draft. Anything it could not place is listed, not guessed.',
+      },
+      {
+        id: 'compare',
+        title: 'Compare documents side by side',
+        body: [
+          'Pick up to 20 judgments or Acts from the library and ask up to 8 questions of all of them. Levy reads each document and fills a table, one row a document and one column a question.',
+          'Every cell quotes the document and links to the page. If Levy cannot find its quote in the text, the cell is marked **Check this**. You can download the table as Excel or Word.',
+        ],
+        how: [
+          'Sign in and open **Compare documents** in the menu.',
+          'Choose the documents, then type your questions.',
+          'Wait a few minutes while Levy reads. You can leave the page and come back.',
+        ],
+      },
+      {
+        id: 'court-work',
+        title: 'Deadlines, court rules and writ papers',
+        body: [
+          'Levy now counts court deadlines. Give it the date of the judgment or of service, and it shows the last day in law and a safer day to file by. It covers 19 time limits, among them appeals, election petitions and limitation periods.',
+          'Ask for an Order of the High Court Rules by number and Levy reads you the whole Order, with any later amendment. It also covers the Subordinate Court, the Court of Appeal and the Constitutional Court.',
+          'Starting an action by writ? Levy drafts the papers the High Court Rules require with a writ in one go: the writ, the statement of claim, the lists of documents and witnesses, and the letter of demand.',
+        ],
+        tryIt: 'Judgment was delivered in the High Court on 2 December 2026. When must I file my notice of appeal?',
+        note: 'No advocate has checked the deadline rules or the writ papers yet. Confirm every date against the rule itself, and have a lawyer look at anything you will file.',
+      },
+      {
+        id: 'library',
+        title: 'More law in the library',
+        body: [
+          'The library now holds 2,988 documents, among them 1,016 Acts and 1,677 judgments. This month it gained 90 documents from the Bank of Zambia, the Zambia Revenue Authority and Customs.',
+          'New Acts include the Penal Code (Amendment) Act No. 13 of 2022 and the Workers’ Compensation Act 1999. The Industrial and Labour Relations (Amendment) Act 2008 is in too.',
+          'The Arbitration Act 2000 and the Matrimonial Causes Act 2007 are in from private copies, because no government site publishes them. Levy says so each time it relies on one.',
+        ],
+        tryIt: 'What is the age of criminal responsibility in Zambia after the 2022 amendment to the Penal Code?',
+      },
+      {
+        id: 'next',
+        title: 'What comes next: Levy Pro',
+        body: [
+          'Levy has grown from 42 accounts to 62 since the November update. Thank you for using it and for telling other people.',
+          'Next year we plan to start taking payments. We are thinking of a plan called Levy Pro at about K100 a month, which is roughly 5 US dollars. Nothing changes today, and I will write to you before anything does.',
+        ],
+      },
+    ],
+    smaller: [
+      'Ask Levy to draft an email and it opens in your own mail app, with the document attached. Levy never sends it.',
+      'File a chat under a Matter from the message box. The Matter page lists every authority your papers rely on.',
+      'If your connection drops while Levy is answering, the answer is kept and returns when you are back online.',
+      'Before you sign in, Levy shows how many free questions you have left.',
+      'Leave pay and notice pay are now worked out on full pay, as the Employment Code Act requires.',
+      'An affidavit no longer ends with a prayer, which the High Court Rules do not allow.',
+    ],
+  },
+  {
     slug: 'november-2026',
     month: 'November 2026',
     date: '2026-11-18',

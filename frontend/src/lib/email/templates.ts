@@ -457,6 +457,8 @@ type UpdateEmail = {
   opening: string
   /** What changed: a short name and the id of its section on the page. */
   items: Array<[label: string, anchor: string]>
+  /** Short paragraphs under the button, for news that is not a feature. `link` adds one text link at the end. */
+  notes?: Array<{ text: string; link?: [label: string, href: string] }>
 }
 
 function renderUpdateEmail(update: UpdateEmail, preview: boolean): EmailTemplate {
@@ -474,11 +476,23 @@ function renderUpdateEmail(update: UpdateEmail, preview: boolean): EmailTemplate
         `<tr><td style="padding:13px 0 13px 2px;border-top:1px solid #e3e9e0;font-family:${sans};font-size:16px;line-height:1.4;color:#253b31;">${escapeHtml(label)}</td></tr>`,
     )
     .join('')
+  const notes = update.notes ?? []
+  const notesHtml = notes.length
+    ? `<tr><td style="padding:24px 32px 0;">${notes
+        .map(
+          (n, i) =>
+            `<p style="margin:${i ? 14 : 0}px 0 0;font-family:${sans};font-size:15px;line-height:1.6;color:#253b31;">${escapeHtml(n.text)}${
+              n.link ? ` <a href="${n.link[1]}" style="color:#275a42;text-decoration:underline;">${escapeHtml(n.link[0])}</a>` : ''
+            }</p>`,
+        )
+        .join('')}</td></tr>`
+    : ''
+  const notesText = notes.map((n) => `${n.text}${n.link ? ` ${n.link[0]}: ${n.link[1]}` : ''}\n\n`).join('')
   const received = preview ? 'Preview of a Levy update.' : 'You are receiving this because you created a Levy account.'
   const text =
     `What is new in Levy\n\n${update.opening}\n\n` +
     update.items.map(([label]) => `- ${label}`).join('\n') +
-    `\n\nRead the full update: ${page}\n\n${feedback}\n\nMukela Katungu, founder of Levy\n\n` +
+    `\n\nRead the full update: ${page}\n\n${notesText}${feedback}\n\nMukela Katungu, founder of Levy\n\n` +
     `Levy gives legal information, not legal advice.\nPrivacy policy: ${privacyHref}\nUnsubscribe: reply to this email with "unsubscribe".`
 
   const html = `<!doctype html>
@@ -524,6 +538,7 @@ function renderUpdateEmail(update: UpdateEmail, preview: boolean): EmailTemplate
                 <a href="${page}" style="display:block;background:#275a42;color:#ffffff;text-decoration:none;font-family:${sans};font-size:16px;font-weight:700;line-height:1.2;padding:16px 22px;border-radius:10px;text-align:center;">Read the full update</a>
               </td>
             </tr>
+            ${notesHtml}
             <tr>
               <td style="padding:26px 32px 30px;">
                 <p style="margin:0;font-family:${sans};font-size:15px;line-height:1.6;color:#253b31;">${escapeHtml(feedback)}</p>
@@ -568,6 +583,35 @@ const NOVEMBER_2026: UpdateEmail = {
 
 export function renderNovemberUpdateEmail({ preview = false }: AnnouncementOptions = {}): EmailTemplate {
   return renderUpdateEmail(NOVEMBER_2026, preview)
+}
+
+const DECEMBER_2026: UpdateEmail = {
+  slug: 'december-2026',
+  month: 'December 2026',
+  subject: "Levy's December update: tested against ChatGPT and Claude",
+  opening: 'Hi, a short update from me on what changed in Levy since November:',
+  items: [
+    ['Levy tested against ChatGPT and Claude', 'tested'],
+    ['Check the authorities in your own draft', 'check-authorities'],
+    ['Citations that open at the section', 'citations-open'],
+    ['Tracked changes on your own Word draft', 'tracked-changes'],
+    ['Compare documents side by side', 'compare'],
+    ['Deadlines, court rules and writ papers', 'court-work'],
+    ['More law in the library', 'library'],
+  ],
+  notes: [
+    {
+      text: 'On the test: we asked Levy, ChatGPT and Claude the same 119 questions on Zambian law. Levy answered 101 correctly, ChatGPT 74 and Claude 55. Levy reads the Acts and judgments themselves and checks what is still in force.',
+      link: ['See every question and answer', 'https://www.levylegal.ai/benchmark'],
+    },
+    {
+      text: 'Levy has grown from 42 accounts to 62 since my last update. Next year we plan to start taking payments, and we are thinking of Levy Pro at about K100 a month, roughly 5 US dollars. I will write to you before anything changes.',
+    },
+  ],
+}
+
+export function renderDecemberUpdateEmail({ preview = false }: AnnouncementOptions = {}): EmailTemplate {
+  return renderUpdateEmail(DECEMBER_2026, preview)
 }
 
 export function renderTesterAnnouncementEmail({ preview = false }: AnnouncementOptions = {}): EmailTemplate {

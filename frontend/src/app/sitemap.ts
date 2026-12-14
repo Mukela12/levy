@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { listActs, SITE_URL } from '@/lib/server/corpus'
 import { answers } from '@/lib/server/answers'
 import { updates } from '@/lib/updates'
+import { bench } from '@/lib/benchmark'
 
 export const revalidate = 21600
 
@@ -20,6 +21,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/support`, changeFrequency: 'monthly', priority: 0.3 },
     { url: `${SITE_URL}/updates`, changeFrequency: 'monthly', priority: 0.6 },
   ]
+  entries.push({ url: `${SITE_URL}/benchmark`, lastModified: '2026-12-13', changeFrequency: 'monthly', priority: 0.7 })
+  for (const q of bench.questions) {
+    entries.push({ url: `${SITE_URL}/benchmark/${q.id}`, lastModified: '2026-12-13', changeFrequency: 'yearly', priority: 0.3 })
+  }
   for (const u of updates) {
     entries.push({ url: `${SITE_URL}/updates/${u.slug}`, lastModified: u.date, changeFrequency: 'yearly', priority: 0.5 })
   }

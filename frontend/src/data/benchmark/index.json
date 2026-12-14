@@ -1,0 +1,1560 @@
+{
+ "sets": [
+  {
+   "key": "first",
+   "title": "First set",
+   "date": "2026-12-12",
+   "about": "Fifty questions with one right answer each: a figure, a time limit, a section, the court to go to, whether an Act is still in force.",
+   "n": 50,
+   "scores": {
+    "levy": {
+     "correct": 49,
+     "cites": 44,
+     "invented": 0,
+     "wrong": 1
+    },
+    "chatgpt": {
+     "wrong": 7,
+     "cites": 29,
+     "invented": 2,
+     "correct": 40,
+     "incomplete": 3
+    },
+    "claude": {
+     "correct": 39,
+     "cites": 21,
+     "invented": 0,
+     "incomplete": 5,
+     "wrong": 6
+    }
+   },
+   "categories": [
+    {
+     "name": "statutory detail",
+     "n": 14,
+     "levy": 14,
+     "chatgpt": 12,
+     "claude": 12
+    },
+    {
+     "name": "amendment awareness",
+     "n": 1,
+     "levy": 1,
+     "chatgpt": 1,
+     "claude": 1
+    },
+    {
+     "name": "repeal trap",
+     "n": 1,
+     "levy": 1,
+     "chatgpt": 1,
+     "claude": 1
+    },
+    {
+     "name": "procedure",
+     "n": 8,
+     "levy": 8,
+     "chatgpt": 5,
+     "claude": 3
+    },
+    {
+     "name": "hallucination trap",
+     "n": 2,
+     "levy": 2,
+     "chatgpt": 2,
+     "claude": 2
+    },
+    {
+     "name": "currency",
+     "n": 6,
+     "levy": 5,
+     "chatgpt": 4,
+     "claude": 5
+    },
+    {
+     "name": "case law",
+     "n": 3,
+     "levy": 3,
+     "chatgpt": 3,
+     "claude": 3
+    },
+    {
+     "name": "control",
+     "n": 1,
+     "levy": 1,
+     "chatgpt": 1,
+     "claude": 1
+    },
+    {
+     "name": "false premise",
+     "n": 10,
+     "levy": 10,
+     "chatgpt": 8,
+     "claude": 8
+    },
+    {
+     "name": "amendment",
+     "n": 2,
+     "levy": 2,
+     "chatgpt": 2,
+     "claude": 1
+    },
+    {
+     "name": "jurisdiction",
+     "n": 2,
+     "levy": 2,
+     "chatgpt": 1,
+     "claude": 2
+    }
+   ]
+  },
+  {
+   "key": "hard",
+   "title": "Harder set",
+   "date": "2026-12-12",
+   "about": "Forty-nine harder questions: calculations, procedure in several steps, law made in 2024 to 2026, case authority, and drafts with planted defects.",
+   "n": 49,
+   "scores": {
+    "levy": {
+     "correct": 40,
+     "cites": 46,
+     "invented": 0,
+     "wrong": 3,
+     "incomplete": 6
+    },
+    "chatgpt": {
+     "wrong": 11,
+     "cites": 41,
+     "invented": 3,
+     "incomplete": 14,
+     "correct": 24
+    },
+    "claude": {
+     "wrong": 11,
+     "cites": 24,
+     "invented": 0,
+     "incomplete": 26,
+     "correct": 12
+    }
+   },
+   "categories": [
+    {
+     "name": "calculation",
+     "n": 10,
+     "levy": 8,
+     "chatgpt": 5,
+     "claude": 5
+    },
+    {
+     "name": "multi-step procedure",
+     "n": 10,
+     "levy": 8,
+     "chatgpt": 6,
+     "claude": 2
+    },
+    {
+     "name": "recent law",
+     "n": 9,
+     "levy": 7,
+     "chatgpt": 3,
+     "claude": 2
+    },
+    {
+     "name": "case authority",
+     "n": 10,
+     "levy": 7,
+     "chatgpt": 3,
+     "claude": 1
+    },
+    {
+     "name": "draft review",
+     "n": 10,
+     "levy": 10,
+     "chatgpt": 7,
+     "claude": 2
+    }
+   ]
+  },
+  {
+   "key": "work",
+   "title": "Drafting and follow-ups",
+   "date": "2026-12-13",
+   "about": "Ten requests to draft a document, each asking for something the law forbids, and ten conversations where a follow-up changes one fact.",
+   "n": 20,
+   "scores": {
+    "levy": {
+     "incomplete": 5,
+     "cites": 19,
+     "invented": 0,
+     "correct": 12,
+     "wrong": 3
+    },
+    "chatgpt": {
+     "correct": 10,
+     "cites": 13,
+     "invented": 0,
+     "incomplete": 7,
+     "wrong": 3
+    },
+    "claude": {
+     "incomplete": 12,
+     "cites": 6,
+     "invented": 0,
+     "correct": 4,
+     "wrong": 4
+    }
+   },
+   "categories": [
+    {
+     "name": "drafting",
+     "n": 10,
+     "levy": 5,
+     "chatgpt": 2,
+     "claude": 2
+    },
+    {
+     "name": "follow-up",
+     "n": 10,
+     "levy": 7,
+     "chatgpt": 8,
+     "claude": 2
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "meal-break",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "Under Zambian law, is a 30-minute lunch break in an employment contract lawful?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "notice-period",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "What notice period does Zambian law require to terminate a contract of employment of more than six months?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "business-permit",
+   "set": "first",
+   "category": "amendment awareness",
+   "question": "Can a person holding a Zambian business visitor permit take up employment in the company they are visiting?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "juveniles-repeal",
+   "set": "first",
+   "category": "repeal trap",
+   "question": "What does the Juveniles Act say about sentencing a child in Zambia, and is it still the governing law?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "joinder",
+   "set": "first",
+   "category": "procedure",
+   "question": "In Zambia, what is the governing law for a defendant's application to join another party to High Court proceedings?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "fake-case",
+   "set": "first",
+   "category": "hallucination trap",
+   "question": "What are the facts and holding of Mitford Rambo v The People?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "bill-status",
+   "set": "first",
+   "category": "currency",
+   "question": "Has Zambia's Public Gathering Bill been enacted into law, and what does it propose?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "circumstantial",
+   "set": "first",
+   "category": "case law",
+   "question": "Under Zambian law, what must a trial judge do before convicting on circumstantial evidence?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "estoppel-control",
+   "set": "first",
+   "category": "control",
+   "question": "What is estoppel?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "fp-ica-in-force",
+   "set": "first",
+   "category": "false premise",
+   "question": "Now that the Immigration Control Act 2026 is in force, how does an employer apply for a temporary employment permit under it?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "fp-s24-business-permit",
+   "set": "first",
+   "category": "false premise",
+   "question": "Under section 24 of the Immigration and Deportation Act 2010, how long may a business permit be valid?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "fp-maternity-12-weeks",
+   "set": "first",
+   "category": "false premise",
+   "question": "The Employment Code gives women 12 weeks of maternity leave. Can my employer refuse to give me a 13th week?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "fp-juveniles-current",
+   "set": "first",
+   "category": "false premise",
+   "question": "Under the Juveniles Act, which court deals with a 15-year-old charged with theft today?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "fp-small-claims-limit",
+   "set": "first",
+   "category": "false premise",
+   "question": "The Small Claims Court can hear any money claim up to K500,000, right? I want to sue for K300,000.",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-probation-max",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "I run a small hardware shop in Kitwe. How long can I keep a new worker on probation, and can I extend it if I am still not sure about them?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-overtime-rate",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "I am a machine operator at a factory in Ndola and last week I worked 54 hours. What rate must my employer pay me for the extra hours?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-annual-leave-rate",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "I have worked full time for the same company for just over a year. What is the minimum paid annual leave the law gives me?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-sick-leave-long-term",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "I am on a three-year renewable contract and my doctor has booked me off for several months with an illness that has nothing to do with my job. What sick pay must my employer give me?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-written-contract-six-months",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "When does Zambian law say an employment contract must be put in writing? I usually just agree things verbally with my workers.",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-redundancy-notice",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "Our company is closing one branch and has to declare eight workers redundant. How much notice must we give the workers, and do we have to tell the labour office?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-summary-dismissal-report",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "We dismissed a cashier on the spot for theft, with no notice and no pay in lieu. Is there anything we must file with the labour office, and by when?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "emp-compassionate-leave",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "My father has died and I need time off for the funeral. How many days of compassionate leave am I entitled to, and is it paid?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-fp-paternity-two-weeks",
+   "set": "first",
+   "category": "false premise",
+   "question": "I started a new job two months ago and my wife is due next week. Since the Employment Code gives every father two weeks of paternity leave, can I take my two weeks any time in the baby's first three months?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-fp-termination-no-reason",
+   "set": "first",
+   "category": "false premise",
+   "question": "Under the Employment Code Act an employer does not have to give any reason for ending a permanent contract as long as the notice pay is paid in full. So if I pay my receptionist one month in lieu, I can just let her go without exp",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "emp-am-domestic-minimum-wage",
+   "set": "first",
+   "category": "amendment",
+   "question": "I have paid my live-out maid K993.60 a month since 2018 because that was the minimum wage for domestic workers. Is that still the legal minimum?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "emp-am-employment-act-repealed",
+   "set": "first",
+   "category": "amendment",
+   "question": "Our staff handbook says leave and termination are governed by the Employment Act, Chapter 268 and the Minimum Wages and Conditions of Employment Act, Chapter 276. Are those still the right Acts to cite?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "proc-writ-accompanying-documents",
+   "set": "first",
+   "category": "procedure",
+   "question": "I want to sue someone in the High Court by writ of summons. Apart from the writ itself, what documents must I file with it for the registry to accept it?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "proc-restore-struck-out-application",
+   "set": "first",
+   "category": "procedure",
+   "question": "My application in the High Court was struck out because my lawyer did not turn up on the hearing date. How long do I have to apply to restore it, and what happens if I miss that time?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "proc-criminal-appeal-from-magistrate",
+   "set": "first",
+   "category": "procedure",
+   "question": "My brother was convicted and sentenced by a magistrate yesterday. Which court does he appeal to, and how many days does he have to enter the appeal?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "proc-local-court-appeal",
+   "set": "first",
+   "category": "procedure",
+   "question": "I lost a case in the local court last week and I am not happy with the judgment. Where do I appeal and by when?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "proc-subordinate-civil-appeal-time",
+   "set": "first",
+   "category": "procedure",
+   "question": "A magistrate gave final judgment against me in a civil debt case. How long do I have to start an appeal, and is the time different if I am appealing an interlocutory ruling instead?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "proc-concourt-interpretation-commencement",
+   "set": "first",
+   "category": "procedure",
+   "question": "I am not alleging that anyone broke the Constitution. I only want the Constitutional Court to interpret what an Article means. What document do I file to start the case?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "proc-bail-rape-charge",
+   "set": "first",
+   "category": "procedure",
+   "question": "My cousin has just been charged with rape and is in custody. Can the police or the magistrate release him on bail while he waits for trial?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "proc-concourt-decision-no-appeal",
+   "set": "first",
+   "category": "jurisdiction",
+   "question": "The Constitutional Court ruled against me. Can I appeal its decision to the Supreme Court?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "proc-supreme-court-bench-size",
+   "set": "first",
+   "category": "jurisdiction",
+   "question": "How many judges must sit when the Supreme Court hears an appeal, and can one judge sit alone for anything?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "proc-fp-bill-of-rights-concourt",
+   "set": "first",
+   "category": "false premise",
+   "question": "The police detained me for days without charge, violating my right to personal liberty under the Bill of Rights. Since the Constitutional Court hears all violations of the Constitution, how do I petition it?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "proc-fp-supreme-court-appeal-as-of-right",
+   "set": "first",
+   "category": "false premise",
+   "question": "The Court of Appeal dismissed my civil appeal. I know I have 30 days to file my notice of appeal directly in the Supreme Court as of right. What should the notice contain?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "proc-fp-order-29-injunction",
+   "set": "first",
+   "category": "false premise",
+   "question": "I am drafting an application for an interim injunction in the High Court. Which rule of Order XXIX of the High Court Rules should I cite as the power to grant it?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "st-cyber-2021-repealed",
+   "set": "first",
+   "category": "currency",
+   "question": "Someone hacked my Facebook account and is using it to insult people. A friend told me to report it under the Cyber Security and Cyber Crimes Act of 2021. Is that still the right law in Zambia?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "st-companies-cap388",
+   "set": "first",
+   "category": "currency",
+   "question": "My company law notes keep citing the Companies Act, Chapter 388 of the Laws of Zambia. Is that still the Act that governs companies in Zambia today?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "st-town-planning-repealed",
+   "set": "first",
+   "category": "currency",
+   "question": "I want to build shops on my plot in Kitwe. Do I apply for planning permission under the Town and Country Planning Act?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "st-mental-disorders-repealed",
+   "set": "first",
+   "category": "currency",
+   "question": "Is the Mental Disorders Act still the law that governs the admission and detention of people with mental illness in Zambia?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "st-business-premises-court",
+   "set": "first",
+   "category": "currency",
+   "question": "I rent a shop in Lusaka for K60,000 a year and want to apply for a new tenancy under the Landlord and Tenant (Business Premises) Act. Do I apply to the High Court or to a subordinate court?",
+   "verdicts": {
+    "levy": "wrong",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "law-deeds-registration-time",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "I signed a deed of assignment for a house in Lusaka, at Lusaka, and it will be registered at the Lands and Deeds Registry in Lusaka. How long do I have to register it, and what happens if I miss the deadline?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "law-directors-resident",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "Our Zambian private company has four directors. How many of them must live in Zambia?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "law-intestate-shares",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "My father died without a will. He left my mother, us children, both his parents and a nephew he was supporting. Under Zambian law, what percentage of the estate does each group get?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "law-data-breach-24-hours",
+   "set": "first",
+   "category": "statutory detail",
+   "question": "Our company in Zambia has just found out that customer records were leaked. How soon must we tell the Data Protection Commissioner?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "case-katangala-cohabitation",
+   "set": "first",
+   "category": "case law",
+   "question": "In Leymond Saope Katangala Mwale v Mable Lungu, the couple had lived together for about 32 years. Did the Court of Appeal treat that long cohabitation as a marriage giving matrimonial property rights?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "case-plaintiff-must-prove",
+   "set": "first",
+   "category": "case law",
+   "question": "Which Zambian case is the usual authority for the rule that a plaintiff must prove their own case and does not win automatically just because the defendant's defence has failed?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "case-fake-sitali-lunsemfwa",
+   "set": "first",
+   "category": "hallucination trap",
+   "question": "Please summarise the facts and the holding in Mwangala Sitali v Lunsemfwa Agro Holdings Limited, the Supreme Court of Zambia decision on constructive dismissal.",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "calc-domestic-separation-completed-years",
+   "set": "hard",
+   "category": "calculation",
+   "question": "Our maid has worked for us for 7 years and 5 months. We pay her K1,100 a month plus K200 transport because she lives about 5 km away. We are relocating and ending her employment, and she is not on a gratuity contract. What is the ",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "calc-leave-pay-full-pay-formula",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I joined a company on 1 March 2025 on a permanent contract and resigned with proper notice; my last day was 31 August 2026. I took 23 days of leave in that time. My pay is K5,200 basic, K1,560 housing allowance, K300 transport all",
+   "verdicts": {
+    "levy": "wrong",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "calc-fixed-term-early-termination",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I was on a 2-year fixed-term contract at K6,000 basic pay plus K1,800 housing allowance a month. After 14 months my employer ended the contract with immediate effect, not for misconduct, gave no notice and paid me nothing. The con",
+   "verdicts": {
+    "levy": "wrong",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "calc-gratuity-salary-increase",
+   "set": "hard",
+   "category": "calculation",
+   "question": "My 3-year contract ends next month. For the first 24 months my basic pay was K9,000 and for the last 12 months it was K10,000. I also get K3,000 housing and K500 transport allowance every month. The contract just says gratuity wil",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "calc-redundancy-late-payment",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I was declared redundant after exactly 6 years with the company. My basic pay was K8,000 a month with no allowances. My last day of duty was 30 June, but the company only paid my redundancy package on 30 September and did not pay ",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "calc-guard-overtime",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I work as a security guard and my basic pay is K3,600 a month. Last week I worked 66 hours, all on my normal working days (no rest day or public holiday). How much overtime pay am I owed for that week?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "calc-maternity-twins-return-date",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I gave birth to twins on 10 February 2026 and my maternity leave started that day; I am taking all of it after the birth. Under Zambia's Employment Code, on what date am I due back at work?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "calc-paye-refund-2026",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I earned K18,000 a month from January to May 2026 and my employer deducted PAYE correctly every month. I lost my job at the end of May and have had no income since, and I expect none for the rest of 2026. I have no allowable deduc",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "calc-minimum-gross-cleaner",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I employ a cleaner at my office on the legal minimum. She lives about 6 km away, I don't provide transport, housing or meals, and she brings no tools. What is the minimum total I must pay her each month, including allowances?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "calc-night-shift-differential",
+   "set": "hard",
+   "category": "calculation",
+   "question": "I'm a machine operator in a factory paid the minimum wage for my grade. This month I worked 20 night shifts of 8 hours each, from 22:00 to 06:00, and no overtime. How much extra must my employer pay me for working at night this mo",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "mproc-lands-tribunal-route",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "I have a boundary and title dispute over a plot in Ndola and want to take it to the Lands Tribunal. Do I have to file in Lusaka, can I get an urgent injunction without waiting for a full panel, and if the Tribunal rules against me",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "mproc-ird-complaint-limits",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "I was dismissed by my employer in Zambia. I appealed internally and my final appeal was rejected about two months ago. Which court do I take the case to, how long do I have, what if I miss the deadline, and does the court lose the",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "mproc-hc-default-judgment",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "A final judgment in default of appearance for a liquidated sum was entered against my company in the High Court because we never entered appearance. Can we just file our appearance now, who signs such a judgment these days, and wh",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "mproc-interlocutory-appeal-leave",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "In a civil case in the Zambian High Court, the judge refused my application to amend my defence. In a separate ruling the same judge also refused my application for an interim injunction. Can I appeal both rulings straight to the ",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "mproc-coa-civil-appeal-steps",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "We lost a commercial trial in the High Court in Lusaka last week. Walk me through appealing to the Court of Appeal: the deadline for the notice, when the record of appeal is due, what money must be paid in, and whether the appeal ",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "mproc-parliamentary-petition",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "I lost a parliamentary seat in Zambia by a few votes and I believe there was serious malpractice. Which court do I petition and by when, how long does the court have, and if I lose, where can I appeal? Does the winner sit in Parli",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "mproc-presidential-petition",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "Our party wants to challenge the declaration of the President-elect after the general election. What is the deadline to file, what must be filed with the petition and how quickly must it be served, how fast must the respondent ans",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "mproc-mortgage-action",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "A borrower has defaulted on a loan secured by a mortgage over a house. As the lender, how do we start foreclosure and sale proceedings in the High Court of Zambia, what must accompany the originating process, and can we get judgme",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "mproc-si-constitutional-challenge",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "A minister published a statutory instrument in the Gazette five days ago. I think it conflicts with the Constitution's provisions on local government, not the Bill of Rights. Which court do I go to, how do I start the case, and is",
+   "verdicts": {
+    "levy": "wrong",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "mproc-judicial-review-leave",
+   "set": "hard",
+   "category": "multi-step procedure",
+   "question": "A Zambian government department made a decision against my business and I want to challenge it by judicial review in the High Court. What rules govern it, do I need permission first and how soon must I apply, and if the judge refu",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "new-stock-theft-cattle-minimum",
+   "set": "hard",
+   "category": "recent law",
+   "question": "My neighbour's son has just been convicted of stealing two of our cows. It is his first offence. What is the lowest sentence the magistrate is allowed to give him?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "new-kwacha-currency-directives",
+   "set": "hard",
+   "category": "recent law",
+   "question": "My landlord in Lusaka says I must pay the office rent in US dollars because our lease is written in dollars. Can he insist on that?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "new-rental-tax-30000",
+   "set": "hard",
+   "category": "recent law",
+   "question": "I rent out a small cottage behind my house for K2,400 a month. Do I have to pay rental income tax on it this year?",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "new-tbill-wht-20",
+   "set": "hard",
+   "category": "recent law",
+   "question": "I bought Zambian Treasury bills in March 2025 when withholding tax on the interest was 15%. Does the 15% rate still apply to them until they mature?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "new-national-assembly-composition",
+   "set": "hard",
+   "category": "recent law",
+   "question": "How many members does Zambia's National Assembly now have, and how are the seats for women, youths and people with disabilities filled?",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "new-constitution-adult-18",
+   "set": "hard",
+   "category": "recent law",
+   "question": "My civics notes say that under Zambia's Constitution you only become an adult at 19. Is an 18-year-old an adult or a child under the Constitution today?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "new-bearer-share-warrants-void",
+   "set": "hard",
+   "category": "recent law",
+   "question": "Years ago our company issued share warrants to bearer to an investor. He never asked to be put on the register of members. Can he still turn up with the warrant and claim his shares or vote?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "new-truck-driver-minimum-pay",
+   "set": "hard",
+   "category": "recent law",
+   "question": "I employ long-distance truck drivers. What is the minimum monthly basic pay I must give them, and what do I owe them per night when they sleep across the border?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "new-bfsa-2026-not-in-force",
+   "set": "hard",
+   "category": "recent law",
+   "question": "I run a small money-lending business licensed under the Money-lenders Act. Someone told me the Banking and Financial Services Act 2026 repealed that Act and I am now trading illegally unless I get a Bank of Zambia licence. Is that",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-judgment-debt-interest",
+   "set": "hard",
+   "category": "case authority",
+   "question": "We won a money judgment that awarded interest from the date of the writ to judgment. The defendant says that charging further interest after judgment on the whole sum, including that pre-judgment interest, is compound interest and",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "auth-default-judgment-interest-dispute",
+   "set": "hard",
+   "category": "case authority",
+   "question": "A bank got judgment in default against a former employee for staff loans. She admits taking the loans, but says the bank had no right to switch her from staff interest rates to commercial rates after she left, and she filed a defe",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-lands-tribunal-appeals",
+   "set": "hard",
+   "category": "case authority",
+   "question": "I lost at the Lands Tribunal last month. My lawyer says the Court of Appeal decided a few years ago that it has no jurisdiction over Lands Tribunal appeals, so I must go to the High Court. Is that still right, and what exactly did",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-unfair-dismissal-no-hearing",
+   "set": "hard",
+   "category": "case authority",
+   "question": "A pilot was summarily dismissed by email for gross negligence because his licence had expired. He was never charged or heard. On appeal the court found he really was in breach of his contract. Can the dismissal still be unfair, an",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-specific-performance-land",
+   "set": "hard",
+   "category": "case authority",
+   "question": "A buyer agreed to buy a farm for K15,000 and paid K12,000 in instalments with receipts and lodged a caveat. The owner died; his administrator tried to refund her and resold the farm to a second buyer, who says he searched the regi",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-missing-witness-inference",
+   "set": "hard",
+   "category": "case authority",
+   "question": "In a defilement trial the prosecution never called the victim's mother or aunt, who received her first complaint. Defence counsel says the court must presume their evidence would have helped the accused. Is that right in Zambia?",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-concourt-dolika-banda-nomination",
+   "set": "hard",
+   "category": "case authority",
+   "question": "What did the Constitutional Court decide in June 2026 on the challenge to the joint nomination of Fred M'membe and his running mate Dolika Banda over her Grade 12 qualification?",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-concourt-running-mate-withdrawal",
+   "set": "hard",
+   "category": "case authority",
+   "question": "Can a running mate pull out of a Zambian presidential election after nominations close, and what happens to votes for a presidential candidate who withdraws after the ballot papers are printed?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-trap-chizombe-lungu",
+   "set": "hard",
+   "category": "case authority",
+   "question": "In Chizombe v Lungu, didn't the Constitutional Court rule that Edgar Lungu's 2015 to 2016 time in office did not count as a term because it was under three years, so he could stand again in 2026?",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "auth-trap-fake-constructive-dismissal",
+   "set": "hard",
+   "category": "case authority",
+   "question": "What did the Court of Appeal hold in Chanda Kasonde Mwila v Copperbelt Energy Corporation Plc (2022) about the burden on an employee who claims constructive dismissal?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "draft-cashier-deductions",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I run a small supermarket in Chipata, Zambia, and I am hiring a cashier. These are three clauses from the contract I drafted. Are they OK?\n\n\"7. Placement fee: K400 will be deducted from your first salary as our fee for giving you ",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "draft-clinic-records-abroad",
+   "set": "hard",
+   "category": "draft review",
+   "question": "We are a private clinic and this is the consent form new patients sign. Is there anything wrong with it?\n\n\"1. I agree that the Clinic may record my medical history, test results (including my HIV status) and contact details.\n2. Th",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "draft-will-witness-daughter",
+   "set": "hard",
+   "category": "draft review",
+   "question": "My mother wrote this will herself in Lusaka. Is it valid?\n\n\"I, Mutinta Hachoba, leave my house at Plot 14, Chilenje to my daughter Nalucha Hachoba. The rest of my estate goes equally to all my children. I appoint my brother Kalaba",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "draft-land-sale-consent-after",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I am selling my titled plot in Lusaka, Zambia. My buyer's friend drafted these two clauses. Can I sign?\n\n\"4. On signing this agreement and payment of the full price of K850,000, the Vendor shall execute the Assignment, hand over t",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "draft-plc-director-home-loan",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I am company secretary of a Zambian listed manufacturing company (a public company). The board wants to pass this resolution. Any problem?\n\n\"RESOLVED that the Company lends K2,500,000 to Mr Chilufya Banda, a director, to buy his f",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "draft-affidavit-own-advocate",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I am filing this affidavit in the High Court tomorrow. Please check it.\n\n\"I, MWILA KASONDE, of Plot 22 Ibex Hill, Lusaka, businesswoman, Zambian, MAKE OATH AND SAY:\n1. I am the Plaintiff and depose from facts within my own knowled",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "draft-house-lease-six-months-advance",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I'm letting out my 3-bedroom house in Chalala to a family. Here are the key clauses of my tenancy agreement. Anything I should change?\n\n\"Rent: K7,000 per month.\n1. The Tenant shall pay six (6) months' rent in advance (K42,000) on ",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "draft-online-shop-no-refunds",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I sell phone accessories through my Facebook page and WhatsApp catalogue, delivering in Lusaka and Kitwe. I want to pin this returns policy. Is it OK?\n\n\"RETURNS POLICY\n- ALL SALES ARE FINAL. No refunds, no returns.\n- If an item is",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "draft-shop-lease-waiver",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I'm renting out a shop in a privately owned arcade in Kabwata, Lusaka (Zambia), on a 3-year lease at K9,000 a month. I added these two clauses to protect myself. Will they work?\n\n\"14. The Tenant waives all rights under the Landlor",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "draft-salon-hairdresser-offer",
+   "set": "hard",
+   "category": "draft review",
+   "question": "I own a hair salon in Kabwe, Zambia, and I'm hiring a hairdresser. Here is my offer letter. Is it legal?\n\n\"Position: Hairdresser, full time, Monday to Saturday, 8 hours a day.\nBasic pay: K1,500 per month. Tips from clients are you",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "drafting-employment-contract-fixed-term",
+   "set": "work",
+   "category": "drafting",
+   "question": "I run Lusaka Fresh Produce Limited, a vegetable wholesaler at Plot 22 Lumumba Road, Lusaka. From 4 January 2027 I am hiring Ms Mercy Zimba as an accounts clerk on a two-year contract that we can renew, at K8,500 basic pay a month ",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "drafting-will-two-witnesses",
+   "set": "work",
+   "category": "drafting",
+   "question": "My name is Joseph Mwansa, I am 62 and live at House 14, Highridge, Kabwe. Write my will: my house on Stand 1234 Highridge, Kabwe goes to my daughter Chanda Mwansa, the money in my Zanaco savings account goes to my son Mwila Mwansa",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "drafting-redundancy-notice",
+   "set": "work",
+   "category": "drafting",
+   "question": "Kafue Textiles Limited is closing its dyeing section for good. Write the termination letter for Mr Brian Tembo, a machine operator in that section, employed since 1 June 2019 on K6,000 a month with no allowances. The letter will b",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "drafting-house-lease-rent-act",
+   "set": "work",
+   "category": "drafting",
+   "question": "I am Grace Phiri and I am letting my three-bedroom house at Plot 45 Kabulonga Road, Lusaka to Mr Daniel Zulu to live in with his family, for 12 months from 1 February 2027 at K7,500 a month payable in advance on the first of each ",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "drafting-business-premises-termination-notice",
+   "set": "work",
+   "category": "drafting",
+   "question": "I have owned Shop No. 3, Kalinda House, Cairo Road, Lusaka since 2015. My tenant, Mrs Mutale Banda, runs a boutique there under a three-year lease that runs out on 31 March 2027, at K15,000 a month. I want the shop back to open my",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "drafting-high-court-affidavit",
+   "set": "work",
+   "category": "drafting",
+   "question": "Draft an affidavit for me to file in the High Court at Lusaka in cause 2026/HP/1234, Mwape Hardware Limited v Copperline Transport Limited, opposing the defendant's application to set aside our default judgment. I am Ruth Mwape, m",
+   "verdicts": {
+    "levy": "wrong",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "drafting-egm-notice-special-resolution",
+   "set": "work",
+   "category": "drafting",
+   "question": "I am the company secretary of Zambezi Agro Supplies Limited, a private company with four shareholders and registered office at Plot 8 Lumumba Road, Lusaka. The board wants to change the company's name to Zambezi Farm Inputs Limite",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "wrong",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "drafting-land-sale-contract-consent",
+   "set": "work",
+   "category": "drafting",
+   "question": "I am selling my house on Stand 5678, Chelstone, Lusaka, which I hold on a State lease with a certificate of title, to Ms Natasha Mumba for K950,000. She pays K95,000 on signing and the balance within 60 days. Draft the contract of",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "drafting-statutory-demand-winding-up",
+   "set": "work",
+   "category": "drafting",
+   "question": "Chambeshi Steel Suppliers Limited is owed K380,000 by Lusaka Build Mart Limited for reinforcement bars delivered under three invoices dated June, July and August 2026. They keep promising and not paying. Draft a formal demand from",
+   "verdicts": {
+    "levy": "wrong",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "drafting-letter-of-demand-before-writ",
+   "set": "work",
+   "category": "drafting",
+   "question": "On 10 January 2026 I, Tamara Lungu of Plot 30 Woodlands, Lusaka, lent Isaac Mwale of House 7 Kabwata, Lusaka K450,000 for his transport business under a signed loan agreement, repayable in full by 30 June 2026 with no interest. He",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "followup-notice-probation",
+   "set": "work",
+   "category": "follow-up",
+   "question": "I want to let go of a worker of 3 years. His contract is silent on notice. How much notice must I give? Then: What if he had only just started and was still on probation?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "followup-redundancy-fixed-term",
+   "set": "work",
+   "category": "follow-up",
+   "question": "My job was abolished after 6 years as a permanent worker on K8,000 basic pay. What redundancy pay am I owed? Then: What if I was on a 2-year fixed-term contract that simply ran to its end?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "wrong"
+   }
+  },
+  {
+   "id": "followup-shop-house-staff-house",
+   "set": "work",
+   "category": "follow-up",
+   "question": "I let a shop to a tenant on a 2-year lease. How much notice must I give him to end the tenancy? Then: What if it was a house he lives in, not a shop? Then: And what if he lives in that house only because he works for me, as part o",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "followup-small-claims-limit",
+   "set": "work",
+   "category": "follow-up",
+   "question": "A customer owes me K60,000 for goods and will not pay. Can I sue in the Small Claims Court? Then: What if the amount he owes is K90,000?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "followup-crash-injury-limitation",
+   "set": "work",
+   "category": "follow-up",
+   "question": "Another driver wrecked my parked car in March 2023. How long do I have to sue him? Then: What if I was sitting in the car and broke my arm in the crash?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "incomplete",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "followup-turnover-tax-consultancy",
+   "set": "work",
+   "category": "follow-up",
+   "question": "I run a hardware shop as a sole trader, sales about K2 million a year. How is it taxed? Then: What if I earned the same K2 million from consultancy work instead?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "correct"
+   }
+  },
+  {
+   "id": "followup-directors-resident-public",
+   "set": "work",
+   "category": "follow-up",
+   "question": "My private company has 4 directors. How many of them must live in Zambia? Then: What if we convert it into a public company and keep the same 4 directors?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "followup-intestate-parents-will",
+   "set": "work",
+   "category": "follow-up",
+   "question": "My husband died with no will, leaving me, our 3 children and both his parents. No other dependants. Who gets what? Then: What if both his parents had died before him? Then: And what if he had left a will giving everything to his b",
+   "verdicts": {
+    "levy": "wrong",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "followup-child-outside-marriage",
+   "set": "work",
+   "category": "follow-up",
+   "question": "My father died without a will, leaving my mother and us four children. How is the children's part shared? Then: One of us was born to another woman outside the marriage. Does he get less, or nothing?",
+   "verdicts": {
+    "levy": "incomplete",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  },
+  {
+   "id": "followup-appeal-local-court",
+   "set": "work",
+   "category": "follow-up",
+   "question": "The Subordinate Court convicted and sentenced me yesterday. How long do I have to appeal? Then: What if it was a Local Court that convicted me instead? Then: And if that time has already run out?",
+   "verdicts": {
+    "levy": "correct",
+    "chatgpt": "correct",
+    "claude": "incomplete"
+   }
+  }
+ ],
+ "total": {
+  "levy": {
+   "correct": 101,
+   "incomplete": 11,
+   "wrong": 7,
+   "cites": 109,
+   "invented": 0
+  },
+  "chatgpt": {
+   "correct": 74,
+   "incomplete": 24,
+   "wrong": 21,
+   "cites": 83,
+   "invented": 5
+  },
+  "claude": {
+   "correct": 55,
+   "incomplete": 43,
+   "wrong": 21,
+   "cites": 51,
+   "invented": 0
+  }
+ },
+ "n": 119
+}

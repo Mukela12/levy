@@ -3,6 +3,7 @@ import { sendLevyEmail } from '@/lib/email/resend'
 import {
   renderCitationUpdateEmail,
   renderNovemberUpdateEmail,
+  renderDecemberUpdateEmail,
   renderOctoberUpdateEmail,
   renderProductUpdateEmail,
 } from '@/lib/email/templates'
@@ -33,8 +34,9 @@ const EDITIONS = {
   citations: renderCitationUpdateEmail,
   'october-2026': renderOctoberUpdateEmail,
   'november-2026': renderNovemberUpdateEmail,
+  'december-2026': renderDecemberUpdateEmail,
 } as const
-const LATEST_EDITION: keyof typeof EDITIONS = 'november-2026'
+const LATEST_EDITION: keyof typeof EDITIONS = 'december-2026'
 
 // 30 sends at 150ms apart is under 7 a second, comfortably inside Resend's 10.
 const SEND_INTERVAL_MS = 150

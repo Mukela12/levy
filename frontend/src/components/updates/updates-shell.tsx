@@ -30,6 +30,7 @@ export function UpdatesShell({ children }: { children: React.ReactNode }) {
         <div className="lu-wrap">
           <nav aria-label="More of Levy">
             <Link href="/updates">Updates</Link>
+            <Link href="/benchmark">How Levy is tested</Link>
             <Link href="/answers">Common questions</Link>
             <Link href="/acts">All Acts</Link>
             <Link href="/support">Help and support</Link>
