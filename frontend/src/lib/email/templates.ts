@@ -585,33 +585,261 @@ export function renderNovemberUpdateEmail({ preview = false }: AnnouncementOptio
   return renderUpdateEmail(NOVEMBER_2026, preview)
 }
 
-const DECEMBER_2026: UpdateEmail = {
+/*
+ * The monthly letter (December 2026 onwards). Mukela found the short list too
+ * plain on a phone: he asked for something people read to the end, that looks
+ * official, shows how Levy has changed month by month, and tells new people
+ * who builds it. So this is one column with no card inside a card: the month's
+ * main news with its figures, each change with a sentence, the record since
+ * May, and a note from the founder. The subject and the first-person opening
+ * keep the form that reached Gmail's Updates tab in November.
+ */
+const FOUNDER_PHOTO_URL = 'https://avatars.githubusercontent.com/u/65640620?v=4&s=160'
+
+type UpdateLetter = {
+  slug: string
+  month: string
+  /** Which monthly email this is, counting from July 2026. */
+  issue: number
+  subject: string
+  opening: string
+  lead: {
+    title: string
+    text: string
+    /** Name and score, best first. The first bar is green. */
+    scores: Array<[name: string, score: number]>
+    outOf: number
+    caption: string
+    why: string
+    link: [label: string, href: string]
+  }
+  itemsTitle: string
+  items: Array<[title: string, line: string]>
+  recordTitle: string
+  record: Array<[month: string, line: string]>
+  founder: string[]
+  thanks: string
+}
+
+function renderUpdateLetter(u: UpdateLetter, preview: boolean): EmailTemplate {
+  const page = `${UPDATES_URL}/${u.slug}`
+  const subject = preview ? `Preview | ${u.subject}` : u.subject
+  const unsubscribeHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Unsubscribe from Levy updates')}`
+  const privacyHref = 'https://www.levylegal.ai/privacy'
+  const serif = "Georgia,'Times New Roman',serif"
+  const sans = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+  const ink = '#1f3329'
+  const soft = '#4f6157'
+  const green = '#275a42'
+  const gold = '#8a611a'
+  const rule = '#dce3d9'
+  const received = preview ? 'Preview of a Levy update.' : 'You are receiving this because you created a Levy account.'
+  const pad = 'padding-left:32px;padding-right:32px;'
+  const h2 = (t: string) =>
+    `<h2 style="margin:0;padding-top:26px;border-top:1px solid ${rule};font-family:${serif};font-weight:400;font-size:22px;line-height:1.25;color:${ink};">${escapeHtml(t)}</h2>`
+
+  const scores = u.lead.scores
+    .map(([name, score], i) => {
+      const width = Math.round((score / u.lead.outOf) * 100)
+      return `<tr>
+                    <td width="76" style="padding:7px 0;font-family:${sans};font-size:15px;line-height:1.3;font-weight:${i ? 400 : 700};color:${ink};">${escapeHtml(name)}</td>
+                    <td style="padding:7px 0;">
+                      <table role="presentation" width="${width}%" cellspacing="0" cellpadding="0"><tr><td height="12" style="height:12px;background:${i ? '#a9b5ac' : green};font-size:0;line-height:0;">&nbsp;</td></tr></table>
+                    </td>
+                    <td width="46" align="right" style="padding:7px 0;font-family:${serif};font-size:22px;line-height:1;color:${ink};">${score}</td>
+                  </tr>`
+    })
+    .join('')
+
+  const items = u.items
+    .map(
+      ([title, line], i) =>
+        `<tr><td style="padding:${i ? 14 : 0}px 0 0;font-family:${sans};font-size:16px;line-height:1.5;color:${soft};"><strong style="font-weight:700;color:${ink};">${escapeHtml(title)}.</strong> ${escapeHtml(line)}</td></tr>`,
+    )
+    .join('')
+
+  const record = u.record
+    .map(
+      ([month, line], i) =>
+        `<tr>
+                    <td width="104" valign="top" style="padding:${i ? 11 : 0}px 0 0;font-family:${sans};font-size:12px;line-height:24px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:${gold};">${escapeHtml(month)}</td>
+                    <td valign="top" style="padding:${i ? 11 : 0}px 0 0;font-family:${sans};font-size:16px;line-height:24px;color:${ink};">${escapeHtml(line)}</td>
+                  </tr>`,
+    )
+    .join('')
+
+  const founder = u.founder
+    .map(
+      (para, i) =>
+        `<p style="margin:${i ? 12 : 0}px 0 0;font-family:${sans};font-size:16px;line-height:1.6;color:${ink};">${escapeHtml(para)}</p>`,
+    )
+    .join('')
+
+  const text =
+    `Levy, ${u.month}\n\n${u.opening}\n\n` +
+    `${u.lead.title.toUpperCase()}\n${u.lead.text}\n` +
+    u.lead.scores.map(([name, score]) => `  ${name}: ${score} of ${u.lead.outOf}`).join('\n') +
+    `\n${u.lead.caption}\n\n${u.lead.why}\n${u.lead.link[0]}: ${u.lead.link[1]}\n\n` +
+    `${u.itemsTitle.toUpperCase()}\n` +
+    u.items.map(([title, line]) => `- ${title}. ${line}`).join('\n') +
+    `\n\nRead the full update: ${page}\n\n` +
+    `${u.recordTitle.toUpperCase()}\n` +
+    u.record.map(([month, line]) => `${month}: ${line}`).join('\n') +
+    `\nEvery update: ${UPDATES_URL}\n\n` +
+    `WHO BUILDS LEVY\n${u.founder.join('\n\n')}\n\n${u.thanks}\n\nMukela Katungu\nFounder of Levy, Lusaka\n\n` +
+    `Levy gives legal information, not legal advice.\nPrivacy policy: ${privacyHref}\nUnsubscribe: reply to this email with "unsubscribe".`
+
+  const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>${escapeHtml(u.subject)}</title>
+    <style>
+      @media only screen and (max-width: 620px) {
+        .lx-outer { padding: 0 !important; }
+        .lx-page { border-left: 0 !important; border-right: 0 !important; }
+        .lx-pad { padding-left: 22px !important; padding-right: 22px !important; }
+        .lx-h1 { font-size: 28px !important; }
+      }
+    </style>
+  </head>
+  <body style="margin:0;padding:0;background:#f7f9f5;color:${ink};">
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;">${escapeHtml(u.lead.text)}</div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f7f9f5;">
+      <tr>
+        <td class="lx-outer" align="center" style="padding:24px 12px 0;">
+          <table class="lx-page" role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;background:#ffffff;border:1px solid ${rule};border-top:4px solid ${green};">
+            <tr>
+              <td class="lx-pad" style="${pad}padding-top:22px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-bottom:1px solid ${rule};">
+                  <tr>
+                    <td style="vertical-align:middle;padding-bottom:18px;">
+                      <img src="${LEVY_MARK_URL}" width="32" height="32" alt="" style="display:inline-block;vertical-align:middle;border:0;width:32px;height:32px;" />
+                      <span style="display:inline-block;vertical-align:middle;padding-left:8px;font-family:${serif};font-size:25px;line-height:1;color:${ink};">Levy</span>
+                    </td>
+                    <td style="vertical-align:middle;padding-bottom:18px;text-align:right;font-family:${sans};font-size:12px;line-height:1.5;color:${soft};">
+                      <span style="font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:${gold};">${escapeHtml(preview ? 'Preview' : u.month)}</span><br />Update No. ${u.issue}
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="lx-pad" style="${pad}padding-top:24px;">
+                <p style="margin:0;font-family:${sans};font-size:16px;line-height:1.6;color:${soft};">${escapeHtml(u.opening)}</p>
+                <h1 class="lx-h1" style="margin:18px 0 0;font-family:${serif};font-weight:400;font-size:32px;line-height:1.18;color:${ink};">${escapeHtml(u.lead.title)}</h1>
+                <p style="margin:14px 0 0;font-family:${sans};font-size:17px;line-height:1.6;color:${ink};">${escapeHtml(u.lead.text)}</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="lx-pad" style="${pad}padding-top:18px;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0">${scores}</table>
+                <p style="margin:10px 0 0;font-family:${sans};font-size:13px;line-height:1.55;color:${soft};">${escapeHtml(u.lead.caption)}</p>
+                <p style="margin:16px 0 0;font-family:${sans};font-size:16px;line-height:1.6;color:${ink};">${escapeHtml(u.lead.why)}</p>
+                <p style="margin:12px 0 0;font-family:${sans};font-size:16px;line-height:1.6;"><a href="${u.lead.link[1]}" style="color:${green};font-weight:700;text-decoration:underline;">${escapeHtml(u.lead.link[0])}</a></p>
+              </td>
+            </tr>
+            <tr>
+              <td class="lx-pad" style="${pad}padding-top:28px;">
+                ${h2(u.itemsTitle)}
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:16px;">${items}</table>
+              </td>
+            </tr>
+            <tr>
+              <td class="lx-pad" style="${pad}padding-top:24px;">
+                <a href="${page}" style="display:block;background:${green};color:#ffffff;text-decoration:none;font-family:${sans};font-size:16px;font-weight:700;line-height:1.2;padding:16px 22px;border-radius:6px;text-align:center;">Read the full update</a>
+              </td>
+            </tr>
+            <tr>
+              <td class="lx-pad" style="${pad}padding-top:30px;">
+                ${h2(u.recordTitle)}
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:16px;">${record}</table>
+                <p style="margin:16px 0 0;font-family:${sans};font-size:15px;line-height:1.6;color:${soft};">Every update is kept at <a href="${UPDATES_URL}" style="color:${green};text-decoration:underline;">levylegal.ai/updates</a>.</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="lx-pad" style="${pad}padding-top:30px;padding-bottom:32px;">
+                ${h2('Who builds Levy')}
+                <table role="presentation" cellspacing="0" cellpadding="0" style="margin-top:16px;">
+                  <tr>
+                    <td width="56" valign="middle"><img src="${FOUNDER_PHOTO_URL}" width="56" height="56" alt="Mukela Katungu" style="display:block;width:56px;height:56px;border:0;border-radius:28px;" /></td>
+                    <td valign="middle" style="padding-left:14px;font-family:${sans};font-size:16px;line-height:1.4;color:${ink};"><strong style="font-weight:700;">Mukela Katungu</strong><br /><span style="font-size:14px;color:${soft};">Founder of Levy, Lusaka</span></td>
+                  </tr>
+                </table>
+                <div style="margin-top:16px;">${founder}</div>
+                <p style="margin:12px 0 0;font-family:${sans};font-size:16px;line-height:1.6;color:${ink};">${escapeHtml(u.thanks)}</p>
+              </td>
+            </tr>
+          </table>
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;">
+            <tr>
+              <td style="padding:18px 22px 32px;text-align:center;font-family:${sans};font-size:12px;line-height:1.7;color:#5d6c62;">
+                Levy gives legal information, not legal advice.<br />
+                ${received}
+                &middot; <a href="${unsubscribeHref}" style="color:#5d6c62;text-decoration:underline;">Unsubscribe</a>
+                &middot; <a href="${privacyHref}" style="color:#5d6c62;text-decoration:underline;">Privacy policy</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>`
+
+  return { subject, html, text }
+}
+
+const DECEMBER_2026: UpdateLetter = {
   slug: 'december-2026',
   month: 'December 2026',
+  issue: 6,
   subject: "Levy's December update: tested against ChatGPT and Claude",
-  opening: 'Hi, a short update from me on what changed in Levy since November:',
+  opening: 'Hi, an update from me on what changed in Levy since November.',
+  lead: {
+    title: 'We tested Levy against ChatGPT and Claude',
+    text: 'We asked Levy, ChatGPT and Claude the same 119 questions on Zambian law. Levy answered 101 correctly, ChatGPT 74 and Claude 55.',
+    scores: [
+      ['Levy', 101],
+      ['ChatGPT', 74],
+      ['Claude', 55],
+    ],
+    outOf: 119,
+    caption:
+      'Correct answers out of 119. The graders could not see which system wrote an answer. I ran the test and the graders were AI models, so read the answers yourself.',
+    why: 'Levy runs on the same model as Claude. The difference is that Levy reads the Acts and judgments in its own library before it answers, and checks what is still in force.',
+    link: ['See every question and answer', 'https://www.levylegal.ai/benchmark'],
+  },
+  itemsTitle: 'New in December',
   items: [
-    ['Levy tested against ChatGPT and Claude', 'tested'],
-    ['Check the authorities in your own draft', 'check-authorities'],
-    ['Citations that open at the section', 'citations-open'],
-    ['Tracked changes on your own Word draft', 'tracked-changes'],
-    ['Compare documents side by side', 'compare'],
-    ['Deadlines, court rules and writ papers', 'court-work'],
-    ['More law in the library', 'library'],
+    ['Check the authorities in your own draft', 'Paste or upload a draft. Levy lists every case and Act it cites and tells you if an Act is repealed.'],
+    ['Citations that open at the section', 'Tap a citation and the Act opens at the section cited, not at page one.'],
+    ['Tracked changes on your own Word draft', 'Upload a Word file and get it back with tracked changes and comments.'],
+    ['Compare documents side by side', 'Ask the same questions of up to 20 judgments or Acts and download the table.'],
+    ['Deadlines, court rules and writ papers', 'Levy counts court deadlines, reads you any Order of the High Court Rules and drafts the papers a writ needs.'],
+    ['More law in the library', 'It now holds 2,988 documents, among them 1,016 Acts and 1,677 judgments.'],
   ],
-  notes: [
-    {
-      text: 'On the test: we asked Levy, ChatGPT and Claude the same 119 questions on Zambian law. Levy answered 101 correctly, ChatGPT 74 and Claude 55. Levy reads the Acts and judgments themselves and checks what is still in force.',
-      link: ['See every question and answer', 'https://www.levylegal.ai/benchmark'],
-    },
-    {
-      text: 'Levy has grown from 42 accounts to 62 since my last update. Thank you for using it and for telling other people.',
-    },
+  recordTitle: 'Month by month since May',
+  record: [
+    ['May', 'The first people signed up.'],
+    ['July', 'Guides to government procedures, and the first judgments in the library.'],
+    ['August', 'Case files, and documents drafted on the first ask.'],
+    ['September', 'Every citation checked. More than 1,100 judgments.'],
+    ['October', 'Payslip checks, and warnings when a law is outdated.'],
+    ['November', 'Documents set like Zambian court papers.'],
+    ['December', 'Tested against ChatGPT and Claude. Your own drafts checked.'],
   ],
+  founder: [
+    'I am a software engineer, and I started Levy in April 2026. General chatbots are not designed for law, and I wanted one for Zambian law that people can trust.',
+    'I build Levy on my own and I am not a lawyer, so what you tell me decides what I build next. Reply to this email if something is wrong or missing. It comes straight to me.',
+  ],
+  thanks: 'Levy has grown from 42 accounts to 62 since my last update. Thank you for using it and for telling other people.',
 }
 
 export function renderDecemberUpdateEmail({ preview = false }: AnnouncementOptions = {}): EmailTemplate {
-  return renderUpdateEmail(DECEMBER_2026, preview)
+  return renderUpdateLetter(DECEMBER_2026, preview)
 }
 
 export function renderTesterAnnouncementEmail({ preview = false }: AnnouncementOptions = {}): EmailTemplate {

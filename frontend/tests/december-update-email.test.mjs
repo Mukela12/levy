@@ -1,6 +1,7 @@
 // December 2026 user update (renderDecemberUpdateEmail in src/lib/email/templates.ts).
-// The same short list as November, plus two short notes under the button: the
-// test against ChatGPT and Claude (with a link to /benchmark), and growth. The figures here are the ones on /benchmark.
+// A letter, not the short list: the test against ChatGPT and Claude with its
+// figures, each change with a sentence, the record since May, and a note from
+// the founder. The figures here are the ones on /benchmark and in the article.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -13,7 +14,7 @@ const load = (path) => {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
   }).outputText
   const exported = {}
-  vm.runInNewContext(out, { exports: exported, process: { env: {} }, URL, encodeURIComponent })
+  vm.runInNewContext(out, { exports: exported, process: { env: {} }, URL, encodeURIComponent, Math })
   return exported
 }
 const { renderDecemberUpdateEmail, renderNovemberUpdateEmail } = load('../src/lib/email/templates.ts')
@@ -29,18 +30,19 @@ test('the subject and the first-person opening follow the form that reached the 
   const e = renderDecemberUpdateEmail()
   assert.equal(e.subject, SUBJECT)
   for (const part of [e.html, e.text]) {
-    assert.ok(part.includes('Hi, a short update from me on what changed in Levy since November:'))
+    assert.ok(part.includes('Hi, an update from me on what changed in Levy since November.'))
   }
   assert.equal(renderDecemberUpdateEmail({ preview: true }).subject, `Preview | ${SUBJECT}`)
 })
 
-test('December is the newest article and every line of the list is one of its sections', () => {
+test('December is the newest article and every change listed is one of its sections', () => {
   assert.equal(updates[0].slug, 'december-2026')
   const u = getUpdate('december-2026')
   const titles = new Set(u.sections.map((s) => s.title))
-  const listed = lines(renderDecemberUpdateEmail().text)
-  assert.equal(listed.length, 7)
+  const listed = lines(renderDecemberUpdateEmail().text).map((l) => l.split('. ')[0])
+  assert.equal(listed.length, 6)
   for (const label of listed) assert.ok(titles.has(label), `the page has no section called "${label}"`)
+  assert.ok(titles.has('Levy tested against ChatGPT and Claude'))
 })
 
 test('the test figures are the published ones, in the email and in the article', () => {
@@ -51,7 +53,11 @@ test('the test figures are the published ones, in the email and in the article',
   for (const part of [e.html, e.text]) {
     assert.ok(part.includes('the same 119 questions on Zambian law'))
     assert.ok(part.includes(sentence))
+    // The limits of the test travel with the score.
+    assert.ok(part.includes('I ran the test and the graders were AI models, so read the answers yourself.'))
   }
+  // Each bar is as long as its score out of 119.
+  for (const n of [101, 74, 55]) assert.ok(e.html.includes(`width="${Math.round((n / 119) * 100)}%"`))
   const tested = getUpdate('december-2026').sections.find((s) => s.id === 'tested')
   assert.ok(tested.body[0].includes(sentence))
   assert.match(tested.body[2], /Levy also got 7 answers wrong/)
@@ -59,30 +65,58 @@ test('the test figures are the published ones, in the email and in the article',
   assert.match(tested.note, /No advocate has reviewed the answer keys yet/)
 })
 
-test('growth is stated as measured, and nothing is said about payment', () => {
+test('the library figures are the ones in the article', () => {
+  const library = getUpdate('december-2026').sections.find((s) => s.id === 'library')
+  const figures = '2,988 documents, among them 1,016 Acts and 1,677 judgments'
+  assert.ok(library.body[0].includes(figures))
+  assert.ok(renderDecemberUpdateEmail().text.includes(figures))
+})
+
+test('the record runs from May to December, one line a month, and names no month with nothing to show', () => {
+  const text = renderDecemberUpdateEmail().text
+  const record = text.slice(text.indexOf('MONTH BY MONTH SINCE MAY'), text.indexOf('Every update:'))
+  const months = record.split('\n').slice(1).filter(Boolean).map((l) => l.split(':')[0])
+  assert.deepEqual(months, ['May', 'July', 'August', 'September', 'October', 'November', 'December'])
+  // August to December each have an article on the site.
+  for (const m of months.slice(2)) assert.ok(updates.some((u) => u.month === `${m} 2026`), m)
+})
+
+test('the founder is introduced with facts only, growth is stated as measured, and nothing is said about payment', () => {
   const e = renderDecemberUpdateEmail()
   for (const part of [e.html, e.text]) {
+    assert.ok(part.includes('I am a software engineer, and I started Levy in April 2026.'))
+    assert.ok(part.includes('I am not a lawyer'))
     assert.ok(part.includes('Levy has grown from 42 accounts to 62 since my last update.'))
     assert.ok(!/each day|every day|daily|K100|Levy Pro|payment/i.test(part))
   }
+  assert.ok(e.html.includes('alt="Mukela Katungu"'))
   assert.ok(!/K100|Levy Pro|taking payments/.test(JSON.stringify(getUpdate('december-2026'))))
 })
 
-test('two ways in: the update and the test page', () => {
+test('three ways in: the test page, the update and the list of updates', () => {
   const e = renderDecemberUpdateEmail()
   assert.equal(
     links(e.html).map((h) => h.replace(/^mailto:[^?]+/, 'mailto:')).join(' | '),
-    [PAGE, 'https://www.levylegal.ai/benchmark', 'mailto:?subject=Unsubscribe%20from%20Levy%20updates', 'https://www.levylegal.ai/privacy'].join(' | '),
+    [
+      'https://www.levylegal.ai/benchmark',
+      PAGE,
+      'https://www.levylegal.ai/updates',
+      'mailto:?subject=Unsubscribe%20from%20Levy%20updates',
+      'https://www.levylegal.ai/privacy',
+    ].join(' | '),
   )
   assert.ok(e.text.includes(`Read the full update: ${PAGE}`))
   assert.ok(e.text.includes('See every question and answer: https://www.levylegal.ai/benchmark'))
 })
 
-test('it stays short, has no em dash, and November is unchanged by the notes', () => {
+test('it reads in about two minutes, has no em dash, fits a phone, and November is unchanged', () => {
   const e = renderDecemberUpdateEmail()
   const words = e.text.split(/\s+/).length
-  assert.ok(words <= 200, `${words} words`)
+  assert.ok(words <= 480, `${words} words`)
   assert.ok(!(e.subject + e.html + e.text).includes('—'))
+  // On a phone the page runs edge to edge; no text is set under 12px.
+  assert.match(e.html, /@media only screen and \(max-width: 620px\)/)
+  for (const m of e.html.matchAll(/font-size:(\d+)px/g)) assert.ok(Number(m[1]) >= 12 || m[1] === '0')
   assert.equal(links(renderNovemberUpdateEmail().html).length, 3)
 })
 
