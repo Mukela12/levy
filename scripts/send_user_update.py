@@ -38,6 +38,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -72,7 +73,15 @@ def recipients(exclude: set[str]) -> tuple[list[str], dict[str, int]]:
     db = get_db()
     users, page = [], 1
     while True:
-        batch = db.auth.admin.list_users(page=page, per_page=200)
+        for attempt in range(4):               # the database is far away and a read sometimes times out
+            try:
+                batch = db.auth.admin.list_users(page=page, per_page=200)
+                break
+            except Exception as e:             # noqa: BLE001 - any network fault is worth one more try
+                if attempt == 3:
+                    raise
+                print(f"  the list did not load ({type(e).__name__}), trying again...")
+                time.sleep(3 * (attempt + 1))
         users += batch
         if len(batch) < 200:
             break
@@ -129,8 +138,15 @@ def main() -> None:
                     help="file of addresses that asked not to be emailed, one a line")
     args = ap.parse_args()
 
-    people, left_out = recipients(unsubscribed(args.unsubscribed))
-    print(f"On the list: {len(people)} accounts.")
+    try:
+        people, left_out = recipients(unsubscribed(args.unsubscribed))
+    except Exception as e:                     # noqa: BLE001
+        if not args.preview_to:                # a preview goes to one address and needs no list
+            sys.exit(f"The list of accounts did not load ({type(e).__name__}). Nothing was sent. Run it again.")
+        print(f"The list of accounts did not load ({type(e).__name__}); a preview does not need it.")
+        people, left_out = [], {}
+    else:
+        print(f"On the list: {len(people)} accounts.")
     for why, n in left_out.items():
         if n:
             print(f"  left out, {why}: {n}")
