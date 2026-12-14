@@ -1,7 +1,6 @@
 // December 2026 user update (renderDecemberUpdateEmail in src/lib/email/templates.ts).
 // The same short list as November, plus two short notes under the button: the
-// test against ChatGPT and Claude (with a link to /benchmark), and growth and
-// the Levy Pro price. The figures here are the ones on /benchmark.
+// test against ChatGPT and Claude (with a link to /benchmark), and growth. The figures here are the ones on /benchmark.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -60,16 +59,13 @@ test('the test figures are the published ones, in the email and in the article',
   assert.match(tested.note, /No advocate has reviewed the answer keys yet/)
 })
 
-test('growth is stated as measured, and the price as a plan', () => {
+test('growth is stated as measured, and nothing is said about payment', () => {
   const e = renderDecemberUpdateEmail()
   for (const part of [e.html, e.text]) {
     assert.ok(part.includes('Levy has grown from 42 accounts to 62 since my last update.'))
-    assert.ok(part.includes('we are thinking of Levy Pro at about K100 a month, roughly 5 US dollars'))
-    assert.ok(part.includes('I will write to you before anything changes.'))
-    assert.ok(!/each day|every day|daily/i.test(part))
+    assert.ok(!/each day|every day|daily|K100|Levy Pro|payment/i.test(part))
   }
-  const next = getUpdate('december-2026').sections.find((s) => s.id === 'next')
-  assert.match(next.body[1], /Nothing changes today/)
+  assert.ok(!/K100|Levy Pro|taking payments/.test(JSON.stringify(getUpdate('december-2026'))))
 })
 
 test('two ways in: the update and the test page', () => {

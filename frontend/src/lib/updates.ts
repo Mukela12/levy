@@ -146,14 +146,6 @@ export const updates: Update[] = [
         ],
         tryIt: 'What is the age of criminal responsibility in Zambia after the 2022 amendment to the Penal Code?',
       },
-      {
-        id: 'next',
-        title: 'What comes next: Levy Pro',
-        body: [
-          'Levy has grown from 42 accounts to 62 since the November update. Thank you for using it and for telling other people.',
-          'Next year we plan to start taking payments. We are thinking of a plan called Levy Pro at about K100 a month, which is roughly 5 US dollars. Nothing changes today, and I will write to you before anything does.',
-        ],
-      },
     ],
     smaller: [
       'Ask Levy to draft an email and it opens in your own mail app, with the document attached. Levy never sends it.',

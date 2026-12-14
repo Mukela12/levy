@@ -605,7 +605,7 @@ const DECEMBER_2026: UpdateEmail = {
       link: ['See every question and answer', 'https://www.levylegal.ai/benchmark'],
     },
     {
-      text: 'Levy has grown from 42 accounts to 62 since my last update. Next year we plan to start taking payments, and we are thinking of Levy Pro at about K100 a month, roughly 5 US dollars. I will write to you before anything changes.',
+      text: 'Levy has grown from 42 accounts to 62 since my last update. Thank you for using it and for telling other people.',
     },
   ],
 }
