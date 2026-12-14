@@ -39,8 +39,8 @@ const WORKSPACE = [
   { href: '/documents', label: 'Documents', icon: 'folder', tour: 'nav-documents', match: /^\/documents/ },
   { href: '/templates', label: 'Templates', icon: 'document', tour: 'nav-templates', match: /^\/templates/ },
   { href: '/matters', label: 'Matters', icon: 'work', tour: 'nav-matters', match: /^\/matters/ },
-  { href: '/authorities', label: 'Check authorities', icon: 'checklist', match: /^\/authorities/ },
-  { href: '/compare', label: 'Compare documents', icon: 'quilt', match: /^\/compare/ },
+  { href: '/authorities', label: 'Check authorities', short: 'Authorities', icon: 'checklist', match: /^\/authorities/ },
+  { href: '/compare', label: 'Compare documents', short: 'Compare', icon: 'quilt', match: /^\/compare/ },
   { href: '/study', label: 'Study', icon: 'school', tour: 'nav-study', match: /^\/study/ },
 ] as const
 
@@ -204,7 +204,15 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
             <span className="cp-lord">
               <LordIcon name={CANOPY_ICON[item.icon]} size={20} />
             </span>
-            <span>{item.label}</span>
+            {'short' in item ? (
+              // Two to a row on a narrow phone, the full name does not fit.
+              <>
+                <span className="cp-nav-full">{item.label}</span>
+                <span className="cp-nav-short">{item.short}</span>
+              </>
+            ) : (
+              <span>{item.label}</span>
+            )}
             {current && <span className="cp-nav-active" aria-hidden="true" />}
           </Link>
         )
@@ -223,9 +231,9 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
         return (
           <div key={s.id} className="cp-nav-history-row" aria-current={current ? 'page' : undefined}>
             {thinking ? (
-              <span className="cp-dot is-running" role="img" aria-label="Working on an answer" style={{ marginTop: 8 }} />
+              <span className="cp-dot is-running" role="img" aria-label="Working on an answer" />
             ) : needsAnswer ? (
-              <span className="cp-dot is-attn" role="img" aria-label="Waiting for your answer" style={{ marginTop: 7 }} />
+              <span className="cp-dot is-attn" role="img" aria-label="Waiting for your answer" />
             ) : (
               <span className="cp-dot" aria-hidden="true" />
             )}
@@ -257,19 +265,18 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
     <div className="cp-nav-bottom">
       {user ? (
         <>
-          <Link href="/profile" className="cp-nav-account">
-            <span className="cp-avatar">{initial}</span>
-            <span style={{ minWidth: 0 }}>
-              <strong style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{userName}</strong>
-              <small>Your workspace</small>
-            </span>
-            <span className="cp-account-end cp-lord">
-              <LordIcon name={CANOPY_ICON.settings} size={20} />
-            </span>
-          </Link>
-          <button type="button" className="cp-btn ghost" style={{ marginTop: 6, minHeight: 38, fontSize: 12 }} onClick={signOut}>
-            <LogOut size={14} /> Sign out
-          </button>
+          <div className="cp-nav-account-row">
+            <Link href="/profile" className="cp-nav-account">
+              <span className="cp-avatar">{initial}</span>
+              <span style={{ minWidth: 0 }}>
+                <strong style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{userName}</strong>
+                <small>Your account</small>
+              </span>
+            </Link>
+            <button type="button" className="cp-icon-btn cp-signout" aria-label="Sign out" title="Sign out" onClick={signOut}>
+              <LogOut size={17} />
+            </button>
+          </div>
         </>
       ) : (
         <div className="cp-nav-guest">
@@ -286,7 +293,7 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
   )
 
   const search = (
-    <Link href="/search" className="cp-nav-search" prefetch={false}>
+    <Link href="/search" className="cp-nav-search" title="Search sources" prefetch={false}>
       <span className="cp-lord">
         <LordIcon name={CANOPY_ICON.search} size={19} />
       </span>
@@ -335,11 +342,16 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
                 <PanelLeft size={18} />
               </button>
             </div>
-            {search}
-            {newChat}
-            <div className="cp-nav-label">Workspace</div>
-            {links}
-            {history}
+            <div className="cp-nav-top">
+              {search}
+              {newChat}
+            </div>
+            {/* The menu and the past chats scroll together, so the chats get the
+                whole middle of the sidebar and not the strip the menu leaves. */}
+            <div className="cp-nav-scroll">
+              {links}
+              {history}
+            </div>
             {bottom}
           </>
         )}
@@ -410,11 +422,16 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
                 <X size={20} />
               </button>
             </div>
-            {search}
-            {newChat}
-            <div className="cp-nav-label">Workspace</div>
-            {links}
-            {history}
+            <div className="cp-nav-top">
+              {search}
+              {newChat}
+            </div>
+            {/* The menu and the past chats scroll together, so the chats get the
+                whole middle of the sidebar and not the strip the menu leaves. */}
+            <div className="cp-nav-scroll">
+              {links}
+              {history}
+            </div>
             {bottom}
           </div>
         </div>

@@ -237,14 +237,21 @@
 .dark .cp-nav-links a[aria-current="page"] { background: color-mix(in srgb, var(--cp-primary) 14%, var(--cp-surface)); }
 .dark { --cp-attn: #d9a441; }
 .cp-nav-active { position: absolute; right: 10px; width: 6px; height: 6px; border-radius: 50%; background: var(--cp-primary); }
-.cp-nav-history { flex: 1; min-height: 0; margin: 20px 0 0; overflow: auto; overscroll-behavior: contain; }
-.cp-nav-history-row { display: flex; align-items: flex-start; gap: 8px; padding: 8px 10px; border-radius: 8px; color: var(--cp-muted); }
-.cp-nav-history-row a { flex: 1; min-width: 0; color: inherit; text-decoration: none; }
-.cp-nav-history-row a span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13.5px; }
-.cp-nav-history-row a small { display: block; font-size: 11px; color: var(--cp-muted); opacity: 0.75; margin-top: 2px; }
+.cp-nav-history { margin: 18px 0 0; }
+/* One scroll area for the menu and the past chats. Eight menu links left the
+   chats a strip one row high on a 13-inch laptop (14 Dec 2026), and only that
+   strip scrolled. The bottom edge fades so a cut-off row reads as "more below". */
+.cp-nav-scroll { flex: 1 1 0; min-height: 180px; margin: 0 -6px; padding: 0 6px 18px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--cp-text) 18%, transparent) transparent; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent); }
+.cp-nav-history .cp-nav-label { margin-bottom: 4px; }
+/* One line a chat: the title, then how long ago. Two lines a chat showed half as many. */
+.cp-nav-history-row { display: flex; align-items: center; gap: 8px; min-height: 34px; padding: 0 6px 0 10px; border-radius: 8px; color: var(--cp-muted); }
+.cp-nav-history-row:hover { background: color-mix(in srgb, var(--cp-text) 5%, transparent); color: var(--cp-text); }
+.cp-nav-history-row a { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 8px; padding: 7px 0; color: inherit; text-decoration: none; }
+.cp-nav-history-row a span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13.5px; }
+.cp-nav-history-row a small { flex: none; font-size: 11px; color: var(--cp-muted); opacity: 0.75; font-variant-numeric: tabular-nums; }
 .cp-nav-history-row[aria-current="page"] { color: var(--cp-text); background: #ffffff90; }
 .dark .cp-nav-history-row[aria-current="page"] { background: var(--cp-soft); }
-.cp-nav-history-row .cp-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cp-line); margin-top: 8px; flex-shrink: 0; }
+.cp-nav-history-row .cp-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cp-line); flex-shrink: 0; }
 .cp-nav-history-row[aria-current="page"] .cp-dot { background: var(--cp-primary); }
 .cp-dot.is-running { background: var(--cp-primary); animation: cp-dot-pulse 1.4s ease-in-out infinite; }
 .cp-dot.is-attn { width: 7px; height: 7px; background: var(--cp-attn); box-shadow: 0 0 0 3px color-mix(in srgb, var(--cp-attn) 22%, transparent); animation: cp-dot-pulse 2s ease-in-out infinite; }
@@ -252,10 +259,19 @@
 @media (prefers-reduced-motion: reduce) { .cp-dot.is-running, .cp-dot.is-attn { animation: none; } }
 .cp-nav-history-row .cp-delete { opacity: 0; width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; color: var(--cp-muted); flex-shrink: 0; }
 .cp-nav-history-row:hover .cp-delete, .cp-nav-history-row:focus-within .cp-delete { opacity: 1; }
+/* With a mouse the delete button takes the place of the time, so the title keeps its width. */
+@media (hover: hover) { .cp-nav-history-row .cp-delete { display: none; } .cp-nav-history-row:hover .cp-delete, .cp-nav-history-row:focus-within .cp-delete { display: grid; } .cp-nav-history-row:hover a small, .cp-nav-history-row:focus-within a small { display: none; } }
+.cp-sheet .cp-nav-history-row { min-height: 44px; }
+.cp-sheet .cp-nav-history-row a { padding: 12px 0; }
+.cp-sheet .cp-nav-history-row .cp-delete { width: 40px; height: 40px; }
+.cp-sheet .cp-nav-more { min-height: 44px; }
 .cp-nav-history p { font-size: 13px; color: var(--cp-muted); line-height: 1.6; padding: 0 10px; }
-.cp-nav-bottom { margin-top: auto; padding-top: 6px; flex-shrink: 0; }
-.cp-nav-account { display: flex; align-items: center; gap: 9px; width: 100%; padding: 12px 6px 3px; margin-top: 7px; border-top: 1px solid #405c2820; text-align: left; color: var(--cp-text); text-decoration: none; }
-.dark .cp-nav-account { border-color: var(--cp-line); }
+.cp-nav-bottom { margin-top: auto; flex-shrink: 0; }
+.cp-nav-account-row { display: flex; align-items: center; gap: 4px; padding-top: 8px; border-top: 1px solid #405c2820; }
+.dark .cp-nav-account-row { border-color: var(--cp-line); }
+.cp-nav-account { display: flex; align-items: center; gap: 9px; flex: 1; min-width: 0; min-height: 44px; padding: 4px 6px; border-radius: 10px; text-align: left; color: var(--cp-text); text-decoration: none; }
+.cp-nav-account:hover { background: color-mix(in srgb, var(--cp-text) 5%, transparent); }
+.cp-signout { flex-shrink: 0; color: var(--cp-muted); }
 .cp-avatar { display: grid; place-items: center; width: 33px; height: 33px; border-radius: 10px; background: #dce6d4; color: #34513a; font-size: 14px; font-weight: 600; flex-shrink: 0; }
 .dark .cp-avatar { background: var(--cp-soft); color: var(--cp-primary); }
 .cp-nav-account strong { display: block; font-size: 14px; font-weight: 500; }
@@ -270,11 +286,35 @@
 .cp-rail .cp-nav-links a > span:not(.cp-lord) { display: none; }
 .cp-rail .cp-nav-links .cp-nav-active { right: 6px; top: 6px; }
 .cp-rail > .cp-icon-btn:last-child { margin-top: auto; }
-@media (max-height: 780px) { .cp-nav { padding-top: 16px; } .cp-nav-brand { padding-bottom: 16px; } .cp-nav-new { margin-bottom: 17px; } .cp-nav-links a { min-height: 37px; padding-block: 7px; } }
-/* Short screens: the sidebar scrolls as a whole and Recent keeps room for a few chats.
-   It used to be display: none here, which hid every past chat on phones and 1366x768
+.cp-nav-top { flex-shrink: 0; }
+.cp-nav-short { display: none; }
+/* Laptops: New conversation and Search share one row (search as a square button),
+   and the menu rows tighten, so past chats keep several rows in view. */
+@media (max-height: 900px) {
+  .cp-nav { padding-top: 16px; }
+  .cp-nav-brand { padding-bottom: 14px; }
+  .cp-nav > .cp-nav-top { display: flex; flex-direction: row-reverse; gap: 8px; margin-bottom: 14px; }
+  .cp-nav > .cp-nav-top .cp-nav-new { flex: 1; min-width: 0; margin-bottom: 0; padding-inline: 10px; gap: 7px; font-size: 13.5px; white-space: nowrap; }
+  .cp-nav > .cp-nav-top .cp-nav-search { flex: none; width: 44px; height: 44px; margin-bottom: 0; padding: 0; justify-content: center; border-radius: var(--cp-control-radius); }
+  .cp-nav > .cp-nav-top .cp-nav-search > span:not(.cp-lord) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .cp-nav-links { gap: 1px; }
+  .cp-nav-links a { min-height: 37px; padding-block: 7px; }
+  .cp-nav-history { margin-top: 14px; }
+}
+@media (max-height: 700px) {
+  .cp-nav { padding-top: 12px; }
+  .cp-nav-brand { padding-bottom: 10px; }
+  .cp-nav > .cp-nav-top { margin-bottom: 10px; }
+  .cp-nav > .cp-nav-top .cp-nav-new, .cp-nav > .cp-nav-top .cp-nav-search { min-height: 40px; height: 40px; }
+  .cp-nav > .cp-nav-top .cp-nav-search { width: 40px; }
+  .cp-nav > .cp-nav-scroll .cp-nav-links { gap: 0; }
+  .cp-nav > .cp-nav-scroll .cp-nav-links a { min-height: 33px; padding-block: 5px; }
+  .cp-nav-history { margin-top: 10px; }
+}
+/* Very short screens: the scroll area keeps its 180px and the sidebar scrolls as a whole.
+   Recent used to be display: none here, which hid every past chat on phones and 1366x768
    laptops; a user reported their chats "gone" on 4 Oct 2026. */
-@media (max-height: 660px) { .cp-nav { overflow: auto; } .cp-nav-history { flex: 1 0 9.5rem; } }
+@media (max-height: 560px) { .cp-nav { overflow: auto; } }
 @media (max-width: 1100px) { .cp-nav { display: none; } }
 
 /* ── Topbar ─────────────────────────────────────────────────────────────── */
@@ -362,8 +402,17 @@
 .cp-sheet-head span { font-size: 13px; color: var(--cp-muted); }
 .cp-sheet .cp-nav-links a { min-height: 46px; font-size: 15px; }
 .cp-sheet .cp-nav-new { font-size: 16px; min-height: 46px; }
-.cp-sheet .cp-nav-history { flex: 0 0 auto; max-height: 34vh; margin-top: 24px; }
-.cp-sheet .cp-nav-bottom { margin-top: auto; padding-top: 18px; }
+/* The phone menu sets its links two to a row, as the app does, so past chats
+   are in view when the menu opens and not below eight full-width links. */
+.cp-sheet .cp-nav-links { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.cp-sheet .cp-nav-links a { padding: 10px 12px; border-radius: 12px; border: 1px solid var(--cp-line); font-size: 14.5px; min-width: 0; }
+.cp-sheet .cp-nav-links a > span:not(.cp-lord) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cp-sheet .cp-nav-links a[aria-current="page"] { box-shadow: none; border-color: color-mix(in srgb, var(--cp-primary) 45%, transparent); }
+.cp-sheet .cp-nav-links .cp-nav-active { display: none; }
+@media (max-width: 420px) { .cp-sheet .cp-nav-links .cp-nav-full { display: none; } .cp-sheet .cp-nav-links .cp-nav-short { display: inline; } }
+.cp-sheet .cp-nav-history { margin-top: 18px; }
+.cp-sheet .cp-nav-bottom { margin-top: auto; padding-top: 6px; }
+.cp-sheet .cp-signout { width: 44px; height: 44px; }
 @keyframes cp-sheet-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .cp-sheet-panel { animation: none; } }
 
@@ -1343,7 +1392,8 @@ html[data-app] .cp-feedback-btn { width: 40px; height: 40px; }
 /* App menu: the chat list fills the space between the links and the account
    row, which stays pinned at the bottom instead of below the fold. */
 html[data-app] .cp-sheet-panel { overflow: hidden; }
-html[data-app] .cp-sheet .cp-nav-history { flex: 1 1 0; min-height: 96px; max-height: none; }
+html[data-app] .cp-sheet .cp-nav-scroll { display: contents; }
+html[data-app] .cp-sheet .cp-nav-history { flex: 1 1 0; min-height: 96px; max-height: none; overflow: auto; overscroll-behavior: contain; }
 html[data-app] .cp-sheet .cp-nav-bottom { flex-shrink: 0; margin-top: 0; padding-top: 10px; }
 /* Six workspace links in two columns leave room for the chats, which are
    what people open the menu for. */

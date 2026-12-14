@@ -56,9 +56,32 @@ test('past chats are never hidden on short screens', () => {
   const css = read('styles/canopy.css').replace(/\/\*[\s\S]*?\*\//g, '')
   for (const m of css.matchAll(/@media[^{]*\{((?:[^{}]*\{[^}]*\})*)[^{}]*\}/g)) {
     for (const r of m[1].matchAll(/([^{}]*)\{([^}]*)\}/g)) {
-      if (r[1].includes('cp-nav-history') && !r[1].includes('cp-rail')) {
+      // The list itself, not a control inside one of its rows.
+      const list = r[1].split(',').some((sel) => /\.cp-nav-history$/.test(sel.trim()))
+      if (list && !r[1].includes('cp-rail')) {
         assert.ok(!/display:\s*none/.test(r[2]), `${m[0].slice(0, 60)} hides the chat list`)
       }
     }
   }
+})
+
+test('the menu and the past chats share one scroll area, so the chats are never left a one-row strip', () => {
+  // 14 Dec 2026: eight menu links left Recent about one row on a 13-inch laptop,
+  // and only that strip scrolled. Measured after the change, with 20 chats:
+  // 6 rows in view at 1512x828, 7 at 1920x1000, 6 in the phone menu at 375x812.
+  const shell = read('components/canopy/shell.tsx')
+  assert.equal(shell.match(/<div className="cp-nav-scroll">\s*\{links\}\s*\{history\}\s*<\/div>/g)?.length, 2)
+  const css = read('styles/canopy.css').replace(/\/\*[\s\S]*?\*\//g, '')
+  const rule = (sel) => css.split('\n').find((l) => l.startsWith(sel + ' {')) ?? ''
+  assert.match(rule('.cp-nav-scroll'), /flex: 1 1 0/)
+  assert.match(rule('.cp-nav-scroll'), /min-height: 180px/)
+  assert.match(rule('.cp-nav-scroll'), /overflow-y: auto/)
+  // The chat list itself no longer scrolls or caps its height on the web.
+  assert.ok(!/overflow|max-height/.test(rule('.cp-nav-history')))
+  assert.ok(!/\.cp-sheet \.cp-nav-history \{[^}]*max-height: \d/.test(css))
+  // One line a chat, and a phone row a finger can hit.
+  assert.match(rule('.cp-nav-history-row'), /min-height: 34px/)
+  assert.match(rule('.cp-sheet .cp-nav-history-row'), /min-height: 44px/)
+  // The phone menu sets its links two to a row.
+  assert.match(rule('.cp-sheet .cp-nav-links'), /grid-template-columns: 1fr 1fr/)
 })
