@@ -603,6 +603,8 @@ type UpdateLetter = {
   issue: number
   subject: string
   opening: string
+  /** Something readers must know before anything else, set in a ruled box under the opening. */
+  notice?: { title: string; text: string }
   lead: {
     title: string
     text: string
@@ -663,8 +665,13 @@ function renderUpdateLetter(u: UpdateLetter, preview: boolean): EmailTemplate {
     )
     .join('')
 
+  const noticeHtml = u.notice
+    ? `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:18px;"><tr><td style="padding:14px 16px;background:#fbf6ea;border-left:4px solid ${gold};font-family:${sans};font-size:15px;line-height:1.55;color:${ink};"><strong style="font-weight:700;">${escapeHtml(u.notice.title)}</strong><br />${escapeHtml(u.notice.text)}</td></tr></table>`
+    : ''
+
   const text =
     `Levy, ${u.month}\n\n${u.opening}\n\n` +
+    (u.notice ? `${u.notice.title.toUpperCase()}\n${u.notice.text}\n\n` : '') +
     `${u.lead.title.toUpperCase()}\n${u.lead.text}\n` +
     u.lead.scores.map(([name, score]) => `  ${name}: ${score} of ${u.lead.outOf}`).join('\n') +
     `\n${u.lead.caption}\n\n${u.lead.why}\n${u.lead.link[0]}: ${u.lead.link[1]}\n\n` +
@@ -714,7 +721,8 @@ function renderUpdateLetter(u: UpdateLetter, preview: boolean): EmailTemplate {
             <tr>
               <td class="lx-pad" style="${pad}padding-top:24px;">
                 <p style="margin:0;font-family:${sans};font-size:16px;line-height:1.6;color:${soft};">${escapeHtml(u.opening)}</p>
-                <h1 class="lx-h1" style="margin:18px 0 0;font-family:${serif};font-weight:400;font-size:32px;line-height:1.18;color:${ink};">${escapeHtml(u.lead.title)}</h1>
+                ${noticeHtml}
+                <h1 class="lx-h1" style="margin:22px 0 0;font-family:${serif};font-weight:400;font-size:32px;line-height:1.18;color:${ink};">${escapeHtml(u.lead.title)}</h1>
                 <p style="margin:14px 0 0;font-family:${sans};font-size:17px;line-height:1.6;color:${ink};">${escapeHtml(u.lead.text)}</p>
               </td>
             </tr>
@@ -776,6 +784,10 @@ const DECEMBER_2026: UpdateLetter = {
   issue: 6,
   subject: "Levy's December update: tested against ChatGPT and Claude",
   opening: 'Hi, an update from me on what changed in Levy since November.',
+  notice: {
+    title: 'Important if you use Airtel in Zambia',
+    text: 'Airtel has been blocking Vercel, the service that hosts Levy, so Levy may not open on Airtel. If that happens, connect through another network. If it continues, I will move Levy to another host.',
+  },
   lead: {
     title: 'We tested Levy against ChatGPT and Claude',
     text: 'We asked Levy, ChatGPT and Claude the same 119 questions on Zambian law. Levy answered 101 correctly, ChatGPT 74 and Claude 55.',

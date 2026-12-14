@@ -83,6 +83,16 @@ test('Levy is not described as one AI model, and the month-by-month record is go
   assert.ok(article.includes('Levy is not tied to one AI model.'))
 })
 
+test('the Airtel notice comes before the news, and says what to do', () => {
+  const e = renderDecemberUpdateEmail()
+  for (const part of [e.html, e.text]) {
+    const at = part.toLowerCase().indexOf('important if you use airtel in zambia')
+    assert.ok(at > 0 && at < part.lastIndexOf('We asked Levy, ChatGPT and Claude'))
+    assert.ok(part.includes('connect through another network'))
+    assert.ok(part.includes('I will move Levy to another host'))
+  }
+})
+
 test('the founder is introduced with facts only, growth is stated as measured, and nothing is said about payment', () => {
   const e = renderDecemberUpdateEmail()
   for (const part of [e.html, e.text]) {
