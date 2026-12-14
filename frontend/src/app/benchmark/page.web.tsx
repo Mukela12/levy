@@ -175,8 +175,9 @@ export default function BenchmarkPage() {
       <section id="why" className="lu-section">
         <h2>Why Levy does better on Zambian law</h2>
         <p>
-          Levy runs on Claude Sonnet 5.5, the same model that scored lowest here. So the difference is not the model. It
-          is what the model can read before it answers.
+          Levy is not an AI model, and it is not tied to one. It is the system around the model, and it can work with
+          several. In this test it used Claude Sonnet 5.5, the same model that scored lowest here. So the difference is
+          not the model. It is what the model can read before it answers.
         </p>
 
         <h3 className="lb-reason">It reads the law itself</h3>

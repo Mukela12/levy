@@ -588,10 +588,10 @@ export function renderNovemberUpdateEmail({ preview = false }: AnnouncementOptio
 /*
  * The monthly letter (December 2026 onwards). Mukela found the short list too
  * plain on a phone: he asked for something people read to the end, that looks
- * official, shows how Levy has changed month by month, and tells new people
- * who builds it. So this is one column with no card inside a card: the month's
- * main news with its figures, each change with a sentence, the record since
- * May, and a note from the founder. The subject and the first-person opening
+ * official, and tells new people who builds it. So this is one column with no
+ * card inside a card: the month's main news with its figures, each change with
+ * a sentence, and a note from the founder. (A month-by-month record since May
+ * was tried and he had it removed.) The subject and the first-person opening
  * keep the form that reached Gmail's Updates tab in November.
  */
 const FOUNDER_PHOTO_URL = 'https://avatars.githubusercontent.com/u/65640620?v=4&s=160'
@@ -615,8 +615,6 @@ type UpdateLetter = {
   }
   itemsTitle: string
   items: Array<[title: string, line: string]>
-  recordTitle: string
-  record: Array<[month: string, line: string]>
   founder: string[]
   thanks: string
 }
@@ -658,16 +656,6 @@ function renderUpdateLetter(u: UpdateLetter, preview: boolean): EmailTemplate {
     )
     .join('')
 
-  const record = u.record
-    .map(
-      ([month, line], i) =>
-        `<tr>
-                    <td width="104" valign="top" style="padding:${i ? 11 : 0}px 0 0;font-family:${sans};font-size:12px;line-height:24px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:${gold};">${escapeHtml(month)}</td>
-                    <td valign="top" style="padding:${i ? 11 : 0}px 0 0;font-family:${sans};font-size:16px;line-height:24px;color:${ink};">${escapeHtml(line)}</td>
-                  </tr>`,
-    )
-    .join('')
-
   const founder = u.founder
     .map(
       (para, i) =>
@@ -683,9 +671,6 @@ function renderUpdateLetter(u: UpdateLetter, preview: boolean): EmailTemplate {
     `${u.itemsTitle.toUpperCase()}\n` +
     u.items.map(([title, line]) => `- ${title}. ${line}`).join('\n') +
     `\n\nRead the full update: ${page}\n\n` +
-    `${u.recordTitle.toUpperCase()}\n` +
-    u.record.map(([month, line]) => `${month}: ${line}`).join('\n') +
-    `\nEvery update: ${UPDATES_URL}\n\n` +
     `WHO BUILDS LEVY\n${u.founder.join('\n\n')}\n\n${u.thanks}\n\nMukela Katungu\nFounder of Levy, Lusaka\n\n` +
     `Levy gives legal information, not legal advice.\nPrivacy policy: ${privacyHref}\nUnsubscribe: reply to this email with "unsubscribe".`
 
@@ -753,13 +738,6 @@ function renderUpdateLetter(u: UpdateLetter, preview: boolean): EmailTemplate {
               </td>
             </tr>
             <tr>
-              <td class="lx-pad" style="${pad}padding-top:30px;">
-                ${h2(u.recordTitle)}
-                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:16px;">${record}</table>
-                <p style="margin:16px 0 0;font-family:${sans};font-size:15px;line-height:1.6;color:${soft};">Every update is kept at <a href="${UPDATES_URL}" style="color:${green};text-decoration:underline;">levylegal.ai/updates</a>.</p>
-              </td>
-            </tr>
-            <tr>
               <td class="lx-pad" style="${pad}padding-top:30px;padding-bottom:32px;">
                 ${h2('Who builds Levy')}
                 <table role="presentation" cellspacing="0" cellpadding="0" style="margin-top:16px;">
@@ -809,7 +787,7 @@ const DECEMBER_2026: UpdateLetter = {
     outOf: 119,
     caption:
       'Correct answers out of 119. The graders could not see which system wrote an answer. I ran the test and the graders were AI models, so read the answers yourself.',
-    why: 'Levy runs on the same model as Claude. The difference is that Levy reads the Acts and judgments in its own library before it answers, and checks what is still in force.',
+    why: 'Levy is not an AI model, and it is not tied to one. It is the system around the model: it makes the model read the Acts and judgments in its own library before it answers, and checks what is still in force.',
     link: ['See every question and answer', 'https://www.levylegal.ai/benchmark'],
   },
   itemsTitle: 'New in December',
@@ -820,16 +798,6 @@ const DECEMBER_2026: UpdateLetter = {
     ['Compare documents side by side', 'Ask the same questions of up to 20 judgments or Acts and download the table.'],
     ['Deadlines, court rules and writ papers', 'Levy counts court deadlines, reads you any Order of the High Court Rules and drafts the papers a writ needs.'],
     ['More law in the library', 'It now holds 2,988 documents, among them 1,016 Acts and 1,677 judgments.'],
-  ],
-  recordTitle: 'Month by month since May',
-  record: [
-    ['May', 'The first people signed up.'],
-    ['July', 'Guides to government procedures, and the first judgments in the library.'],
-    ['August', 'Case files, and documents drafted on the first ask.'],
-    ['September', 'Every citation checked. More than 1,100 judgments.'],
-    ['October', 'Payslip checks, and warnings when a law is outdated.'],
-    ['November', 'Documents set like Zambian court papers.'],
-    ['December', 'Tested against ChatGPT and Claude. Your own drafts checked.'],
   ],
   founder: [
     'I am a software engineer, and I started Levy in April 2026. General chatbots are not designed for law, and I wanted one for Zambian law that people can trust.',

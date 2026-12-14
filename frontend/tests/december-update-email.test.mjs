@@ -1,7 +1,6 @@
 // December 2026 user update (renderDecemberUpdateEmail in src/lib/email/templates.ts).
 // A letter, not the short list: the test against ChatGPT and Claude with its
-// figures, each change with a sentence, the record since May, and a note from
-// the founder. The figures here are the ones on /benchmark and in the article.
+// figures, each change with a sentence, and a note from the founder. The figures here are the ones on /benchmark and in the article.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -72,13 +71,16 @@ test('the library figures are the ones in the article', () => {
   assert.ok(renderDecemberUpdateEmail().text.includes(figures))
 })
 
-test('the record runs from May to December, one line a month, and names no month with nothing to show', () => {
-  const text = renderDecemberUpdateEmail().text
-  const record = text.slice(text.indexOf('MONTH BY MONTH SINCE MAY'), text.indexOf('Every update:'))
-  const months = record.split('\n').slice(1).filter(Boolean).map((l) => l.split(':')[0])
-  assert.deepEqual(months, ['May', 'July', 'August', 'September', 'October', 'November', 'December'])
-  // August to December each have an article on the site.
-  for (const m of months.slice(2)) assert.ok(updates.some((u) => u.month === `${m} 2026`), m)
+test('Levy is not described as one AI model, and the month-by-month record is gone', () => {
+  const e = renderDecemberUpdateEmail()
+  const article = JSON.stringify(getUpdate('december-2026'))
+  const page = read('../src/app/benchmark/page.web.tsx')
+  for (const part of [e.html, e.text, article, page]) assert.ok(!/Levy runs on/.test(part))
+  for (const part of [e.html, e.text]) {
+    assert.ok(part.includes('Levy is not an AI model, and it is not tied to one.'))
+    assert.ok(!/month by month/i.test(part))
+  }
+  assert.ok(article.includes('Levy is not tied to one AI model.'))
 })
 
 test('the founder is introduced with facts only, growth is stated as measured, and nothing is said about payment', () => {
@@ -93,14 +95,13 @@ test('the founder is introduced with facts only, growth is stated as measured, a
   assert.ok(!/K100|Levy Pro|taking payments/.test(JSON.stringify(getUpdate('december-2026'))))
 })
 
-test('three ways in: the test page, the update and the list of updates', () => {
+test('two ways in: the test page and the update', () => {
   const e = renderDecemberUpdateEmail()
   assert.equal(
     links(e.html).map((h) => h.replace(/^mailto:[^?]+/, 'mailto:')).join(' | '),
     [
       'https://www.levylegal.ai/benchmark',
       PAGE,
-      'https://www.levylegal.ai/updates',
       'mailto:?subject=Unsubscribe%20from%20Levy%20updates',
       'https://www.levylegal.ai/privacy',
     ].join(' | '),

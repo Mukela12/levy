@@ -69,7 +69,7 @@ export const updates: Update[] = [
         title: 'Levy tested against ChatGPT and Claude',
         body: [
           'We asked Levy, ChatGPT and Claude the same 119 questions on Zambian law. Graders who could not see which system wrote an answer marked each one against the text of the law. Levy answered 101 correctly, ChatGPT 74 and Claude 55.',
-          'Levy runs on the same model as Claude, so the model is not the difference. Levy reads the Acts, rules and judgments in its own library before it answers. It checks whether a law is still in force, and it cites only cases it holds.',
+          'Levy is not tied to one AI model. In this test it used the same model as the Claude it was compared with, so the model is not the difference. Levy reads the Acts, rules and judgments in its own library before it answers. It checks whether a law is still in force, and it cites only cases it holds.',
           'Levy also got 7 answers wrong. [The test page](/benchmark) lists each one and what we changed. It has every question, the answer the law supports, and what each system wrote.',
         ],
         how: ['Open [How Levy is tested](/benchmark) and pick any question to read all three answers.'],
