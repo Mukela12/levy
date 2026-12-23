@@ -23,6 +23,9 @@ const nextConfig: NextConfig = isApp
     }
   : {
       pageExtensions: ["web.tsx", "web.ts", "tsx", "ts"],
+      // Development only: other devices on the network (a phone, a tablet) that
+      // may load the dev server, as a comma-separated list in DEV_ORIGINS.
+      allowedDevOrigins: (process.env.DEV_ORIGINS || "").split(",").filter(Boolean),
       // The bare domain serves the chat welcome itself (not a redirect): the
       // homepage stays indexable with real content, and a shared levylegal.ai
       // link lands people in the app. /chat remains the same app for old links;

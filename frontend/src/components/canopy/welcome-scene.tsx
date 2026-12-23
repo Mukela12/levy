@@ -8,64 +8,14 @@
  * passed in, so this component owns presentation only.
  */
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ArrowUpRight, Check, ChevronRight, ExternalLink, type LucideIcon } from 'lucide-react'
 import { InFocus } from './in-focus'
 import { seasonAt, type Season } from '@/lib/season'
 import { CanopyModal } from './modal'
 import { SCENES, PHOTO_SIZES, photoSrc, photoSrcSet, type Scene } from './scene-collection'
-import { nextSceneDelay, sceneAt, SCENE_INTERVAL, type ScenePreference } from './scene-clock'
-
-const PREF_KEY = 'levy-canopy-scenery'
-const PREF_EVENT = 'levy-canopy-scenery-change'
-const SERVER_PREFERENCE: ScenePreference = { index: 0, anchor: 0, auto: true }
-
-// The stored preference is read through an external-store subscription, so
-// the server render (no storage) and the first client render agree, and no
-// state is set inside an effect.
-let cachedRaw: string | null | undefined
-let cachedPreference: ScenePreference = SERVER_PREFERENCE
-function readPreference(): ScenePreference {
-  let raw: string | null = null
-  try {
-    raw = window.localStorage.getItem(PREF_KEY)
-  } catch {
-    return cachedPreference
-  }
-  if (raw === cachedRaw) return cachedPreference
-  cachedRaw = raw
-  let next: ScenePreference = { index: 0, anchor: 0, auto: true }
-  if (raw) {
-    try {
-      const p = JSON.parse(raw) as Partial<ScenePreference>
-      if (typeof p.index === 'number' && Number.isFinite(p.index) && Number.isInteger(p.index) && typeof p.anchor === 'number' && Number.isFinite(p.anchor) && p.anchor >= 0) {
-        next = { index: p.index, anchor: p.anchor, auto: p.auto !== false }
-      }
-    } catch {
-      /* keep the default */
-    }
-  }
-  cachedPreference = next
-  return next
-}
-function subscribePreference(cb: () => void) {
-  window.addEventListener('storage', cb)
-  window.addEventListener(PREF_EVENT, cb)
-  return () => {
-    window.removeEventListener('storage', cb)
-    window.removeEventListener(PREF_EVENT, cb)
-  }
-}
-function writePreference(next: ScenePreference) {
-  try {
-    window.localStorage.setItem(PREF_KEY, JSON.stringify(next))
-  } catch {
-    /* storage unavailable: the choice lasts for this page only */
-    cachedRaw = JSON.stringify(next)
-    cachedPreference = next
-  }
-  window.dispatchEvent(new Event(PREF_EVENT))
-}
+import { SCENE_INTERVAL, type ScenePreference } from './scene-clock'
+import { useScene, writePreference } from './scene-store'
 
 export function ScenePicture({ scene, className = '', priority = false, thumbnail = false }: { scene: Scene; className?: string; priority?: boolean; thumbnail?: boolean }) {
   const sizes = thumbnail ? '(max-width: 600px) 140px, 320px' : PHOTO_SIZES
@@ -156,9 +106,7 @@ function SeasonHat() {
 }
 
 export function WelcomeScene({ greeting, starters, onStarter, composer, below, hasDraft }: WelcomeSceneProps) {
-  const preference = useSyncExternalStore(subscribePreference, readPreference, () => SERVER_PREFERENCE)
-  const hydrated = useSyncExternalStore(subscribePreference, () => true, () => false)
-  const [now, setNow] = useState(() => Date.now())
+  const { preference, hydrated, now, setNow, index: currentIndex, scene: current } = useScene()
   const [showExamples, setShowExamples] = useState(false)
   // Set after the page loads, so the server and the browser never disagree about the date.
   const [season, setSeason] = useState<Season | null>(null)
@@ -172,34 +120,10 @@ export function WelcomeScene({ greeting, starters, onStarter, composer, below, h
   const setPreference = (next: ScenePreference) => writePreference(next)
 
   const scenes = SCENES
-  const currentIndex = sceneAt(preference, scenes.length, now)
-  const current = scenes[currentIndex]
   const [previous, setPrevious] = useState<Scene | null>(null)
   // Filled on the first hydrated render, so the photo the visitor sees first
   // never crossfades in from the build-time scene.
   const lastScene = useRef<Scene | null>(null)
-
-  // Hourly tick, paused when the tab is hidden and resumed on return.
-  useEffect(() => {
-    if (!hydrated) return
-    let timer: ReturnType<typeof setTimeout> | undefined
-    const tick = () => {
-      setNow(Date.now())
-      if (preference.auto) timer = setTimeout(tick, nextSceneDelay(preference))
-    }
-    timer = setTimeout(tick, 0)
-    const wake = () => {
-      if (document.visibilityState === 'visible') {
-        clearTimeout(timer)
-        tick()
-      }
-    }
-    document.addEventListener('visibilitychange', wake)
-    return () => {
-      clearTimeout(timer)
-      document.removeEventListener('visibilitychange', wake)
-    }
-  }, [preference, hydrated])
 
   // Crossfade: keep the outgoing photograph for 950ms.
   useEffect(() => {

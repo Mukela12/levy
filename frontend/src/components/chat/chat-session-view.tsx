@@ -7,7 +7,6 @@ import { createClient } from '@/lib/supabase'
 import { uploadDocument, promoteDocument } from '@/lib/api'
 import { ChatInput } from '@/components/chat/chat-input'
 import { ChatMessage, ThinkingGlow } from '@/components/chat/chat-message'
-import { CanopyPageLoader } from '@/components/canopy/loader'
 import { BriefPanel } from '@/components/chat/brief-panel'
 import { useRegisterBrief } from '@/components/chat/brief-context'
 import { useChatStream, type Message } from '@/components/chat/chat-stream-context'
@@ -18,7 +17,7 @@ import type { ToolCallView } from '@/components/chat/tool-call-card'
 import type { MessageBlock } from '@/components/chat/chat-message'
 import { Loader2, Paperclip, X, ArrowUpToLine } from 'lucide-react'
 import { useUiVariant } from '@/lib/ui-variant'
-import { CanopyConversation } from '@/components/canopy/conversation'
+import { CanopyConversation, CanopyConversationSkeleton } from '@/components/canopy/conversation'
 import { useChatTitle } from '@/components/chat/use-recent-sessions'
 import { useMatterChoice } from '@/components/matters/use-matter-choice'
 
@@ -136,7 +135,7 @@ export function ChatSessionView({ id }: { id: string }) {
 
   if (initialLoading) {
     return (
-      <CanopyPageLoader />
+      <CanopyConversationSkeleton />
     )
   }
 

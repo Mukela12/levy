@@ -310,7 +310,7 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
   )
 
   return (
-    <div className="cp-app" data-rail={rail ? 'true' : 'false'} data-thread={activeChat || conversationShowing ? 'true' : 'false'}>
+    <div className="cp-app" data-rail={rail ? 'true' : 'false'} data-thread={activeChat || conversationShowing ? 'true' : 'false'} data-source-open={pdf.active ? 'true' : undefined}>
       <DomainBanner />
       <a className="cp-skip" href="#cp-main">
         Skip to content

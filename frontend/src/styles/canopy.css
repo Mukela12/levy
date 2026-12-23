@@ -1679,6 +1679,323 @@ html[data-app] .cp-nav-new:active { filter: brightness(.92); }
   .cp-cmp-run .cp-btn { width: 100%; }
 }
 
+/* ── The conversation, on glass ─────────────────────────────────────────────
+   The photograph from the welcome screen stays behind the conversation. It is
+   in focus while Levy reads, with each step set over it, and falls out of
+   focus when the answer arrives (chat-backdrop.tsx). Rules of the material:
+   the photograph is blurred once, as an image, so panes are a tint over it and
+   never blur again; only the few things that can sit over the sharp
+   photograph (the live steps, the question being answered, the composer) use
+   a real backdrop blur. Text on glass is always a solid colour. */
+@property --cp-composer-shift { syntax: '<length>'; inherits: true; initial-value: 0px; }
+.cp-harness {
+  --gl-tint: 60 30% 99%;
+  --gl-pane: hsl(var(--gl-tint) / 0.76);
+  --gl-pane-solid: hsl(var(--gl-tint) / 0.93);
+  --gl-chip: hsl(var(--gl-tint) / 0.62);
+  --gl-rim: linear-gradient(140deg, #ffffffe6, #ffffff33 34%, #ffffff14 62%, #ffffff66);
+  --gl-shadow: 0 26px 60px -34px #16352699, 0 2px 8px #1635260f;
+  --gl-veil: #f3f6f04d;
+  --gl-veil-focused: #f3f6f01f;
+  isolation: isolate; margin: 0 18px 18px 0; border: 1px solid #dfe5d8; border-radius: 24px; overflow: hidden; background: var(--cp-scene-sky);
+}
+.dark .cp-harness {
+  --gl-tint: 150 7% 8%;
+  --gl-pane: hsl(var(--gl-tint) / 0.7);
+  --gl-pane-solid: hsl(var(--gl-tint) / 0.92);
+  --gl-chip: hsl(var(--gl-tint) / 0.56);
+  --gl-rim: linear-gradient(140deg, #ffffff47, #ffffff12 34%, #ffffff08 62%, #ffffff24);
+  --gl-shadow: 0 26px 60px -30px #000000b3, 0 2px 8px #00000033;
+  --gl-veil: #08090a70;
+  --gl-veil-focused: #08090a33;
+  --cp-muted: #b3b8b3;
+  border-color: var(--cp-line);
+}
+.cp-harness-chat { z-index: 1; }
+
+/* The place */
+.cp-backdrop { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.cp-backdrop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--photo-position, 50% 50%); color: transparent; }
+.cp-backdrop-soft { filter: blur(30px) saturate(1.3); transform: scale(1.16); animation: cp-backdrop-in 700ms ease both; }
+.cp-backdrop-soft.is-leaving { animation: none; }
+.cp-backdrop-sharp { opacity: 0; transform: scale(1.035); transition: opacity 900ms ease, transform 1200ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+.cp-backdrop.is-focused .cp-backdrop-sharp { opacity: 1; transform: none; }
+.cp-backdrop-veil { position: absolute; inset: 0; background: var(--gl-veil); transition: background-color 900ms ease; }
+.cp-backdrop.is-focused .cp-backdrop-veil { background: var(--gl-veil-focused); }
+@keyframes cp-backdrop-in { from { opacity: 0; } }
+
+/* The thread fades out under the top edge and where the composer begins, so
+   nothing is ever read through the composer or in the gap above the dock. */
+.cp-harness-scroll {
+  padding-top: 26px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent var(--cp-top-clear, 0px), #000 calc(var(--cp-top-clear, 0px) + 22px), #000 calc(100% - var(--cp-composer-clear, 200px) + var(--cp-composer-shift) - 26px), transparent calc(100% - var(--cp-composer-clear, 200px) + var(--cp-composer-shift) + 8px));
+  mask-image: linear-gradient(to bottom, transparent var(--cp-top-clear, 0px), #000 calc(var(--cp-top-clear, 0px) + 22px), #000 calc(100% - var(--cp-composer-clear, 200px) + var(--cp-composer-shift) - 26px), transparent calc(100% - var(--cp-composer-clear, 200px) + var(--cp-composer-shift) + 8px));
+}
+.cp-harness-heading { min-height: 0; margin: 0; padding: 0; border: 0; justify-content: flex-end; }
+.cp-harness-heading > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.cp-harness-heading .cp-icon-btn { margin-bottom: 10px; border-radius: 999px; background: var(--gl-chip); box-shadow: inset 0 0 0 1px #ffffff40; }
+
+/* The question */
+.cp-question-byline { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.cp-question-group { margin-bottom: 18px; }
+.cp-question { position: relative; padding: 12px 18px; border-radius: 20px 20px 6px 20px; background: var(--gl-chip); color: var(--cp-text); box-shadow: inset 0 0 0 1px #ffffff59, 0 10px 30px -22px #16352680; transition: background-color 500ms ease; }
+.dark .cp-question { box-shadow: inset 0 0 0 1px #ffffff1f, 0 10px 30px -20px #000000a6; }
+.cp-question p { font-size: 15.5px; line-height: 1.6; }
+.cp-exchange.is-live .cp-question { -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); }
+.cp-harness .cp-chip { background: var(--gl-chip); border-color: #ffffff59; color: var(--cp-text); }
+.dark .cp-harness .cp-chip { border-color: #ffffff1f; }
+
+/* While Levy reads. One sheet of glass over the sharp photograph: the mark
+   with a ring running round it, what Levy is doing now, how long it has
+   been, and below it the steps already taken, joined by a rail. */
+.cp-reading { display: inline-flex; flex-direction: column; max-width: min(100%, 560px); border-radius: 22px; background: var(--gl-chip); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5); box-shadow: inset 0 0 0 1px #ffffff5c, 0 18px 40px -28px #16352699; animation: cp-step-in 320ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+.dark .cp-reading { box-shadow: inset 0 0 0 1px #ffffff1f, 0 18px 40px -24px #000000b3; }
+.cp-reading-head { display: flex; align-items: center; gap: 11px; min-height: 52px; padding: 8px 18px 8px 9px; font-size: 14.5px; line-height: 1.3; color: var(--cp-text); }
+.cp-reading-head strong { min-width: 0; font-weight: 550; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cp-reading-clock { margin-left: auto; padding-left: 14px; font-size: 12.5px; font-variant-numeric: tabular-nums; color: var(--cp-muted); }
+.cp-reading-mark { position: relative; flex-shrink: 0; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--cp-surface); }
+.cp-reading-mark svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; animation: cp-ring-turn 1.5s linear infinite; }
+.cp-reading-mark circle { stroke: var(--cp-primary); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 26 74; }
+@keyframes cp-ring-turn { to { transform: rotate(360deg); } }
+.cp-steps { list-style: none; display: flex; flex-direction: column; margin: 0; padding: 2px 18px 12px 9px; border-top: 1px solid var(--cp-line); }
+.cp-step { position: relative; display: flex; align-items: center; gap: 11px; min-height: 32px; padding-top: 4px; font-size: 13.5px; line-height: 1.35; color: var(--cp-text); animation: cp-step-in 280ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+/* The rail: a hairline from each step's dot to the next one's. */
+.cp-step + .cp-step::before { content: ""; position: absolute; left: 17.5px; top: -10px; width: 1px; height: 16px; background: color-mix(in srgb, var(--cp-primary) 34%, transparent); }
+.cp-step-dot { flex-shrink: 0; display: grid; place-items: center; width: 36px; height: 20px; color: var(--cp-primary); }
+.cp-step-dot:empty::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--cp-primary); animation: cp-dot-pulse 1.3s ease-in-out infinite; }
+.cp-step.is-failed .cp-step-dot { color: var(--cp-warn); }
+.cp-step.is-earlier { color: var(--cp-muted); font-size: 12.5px; }
+.cp-step.is-earlier .cp-step-dot:empty::before { width: 4px; height: 4px; background: var(--cp-muted); animation: none; }
+.cp-step-text { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+.cp-step-text strong { flex-shrink: 0; font-weight: 500; }
+.cp-step-text > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--cp-muted); }
+.cp-step-note { flex-shrink: 0; margin-left: auto; padding-left: 8px; font-size: 12px; color: var(--cp-warn); }
+@keyframes cp-step-in { from { opacity: 0; transform: translateY(8px); } }
+@media (max-width: 700px) { .cp-reading { display: flex; max-width: none; } }
+@media (prefers-reduced-motion: reduce) { .cp-reading, .cp-reading-mark svg, .cp-step-dot:empty::before { animation: none; } }
+
+/* Opening a past conversation: the frame, the photograph and the shape of
+   an exchange in ghost glass, so the page arrives where it will stay. */
+.cp-ghost { display: flex; flex-direction: column; gap: 14px; width: min(100%, 820px); margin: 0 auto; padding: 26px 0; }
+.cp-ghost-q { align-self: flex-end; width: min(62%, 420px); height: 46px; border-radius: 22px; background: var(--gl-pane); box-shadow: var(--gl-shadow); }
+.cp-ghost-a { position: relative; overflow: hidden; display: grid; gap: 13px; padding: 24px 26px 28px; border-radius: 22px; background: var(--gl-pane); box-shadow: var(--gl-shadow); }
+.cp-ghost-a i { display: block; height: 11px; border-radius: 6px; background: color-mix(in srgb, var(--cp-text) 11%, transparent); }
+.cp-ghost-a i:nth-child(1) { width: 96px; height: 14px; margin-bottom: 6px; }
+.cp-ghost-a i:nth-child(2) { width: 94%; } .cp-ghost-a i:nth-child(3) { width: 88%; } .cp-ghost-a i:nth-child(4) { width: 61%; }
+.cp-ghost-a i:nth-child(5) { width: 34%; height: 13px; margin-top: 10px; } .cp-ghost-a i:nth-child(6) { width: 90%; } .cp-ghost-a i:nth-child(7) { width: 72%; }
+/* One band of light crosses the pane, as it would cross real glass. */
+.cp-ghost-a::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 45%; background: linear-gradient(100deg, transparent, #ffffff59 50%, transparent); transform: translateX(-120%); animation: cp-ghost-sweep 1.7s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+.dark .cp-ghost-a::after { background: linear-gradient(100deg, transparent, #ffffff14 50%, transparent); }
+@keyframes cp-ghost-sweep { to { transform: translateX(340%); } }
+@media (max-width: 700px) { .cp-ghost { padding: 16px 0; } .cp-ghost-a { padding: 20px 18px 24px; } }
+@media (prefers-reduced-motion: reduce) { .cp-ghost-a::after { animation: none; } }
+
+/* The answer: one pane of glass, with tinted tiles inside it */
+.cp-answer-surface, .dark .cp-answer-surface { position: relative; isolation: isolate; padding: 20px 26px 14px; border: 0; border-radius: 22px; background: transparent; box-shadow: none;
+  --cp-surface: #ffffff94; --cp-soft: #275a4213; --cp-line: #253b3121; --cp-tint: #275a421c; }
+.dark .cp-answer-surface { --cp-surface: #ffffff0e; --cp-soft: #ffffff13; --cp-line: #ffffff1c; --cp-tint: #b6d7a724; }
+.cp-answer-surface::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--gl-pane); box-shadow: var(--gl-shadow); transition: background-color 500ms ease; }
+.cp-answer-surface::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; padding: 1px; background: var(--gl-rim); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.cp-exchange.is-live .cp-answer-surface { animation: cp-pane-in 560ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+@keyframes cp-pane-in { from { opacity: 0; transform: translateY(16px) scale(0.985); } }
+/* A follow-up brings the photograph back into focus behind earlier answers:
+   they turn nearly solid for as long as it is sharp, and stay readable. */
+.cp-harness.is-reading .cp-answer-surface::before { background: var(--gl-pane-solid); }
+.cp-harness.is-reading .cp-exchange:not(.is-live) .cp-question { background: var(--gl-pane-solid); }
+.cp-answer-byline { flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; min-height: 32px; font-size: 14px; }
+.cp-answer-byline img { width: 22px; height: 22px; }
+.cp-answer-byline strong { font-weight: 600; }
+.cp-answer-byline .cp-kind { font-size: 12.5px; }
+.cp-answer-byline .cp-activity { display: contents; }
+/* On the narrowest phones the kind gives way so the byline stays one row. */
+@media (max-width: 400px) { .cp-answer-byline .cp-kind { display: none; } }
+.cp-answer-byline .cp-activity-summary { margin-left: auto; min-height: 32px; padding: 4px 9px 4px 10px; gap: 6px; font-size: 12.5px; background: var(--cp-soft); border-color: transparent; }
+.cp-answer-byline .cp-activity-list { flex: 0 0 100%; margin: 4px 0 6px 9px; }
+.cp-answer-body { font-size: 15.5px; line-height: 1.72; }
+/* A long link or file name wraps inside the pane instead of running out of it. */
+.cp-answer-body { min-width: 0; overflow-wrap: break-word; }
+.cp-answer-body :is(th, td) { min-width: 7.5em; overflow-wrap: normal; }
+.cp-answer-body pre { max-width: 100%; }
+.cp-answer-body h2 { font-size: 17px; margin: 22px 0 6px; }
+.cp-answer-body h3 { font-size: 15.5px; }
+.cp-answer-body p { margin: 0 0 11px; }
+.cp-answer-body ol { list-style: decimal; }
+.cp-answer-body ul { list-style: disc; }
+.cp-answer-body :is(ul, ol) { margin: 0 0 12px; padding-left: 22px; }
+.cp-answer-body li { margin-bottom: 5px; padding-left: 3px; }
+.cp-answer-body li::marker { color: var(--cp-muted); font-variant-numeric: tabular-nums; }
+.cp-place-credit { margin: -14px 4px 0; font-size: 11.5px; line-height: 1.5; color: var(--cp-text); opacity: 0.78; text-shadow: 0 0 12px hsl(var(--gl-tint) / 0.9); }
+.cp-place-credit a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 2px; }
+.cp-answer-body blockquote { padding: 10px 16px; border-left-width: 2px; border-radius: 4px 12px 12px 4px; background: var(--cp-soft); }
+.cp-answer-body blockquote p:last-child { margin-bottom: 0; }
+.cp-answer-body th, .cp-answer-body td { border: 0; border-bottom: 1px solid var(--cp-line); padding: 9px 12px 9px 0; }
+.cp-answer-body th { background: transparent; font-size: 12.5px; color: var(--cp-muted); font-weight: 550; }
+.cp-answer-body tr:last-child td { border-bottom: 0; }
+
+/* The composer and what floats with it */
+.cp-harness .cp-composer { background: hsl(var(--gl-tint) / 0.8); border-color: #ffffff8c; -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6); box-shadow: 0 22px 50px -30px #16352699, inset 0 1px 0 #ffffffb3; }
+.dark .cp-harness .cp-composer { background: hsl(var(--gl-tint) / 0.72); border-color: #ffffff1f; box-shadow: 0 22px 50px -28px #000000b3, inset 0 1px 0 #ffffff14; }
+.cp-harness .cp-composer:focus-within { background: hsl(var(--gl-tint) / 0.9); }
+.cp-harness .cp-harness-foot, .cp-harness .cp-jump-latest { background: var(--gl-chip); border-color: #ffffff59; color: var(--cp-text); -webkit-backdrop-filter: blur(14px) saturate(1.5); backdrop-filter: blur(14px) saturate(1.5); }
+.dark .cp-harness .cp-harness-foot, .dark .cp-harness .cp-jump-latest { border-color: #ffffff1f; }
+.cp-harness .cp-harness-foot { font-size: 11.5px; }
+.cp-harness .cp-jump-latest { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
+/* Question and answer are one exchange to the reader, so they sit together. */
+.cp-harness .cp-exchange:has(> .cp-question-group) { padding-bottom: 0; }
+.cp-harness .cp-exchange { padding-bottom: 30px; }
+.cp-harness .cp-composer.is-compact textarea { min-height: 26px; }
+@media (min-width: 701px) {
+  /* Room for one line: attach and web on the left, the question, then send. */
+  .cp-harness .cp-composer.is-compact { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: end; column-gap: 10px; padding: 9px 9px 9px 10px; border-radius: 24px; }
+  .cp-harness .cp-composer.is-compact > * { grid-column: 1 / -1; }
+  .cp-harness .cp-composer.is-compact > .cp-engulf.cp-engulf { grid-column: auto; }
+  .cp-harness .cp-composer.is-compact .cp-composer-bottom { display: contents; }
+  .cp-harness .cp-composer.is-compact textarea { grid-column: 2; grid-row: 20; min-height: 44px; padding: 10px 3px; font-size: 15.5px; line-height: 24px; }
+  .cp-harness .cp-composer.is-compact .cp-composer-tools { grid-column: 1; grid-row: 20; }
+  .cp-harness .cp-composer.is-compact .cp-send { grid-column: 3; grid-row: 20; border-radius: 16px; }
+}
+
+@media (max-width: 1100px) {
+  /* On a phone the conversation is a sheet that runs off the bottom of the
+     screen, behind the composer and the dock. */
+  .cp-harness { margin: 0; border-width: 1px 0 0; border-radius: 22px 22px 0 0; }
+  .cp-harness-scroll { padding-top: 20px; }
+  .cp-harness .cp-harness-composer::before { content: none; }
+  [data-chat-reading] .cp-harness-scroll { --cp-composer-shift: calc(var(--cp-dock-h) - 6px); }
+  .cp-harness-scroll { transition: --cp-composer-shift 220ms ease-out; }
+}
+@media (max-width: 700px) {
+  .cp-answer-surface, .dark .cp-answer-surface { padding: 16px 17px 12px; border-radius: 20px; }
+  .cp-answer-body { font-size: 15.5px; }
+  .cp-question p { font-size: 15.5px; }
+  .cp-step { font-size: 13px; }
+}
+html[data-app] .cp-app[data-thread="true"] .cp-harness .cp-harness-composer { background: none; }
+
+/* Until the photograph arrives, or if it never does, its own colours stand
+   in for it, so the glass always has something to be glass over. */
+.cp-backdrop { background-image: var(--photo-tone, none); }
+
+/* ── Refinements shared by every size ──────────────────────────────────── */
+/* A fine grain in the glass: it hides the banding a big blur leaves and
+   gives the pane a surface, so it reads as a material and not a tinted box. */
+.cp-answer-surface::before, .cp-reading, .cp-ghost-a, .cp-ghost-q { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+/* The first paragraph is the answer; the rest is the reasoning. */
+@media (min-width: 701px) { .cp-answer-body > p:first-child, .cp-answer-body > div:first-child > p:first-child { font-size: 1.065em; line-height: 1.62; } }
+/* Sources: quieter rows. The seal carries the verdict, so its box goes. */
+.cp-harness .cp-sources { margin-top: 18px; }
+.cp-harness .cp-source-row { gap: 12px; padding: 12px 0; }
+.cp-harness .cp-source-icon { width: 30px; height: 34px; margin-top: 2px; border: 0; border-radius: 8px; }
+.cp-harness .cp-source-title { min-height: 32px; padding: 2px 0; font-size: 14.5px; line-height: 1.45; }
+.cp-harness .cp-citation-badge { position: relative; min-height: 28px; padding: 3px 10px 3px 4px; border: 0; border-radius: 999px; background: var(--cp-soft); }
+.cp-harness .cp-citation-badge::after { content: ""; position: absolute; inset: -8px -4px; }
+.cp-harness .cp-citation-badge .cp-status-art { width: 20px; height: 20px; }
+.cp-harness .cp-passage-links button { min-height: 28px; padding: 3px 10px; border: 0; border-radius: 999px; background: var(--cp-soft); }
+/* The photographer's line, as a small plate at the foot of the thread. */
+.cp-place-credit { width: fit-content; max-width: 100%; margin: -16px 0 0 auto; padding: 4px 11px; border-radius: 999px; background: var(--gl-chip); box-shadow: inset 0 0 0 1px #ffffff3d; font-size: 11px; opacity: 1; color: var(--cp-muted); text-shadow: none; }
+.dark .cp-place-credit { box-shadow: inset 0 0 0 1px #ffffff17; }
+.cp-place-credit a { color: var(--cp-text); text-decoration: none; }
+.cp-place-credit a:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+/* ── Desktop: the margin ───────────────────────────────────────────────────
+   Where the frame is wide enough, sources leave the foot of the answer and
+   sit beside it as a marginal note that follows the reader down the page,
+   the way authorities sit in the margin of a law report. The question, the
+   answer and the composer share one edge on the left; the margin and the
+   composer share one on the right. Measured on the frame itself, so opening
+   the source viewer or the sidebar folds the margin away by itself. */
+.cp-harness-chat { container: thread / inline-size; }
+@container thread (min-width: 1080px) {
+  .cp-harness-inner, .cp-harness-composer > div, .cp-ghost { max-width: 1044px; }
+  .cp-question-group, .cp-place-credit, .cp-ghost > * { margin-right: 304px; }
+  /* The loader's finds gather where the sources will sit. */
+  .cp-harness .cp-reading-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 288px; column-gap: 42px; align-items: start; }
+  .cp-harness .cp-reading-wrap > .cp-reading { justify-self: start; }
+  .cp-harness .cp-reading-wrap > .cp-found { grid-column: 2; flex-direction: column; align-items: stretch; gap: 0; margin: 0; padding: 12px 16px 8px; border-radius: 22px; background: var(--gl-chip); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5); box-shadow: inset 0 0 0 1px #ffffff5c, 0 18px 40px -28px #16352699; }
+  .dark .cp-harness .cp-reading-wrap > .cp-found { box-shadow: inset 0 0 0 1px #ffffff1a, 0 18px 40px -24px #000000b3; }
+  .cp-harness .cp-reading-wrap > .cp-found p { display: flex; font-size: 13.5px; font-weight: 600; color: var(--cp-text); padding-bottom: 8px; }
+  .cp-harness .cp-reading-wrap > .cp-found ul { flex-direction: column; flex-wrap: nowrap; gap: 0; }
+  .cp-harness .cp-reading-wrap > .cp-found li { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 9px 0; border-radius: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; border-top: 1px solid var(--cp-line); font-size: 13.5px; }
+  .cp-harness .cp-reading-wrap > .cp-found li span { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .cp-harness .cp-reading-wrap > .cp-found { max-height: calc(100vh - 360px); overflow: hidden; }
+  .cp-answer-surface { margin-right: 304px; }
+  .cp-answer-surface:has(> .cp-sources) { display: grid; grid-template-columns: minmax(0, 1fr) 288px; column-gap: 42px; align-items: start; margin-right: 0; padding-right: 0; }
+  .cp-answer-surface:has(> .cp-sources) > * { grid-column: 1; min-width: 0; }
+  .cp-answer-surface:has(> .cp-sources)::before, .cp-answer-surface:has(> .cp-sources)::after { right: 304px; }
+  .cp-answer-surface > .cp-sources { grid-column: 2; grid-row: 1 / span 40; position: sticky; top: 30px; margin: -20px 0 0; padding: 2px 16px 10px; max-height: calc(100vh - 320px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; border: 0; border-radius: 20px; background-color: var(--gl-pane); box-shadow: var(--gl-shadow), inset 0 0 0 1px #ffffff4d; }
+  .dark .cp-answer-surface > .cp-sources { box-shadow: var(--gl-shadow), inset 0 0 0 1px #ffffff1a; }
+  .cp-harness.is-reading .cp-answer-surface > .cp-sources { background-color: var(--gl-pane-solid); }
+  .cp-answer-surface > .cp-sources .cp-source-icon { display: none; }
+  .cp-answer-surface > .cp-sources .cp-sources-disclosure { gap: 7px; font-size: 13.5px; white-space: nowrap; }
+  .cp-answer-surface > .cp-sources .cp-source-help { width: 32px; height: 32px; margin-right: -6px; }
+  .cp-answer-surface > .cp-sources .cp-sources-head { gap: 4px; }
+  .cp-answer-surface > .cp-sources .cp-source-title { font-size: 13.5px; }
+  .cp-answer-surface > .cp-sources .cp-source-row { padding: 10px 0; }
+  .cp-answer-surface > .cp-sources .cp-source-summary { margin-bottom: 6px; }
+  .cp-answer-surface > .cp-sources .cp-source-topline { align-items: flex-start; }
+}
+
+/* ── Tablet: the console ───────────────────────────────────────────────────
+   One row along the bottom: the dock on the left, the composer filling the
+   rest, both the same height and both pills. Nothing stacks, so the page
+   keeps its height for reading, and the dock no longer needs to hide. */
+@media (min-width: 701px) and (max-width: 1100px) {
+  .cp-app[data-thread="true"] .cp-dock { left: 16px; transform: none; }
+  [data-chat-reading] .cp-app[data-thread="true"] .cp-dock { transform: none; opacity: 1; visibility: visible; pointer-events: auto; }
+  .cp-harness .cp-harness-composer, [data-chat-reading] .cp-harness .cp-harness-composer { bottom: 0; transform: none; padding: 14px 16px max(12px, var(--safe-area-inset-bottom, env(safe-area-inset-bottom))) calc(28px + var(--cp-dock-w, 290px)); }
+  [data-chat-keyboard="true"] .cp-harness .cp-harness-composer { padding-left: 16px; }
+  .cp-harness .cp-harness-composer > div { max-width: none; }
+  [data-chat-reading] .cp-harness-scroll { --cp-composer-shift: 0px; }
+  .cp-harness .cp-composer.is-compact { min-height: 64px; border-radius: 32px; padding: 9px 9px 9px 14px; }
+  .cp-harness .cp-composer.is-compact .cp-send { border-radius: 50%; }
+  .cp-harness .cp-harness-foot { display: none; }
+  .cp-harness .cp-harness-foot.has-note { display: block; position: absolute; right: 0; bottom: calc(100% + 8px); margin: 0; }
+  .cp-harness-inner, .cp-ghost { max-width: 720px; }
+  .cp-harness-scroll { padding: 26px 28px 230px; }
+  .cp-answer-body { font-size: 16px; }
+  .cp-answer-surface { padding: 24px 30px 16px; }
+  .cp-question { max-width: 80%; font-size: 16px; }
+}
+
+/* ── Phone: the sheet ──────────────────────────────────────────────────────
+   Height is what a phone is short of, so everything here gives it back to
+   the answer. At rest the composer is one row; it opens to two when it is
+   being written in. The question that scrolled away is kept as one line at
+   the top, and a tap on it goes back up. */
+.cp-pinned { display: none; }
+@media (max-width: 700px) {
+  .cp-harness .cp-composer.is-compact.is-idle { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 6px; padding: 7px 7px 7px 8px; border-radius: 26px; }
+  .cp-harness .cp-composer.is-compact.is-idle > * { grid-column: 1 / -1; }
+  .cp-harness .cp-composer.is-compact.is-idle > .cp-engulf.cp-engulf { grid-column: auto; }
+  .cp-harness .cp-composer.is-compact.is-idle .cp-composer-bottom { display: contents; }
+  .cp-harness .cp-composer.is-compact.is-idle textarea { grid-column: 2; grid-row: 20; height: 44px !important; min-height: 44px; padding: 10px 2px; line-height: 24px; overflow: hidden; white-space: nowrap; }
+  .cp-harness .cp-composer.is-compact.is-idle .cp-composer-tools { grid-column: 1; grid-row: 20; }
+  .cp-harness .cp-composer.is-compact.is-idle .cp-send { grid-column: 3; grid-row: 20; border-radius: 50%; }
+  /* The web switch keeps its icon and gives up its words until the box opens. */
+  .cp-harness .cp-composer.is-compact.is-idle .cp-composer-tools > :not(.cp-attach, .cp-web-toggle, input) { display: none; }
+  .cp-harness .cp-composer.is-compact.is-idle .cp-web-toggle { padding-inline: 6px; }
+  .cp-harness .cp-composer.is-compact.is-idle .cp-web-toggle span { display: none; }
+  .cp-harness .cp-composer.is-compact { border-radius: 24px; transition: border-radius 200ms ease-out; }
+
+  .cp-pinned { position: absolute; z-index: 6; top: 8px; left: 12px; right: 12px; display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 11px; border-radius: 20px; background: var(--gl-chip); -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5); box-shadow: inset 0 0 0 1px #ffffff59, 0 12px 28px -20px #16352699; font-size: 13.5px; line-height: 1.35; color: var(--cp-text); text-align: left; animation: cp-pinned-in 220ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+  .dark .cp-pinned { box-shadow: inset 0 0 0 1px #ffffff1c, 0 12px 28px -18px #000000b3; }
+  .cp-pinned::after { content: ""; position: absolute; inset: -4px 0; }
+  .cp-pinned svg { flex-shrink: 0; color: var(--cp-muted); }
+  .cp-pinned span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cp-pinned:active { transform: scale(0.985); }
+  .cp-harness-chat { position: relative; }
+  /* Under the pinned question the thread fades out sooner, so no line shows above it. */
+  .cp-harness-chat:has(> .cp-pinned) .cp-harness-scroll { --cp-top-clear: 38px; }
+
+  .cp-question { font-size: 15.5px; line-height: 1.5; }
+  .cp-harness .cp-source-icon { display: none; }
+  .cp-place-credit { margin-inline: auto 2px; padding: 4px 10px; border-radius: 13px; font-size: 10.5px; line-height: 1.45; text-align: right; }
+  .cp-reading-head { min-height: 48px; }
+  .cp-harness .cp-jump-latest { width: 44px; min-height: 44px; }
+}
+@keyframes cp-pinned-in { from { opacity: 0; transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .cp-pinned { animation: none; } }
+
 /* ── Diagrams ──────────────────────────────────────────────────────────────
    draw_diagram, drawn by Levy: a timeline down the page, shares as a bar and
    a list, straight steps numbered, parties as a ledger of what each owes, and
@@ -1772,3 +2089,167 @@ html[data-app] .cp-nav-new:active { filter: brightness(.92); }
 .ld-outline > li:first-child { border-top: 0; }
 @media (prefers-reduced-motion: reduce) { .ld-wait { animation: none; } }
 
+/* ── Motion ────────────────────────────────────────────────────────────────
+   The loader fades over the top of the pane as the answer opens from the same
+   corner; each block of a streaming answer settles in as it arrives; every
+   glass control gives a little under the finger. */
+.cp-answer { position: relative; }
+.cp-reading-exit { position: absolute; top: 0; left: 0; right: 0; z-index: 3; pointer-events: none; transform-origin: 0 0; animation: cp-reading-out 260ms cubic-bezier(0.3, 0, 0.8, 0.15) both; }
+@keyframes cp-reading-out { to { opacity: 0; transform: scale(1.03); filter: blur(4px); } }
+.cp-exchange.is-live .cp-answer-surface { transform-origin: 28px 28px; animation: cp-pane-open 520ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+@keyframes cp-pane-open { from { opacity: 0; transform: scale(0.94); } }
+.cp-answer.is-streaming .cp-answer-body :is(p, h1, h2, h3, h4, li, blockquote, pre, tr) { animation: cp-block-in 360ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+@keyframes cp-block-in { from { opacity: 0; transform: translateY(6px); } }
+.cp-harness :is(.cp-send, .cp-jump-latest, .cp-attach > button, .cp-web-toggle, .cp-activity-summary, .cp-reading-head:enabled, .cp-source-row, .cp-citation-badge, .cp-copy) { transition: transform 140ms ease-out, background-color 160ms ease-out; }
+.cp-harness :is(.cp-send, .cp-jump-latest, .cp-attach > button, .cp-web-toggle, .cp-activity-summary, .cp-citation-badge, .cp-copy):active:not(:disabled) { transform: scale(0.95); }
+.cp-harness .cp-reading-head:enabled:active { transform: scale(0.985); }
+.cp-jump-latest { animation: cp-pop-in 200ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+@keyframes cp-pop-in { from { opacity: 0; transform: scale(0.9); } }
+@media (prefers-reduced-motion: reduce) { .cp-reading-exit { display: none; } .cp-exchange.is-live .cp-answer-surface, .cp-answer.is-streaming .cp-answer-body :is(p, h1, h2, h3, h4, li, blockquote, pre, tr), .cp-jump-latest { animation: none; } }
+
+/* ── Three loaders ─────────────────────────────────────────────────────────
+   One component, three forms. Desktop: the step sheet, with what the library
+   has turned up gathering in the margin. Tablet: the sheet, with the finds
+   as a shelf of chips under it. Phone: a capsule with one dot a step, so the
+   photograph stays in view; a tap opens the list. */
+.cp-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.cp-reading-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; max-width: 100%; }
+.cp-reading-wrap > .cp-reading { min-width: 0; }
+button.cp-reading-head { width: 100%; text-align: left; cursor: default; }
+.cp-reading-more, .cp-reading-trail { display: none; }
+.cp-found { display: flex; align-items: center; gap: 10px; max-width: 100%; animation: cp-step-in 320ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+.cp-found p { display: none; align-items: center; gap: 8px; margin: 0; }
+.cp-found ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; min-width: 0; }
+.cp-found li { display: inline-flex; align-items: baseline; gap: 7px; max-width: 100%; padding: 6px 12px; border-radius: 999px; background: var(--gl-chip); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); box-shadow: inset 0 0 0 1px #ffffff52; font-size: 12.5px; line-height: 1.35; color: var(--cp-text); animation: cp-step-in 320ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+.dark .cp-found li { box-shadow: inset 0 0 0 1px #ffffff1a; }
+.cp-found li span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cp-found li small { flex-shrink: 0; font-size: 11.5px; color: var(--cp-muted); font-variant-numeric: tabular-nums; }
+.cp-found li.is-more { color: var(--cp-muted); }
+@media (max-width: 700px) {
+  .cp-found { display: none; }
+  .cp-reading { border-radius: 26px; }
+  .cp-reading.is-open { width: 100%; }
+  button.cp-reading-head { cursor: pointer; padding-right: 12px; }
+  .cp-reading-more { display: block; flex-shrink: 0; margin-left: 6px; color: var(--cp-muted); transition: transform 200ms ease-out; }
+  .cp-reading-clock + .cp-reading-more { margin-left: 6px; }
+  .cp-reading-head > strong + .cp-reading-more { margin-left: auto; }
+  .cp-reading.is-open .cp-reading-more { transform: rotate(180deg); }
+  .cp-reading:not(.is-open) .cp-steps { display: none; }
+  .cp-reading:not(.is-open) .cp-reading-trail { display: flex; align-items: center; gap: 5px; padding: 0 16px 12px 56px; margin-top: -6px; }
+  .cp-reading-trail i { width: 14px; height: 4px; border-radius: 2px; background: var(--cp-primary); animation: cp-trail-in 260ms cubic-bezier(0.2, 0.85, 0.2, 1) both; transform-origin: left center; }
+  .cp-reading-trail i.is-failed { background: var(--cp-warn); }
+  .cp-reading-trail i { flex: 0 1 14px; min-width: 5px; }
+  /* The count says there is a list behind the capsule; the chevron says it opens. */
+  .cp-reading-trail span { flex-shrink: 0; margin-left: auto; padding-left: 10px; font-size: 12px; line-height: 1; color: var(--cp-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .cp-reading:not(.is-open) { min-width: min(100%, 250px); }
+  .cp-reading-trail i.is-running { background: color-mix(in srgb, var(--cp-primary) 30%, transparent); position: relative; overflow: hidden; }
+  .cp-reading-trail i.is-running::after { content: ""; position: absolute; inset: 0; background: var(--cp-primary); border-radius: 2px; animation: cp-trail-run 1.1s ease-in-out infinite; }
+}
+@keyframes cp-trail-in { from { opacity: 0; transform: scaleX(0.2); } }
+@keyframes cp-trail-run { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .cp-reading-trail i, .cp-reading-trail i.is-running::after, .cp-found, .cp-found li { animation: none; } }
+
+/* ── Third pass ────────────────────────────────────────────────────────────
+   The jump button sits at the right edge on every size, clear of the line
+   being read. The attach menu opens above the whole composer, as glass, so
+   it never covers what is being typed. The opened step list reads like the
+   reading sheet: plain words, one line a step. */
+.cp-harness .cp-jump-latest { left: auto; right: 4px; transform: none; }
+.cp-cite { cursor: pointer; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.cp-cite:focus-visible { outline: 2px solid var(--cp-primary); outline-offset: 1px; }
+.cp-harness .cp-composer .cp-attach { position: static; }
+.cp-harness .cp-composer .cp-menu { left: 0; bottom: calc(100% + 10px); border-radius: 18px; padding: 6px; border-color: #ffffff59; background: var(--gl-pane-solid); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5); box-shadow: 0 18px 40px -22px #163526a6; transform-origin: 24px 100%; animation: cp-menu-in 160ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+.dark .cp-harness .cp-composer .cp-menu { border-color: #ffffff1f; box-shadow: 0 18px 40px -20px #000000cc; }
+.cp-harness .cp-composer .cp-menu button, .cp-harness .cp-composer .cp-menu a { min-height: 44px; border-radius: 12px; font-size: 14px; }
+@keyframes cp-menu-in { from { opacity: 0; transform: translateY(6px) scale(0.97); } }
+@media (prefers-reduced-motion: reduce) { .cp-harness .cp-composer .cp-menu { animation: none; } }
+.cp-answer-byline .cp-activity-list { border-left: 0; margin-left: 0; padding-left: 0; }
+.cp-answer-byline .cp-activity-list > li { padding: 0; }
+.cp-answer-byline .cp-activity-step { min-height: 40px; padding: 6px 8px; border-radius: 10px; align-items: baseline; }
+.cp-answer-byline .cp-activity-step:hover { background: var(--cp-soft); }
+.cp-answer-byline .cp-activity-step > svg { position: relative; top: 2px; margin-top: 0; }
+.cp-answer-byline .cp-activity-step > div { display: flex; flex-wrap: wrap; column-gap: 8px; align-items: baseline; }
+.cp-answer-byline .cp-activity-step strong { font-size: 13.5px; }
+.cp-answer-byline .cp-activity-step small { margin-top: 0; font-size: 12.5px; }
+.cp-answer-byline .cp-activity-step .cp-tool-state { padding-top: 0; color: var(--cp-warn); }
+
+/* A dropped document: the composer turns from glass to liquid, reaches for
+   the file and swallows it (composer-engulf.tsx). The liquid is opaque on
+   purpose: the goo filter needs solid shapes, and the label needs a calm
+   ground on any photograph. */
+.cp-engulf { position: absolute; inset: 0; z-index: 6; border-radius: inherit; pointer-events: none; --eg-fill: #f9fbf6; --eg-edge: #b9c7bd; }
+.dark .cp-engulf { --eg-fill: #19211c; --eg-edge: #4b5a50; }
+.cp-engulf-liquid { position: absolute; left: 0; top: 0; overflow: visible; animation: cp-engulf-in 180ms ease-out both; }
+.cp-engulf-rim { fill: color-mix(in srgb, var(--cp-primary) 60%, var(--eg-edge)); transition: fill 260ms ease; }
+.cp-engulf-body { fill: var(--eg-fill); transition: fill 260ms ease; }
+.cp-engulf.is-reaching .cp-engulf-rim { fill: var(--cp-primary); }
+.cp-engulf.is-refused .cp-engulf-rim { fill: var(--cp-warn); }
+.cp-engulf.is-done .cp-engulf-rim, .cp-engulf.is-done .cp-engulf-body { fill: var(--cp-primary); }
+.cp-engulf-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: flex-start; gap: 9px; padding: 0 24px; font-size: 15px; line-height: 1.3; color: var(--cp-text); animation: cp-engulf-in 200ms ease-out 60ms both; }
+.cp-engulf-label strong { min-width: 0; font-weight: 550; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cp-engulf-label > span { flex-shrink: 0; font-size: 13px; color: var(--cp-muted); }
+.cp-engulf-label > svg { flex-shrink: 0; color: var(--cp-primary); }
+.cp-engulf.is-reaching .cp-engulf-label strong { color: var(--cp-primary); }
+.cp-engulf.is-reaching .cp-engulf-label > span { display: none; }
+.cp-engulf-name { max-width: 240px; }
+.cp-engulf.is-narrow .cp-engulf-label { padding-left: 92px; }
+.cp-engulf.is-narrow .cp-engulf-name { max-width: none; }
+.cp-engulf.is-done .cp-engulf-label { justify-content: center; padding: 0 24px; }
+.cp-engulf.is-refused .cp-engulf-label > svg { color: var(--cp-warn); }
+.cp-engulf.is-done .cp-engulf-label, .cp-engulf.is-done .cp-engulf-label > svg { color: var(--cp-on-primary); }
+.cp-engulf-page { position: absolute; left: 0; top: 0; width: 26px; height: 34px; border-radius: 5px; background: #fff; box-shadow: inset 0 0 0 1px #253b3133, 0 6px 14px -6px #16352680; transform-origin: center; transition: opacity 200ms ease-out; will-change: transform; }
+.cp-engulf-page span { position: absolute; left: 6px; height: 2px; border-radius: 2px; background: #253b3138; }
+.cp-engulf-page span:nth-child(1) { top: 7px; width: 11px; }
+.cp-engulf-page span:nth-child(2) { top: 12px; width: 14px; }
+.cp-engulf-page i { position: absolute; left: -4px; top: 18px; padding: 1px 3px; border-radius: 3px; background: var(--cp-primary); color: var(--cp-on-primary); font: 700 7px/9px var(--cp-font); letter-spacing: 0.04em; text-transform: uppercase; }
+@keyframes cp-engulf-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .cp-engulf-liquid, .cp-engulf-label { animation: none; } }
+
+/* The source, beside the claim: a second pane of smoke glass over the same
+   photograph. On a wide screen the conversation moves over to make room, so
+   the sentence and the section it cites can be read side by side. A PDF is
+   read on a dark stage in either theme. */
+[data-ui="canopy"] aside[aria-label="PDF source viewer"], [data-ui="canopy"]:not(.dark) aside[aria-label="PDF source viewer"] { background: hsl(60 30% 99% / 0.82); -webkit-backdrop-filter: blur(30px) saturate(1.5); backdrop-filter: blur(30px) saturate(1.5); }
+[data-ui="canopy"].dark aside[aria-label="PDF source viewer"] { background: hsl(150 7% 7% / 0.8); }
+[data-ui="canopy"] aside[aria-label="PDF source viewer"] [class*="bg-[#06060a]"] { background: #253b3114; }
+[data-ui="canopy"].dark aside[aria-label="PDF source viewer"] [class*="bg-[#06060a]"] { background: #00000047; }
+@media (min-width: 768px) {
+  /* Set inside the photograph's frame, whose edges the conversation measures. */
+  [data-ui="canopy"] aside[aria-label="PDF source viewer"] { top: calc(var(--cp-card-top, 0px) + 12px); right: calc(var(--cp-card-right, 0px) + 12px); bottom: calc(var(--cp-card-bottom, 0px) + 12px); width: min(42vw, 580px); max-width: none; border: 0; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 70px -34px #163526a6, inset 0 0 0 1px #ffffff8c; animation: cp-source-in 380ms cubic-bezier(0.2, 0.85, 0.2, 1) both; }
+  [data-ui="canopy"].dark aside[aria-label="PDF source viewer"] { box-shadow: 0 30px 70px -30px #000000b3, inset 0 0 0 1px #ffffff1f; }
+}
+@keyframes cp-source-in { from { opacity: 0; transform: translateX(28px); } }
+@media (min-width: 1360px) {
+  .cp-harness-chat { transition: padding-right 380ms cubic-bezier(0.2, 0.85, 0.2, 1); }
+  .cp-harness-composer { transition: right 380ms cubic-bezier(0.2, 0.85, 0.2, 1); }
+  .cp-app[data-source-open="true"] .cp-harness { --cp-source-room: calc(min(42vw, 580px) + 12px); }
+  .cp-app[data-source-open="true"] .cp-harness-chat { padding-right: var(--cp-source-room); }
+  .cp-app[data-source-open="true"] .cp-harness-composer { right: var(--cp-source-room); }
+  .cp-app[data-source-open="true"] .cp-harness-scroll { padding-inline: 28px; }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  [data-ui="canopy"] aside[aria-label="PDF source viewer"] { background: var(--cp-surface); }
+}
+
+/* No blur to lean on: the glass turns solid and the photograph steps back. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .cp-harness { --gl-chip: hsl(var(--gl-tint) / 0.92); }
+  .cp-harness .cp-composer { background: hsl(var(--gl-tint) / 0.96); }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .cp-harness, .dark .cp-harness { --gl-pane: var(--cp-surface); --gl-pane-solid: var(--cp-surface); --gl-chip: var(--cp-surface); --gl-veil: var(--cp-bg); --gl-veil-focused: var(--cp-bg); }
+  .cp-backdrop img { display: none; }
+  .cp-harness .cp-composer, .dark .cp-harness .cp-composer { background: var(--cp-surface); }
+  .cp-answer-surface, .dark .cp-answer-surface { --cp-surface: revert-layer; --cp-soft: revert-layer; --cp-line: revert-layer; --cp-tint: revert-layer; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cp-backdrop-soft, .cp-step, .cp-exchange.is-live .cp-answer-surface, [data-ui="canopy"] aside[aria-label="PDF source viewer"] { animation: none; }
+  .cp-harness-chat, .cp-harness-composer { transition: none; }
+  .cp-backdrop-sharp { transform: none; transition: opacity 200ms linear; }
+  .cp-harness-scroll { transition: none; }
+}
+@media (forced-colors: active) { .cp-backdrop { display: none; } .cp-answer-surface, .cp-question, .cp-reading { border: 1px solid CanvasText; } }
+
+/* Development only: the sample-conversation controls (chat/lab). */
+.cp-lab-bar { position: fixed; z-index: 60; top: 14px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; padding: 5px; border-radius: 12px; background: #111113e6; color: #fff; font: 500 12px/1 var(--cp-font); }
+.cp-lab-bar :is(select, button) { height: 28px; padding: 0 8px; border-radius: 8px; border: 0; background: #ffffff1f; color: inherit; font: inherit; }

@@ -7,17 +7,20 @@
  * Enter sends, Shift+Enter breaks a line, exactly as before.
  */
 
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { ArrowUp, Briefcase, Globe, Library, Loader2, LogIn, Upload, UserPlus } from 'lucide-react'
 import { ChoiceSelect } from './choice-select'
 import LordIcon from '@/components/ui/lord-icon'
 import { CANOPY_ICON } from './icons'
+import { ComposerEngulf, type EngulfStatus } from './composer-engulf'
 import { IS_APP, haptic } from '@/lib/native'
 
 export type ComposerMode = 'research' | 'review'
 
 const DRAFT_KEY = 'levy:composer-draft'
+/** Most files one drop will attach; the rest are named in the message. */
+const MAX_DROPPED = 5
 
 export interface CanopyComposerProps {
   onSend: (message: string, options?: { webSearch?: boolean }) => void
@@ -75,6 +78,10 @@ export function CanopyComposer({
   const [attachMenuOpen, setAttachMenuOpen] = useState(false)
   const [uploadingFile, setUploadingFile] = useState(false)
   const [uploadError, setUploadError] = useState<string | null>(null)
+  // On a phone the conversation composer rests as one row and opens to two
+  // when it is being written in (canopy.css, .is-idle).
+  const [focused, setFocused] = useState(false)
+  const [engulf, setEngulf] = useState<{ status: EngulfStatus; name?: string }>({ status: 'idle' })
   useEffect(() => { onDraftPresenceChange?.(Boolean(message.trim())) }, [message, onDraftPresenceChange])
 
   useEffect(() => {
@@ -136,20 +143,38 @@ export function CanopyComposer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [seed?.nonce])
 
-  async function handleFileSelected(e: React.ChangeEvent<HTMLInputElement>) {
+  // Picked or dropped, files go up one at a time; the composer shows each one
+  // being taken in (composer-engulf.tsx).
+  const attachFiles = useCallback(async (files: File[]) => {
+    if (!onUploadFile) {
+      if (attachNeedsAccount) setUploadError('Documents need a free account. Sign in to attach one.')
+      return
+    }
+    const readable = files.filter((f) => /\.(pdf|docx)$/i.test(f.name)).slice(0, MAX_DROPPED)
+    const skipped = files.length - readable.length
+    setAttachMenuOpen(false)
+    setUploadError(skipped ? (readable.length ? `Levy reads PDF and Word (.docx) files. ${skipped} ${skipped === 1 ? 'file was' : 'files were'} not attached.` : 'Levy reads PDF and Word (.docx) files. That file was not attached.') : null)
+    if (!readable.length) return
+    setUploadingFile(true)
+    let failed = 0
+    for (const file of readable) {
+      setEngulf({ status: 'uploading', name: file.name })
+      try { await onUploadFile(file) } catch { failed++ }
+    }
+    setUploadingFile(false)
+    if (failed) {
+      setEngulf({ status: 'idle' })
+      setUploadError(failed === readable.length && readable.length === 1 ? 'Your file could not be attached. Please try again before sending your question.' : `${failed} of ${readable.length} files could not be attached. Please try again before sending your question.`)
+      return
+    }
+    setEngulf({ status: 'done' })
+    window.setTimeout(() => setEngulf((e) => (e.status === 'done' ? { status: 'idle' } : e)), 900)
+  }, [onUploadFile, attachNeedsAccount])
+
+  function handleFileSelected(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0]
     e.target.value = ''
-    if (!file || !onUploadFile) return
-    setAttachMenuOpen(false)
-    setUploadingFile(true)
-    setUploadError(null)
-    try {
-      await onUploadFile(file)
-    } catch {
-      setUploadError('Your file could not be attached. Please try again before sending your question.')
-    } finally {
-      setUploadingFile(false)
-    }
+    if (file) void attachFiles([file])
   }
 
   const submit = () => {
@@ -169,10 +194,22 @@ export function CanopyComposer({
   }
   const effectivePlaceholder =
     placeholder ?? (mode === 'review' ? 'Paste your draft, then tell Levy what to review…' : 'Ask a question about Zambian law…')
+  // The resting one-row composer on a phone has room for fewer words.
+  const [narrow, setNarrow] = useState(false)
+  useEffect(() => {
+    const mql = window.matchMedia('(max-width: 700px)')
+    const sync = () => setNarrow(mql.matches)
+    sync()
+    mql.addEventListener('change', sync)
+    return () => mql.removeEventListener('change', sync)
+  }, [])
+  const idle = !focused && !message.trim() && !strip && !attachMenuOpen && !uploadError && !matter?.error
+  const shownPlaceholder = compact && narrow && idle && !placeholder && mode !== 'review' ? 'Ask about Zambian law…' : effectivePlaceholder
 
   return (
     <form
-      className={'cp-composer' + (compact ? ' is-compact' : '')}
+      className={'cp-composer' + (compact ? ' is-compact' : '') + (idle ? ' is-idle' : '')}
+      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocused(false) }}
       data-tour="chat-input"
       onSubmit={(e) => {
         e.preventDefault()
@@ -182,7 +219,7 @@ export function CanopyComposer({
       {strip}
       {matter?.error && <p role="alert" className="px-4 pt-3 text-sm text-destructive">{matter.error}</p>}
       {uploadError && <p role="alert" className="px-4 pt-3 text-sm text-destructive">{uploadError}</p>}
-      {uploadingFile && <p role="status" className="px-4 pt-3 text-sm text-muted-foreground">Attaching your file…</p>}
+      <ComposerEngulf status={engulf.status} fileName={engulf.name} enabled={!!onUploadFile && !disabled} needsAccount={attachNeedsAccount} onFiles={attachFiles} />
       <label className="sr-only" htmlFor="cp-question">Your question about Zambian law</label>
       <textarea
         ref={textareaRef}
@@ -191,13 +228,14 @@ export function CanopyComposer({
         enterKeyHint="send"
         value={message}
         onChange={(e) => setMessage(e.target.value)}
+        onFocus={() => setFocused(true)}
         onKeyDown={(e) => {
           if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
             e.preventDefault()
             submit()
           }
         }}
-        placeholder={effectivePlaceholder}
+        placeholder={shownPlaceholder}
         disabled={disabled}
         rows={1}
       />

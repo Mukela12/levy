@@ -21,6 +21,8 @@ export interface Scene {
   focus: string
   /** The welcome line shown with this photograph. */
   headline: string
+  /** The photograph's colours from top to bottom, shown blurred in its place until it arrives. */
+  tone: [string, string, string]
 }
 
 const SUPABASE = process.env.NEXT_PUBLIC_SUPABASE_URL || ''
@@ -48,6 +50,7 @@ const LICENSE_URL = 'https://creativecommons.org/licenses/by-sa/4.0/'
 export const SCENES: Scene[] = [
   {
     id: 'kafue-river',
+    tone: ['#7fa9c9', '#93a092', '#a9a58c'],
     headline: 'A clearer place to begin.',
     title: 'Along the Kafue',
     caption: 'Mumbwa · Zambia',
@@ -61,6 +64,7 @@ export const SCENES: Scene[] = [
   },
   {
     id: 'victoria-falls',
+    tone: ['#8fb0cf', '#9aa8a2', '#7f8e88'],
     headline: 'Ask, with the sources in reach.',
     title: 'Victoria Falls',
     caption: 'Zambia–Zimbabwe',
@@ -75,6 +79,7 @@ export const SCENES: Scene[] = [
   },
   {
     id: 'luangwa-sunset',
+    tone: ['#e9b98f', '#75625b', '#e3a67a'],
     headline: 'Zambian law, plainly answered.',
     title: 'Evening on the Luangwa',
     caption: 'South Luangwa · Zambia',
@@ -88,6 +93,7 @@ export const SCENES: Scene[] = [
   },
   {
     id: 'lake-kashiba',
+    tone: ['#b9c8d2', '#718069', '#8fa3ad'],
     headline: 'Begin with a question.',
     title: 'Lake Kashiba',
     caption: 'Copperbelt · Zambia',

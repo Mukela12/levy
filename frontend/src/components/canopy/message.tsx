@@ -8,10 +8,10 @@
  * the sources panel with conservative citation badges.
  */
 
-import { useMemo, useState, type ReactNode, useEffect } from 'react'
+import { useMemo, useRef, useState, type ReactNode, useEffect } from 'react'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
-import { AlertCircle, Check, CheckCircle2, ChevronDown, Clock, Copy, Loader2, Paperclip, Scale } from 'lucide-react'
+import { BookOpen, AlertCircle, Check, CheckCircle2, ChevronDown, Clock, Copy, Loader2, Paperclip, Scale } from 'lucide-react'
 import { ActionArt } from './action-art'
 import { TextShimmer } from '@/components/ui/text-shimmer'
 import { AgentTask, TOOL_META } from '@/components/chat/agent-task'
@@ -82,18 +82,22 @@ function CiteAnchor({ href, children, open, ...rest }: {
   const documentId = rest['data-cite'] as string | undefined
   if (documentId) {
     const flag = CITE_FLAG[rest['data-status'] as CiteStatus]
+    const openCite = async () => {
+      const title = String(rest['data-title'] ?? 'Source')
+      const section = rest['data-section'] as string | undefined
+      // The answer cites a section it did not retrieve: find its page, and
+      // open the document at the start if the library cannot place it.
+      open(documentId, title, page ?? (section ? await getSectionPage(documentId, section) : undefined))
+    }
     return (
       <>
-        <button type="button" className="cp-cite" title="Open this source"
-          onClick={async () => {
-            const title = String(rest['data-title'] ?? 'Source')
-            const section = rest['data-section'] as string | undefined
-            // The answer cites a section it did not retrieve: find its page, and
-            // open the document at the start if the library cannot place it.
-            open(documentId, title, page ?? (section ? await getSectionPage(documentId, section) : undefined))
-          }}>
+        {/* A span, not a button: a button is one unbreakable box, so a long
+            citation could not wrap and left its full stop alone on a line. */}
+        <span role="button" tabIndex={0} className="cp-cite" title="Open this source"
+          onClick={openCite}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); void openCite() } }}>
           {children}
-        </button>
+        </span>
         {flag && <span className={`cp-cite-flag is-${flag.tone}`} title={flag.detail}>{flag.label}</span>}
         {typeof rest['data-support'] === 'string' && <SupportMark why={rest['data-support'] as string} />}
       </>
@@ -120,6 +124,136 @@ function describeInput(call: ToolCallView): string {
   return typeof v === 'string' ? v.slice(0, 120) : ''
 }
 
+/** "search_case_law" reads as "Search case law" where a tool has no label of its own. */
+function plainName(name: string): string {
+  const words = name.replace(/_/g, ' ').trim()
+  return words.charAt(0).toUpperCase() + words.slice(1)
+}
+
+const STEPS_SHOWN = 4
+
+/** Plain words for the steps a reader sees most: what Levy is doing, then what it did. */
+const STEP_WORDS: Record<string, [doing: string, did: string]> = {
+  search_corpus: ['Searching the library', 'Searched the library'],
+  gov_search: ['Searching government sites', 'Searched government sites'],
+  web_search: ['Searching the web', 'Searched the web'],
+  web_fetch: ['Reading a page', 'Read a page'],
+  fetch_web_pdf: ['Fetching a document', 'Fetched a document'],
+  pdf_extract_pages: ['Reading', 'Read'],
+  read_court_rule: ['Reading the court rules', 'Read the court rules'],
+  search_case_law: ['Searching judgments', 'Searched judgments'],
+  search_case_index: ['Checking the case index', 'Checked the case index'],
+  case_history: ['Checking later cases', 'Checked later cases'],
+  calculate_entitlements: ['Calculating', 'Calculated'],
+  calculate_payroll: ['Calculating', 'Calculated'],
+  calculate_deadline: ['Working out the deadline', 'Worked out the deadline'],
+}
+
+function stepWords(call: ToolCallView): string {
+  const words = STEP_WORDS[call.name]
+  const meta = TOOL_META[call.name]
+  if (call.status === 'running') return words?.[0] ?? meta?.verb ?? plainName(call.name)
+  return words?.[1] ?? meta?.label ?? plainName(call.name)
+}
+
+/** A web address reads as its site: "parliament.gov.zm". */
+function stepDetail(call: ToolCallView): string {
+  const detail = describeInput(call)
+  if (!/^https?:/i.test(detail)) return detail
+  try { return new URL(detail).hostname.replace(/^www\./, '') } catch { return detail }
+}
+
+/**
+ * What Levy is doing, while it is still reading: each step set over the
+ * photograph as it happens. Only the latest few are listed, so a long
+ * research run does not push the question off the screen.
+ */
+function Steps({ toolCalls, thinking }: { toolCalls: ToolCallView[]; thinking: boolean }) {
+  const earlier = Math.max(0, toolCalls.length - STEPS_SHOWN)
+  const shown = toolCalls.slice(earlier)
+  const running = toolCalls.find((c) => c.status === 'running')
+  // How long this has taken so far. Answers that read several documents run
+  // past a minute; a clock that moves says it is still working.
+  const [seconds, setSeconds] = useState(0)
+  useEffect(() => {
+    const started = Date.now()
+    const timer = window.setInterval(() => setSeconds(Math.round((Date.now() - started) / 1000)), 1000)
+    return () => window.clearInterval(timer)
+  }, [])
+  const clock = seconds < 60 ? `${seconds}s` : `${Math.floor(seconds / 60)}m ${String(seconds % 60).padStart(2, '0')}s`
+  // On a phone the loader is a capsule with one dot a step, and a tap opens
+  // the list (canopy.css decides which of the three forms shows).
+  const [open, setOpen] = useState(false)
+  // What the library has turned up so far, each document once: on a wide
+  // screen it gathers in the margin, where the sources will sit.
+  const found = useMemo(() => {
+    const seen = new Map<string, string>()
+    for (const c of toolCalls) for (const d of c.db || []) {
+      if (d.act_name && !seen.has(d.act_name)) seen.set(d.act_name, d.section ? `s. ${d.section}` : '')
+    }
+    // Pages found on the web and on government sites, by title, with the site beside it.
+    for (const c of toolCalls) for (const w of c.web || []) {
+      let site = w.domain || ''
+      if (!site && w.url) { try { site = new URL(w.url).hostname } catch { /* not an address */ } }
+      site = site.replace(/^www\./, '')
+      const title = w.title || site
+      if (title && !seen.has(title)) seen.set(title, title === site ? '' : site)
+    }
+    return [...seen]
+  }, [toolCalls])
+  return (
+    <div className="cp-reading-wrap">
+    <div className={'cp-reading' + (open ? ' is-open' : '')}>
+      <button type="button" className="cp-reading-head" aria-expanded={open} disabled={!toolCalls.length} onClick={() => setOpen((v) => !v)}>
+        <span className="cp-sr-only" role="status">{(running ? stepWords(running) : toolCalls.length ? 'Working' : 'Thinking') + ', Levy is still working'}</span>
+        <span className="cp-reading-mark" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/levy-logo.svg" alt="" width={18} height={18} draggable={false} />
+          <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16.5" pathLength="100" /></svg>
+        </span>
+        <TextShimmer as="strong" duration={1.8}>{running ? stepWords(running) : thinking && toolCalls.length ? 'Putting it together' : 'Thinking'}</TextShimmer>
+        {seconds >= 3 && <span className="cp-reading-clock" aria-hidden="true">{clock}</span>}
+        {toolCalls.length > 0 && <ChevronDown size={14} className="cp-reading-more" aria-hidden="true" />}
+      </button>
+      {toolCalls.length > 0 && (
+        <div className="cp-reading-trail" aria-hidden="true">
+          {toolCalls.slice(-12).map((c) => <i key={c.id} className={c.status === 'running' ? 'is-running' : c.status === 'error' ? 'is-failed' : ''} />)}
+          <span>{toolCalls.length} {toolCalls.length === 1 ? 'step' : 'steps'}{found.length > 0 ? ` · ${found.length} found` : ''}</span>
+        </div>
+      )}
+      {toolCalls.length > 0 && (
+        <ol className="cp-steps" aria-label="What Levy has done so far">
+          {earlier > 0 && <li className="cp-step is-earlier"><span className="cp-step-dot" aria-hidden="true" />{earlier} earlier {earlier === 1 ? 'step' : 'steps'}</li>}
+          {shown.map((c) => {
+            const detail = stepDetail(c)
+            const live = c.status === 'running'
+            return (
+              <li key={c.id} className={'cp-step' + (live ? ' is-running' : c.status === 'error' ? ' is-failed' : '')}>
+                <span className="cp-step-dot" aria-hidden="true">{live ? null : c.status === 'error' ? <AlertCircle size={12} /> : <Check size={12} strokeWidth={2.6} />}</span>
+                <span className="cp-step-text">
+                  <strong>{stepWords(c)}</strong>
+                  {detail && <span>{detail}</span>}
+                </span>
+                {c.status === 'error' && <span className="cp-step-note">Unavailable</span>}
+              </li>
+            )
+          })}
+        </ol>
+      )}
+    </div>
+    {found.length > 0 && (
+      <div className="cp-found" aria-hidden="true">
+        <p><BookOpen size={14} />Found so far</p>
+        <ul>
+          {found.slice(0, 5).map(([title, where]) => <li key={title}><span>{title}</span>{where && <small>{where}</small>}</li>)}
+          {found.length > 5 && <li className="is-more">{found.length - 5} more</li>}
+        </ul>
+      </div>
+    )}
+    </div>
+  )
+}
+
 /** One line for what the tools did, expandable to the real per-tool cards. */
 export function Activity({ toolCalls: rawCalls, isStreaming }: { toolCalls: ToolCallView[]; isStreaming?: boolean }) {
   const [open, setOpen] = useState(false)
@@ -132,13 +266,12 @@ export function Activity({ toolCalls: rawCalls, isStreaming }: { toolCalls: Tool
   if (!toolCalls.length) return null
   const running = toolCalls.find((c) => c.status === 'running')
   const failed = toolCalls.filter((c) => c.status === 'error').length
-  const done = toolCalls.filter((c) => c.status === 'ok').length
   const total = toolCalls.length
   const label = running
-    ? (TOOL_META[running.name]?.verb ?? `Running ${running.name}`) + '…'
+    ? (TOOL_META[running.name]?.verb ?? plainName(running.name)) + '…'
     : failed
-      ? `${done} of ${total} ${total === 1 ? 'step' : 'steps'} complete · ${failed} unavailable`
-      : `${total} ${total === 1 ? 'step' : 'steps'} completed`
+      ? `${total} ${total === 1 ? 'step' : 'steps'} · ${failed} unavailable`
+      : `${total} ${total === 1 ? 'step' : 'steps'}`
   const state = running || (isStreaming && !toolCalls.some((c) => c.status !== 'running')) ? 'is-working' : failed ? 'is-failed' : 'is-complete'
   return (
     <div className={'cp-activity ' + state}>
@@ -171,10 +304,10 @@ export function Activity({ toolCalls: rawCalls, isStreaming }: { toolCalls: Tool
                 >
                   {c.status === 'running' ? <Loader2 size={14} className="animate-spin" /> : c.status === 'ok' ? <CheckCircle2 size={14} className="tool-done" /> : c.status === 'error' ? <AlertCircle size={14} className="tool-error" /> : <span className="cp-tool-circle" />}
                   <div style={{ minWidth: 0, flex: 1 }}>
-                    <strong>{meta?.label ?? c.name}</strong>
-                    <small>{describeInput(c) || meta?.verb || ''}{results ? ` · ${results} ${results === 1 ? 'result' : 'results'}` : ''}</small>
+                    <strong>{stepWords(c)}</strong>
+                    <small>{stepDetail(c) || meta?.verb || ''}{results ? ` · ${results} ${results === 1 ? 'result' : 'results'}` : ''}</small>
                   </div>
-                  <span className="cp-tool-state">{c.status === 'ok' ? 'Done' : c.status === 'running' ? 'Working' : 'Unavailable'}</span>
+                  {c.status === 'error' && <span className="cp-tool-state">Unavailable</span>}
                 </button>
                 {isOpen && (
                   <div className="cp-activity-detail">
@@ -325,7 +458,6 @@ export function CanopyMessage(props: ChatMessageProps) {
     )
   }
 
-  const nothingYet = isStreaming && !content && (!blocks || blocks.length === 0) && !(toolCalls && toolCalls.length)
   const lastBlock = blocks?.[blocks.length - 1]
   const toolRunning = (toolCalls || []).some((c) => c.status === 'running')
   const composingGap = isStreaming && blocks && blocks.length > 0 && !toolRunning && lastBlock && lastBlock.kind !== 'text'
@@ -341,26 +473,42 @@ export function CanopyMessage(props: ChatMessageProps) {
     }
   }
 
+  // Until the first words arrive there is no answer to frame: the steps stand
+  // on their own over the photograph, and the pane forms when the text does.
+  const hasText = rendered.length > 0
+  const isReading = !!isStreaming && !hasText
+  // The loader stays for a moment after the first words arrive and fades over
+  // the top of the answer pane, so one turns into the other, not a hard cut.
+  const [leaving, setLeaving] = useState(false)
+  const wasReading = useRef(isReading)
+  useEffect(() => {
+    const was = wasReading.current
+    wasReading.current = isReading
+    if (!was || isReading) return
+    setLeaving(true)
+    const timer = window.setTimeout(() => setLeaving(false), 280)
+    return () => window.clearTimeout(timer)
+  }, [isReading])
+  const calls = toolCalls || []
+
   return (
-    <div className="cp-answer">
+    <div className={'cp-answer' + (isReading ? ' is-reading' : '') + (isStreaming ? ' is-streaming' : '')}>
       {compaction && (
         <div className="cp-compaction">
           <Scale size={13} />
           <span>Earlier conversation summarised to keep the thread within context ({compaction.summarised_messages} messages compressed). The full transcript is in the Brief.</span>
         </div>
       )}
-      <div className="cp-answer-byline">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/levy-logo.svg" alt="" width={26} height={26} draggable={false} />
-        <strong>Levy</strong>
-        <span className="cp-kind">{kindLabel(toolCalls)}</span>
-      </div>
-      <div className="cp-answer-surface">
-        {toolCalls && toolCalls.length > 0 && <Activity toolCalls={toolCalls} isStreaming={isStreaming} />}
+      {(isReading || leaving) && <div className={leaving && !isReading ? 'cp-reading-exit' : undefined} aria-hidden={leaving && !isReading ? true : undefined}><Steps toolCalls={calls} thinking={!toolRunning} /></div>}
+      <div className="cp-answer-surface" hidden={isReading}>
+        <div className="cp-answer-byline">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/levy-logo.svg" alt="" width={22} height={22} draggable={false} />
+          <strong>Levy</strong>
+          <span className="cp-kind">{kindLabel(toolCalls)}</span>
+          {calls.length > 0 && <Activity toolCalls={calls} isStreaming={isStreaming} />}
+        </div>
         <div className="cp-answer-body">{rendered}</div>
-        {nothingYet && (
-          <div className="cp-working"><span className="cp-ping" aria-hidden="true" /><TextShimmer as="span" duration={1.6}>Thinking…</TextShimmer></div>
-        )}
         {composingGap && (
           <div className="cp-working"><span className="cp-ping" aria-hidden="true" /><TextShimmer as="span" duration={1.6}>Working…</TextShimmer></div>
         )}
