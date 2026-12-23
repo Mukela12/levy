@@ -1600,6 +1600,85 @@ def build_tool_registry(
             "quiz": {"title": title, "area": area, "topic": topic, "questions": clean},
         }
 
+    # ── Diagrams: the app draws them, the model only describes them ─────────
+    async def _draw_diagram(type=None, title=None, nodes=None, edges=None, events=None,
+                            shares=None, direction=None, dot=None, **_):
+        """Check a diagram description and hand it to the app, which draws it.
+        Nothing is rendered here: the app lays it out for the reader's screen
+        and falls back to plain Graphviz, then to words, if drawing fails."""
+        def text(v, cap):
+            return " ".join(str(v).split())[:cap] if isinstance(v, (str, int, float)) and not isinstance(v, bool) else ""
+
+        def rows(v, cap):
+            return [x for x in (v if isinstance(v, list) else []) if isinstance(x, dict)][:cap]
+
+        kind = type if type in DIAGRAM_TYPES else "flow"
+        out: dict = {"type": kind, "title": text(title, 120)}
+        if direction in ("up", "down"):
+            out["direction"] = direction
+        out["nodes"] = [
+            {k: v for k, v in {
+                "id": text(n.get("id"), 40), "label": text(n.get("label"), 90),
+                "note": text(n.get("note"), 220), "actor": text(n.get("actor"), 40),
+                "kind": n.get("kind") if n.get("kind") in DIAGRAM_KINDS else "",
+                "highlight": True if n.get("highlight") is True else "",
+            }.items() if v}
+            for n in rows(nodes, 40)
+        ]
+        out["nodes"] = [n for n in out["nodes"] if n.get("id") and n.get("label")]
+        ids = {n["id"] for n in out["nodes"]}
+        out["edges"] = [
+            {k: v for k, v in {"from": text(e.get("from"), 40), "to": text(e.get("to"), 40),
+                               "label": text(e.get("label"), 60)}.items() if v}
+            for e in rows(edges, 80)
+        ]
+        out["edges"] = [e for e in out["edges"] if e.get("from") in ids and e.get("to") in ids]
+        out["events"] = [
+            {k: v for k, v in {"date": text(e.get("date"), 10), "label": text(e.get("label"), 110),
+                               "note": text(e.get("note"), 220),
+                               "kind": "deadline" if e.get("kind") == "deadline" else ""}.items() if v}
+            for e in rows(events, 40)
+        ]
+        out["events"] = [e for e in out["events"] if e.get("date") and e.get("label")]
+        out["shares"] = []
+        for s in rows(shares, 20):
+            try:
+                pct = float(s.get("percent"))
+            except (TypeError, ValueError):
+                continue
+            if text(s.get("label"), 80) and 0 < pct <= 100:
+                row = {"label": text(s.get("label"), 80), "percent": round(pct, 2)}
+                if text(s.get("note"), 160):
+                    row["note"] = text(s.get("note"), 160)
+                out["shares"].append(row)
+        if kind == "custom" and isinstance(dot, str) and dot.strip():
+            out["dot"] = dot.strip()[:6000]
+        out = {k: v for k, v in out.items() if v}
+
+        drawable = (
+            (kind == "timeline" and len(out.get("events", [])) >= 2)
+            or (kind == "shares" and len(out.get("shares", [])) >= 2)
+            or (kind == "custom" and out.get("dot"))
+            or len(out.get("nodes", [])) >= 2
+        )
+        if not drawable:
+            return {
+                "result": {"ok": False, "error": (
+                    "Nothing to draw. A timeline needs at least two events with dates (YYYY-MM-DD), "
+                    "shares at least two rows with a percent, and every other type at least two nodes "
+                    "with an id and a label. Explain it in words instead, or call again with those."
+                )},
+                "db_sources": [], "web_sources": [],
+            }
+        return {
+            "result": {"ok": True, "shown": True, "note": (
+                "The diagram is on the user's screen. Do not repeat it as a list, a table or "
+                "text art; carry on with the answer and refer to it once."
+            )},
+            "db_sources": [], "web_sources": [],
+            "diagram": out,
+        }
+
     async def _merge(parts, title):
         return await pdf_tools.pdf_merge(
             parts, title,
@@ -3243,6 +3322,103 @@ def build_tool_registry(
                 "required": ["title", "area", "topic", "questions"],
             },
             handler=_generate_quiz,
+        ),
+        "draw_diagram": ToolDefinition(
+            name="draw_diagram",
+            description=(
+                "Show the user a diagram. You describe it; the app draws it to fit their "
+                "screen, phone included. Use it when a picture makes the answer easier to "
+                "follow than prose: the steps and deadlines of a procedure, a decision with "
+                "branches (which court, which route), who owes what to whom in a deal, a "
+                "sequence of dated events, a court or company structure, shares of ownership "
+                "or of an estate. Draw when the user asks for a diagram, chart, flow or "
+                "timeline, and offer one unasked only when the answer has four or more "
+                "connected steps, parties or dates. Do NOT draw for a single rule, a "
+                "definition, a yes or no answer, or a comparison of two things (use a table). "
+                "At most one diagram an answer unless asked for more. Ground the content "
+                "first: every box must be something you have read in a source, and the prose "
+                "answer still carries the citations. "
+                "Types: 'flow' (steps and branches), 'timeline' (dated events; give events, "
+                "not nodes), 'hierarchy' (courts, company groups, sources of law), "
+                "'relationship' (parties and what passes between them; label every edge with "
+                "the obligation), 'shares' (percentages of one whole), 'custom' (your own "
+                "Graphviz DOT, only when no other type fits). "
+                "Keep it readable on a phone: 12 boxes or fewer, labels of 2 to 6 words, "
+                "detail in 'note' (one sentence), never in the label. Put who acts in "
+                "'actor' when two or more parties take turns, using the same name each time. "
+                "Mark at most one box 'highlight' (where the user is now, or the step they "
+                "asked about). Plain words, no section numbers in labels unless the user "
+                "used them."
+            ),
+            input_schema={
+                "type": "object",
+                "properties": {
+                    "type": {"type": "string", "enum": list(DIAGRAM_TYPES)},
+                    "title": {"type": "string", "description": "What the diagram shows, under 10 words."},
+                    "direction": {"type": "string", "enum": ["down", "up"],
+                                  "description": "Hierarchy only. 'up' when the arrows are appeals rising to a higher court."},
+                    "nodes": {
+                        "type": "array",
+                        "description": "Boxes, for every type except timeline and shares. In reading order.",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "id": {"type": "string", "description": "Short unique id, e.g. 'file'."},
+                                "label": {"type": "string", "description": "2 to 6 words."},
+                                "note": {"type": "string", "description": "Optional. One sentence of detail: a time limit, a fee, a form."},
+                                "actor": {"type": "string", "description": "Optional. Who does this step, e.g. 'Buyer', 'Seller', 'Both'."},
+                                "kind": {"type": "string", "enum": list(DIAGRAM_KINDS),
+                                         "description": "step (default), decision (a question with branches), outcome_good, outcome_bad, party, court, deadline, thing (money, land, a document), outsider (a third party)."},
+                                "highlight": {"type": "boolean"},
+                            },
+                            "required": ["id", "label"],
+                        },
+                    },
+                    "edges": {
+                        "type": "array",
+                        "description": "Arrows between boxes, by id.",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "from": {"type": "string"},
+                                "to": {"type": "string"},
+                                "label": {"type": "string", "description": "Optional. 1 to 4 words: 'Yes', 'No', 'within 30 days', 'pays rent'."},
+                            },
+                            "required": ["from", "to"],
+                        },
+                    },
+                    "events": {
+                        "type": "array",
+                        "description": "Timeline only.",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "date": {"type": "string", "description": "YYYY-MM-DD."},
+                                "label": {"type": "string"},
+                                "note": {"type": "string"},
+                                "kind": {"type": "string", "enum": ["deadline"], "description": "Set on a date the user must not miss."},
+                            },
+                            "required": ["date", "label"],
+                        },
+                    },
+                    "shares": {
+                        "type": "array",
+                        "description": "Shares only. Percentages of one whole.",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "label": {"type": "string"},
+                                "percent": {"type": "number"},
+                                "note": {"type": "string"},
+                            },
+                            "required": ["label", "percent"],
+                        },
+                    },
+                    "dot": {"type": "string", "description": "Custom only: a Graphviz digraph."},
+                },
+                "required": ["type", "title"],
+            },
+            handler=_draw_diagram,
         ),
         "pdf_split": ToolDefinition(
             name="pdf_split",
@@ -5122,6 +5298,10 @@ async def execute_tool(
             "db_sources": [],
             "web_sources": [],
         }
+
+
+DIAGRAM_TYPES = ("flow", "timeline", "hierarchy", "relationship", "shares", "custom")
+DIAGRAM_KINDS = ("step", "decision", "outcome_good", "outcome_bad", "party", "court", "deadline", "thing", "outsider")
 
 
 def truncate_for_model(payload: dict, max_chars: int) -> str | list[dict]:

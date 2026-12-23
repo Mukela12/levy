@@ -621,6 +621,17 @@ export default function NewChatPage() {
                 },
               }
             }),
+          onDiagram: (event) =>
+            updateLast((last) => {
+              const blocks = [...(last.blocks ?? [])]
+              const existing = blocks.findIndex(
+                (b) => b.kind === 'diagram' && b.toolCallId === event.tool_call_id,
+              )
+              const block = { kind: 'diagram' as const, toolCallId: event.tool_call_id, diagram: event.diagram }
+              if (existing >= 0) blocks[existing] = block
+              else blocks.push(block)
+              return { ...last, blocks }
+            }),
           onQuiz: (event) =>
             updateLast((last) => {
               const blocks = [...(last.blocks ?? [])]

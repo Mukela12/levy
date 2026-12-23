@@ -488,6 +488,17 @@
 .cp-welcome-signature { display: flex; align-items: center; gap: 8px; font-size: 30px; font-weight: 600; letter-spacing: -1.5px; margin-bottom: 14px; color: #35543d; }
 .dark .cp-welcome-signature { color: var(--cp-text); }
 .cp-welcome-signature img { width: 38px; height: 38px; }
+/* Seasonal touch (lib/season.ts): a small red hat on the bird and two words after the greeting, from 15 December. It is
+   drawn over the logo, so it takes no space and nothing on the screen moves when it comes or goes. */
+.cp-welcome-bird { position: relative; display: inline-flex; flex: none; }
+.cp-season-hat { position: absolute; left: 41%; top: 6%; width: 44%; height: auto; overflow: visible; pointer-events: none; transform: rotate(-10deg); transform-origin: 52% 80%; animation: cp-season-in 0.5s ease-out both; }
+.cp-season-hat .red { fill: #c9372c; }
+.cp-season-hat .tail { fill: none; stroke: #c9372c; stroke-width: 3.4; stroke-linecap: round; }
+.cp-season-hat .white { fill: #fff; stroke: rgba(60, 40, 30, 0.28); stroke-width: 0.5; }
+.dark .cp-season-hat .red { fill: #e0483c; } .dark .cp-season-hat .tail { stroke: #e0483c; }
+.cp-season-words::before { content: "\00b7"; margin: 0 0.45em; }
+@keyframes cp-season-in { from { opacity: 0; transform: rotate(-10deg) translateY(-3px); } to { opacity: 1; transform: rotate(-10deg); } }
+@media (prefers-reduced-motion: reduce) { .cp-season-hat { animation: none; } }
 .cp-welcome-greeting { margin: 0 0 6px; font-size: 14px; color: #4f654d; }
 .dark .cp-welcome-greeting { color: var(--cp-glass-muted); }
 .cp-welcome-content h1 { font-size: clamp(26px, 2.4vw, 35px); font-weight: 500; letter-spacing: -1.05px; line-height: 1.25; color: #344d3b; margin: 0 0 24px; max-width: 610px; }
@@ -1667,3 +1678,97 @@ html[data-app] .cp-nav-new:active { filter: brightness(.92); }
   .cp-cmp-summary .cp-ac-actions .cp-btn { flex: 1; min-height: 44px; }
   .cp-cmp-run .cp-btn { width: 100%; }
 }
+
+/* ── Diagrams ──────────────────────────────────────────────────────────────
+   draw_diagram, drawn by Levy: a timeline down the page, shares as a bar and
+   a list, straight steps numbered, parties as a ledger of what each owes, and
+   branching diagrams laid out by Graphviz in these colours (lib/diagram.ts). */
+.cp-diagram { --ld-line: color-mix(in srgb, var(--cp-text) 18%, transparent); --ld-go: var(--cp-primary); --ld-warn: #b7791f; margin: 18px 0; padding: 16px 16px 14px; border-radius: 16px; background: color-mix(in srgb, var(--cp-surface) 70%, transparent); box-shadow: inset 0 0 0 1px var(--ld-line); color: var(--cp-text); font-size: 15px; line-height: 1.45; }
+.dark .cp-diagram { --ld-warn: #d9a441; }
+.cp-diagram { min-width: 0; overflow-wrap: anywhere; }
+/* A diagram several screens long is cut to about one screen; a picture too wide to read scrolls sideways inside its card. */
+.ld-body.is-cut { max-height: 620px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 calc(100% - 90px), #0000); mask-image: linear-gradient(#000 calc(100% - 90px), #0000); }
+.ld-more { display: block; width: 100%; min-height: 44px; margin-top: 8px; padding: 0 12px; border: 0; border-radius: 10px; background: color-mix(in srgb, var(--cp-text) 7%, transparent); color: var(--cp-text); font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; transition: transform 0.12s ease-out; }
+.ld-more:active { transform: scale(0.98); }
+.ld-more:focus-visible, .ld-graph.is-wide:focus-visible { outline: 2px solid var(--ld-go); outline-offset: 2px; }
+.ld-graph.is-wide { justify-content: flex-start; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; padding-bottom: 6px; }
+.ld-graph.is-wide svg { max-width: none; flex: none; }
+.ld-legend > li { min-width: 0; }
+@media (prefers-reduced-motion: reduce) { .ld-more { transition: none; } }
+.cp-diagram figcaption { margin: 0 0 14px; font-size: 15.5px; font-weight: 650; line-height: 1.3; }
+.cp-diagram p { margin: 2px 0 0; font-size: 13px; line-height: 1.4; color: var(--cp-muted); }
+.cp-diagram ol, .cp-diagram ul { list-style: none; margin: 0; padding: 0; }
+.cp-diagram li { margin: 0; padding-left: 0; animation: none; }
+.cp-diagram li::marker { content: none; }
+.cp-diagram strong { font-weight: 600; }
+.ld-ev { display: grid; grid-template-columns: 62px 18px minmax(0, 1fr); column-gap: 8px; }
+.ld-ev time { padding-top: 1px; font-size: 13px; font-weight: 600; line-height: 1.25; text-align: right; font-variant-numeric: tabular-nums; }
+.ld-ev time b { display: block; font-size: 11.5px; font-weight: 400; color: var(--cp-muted); }
+.ld-ev > i { position: relative; justify-self: center; width: 2px; background: var(--ld-line); }
+.ld-ev > i::before { content: ""; position: absolute; top: 4px; left: -5px; width: 12px; height: 12px; border-radius: 50%; background: var(--ld-go); }
+.ld-ev:first-child > i { background: linear-gradient(#0000 8px, var(--ld-line) 8px); }
+.ld-ev:last-child > i { background: linear-gradient(var(--ld-line) 8px, #0000 8px); }
+.ld-ev:only-child > i { background: none; }
+.ld-ev > div { padding-bottom: 16px; }
+.ld-ev em { display: block; margin-top: 8px; font-style: normal; font-size: 11.5px; color: var(--cp-muted); }
+.ld-ev.is-deadline > i::before { left: -6px; width: 8px; height: 8px; border: 3px solid var(--ld-warn); border-radius: 2px; background: var(--cp-surface); transform: rotate(45deg); }
+.ld-ev.is-deadline strong, .ld-ev.is-deadline time { color: var(--ld-warn); }
+.ld-bar { display: flex; gap: 2px; height: 14px; margin-bottom: 12px; border-radius: 7px; overflow: hidden; }
+.ld-shares > li { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; column-gap: 10px; align-items: start; padding: 9px 0; border-top: 1px solid var(--ld-line); }
+.ld-shares > li > i { width: 12px; height: 12px; margin-top: 4px; border-radius: 3px; }
+.ld-shares b { font-size: 16px; font-variant-numeric: tabular-nums; }
+.ld-note { margin-top: 8px; }
+/* Parties: one colour each, the same in the steps, the branching pictures and the key (INK_LIGHT.actors in lib/diagram.ts). */
+.cp-diagram { --ld-c0: #2f6b4f; --ld-c1: #2c5f9e; --ld-c2: #a05a14; --ld-c3: #7a4a96; --ld-c4: #1f7a7a; --ld-c5: #a24a3c; --ld-on: #fff; }
+.dark .cp-diagram { --ld-c0: #8fd6aa; --ld-c1: #8fb8f0; --ld-c2: #e6b06a; --ld-c3: #c9a3e0; --ld-c4: #7fd0cf; --ld-c5: #e89c8f; --ld-on: #16201a; }
+.ld-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: -4px 0 14px !important; }
+.ld-legend > li { display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; color: var(--ld-a); }
+.ld-legend > li > i { width: 10px; height: 10px; border-radius: 50%; background: var(--ld-a); }
+.ld-steps > li { --ld-a: var(--ld-c0); position: relative; display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 12px; padding-bottom: 14px; }
+.ld-steps > li:last-child { padding-bottom: 0; }
+.ld-steps > li > b { z-index: 1; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--ld-disc, var(--ld-a)); color: var(--ld-on); font-size: 13px; font-weight: 700; }
+.ld-steps > li:not(:last-child)::before { content: ""; position: absolute; left: 13px; top: 28px; bottom: 0; width: 2px; background: var(--ld-line); }
+.ld-steps strong { display: block; padding-top: 3px; }
+.ld-steps small { display: block; padding-top: 4px; margin-bottom: -4px; font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--cp-muted); }
+.ld-steps.has-parties small { color: var(--ld-a); font-weight: 700; }
+.ld-steps em { display: block; margin-top: 4px; font-style: normal; font-size: 12px; color: var(--cp-muted); }
+/* Without parties, colour says what kind of step it is; with parties, colour belongs to the party. */
+.ld-steps:not(.has-parties) > li.is-deadline, .ld-steps:not(.has-parties) > li.is-decision { --ld-a: var(--ld-warn); }
+.ld-steps:not(.has-parties) > li.is-outcome_bad { --ld-a: var(--ld-c5); }
+/* The step that matters most: a ring round its number and a tinted band, in its party's colour. */
+.ld-steps > li.is-highlight > b { box-shadow: 0 0 0 3px color-mix(in srgb, var(--ld-a) 30%, transparent); }
+.ld-steps > li.is-highlight > div { margin: -4px -8px 0; padding: 4px 8px 6px; border-radius: 8px; background: color-mix(in srgb, var(--ld-a) 11%, transparent); }
+.ld-ledger > li.is-highlight > strong { color: var(--ld-go); }
+.ld-ledger > li { padding: 11px 0; border-top: 1px solid var(--ld-line); }
+.ld-ledger > li:first-child { padding-top: 0; border-top: 0; }
+.ld-ledger > li.is-thing > strong { font-weight: 500; font-style: italic; }
+.ld-ledger ul { margin-top: 6px; }
+.ld-ledger ul li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; align-items: baseline; padding: 3px 0; font-size: 13.5px; }
+.ld-ledger ul li b i { font-style: normal; font-weight: 400; color: var(--cp-muted); }
+.ld-ledger ul li b { font-weight: 600; text-align: right; max-width: 150px; }
+.ld-graph { display: flex; justify-content: center; min-height: 60px; }
+.ld-graph svg { display: block; max-width: 100%; height: auto; }
+/* A model's own Graphviz is drawn as it was written, on a sheet of paper, so its colours hold in dark mode. */
+.ld-graph.is-paper { padding: 12px; border-radius: 10px; background: #fff; }
+.ld-graph text { font-family: var(--cp-font), -apple-system, system-ui, sans-serif; }
+/* Long notes are numbered in the picture and set out here, so the boxes stay small and the picture fits a screen. */
+.ld-foot { margin-top: 12px; border-top: 1px solid var(--ld-line); }
+.ld-foot > summary { display: flex; align-items: center; gap: 6px; min-height: 44px; margin-bottom: -6px; font-size: 13px; font-weight: 600; color: var(--cp-text); cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
+.ld-foot > summary::-webkit-details-marker { display: none; }
+.ld-foot > summary::after { content: ""; width: 7px; height: 7px; margin-left: 2px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.18s ease-out; }
+.ld-foot[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+.ld-foot > summary:focus-visible { outline: 2px solid var(--ld-go); outline-offset: 2px; border-radius: 6px; }
+.ld-foot ol { padding-bottom: 2px; }
+.ld-foot li { display: grid; grid-template-columns: 18px minmax(0, 1fr); column-gap: 6px; padding: 3px 0; font-size: 13px; line-height: 1.4; color: var(--cp-muted); }
+.ld-foot li { grid-template-columns: 20px minmax(0, 1fr) !important; column-gap: 8px !important; }
+.ld-foot li > b { display: grid; place-items: center; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%; background: #1d2a22; color: #fff; font-size: 10.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+/* The same disc as on the box in the picture (INK_LIGHT and INK_DARK in lib/diagram.ts). */
+.dark .ld-foot li > b { background: #e9efe9; color: #252d28; }
+.ld-foot strong { color: var(--cp-text); font-weight: 600; }
+@media (min-width: 701px) { .ld-foot ol { columns: 2; column-gap: 28px; } .ld-foot li { break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) { .ld-foot > summary::after { transition: none; } }
+.ld-wait { align-self: center; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ld-line); border-top-color: var(--ld-go); animation: cp-ring-turn 0.9s linear infinite; }
+.ld-outline > li { padding: 5px 0; font-size: 14px; border-top: 1px solid var(--ld-line); }
+.ld-outline > li:first-child { border-top: 0; }
+@media (prefers-reduced-motion: reduce) { .ld-wait { animation: none; } }
+

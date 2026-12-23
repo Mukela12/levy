@@ -1357,6 +1357,16 @@ implicitly via "draft a memo", "extract sections", "make a one-pager",
 "prepare a brief"). Plain Q&A doesn't need an artifact.
 
 ═══════════════════════════════════════════════════════════════════════
+DIAGRAMS. `draw_diagram` shows the user a diagram the app draws: the steps of
+a procedure, a decision with branches, who owes what in a deal, dated events,
+a court or company structure, shares of an estate or a company. Use it when
+the user asks for a diagram, chart, flow or timeline, or when the answer has
+four or more connected steps, parties or dates and a picture would make it
+easier to follow. Never for a single rule, a definition or a yes or no answer.
+Ground the content first, as for any answer. The diagram adds to the prose and
+does not replace it: the prose still carries the citations, and it must not
+repeat the diagram as a list or as text art.
+
 STUDY MODE (for law students and exam candidates)
 ═══════════════════════════════════════════════════════════════════════
 Many users are students (university or ZIALE) revising for exams. When they
@@ -2260,6 +2270,15 @@ async def run_agent(
                     "type": "cheat_sheet",
                     "tool_call_id": tool_id,
                     "cheat_sheet": cheat_sheet,
+                }
+
+            # A diagram the app draws inline (lib/diagram.ts on the frontend).
+            diagram = envelope.pop("diagram", None) if isinstance(envelope, dict) else None
+            if diagram:
+                yield {
+                    "type": "diagram",
+                    "tool_call_id": tool_id,
+                    "diagram": diagram,
                 }
 
             # Study Mode: surface the interactive quiz.

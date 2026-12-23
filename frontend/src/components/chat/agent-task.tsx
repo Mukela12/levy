@@ -28,6 +28,7 @@ import {
   Sparkles,
   ClipboardList,
   MessageCircleQuestion,
+  Workflow,
 } from 'lucide-react'
 import { Favicon } from './favicon'
 import type { ToolCallView } from './tool-call-card'
@@ -37,6 +38,7 @@ export const TOOL_META: Record<
   { label: string; verb: string; Icon: typeof Search }
 > = {
   ask_user: { label: 'Question for you', verb: 'Asking you', Icon: MessageCircleQuestion },
+  draw_diagram: { label: 'Diagram', verb: 'Drawing a diagram', Icon: Workflow },
   search_corpus: { label: 'Corpus search', verb: 'Searching the corpus', Icon: Database },
   gov_search: { label: 'Gov search', verb: 'Searching government sources', Icon: Search },
   web_search: { label: 'Web search', verb: 'Searching the web', Icon: GlobeIcon },

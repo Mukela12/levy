@@ -19,6 +19,7 @@ import {
   Calculator,
   Scale,
   Newspaper,
+  Workflow,
 } from 'lucide-react'
 import { Favicon } from './favicon'
 import { TextShimmer } from '@/components/ui/text-shimmer'
@@ -60,6 +61,7 @@ const TOOL_LABELS: Record<string, { label: string; verb: string; Icon: typeof Se
   get_drafting_precedent: { label: 'Precedent', verb: 'Reading the Zambian precedent', Icon: FileText },
   recommend_application: { label: 'Plan', verb: 'Planning the application', Icon: Scale },
   make_cheat_sheet: { label: 'Cheat sheet', verb: 'Generating your cheat sheet', Icon: ScrollText },
+  draw_diagram: { label: 'Diagram', verb: 'Drawing a diagram', Icon: Workflow },
   generate_quiz: { label: 'Quiz', verb: 'Generating your quiz', Icon: GraduationCap },
   pdf_generate: { label: 'Document', verb: 'Generating the document', Icon: FileText },
   draft_legal_document: { label: 'Draft', verb: 'Drafting the document', Icon: PenLine },

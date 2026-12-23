@@ -183,6 +183,10 @@ class RunAccumulator:
             self._upsert("cheat_sheet", e.get("tool_call_id"),
                          {"kind": "cheat_sheet", "toolCallId": e.get("tool_call_id"),
                           "cheatSheet": e.get("cheat_sheet")})
+        elif t == "diagram":
+            self._upsert("diagram", e.get("tool_call_id"),
+                         {"kind": "diagram", "toolCallId": e.get("tool_call_id"),
+                          "diagram": e.get("diagram")})
         elif t == "quiz":
             self._upsert("quiz", e.get("tool_call_id"),
                          {"kind": "quiz", "toolCallId": e.get("tool_call_id"),
@@ -200,7 +204,7 @@ class RunAccumulator:
 
     def has_content(self) -> bool:
         special = {"entitlement", "case_law", "application_plan", "templates",
-                   "cheat_sheet", "quiz", "ask_user"}
+                   "cheat_sheet", "quiz", "ask_user", "diagram"}
         return bool(
             self.content.strip()
             or self.artifacts

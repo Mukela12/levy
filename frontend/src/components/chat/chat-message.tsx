@@ -60,6 +60,7 @@ export type MessageBlock =
   // What was searched and read for the answer, stated under it.
   | ({ kind: 'scope' } & ScopeNote)
   | { kind: 'support'; status?: string; flags?: { key: string; label: string; why: string }[] }
+  | { kind: 'diagram'; toolCallId: string; diagram: unknown }
   | { kind: 'ask_user'; id?: string; question: string; options?: string[]; allow_free_text?: boolean }
 
 export interface ChatMessageProps {

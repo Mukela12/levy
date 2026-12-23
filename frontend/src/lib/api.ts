@@ -1076,6 +1076,12 @@ export interface QuizEvent {
   quiz: Quiz
 }
 
+export interface DiagramEvent {
+  tool_call_id: string
+  /** Checked and drawn by lib/diagram.ts; never trusted as given. */
+  diagram: unknown
+}
+
 export interface AskUserEvent {
   id?: string
   question: string
@@ -1112,6 +1118,7 @@ export interface StreamHandlers {
   onCaseLaw?: (event: CaseLawEvent) => void
   onCheatSheet?: (event: CheatSheetEvent) => void
   onQuiz?: (event: QuizEvent) => void
+  onDiagram?: (event: DiagramEvent) => void
   onAskUser?: (event: AskUserEvent) => void
   onCitationAudit?: (citations: CitationVerdict[]) => void
   /** What was searched and read for the finished answer. */
@@ -1310,6 +1317,9 @@ export async function streamQuery(
           break
         case 'quiz':
           handlers?.onQuiz?.(parsed as unknown as QuizEvent)
+          break
+        case 'diagram':
+          handlers?.onDiagram?.(parsed as unknown as DiagramEvent)
           break
         case 'ask_user':
           handlers?.onAskUser?.(parsed as unknown as AskUserEvent)

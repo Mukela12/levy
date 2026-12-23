@@ -23,6 +23,7 @@ import { EntitlementCard } from '@/components/chat/entitlement-card'
 import { PrecedentCard } from '@/components/chat/precedent-card'
 import { CheatSheetCard } from '@/components/chat/cheat-sheet-card'
 import { QuizCard } from '@/components/chat/quiz-card'
+import { DiagramCard } from './diagram'
 import { AnswerFeedback } from '@/components/chat/answer-feedback'
 import { useBrief } from '@/components/chat/brief-context'
 import type { ChatMessageProps, MessageBlock } from '@/components/chat/chat-message'
@@ -300,6 +301,10 @@ export function CanopyMessage(props: ChatMessageProps) {
       if (block.kind === 'quiz') {
         const quiz = block.quiz ?? quizzes?.[block.toolCallId]
         if (quiz?.questions?.length) rendered.push(<QuizCard key={`quiz-${block.toolCallId}`} quiz={quiz} />)
+        return
+      }
+      if (block.kind === 'diagram') {
+        rendered.push(<DiagramCard key={`dg-${block.toolCallId}`} input={block.diagram} />)
         return
       }
       if (block.kind === 'ask_user') {

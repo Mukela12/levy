@@ -11,6 +11,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { ArrowUpRight, Check, ChevronRight, ExternalLink, type LucideIcon } from 'lucide-react'
 import { InFocus } from './in-focus'
+import { seasonAt, type Season } from '@/lib/season'
 import { CanopyModal } from './modal'
 import { SCENES, PHOTO_SIZES, photoSrc, photoSrcSet, type Scene } from './scene-collection'
 import { nextSceneDelay, sceneAt, SCENE_INTERVAL, type ScenePreference } from './scene-clock'
@@ -142,11 +143,29 @@ function commitScene(
   setPreference({ ...preference, index: ((index % len) + len) % len, anchor: t })
 }
 
+/** A small red hat on the bird: the whole of the seasonal decoration, with two words after the greeting. */
+function SeasonHat() {
+  return (
+    <svg className="cp-season-hat" viewBox="0 0 24 20" aria-hidden="true" focusable="false">
+      <path className="tail" d="M15 4.2 Q8.5 2.2 5 8" />
+      <path className="red" d="M6.5 14 Q8.6 4.4 15 3 Q19.6 5.6 19 14 Z" />
+      <rect className="white" x="5" y="12.6" width="15.6" height="4.2" rx="2.1" />
+      <circle className="white" cx="4.4" cy="9" r="2.3" />
+    </svg>
+  )
+}
+
 export function WelcomeScene({ greeting, starters, onStarter, composer, below, hasDraft }: WelcomeSceneProps) {
   const preference = useSyncExternalStore(subscribePreference, readPreference, () => SERVER_PREFERENCE)
   const hydrated = useSyncExternalStore(subscribePreference, () => true, () => false)
   const [now, setNow] = useState(() => Date.now())
   const [showExamples, setShowExamples] = useState(false)
+  // Set after the page loads, so the server and the browser never disagree about the date.
+  const [season, setSeason] = useState<Season | null>(null)
+  useEffect(() => {
+    const forced = process.env.NODE_ENV !== 'production' ? new URLSearchParams(window.location.search).get('season') : null
+    setSeason(forced === 'off' ? null : forced === 'festive' ? { id: 'festive', words: "Season's greetings" } : forced === 'newyear' ? { id: 'newyear', words: 'Happy New Year' } : seasonAt(new Date()))
+  }, [])
   const [focusHidden, setFocusHidden] = useState(false)
   const restoreFocusRef = useRef<HTMLButtonElement>(null)
   const [gallery, setGallery] = useState(false)
@@ -215,11 +234,14 @@ export function WelcomeScene({ greeting, starters, onStarter, composer, below, h
 
       <div className="cp-welcome-content">
         <div className="cp-welcome-signature">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/levy-logo.svg" alt="" width={38} height={38} draggable={false} />
+          <span className="cp-welcome-bird">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/levy-logo.svg" alt="" width={38} height={38} draggable={false} />
+            {season?.id === 'festive' && <SeasonHat />}
+          </span>
           <span>levy</span>
         </div>
-        <p className="cp-welcome-greeting">{greeting}</p>
+        <p className="cp-welcome-greeting">{greeting}{season && <span className="cp-season-words">{season.words}</span>}</p>
         <h1>{current.headline}</h1>
 
         {composer}
