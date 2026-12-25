@@ -2253,3 +2253,56 @@ button.cp-reading-head { width: 100%; text-align: left; cursor: default; }
 /* Development only: the sample-conversation controls (chat/lab). */
 .cp-lab-bar { position: fixed; z-index: 60; top: 14px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; padding: 5px; border-radius: 12px; background: #111113e6; color: #fff; font: 500 12px/1 var(--cp-font); }
 .cp-lab-bar :is(select, button) { height: 28px; padding: 0 8px; border-radius: 8px; border: 0; background: #ffffff1f; color: inherit; font: inherit; }
+
+/* ── Sidebar and composer controls, to match the glass conversation (25 Dec 2026) ──────────────────
+   The desktop sidebar: one calm surface with the stage's radius, one signal for the page you are on,
+   and chat titles given the width the idle dots and "ago" used to take. Scoped to the desktop sidebar,
+   so the phone menu sheet keeps its own rules. */
+.cp-app > .cp-nav:not(.is-collapsed) { width: 244px; border-radius: 24px; padding: 18px 12px 10px; }
+.cp-app > .cp-nav .cp-nav-new { justify-content: center; gap: 7px; padding-inline: 12px; background: var(--cp-action-fill); box-shadow: none; font-size: 14px; font-weight: 550; letter-spacing: -0.1px; transition: background-color 0.16s ease-out, transform 0.12s ease-out; }
+.cp-app > .cp-nav .cp-nav-new:hover { background: var(--cp-action-hover, var(--cp-action-fill)); }
+.cp-app > .cp-nav .cp-nav-new:active { transform: scale(0.98); }
+.cp-app > .cp-nav > .cp-nav-top .cp-nav-search { border-color: transparent; background: color-mix(in srgb, var(--cp-text) 6%, transparent); transition: background-color 0.16s ease-out; }
+.cp-app > .cp-nav > .cp-nav-top .cp-nav-search:hover { background: color-mix(in srgb, var(--cp-text) 10%, transparent); }
+.cp-app > .cp-nav .cp-nav-links a { border-radius: 10px; padding-inline: 10px; transition: background-color 0.16s ease-out, color 0.16s ease-out; }
+.cp-app > .cp-nav .cp-nav-links a:hover { background: color-mix(in srgb, var(--cp-text) 5%, transparent); color: var(--cp-text); }
+.cp-app > .cp-nav .cp-nav-links a[aria-current="page"] { color: var(--cp-text); font-weight: 550; background: color-mix(in srgb, var(--cp-text) 8%, transparent); box-shadow: none; }
+.cp-app > .cp-nav .cp-nav-links a[aria-current="page"] .cp-lord { color: var(--cp-primary); }
+.cp-app > .cp-nav:not(.is-collapsed) .cp-nav-active { display: none; }
+.cp-app > .cp-nav .cp-nav-label { font-size: 11px; font-weight: 600; letter-spacing: 0.7px; text-transform: uppercase; opacity: 0.8; }
+.cp-app > .cp-nav .cp-nav-history-row { gap: 7px; padding-left: 10px; border-radius: 10px; transition: background-color 0.16s ease-out; }
+/* A dot only when it says something: an answer on its way, or a question waiting for the reader. */
+.cp-app > .cp-nav .cp-nav-history-row .cp-dot:not(.is-running, .is-attn) { display: none; }
+.cp-app > .cp-nav .cp-nav-history-row a small { font-size: 11px; opacity: 0.6; }
+.cp-app > .cp-nav .cp-nav-history-row[aria-current="page"] { background: color-mix(in srgb, var(--cp-text) 8%, transparent); }
+.cp-app > .cp-nav .cp-nav-history-row[aria-current="page"] a span { font-weight: 550; }
+.cp-app > .cp-nav .cp-nav-account-row { padding-top: 6px; }
+.cp-app > .cp-nav .cp-avatar { border-radius: 50%; }
+@media (prefers-reduced-motion: reduce) { .cp-app > .cp-nav :is(.cp-nav-new, .cp-nav-search, .cp-nav-links a, .cp-nav-history-row) { transition: none; } }
+
+/* The controls in the message box are chips, so they read as controls and not as the start of the
+   sentence the placeholder finishes. A chip is filled once it is on: the web search, or a chosen matter. */
+.cp-composer .cp-web-toggle, .cp-composer .cp-mode { position: relative; min-height: 34px; border-radius: 999px; background: color-mix(in srgb, currentColor 9%, transparent); transition: background-color 0.16s ease-out, color 0.16s ease-out, transform 0.12s ease-out; }
+.cp-composer .cp-web-toggle { padding: 0 12px 0 10px; gap: 6px; font-weight: 500; }
+.cp-composer .cp-mode select { min-height: 34px; }
+.cp-composer .cp-mode .cp-choice-trigger { min-height: 34px; padding: 0 10px 0 12px; gap: 6px; border-radius: 999px; font-weight: 500; }
+.cp-composer .cp-mode.cp-matter-pick .cp-choice-trigger { padding-left: 31px; }
+.cp-composer .cp-matter-icon { left: 11px; }
+.cp-composer .cp-web-toggle:hover, .cp-composer .cp-mode:hover { background: color-mix(in srgb, currentColor 14%, transparent); }
+.cp-composer .cp-web-toggle.is-active, .cp-composer .cp-matter-pick.is-filed { background: color-mix(in srgb, var(--cp-primary) 16%, transparent); color: var(--cp-primary); }
+.cp-composer .cp-matter-pick.is-filed .cp-choice-trigger { color: var(--cp-primary); }
+.cp-composer .cp-web-toggle:focus-visible, .cp-composer .cp-mode .cp-choice-trigger:focus-visible { outline: 2px solid var(--cp-control-focus) !important; outline-offset: 2px; text-decoration: none; }
+.cp-composer .cp-mode:focus-within select { text-decoration: none; }
+/* 34px to look at, 44px to hit. */
+.cp-composer .cp-web-toggle::after, .cp-composer .cp-mode .cp-choice-trigger::after { content: ""; position: absolute; inset: -5px 0; }
+.cp-composer .cp-composer-tools { gap: 6px; }
+/* Where the row is tight (phones, and the tablet console) a chip is its icon alone. */
+@media (max-width: 1100px) {
+  .cp-composer .cp-matter-pick .cp-choice-trigger > span, .cp-composer .cp-composer-tools:has(.cp-matter-pick) .cp-web-toggle > span { display: none; }
+  .cp-composer .cp-mode.cp-matter-pick .cp-choice-trigger { padding: 0 8px 0 30px; gap: 0; }
+  .cp-composer .cp-composer-tools:has(.cp-matter-pick) .cp-web-toggle { width: 36px; min-width: 36px; padding: 0; justify-content: center; }
+}
+@media (max-width: 700px) { .cp-composer .cp-web-toggle { padding-inline: 10px; } .cp-composer .cp-composer-tools { gap: 5px; } }
+@media (prefers-reduced-motion: reduce) { .cp-composer .cp-web-toggle, .cp-composer .cp-mode { transition: none; } }
+/* The tablet console's message box is one line until it is typed in, so the placeholder is cut, not wrapped. */
+@media (max-width: 1100px) { .cp-harness .cp-composer.is-compact.is-idle textarea { white-space: nowrap; overflow: hidden; } .cp-harness .cp-composer.is-compact.is-idle textarea::placeholder { text-overflow: ellipsis; } }

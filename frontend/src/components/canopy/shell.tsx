@@ -188,6 +188,9 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
         ? 'matters'
         : null
 
+  // A chat is titled from its first words, which can carry the asterisks or hashes of pasted text.
+  const plainTitle = (title?: string | null) => (title || '').replace(/[*_`#>]+/g, '').replace(/\s+/g, ' ').trim() || 'New chat'
+
   const links = (
     <nav className="cp-nav-links" aria-label="Main navigation">
       {WORKSPACE.map((item) => {
@@ -237,14 +240,14 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
             ) : (
               <span className="cp-dot" aria-hidden="true" />
             )}
-            <Link href={chatPath(s.id)} prefetch={false} title={s.title || 'New chat'}>
-              <span>{s.title || 'New chat'}</span>
-              <small>{timeAgo(s.updated_at)}</small>
+            <Link href={chatPath(s.id)} prefetch={false} title={plainTitle(s.title)}>
+              <span>{plainTitle(s.title)}</span>
+              <small>{timeAgo(s.updated_at).replace(' ago', '')}</small>
             </Link>
             <button
               type="button"
               className="cp-delete"
-              aria-label={`Delete chat: ${s.title || 'New chat'}`}
+              aria-label={`Delete chat: ${plainTitle(s.title)}`}
               onClick={() => {
                 void remove(s.id)
                 if (current) router.push('/chat')
@@ -266,11 +269,10 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
       {user ? (
         <>
           <div className="cp-nav-account-row">
-            <Link href="/profile" className="cp-nav-account">
+            <Link href="/profile" className="cp-nav-account" title="Your account">
               <span className="cp-avatar">{initial}</span>
               <span style={{ minWidth: 0 }}>
                 <strong style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{userName}</strong>
-                <small>Your account</small>
               </span>
             </Link>
             <button type="button" className="cp-icon-btn cp-signout" aria-label="Sign out" title="Sign out" onClick={signOut}>
@@ -305,7 +307,7 @@ export function CanopyShell({ children }: { children: React.ReactNode }) {
       <span className="cp-lord">
         <LordIcon name={CANOPY_ICON.plus} size={20} />
       </span>
-      New conversation
+      New chat
     </Link>
   )
 

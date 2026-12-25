@@ -329,7 +329,7 @@ export function CanopyComposer({
             <div className={'cp-mode cp-matter-pick' + (matter.value ? ' is-filed' : '')}>
               <Briefcase size={15} aria-hidden="true" className="cp-matter-icon" />
               <ChoiceSelect aria-label="Matter for this chat" value={matter.value} onChange={(e) => matter.onChange(e.target.value)}>
-                <option value="">No matter</option>
+                <option value="">Add to matter</option>
                 {matter.options.map((m) => <option key={m.id} value={m.id}>{m.title}</option>)}
                 <option value="__new">New matter…</option>
               </ChoiceSelect>
@@ -345,7 +345,7 @@ export function CanopyComposer({
             onClick={() => setWebSearch(!webSearch)}
           >
             <Globe size={16} />
-            <span>Web {webSearch ? 'on' : 'off'}</span>
+            <span>Web search</span>
           </button>
         </div>
         <button type="submit" className="cp-send" aria-label="Send question" disabled={!hasContent || disabled || uploadingFile}>
