@@ -2,17 +2,15 @@
 
 import { useState, useRef, useEffect } from 'react'
 import Link from 'next/link'
+import dynamic from 'next/dynamic'
 import { useRouter } from 'next/navigation'
 import { useAuth } from '@/components/auth/auth-provider'
 import { createClient } from '@/lib/supabase'
 import { streamQuery } from '@/lib/api'
 import { ChatInput } from '@/components/chat/chat-input'
-import { ChatMessage, ThinkingGlow } from '@/components/chat/chat-message'
-import { BriefPanel } from '@/components/chat/brief-panel'
 import { useRegisterBrief } from '@/components/chat/brief-context'
 import { useChatStream, type Message } from '@/components/chat/chat-stream-context'
 import { usePdfViewer } from '@/components/chat/pdf-viewer-context'
-import { AttachmentsSheet } from '@/components/chat/attachments-sheet'
 import { attachDocumentToSession, promoteDocument, uploadDocument, type LibraryDocument } from '@/lib/api'
 import {
   BookOpen,
@@ -36,7 +34,15 @@ import { adSeed } from '@/lib/ad-landing'
 import { useUiVariant } from '@/lib/ui-variant'
 import { WelcomeScene } from '@/components/canopy/welcome-scene'
 import { CanopyComposer } from '@/components/canopy/composer'
-import { CanopyConversation } from '@/components/canopy/conversation'
+// The opening screen shows no answer, so everything that draws one (the conversation, markdown, cards,
+// diagrams) loads after it. loadConversation() is also called once the page is idle, so the code is
+// already there by the time a first question is sent.
+const loadConversation = () => import('@/components/canopy/conversation')
+const CanopyConversation = dynamic(() => loadConversation().then((m) => m.CanopyConversation), { ssr: false })
+const ChatMessage = dynamic(() => import('@/components/chat/chat-message').then((m) => m.ChatMessage), { ssr: false })
+const ThinkingGlow = dynamic(() => import('@/components/chat/chat-message').then((m) => m.ThinkingGlow), { ssr: false })
+const BriefPanel = dynamic(() => import('@/components/chat/brief-panel').then((m) => m.BriefPanel), { ssr: false })
+const AttachmentsSheet = dynamic(() => import('@/components/chat/attachments-sheet').then((m) => m.AttachmentsSheet), { ssr: false })
 import { chatPath } from '@/lib/routes'
 import { useMatterChoice } from '@/components/matters/use-matter-choice'
 import { connectionMessage } from '@/lib/network'
@@ -168,6 +174,12 @@ export default function NewChatPage() {
   const messagesEndRef = useRef<HTMLDivElement>(null)
   const scrollContainerRef = useRef<HTMLDivElement>(null)
   const { user, session, loading: authLoading } = useAuth()
+  useEffect(() => {
+    const warm = () => { void loadConversation() }
+    if ('requestIdleCallback' in window) { const id = window.requestIdleCallback(warm, { timeout: 4000 }); return () => window.cancelIdleCallback(id) }
+    const t = setTimeout(warm, 1500)
+    return () => clearTimeout(t)
+  }, [])
   const matter = useMatterChoice(user?.id)
   // While the browser-check card shows, the welcome content moves down by
   // its height on phones, so the card never covers the question box.
@@ -850,7 +862,7 @@ export default function NewChatPage() {
           ? <>{trialLeft} free {trialLeft === 1 ? 'question' : 'questions'} left today. </>
           : <>That is your free questions for today. </>}
         <button type="button" onClick={() => router.push('/auth/signup')}>Sign up free</button>
-        {trialLeft > 0 ? ' to keep your chats and drafts.' : ' to keep going.'}
+        <span className="cp-trial-more">{trialLeft > 0 ? ' to keep your chats and drafts.' : ' to keep going.'}</span>
       </span>
     ) : null
 

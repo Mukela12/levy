@@ -10,21 +10,23 @@
 
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
+import dynamic from 'next/dynamic'
 import { useRouter } from 'next/navigation'
 import { LogOut, PanelLeft, SquarePen, Trash2, X } from 'lucide-react'
 import { useAuth } from '@/components/auth/auth-provider'
 import { useBrief } from '@/components/chat/brief-context'
-import { CanopyBriefDrawer } from './brief-drawer'
 import { useChatStream } from '@/components/chat/chat-stream-context'
 import { usePdfViewer } from '@/components/chat/pdf-viewer-context'
-import { PdfViewer } from '@/components/chat/pdf-viewer'
 import { useChatTitle, useRecentSessions, timeAgo } from '@/components/chat/use-recent-sessions'
 import { useCanonicalPath } from '@/lib/use-canonical-path'
 import { IS_APP, chatPath } from '@/lib/routes'
 import { haptic } from '@/lib/native'
 import { useActiveChatId, useConversationShowing } from '@/lib/active-chat'
 import { useAwaitingSessions } from '@/lib/session-status'
-import { OnboardingTour } from '@/components/onboarding/onboarding-tour'
+// Loaded after the first screen: none of these is on it, and together they were a third of the start-up download.
+const CanopyBriefDrawer = dynamic(() => import('./brief-drawer').then((m) => m.CanopyBriefDrawer), { ssr: false })
+const PdfViewer = dynamic(() => import('@/components/chat/pdf-viewer').then((m) => m.PdfViewer), { ssr: false })
+const OnboardingTour = dynamic(() => import('@/components/onboarding/onboarding-tour').then((m) => m.OnboardingTour), { ssr: false })
 import { DomainBanner } from '@/components/layout/domain-banner'
 import LordIcon from '@/components/ui/lord-icon'
 import { useUiVariant } from '@/lib/ui-variant'

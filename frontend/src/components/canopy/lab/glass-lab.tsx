@@ -362,6 +362,7 @@ export function GlassLab() {
         messages={messages}
         loading={loading}
         onSend={() => {}}
+        footNote={params.get('guest') ? <span className="cp-trial-note">1 free question left today. <button type="button">Sign up free</button><span className="cp-trial-more"> to keep your chats and drafts.</span></span> : undefined}
         composer={params.get('guest') ? { disabled: loading, webSearch: false, onWebSearchChange: () => {}, attachNeedsAccount: true, attachmentCount: 0 } : {
           disabled: loading, webSearch: false, onWebSearchChange: () => {}, attachmentCount: attached.length,
           onUploadFile: (file: File) => new Promise<void>((resolve, reject) => window.setTimeout(() => { if (/fail/i.test(file.name)) reject(new Error('failed')); else { setAttached((a) => [...a, file.name]); resolve() } }, Number(params.get('upload') || 2400))),

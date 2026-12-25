@@ -1,8 +1,8 @@
 /* Canopy type: Public Sans, self-hosted (OFL, see /fonts/canopy/publicsans-OFL.txt), the lab's final --font token. */
-@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/canopy/public-sans-400.ttf) format('truetype'); }
-@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/canopy/public-sans-500.ttf) format('truetype'); }
-@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/canopy/public-sans-600.ttf) format('truetype'); }
-@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/canopy/public-sans-700.ttf) format('truetype'); }
+@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/canopy/public-sans-400.woff2) format('woff2'), url(/fonts/canopy/public-sans-400.ttf) format('truetype'); }
+@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/canopy/public-sans-500.woff2) format('woff2'), url(/fonts/canopy/public-sans-500.ttf) format('truetype'); }
+@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/canopy/public-sans-600.woff2) format('woff2'), url(/fonts/canopy/public-sans-600.ttf) format('truetype'); }
+@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/canopy/public-sans-700.woff2) format('woff2'), url(/fonts/canopy/public-sans-700.ttf) format('truetype'); }
 
 /* ═══════════════════════════════════════════════════════════════════════════
    Canopy: the redesigned dashboard presentation.
@@ -2306,3 +2306,18 @@ button.cp-reading-head { width: 100%; text-align: left; cursor: default; }
 @media (prefers-reduced-motion: reduce) { .cp-composer .cp-web-toggle, .cp-composer .cp-mode { transition: none; } }
 /* The tablet console's message box is one line until it is typed in, so the placeholder is cut, not wrapped. */
 @media (max-width: 1100px) { .cp-harness .cp-composer.is-compact.is-idle textarea { white-space: nowrap; overflow: hidden; } .cp-harness .cp-composer.is-compact.is-idle textarea::placeholder { text-overflow: ellipsis; } }
+
+/* ── Room to read on a phone (25 Dec 2026) ────────────────────────────────────────────────────────
+   Measured on an iPhone 17 in Safari: the top bar, the pinned question, the message box, a two-line
+   note and the dock left an answer 42% of the screen. Scrolling down through an answer already put
+   the dock away; it now puts the top bar and the note away with it, and scrolling up brings all
+   three back. The note is one line. */
+@media (max-width: 700px) {
+  .cp-harness-foot .cp-trial-more { display: none; }
+  .cp-harness .cp-harness-foot.has-note { margin-top: 5px; padding-block: 2px; }
+  .cp-app[data-thread="true"] > .cp-body > .cp-topbar, .cp-app[data-thread="true"] .cp-topbar { transition: margin-top 220ms ease-out, opacity 160ms ease-out; }
+  /* Not in the installed app: there the bar is what keeps the page clear of the notch. */
+  html:not([data-app])[data-chat-reading] .cp-app[data-thread="true"] .cp-topbar { margin-top: calc(-58px - var(--safe-area-inset-top, env(safe-area-inset-top))); opacity: 0; pointer-events: none; }
+  [data-chat-reading] .cp-harness .cp-harness-foot.has-note { display: none; }
+}
+@media (max-width: 700px) and (prefers-reduced-motion: reduce) { .cp-app[data-thread="true"] .cp-topbar { transition: none; } }

@@ -13,8 +13,24 @@
  * Reduced motion wins over every trigger: the icon holds its first frame.
  */
 
-import { useEffect, useRef, useState } from 'react'
-import Lottie, { type LottieRefCurrentProps } from 'lottie-react'
+import { useEffect, useRef, useState, type ComponentType } from 'react'
+import type { LottieComponentProps, LottieRefCurrentProps } from 'lottie-react'
+
+// The player is 78 KB compressed and no icon can move before its own file arrives, so both are fetched
+// after the page is up, once each: the same icon appears in the sidebar, the dock and the message box.
+type Player = ComponentType<LottieComponentProps>
+let player: Promise<Player> | null = null
+const loadPlayer = () => (player ??= import('lottie-react').then((m) => m.default as Player).catch((e) => { player = null; throw e }))
+const files = new Map<string, Promise<object>>()
+function loadIcon(file: string): Promise<object> {
+  let hit = files.get(file)
+  if (!hit) {
+    hit = fetch(`/icons/lordicon/${file}`).then((res) => { if (!res.ok) throw new Error(`icon ${file}: ${res.status}`); return res.json() as Promise<object> })
+    hit.catch(() => files.delete(file))
+    files.set(file, hit)
+  }
+  return hit
+}
 
 type Trigger = 'hover' | 'click' | 'loop' | 'periodic' | 'none'
 
@@ -44,13 +60,13 @@ export default function LordIcon({
   const lottieRef = useRef<LottieRefCurrentProps | null>(null)
   const boxRef = useRef<HTMLDivElement | null>(null)
   const [animationData, setAnimationData] = useState<object | null>(null)
+  const [Lottie, setLottie] = useState<Player | null>(null)
 
   useEffect(() => {
     let alive = true
     const cleanName = name.endsWith('.json') ? name : `${name}.json`
-    fetch(`/icons/lordicon/${cleanName}`)
-      .then((res) => res.json())
-      .then((data) => { if (alive) setAnimationData(data) })
+    Promise.all([loadIcon(cleanName), loadPlayer()])
+      .then(([data, P]) => { if (alive) { setLottie(() => P); setAnimationData(data) } })
       .catch(console.error)
     return () => { alive = false }
   }, [name])
@@ -102,7 +118,7 @@ export default function LordIcon({
     }
   }, [animationData, trigger])
 
-  if (!animationData) {
+  if (!animationData || !Lottie) {
     return <div ref={boxRef} style={{ width: size, height: size }} className={className} />
   }
 

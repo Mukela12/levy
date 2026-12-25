@@ -9,7 +9,8 @@ import { TooltipProvider } from '@/components/ui/tooltip'
 import { UiVariantProvider, uiBootScript } from '@/lib/ui-variant'
 import { sceneBootScript } from '@/components/canopy/scene-collection'
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-sans' })
+// Not preloaded: Canopy sets its text in Public Sans, so a preload fetched a font the first screen never used.
+const inter = Inter({ subsets: ['latin'], variable: '--font-sans', preload: false })
 
 // Canonical site URL. The apex (levylegal.ai) 308-redirects to www on Vercel,
 // and Google already indexed the www URLs, so canonical tags, the sitemap and

@@ -180,7 +180,7 @@ export function CanopyConversation({ title, messages, loading, onSend, composer,
 
   return (
     <div ref={frameRef} className={'cp-harness' + (reading ? ' is-reading' : '')}>
-      <ChatBackdrop reading={reading} />
+      <ChatBackdrop />
       <div className="cp-harness-chat">
         {pinned && (
           <button type="button" className="cp-pinned" aria-label={`Go back to your question: ${pinned}`} onClick={() => pinnedRef.current?.scrollIntoView({ block: 'start', behavior: reducedMotion ? 'instant' : 'smooth' })}>
@@ -254,7 +254,7 @@ export function CanopyConversation({ title, messages, loading, onSend, composer,
 export function CanopyConversationSkeleton() {
   return (
     <div className="cp-harness">
-      <ChatBackdrop reading={false} />
+      <ChatBackdrop />
       <div className="cp-harness-chat">
         <div className="cp-harness-scroll" role="status" aria-label="Opening the conversation">
           <div className="cp-ghost" aria-hidden="true">

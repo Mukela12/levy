@@ -15,22 +15,24 @@ function warmScenery() {
 }
 
 import { useState, useEffect } from 'react'
+import dynamic from 'next/dynamic'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useAuth } from '@/components/auth/auth-provider'
 import AppSidebar from '@/components/layout/app-sidebar'
 import { MenuToggleIcon } from '@/components/layout/menu-toggle-icon'
 import { BriefProvider, useBrief } from '@/components/chat/brief-context'
-import { BriefPanel } from '@/components/chat/brief-panel'
 import { DomainBanner } from '@/components/layout/domain-banner'
 import { ChatStreamProvider } from '@/components/chat/chat-stream-context'
 import { PdfViewerProvider, usePdfViewer } from '@/components/chat/pdf-viewer-context'
-import { PdfViewer } from '@/components/chat/pdf-viewer'
 import { Scale, Loader2, X } from 'lucide-react'
 import { CanopyLoader } from '@/components/canopy/loader'
 import { CTA } from '@/components/ui/cta'
 import { LevyLogo } from '@/components/ui/levy-logo'
-import { OnboardingTour } from '@/components/onboarding/onboarding-tour'
+// Loaded after the first screen: none of these is on it, and together they were a third of the start-up download.
+const BriefPanel = dynamic(() => import('@/components/chat/brief-panel').then((m) => m.BriefPanel), { ssr: false })
+const PdfViewer = dynamic(() => import('@/components/chat/pdf-viewer').then((m) => m.PdfViewer), { ssr: false })
+const OnboardingTour = dynamic(() => import('@/components/onboarding/onboarding-tour').then((m) => m.OnboardingTour), { ssr: false })
 import { useUiVariant } from '@/lib/ui-variant'
 import { CanopyShell } from '@/components/canopy/shell'
 import { ActiveChatProbe, useActiveChatId } from '@/lib/active-chat'
